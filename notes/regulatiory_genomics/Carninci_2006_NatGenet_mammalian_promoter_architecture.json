@@ -1,0 +1,543 @@
+{
+ "id": "Carninci_2006",
+ "title": "Genome-wide analysis of mammalian promoter architecture and evolution",
+ "link": "https://doi.org/10.1038/ng1789",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/regulatiory_genomics/Carninci_2006_NatGenet_mammalian_promoter_architecture.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What are the two main classes of mammalian promoters?",
+   "a": "Conserved TATA box-enriched promoters, which start transcription at one well-defined site, and CpG-rich promoters, which are broad, more plastic and more evolvable.",
+   "kw": [
+    "TATA box",
+    "CpG island",
+    "promoter classes"
+   ],
+   "info": "The authors sequenced tags for several hundred thousand TSSs in mouse and human to study how these promoter classes are built and how they evolve.",
+   "concl": "Mammalian promoters split into sharp TATA-type and broad CpG-type promoters, and different tissues and gene families use them differently."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What other main findings are listed in the abstract?",
+   "a": "Alternative TSSs that are regulated differently are common in protein-coding genes and often produce alternative N termini. New start sites were also found linked to most exons and to 3' UTRs.",
+   "kw": [
+    "alternative TSS",
+    "3' UTR"
+   ],
+   "info": "Because the tagging is quantitative, it can find tissue-specific promoters and their cis-acting elements across the whole genome.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What gap does the paper address?",
+   "a": "TSS prediction algorithms work poorly. Full-length cDNAs and 5' ESTs give many mouse TSSs, but their depth of coverage is limited.",
+   "kw": [
+    "TSS prediction"
+   ],
+   "info": "With several mammalian genomes sequenced, the next challenge they name is understanding how transcription is controlled.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What approach did they use to get deeper TSS coverage?",
+   "a": "Systematic 5'-end analysis of the mouse and human transcriptomes using cap analysis of gene expression (CAGE).",
+   "kw": [
+    "CAGE"
+   ],
+   "info": "Their aim was to redefine basic promoter features and to study promoter diversity, conservation and dynamic regulation genome-wide.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Defining TSSs by CAGE tags",
+   "q": "What is a CAGE tag and how is a CAGE library made?",
+   "a": "A CAGE tag is a 20- or 21-nt sequence from the capped 5' end of an mRNA. Full-length cDNAs are selected with a biotinylated cap, and a linker with restriction sites is ligated so the 5' 20-21 bp tags can be cut off. The tags are then concatemerized and sequenced.",
+   "kw": [
+    "CAGE",
+    "cap trapping"
+   ],
+   "info": "Second-strand synthesis depends completely on ligating the linker primer to first-strand full-length cDNAs. Mapping the tags to unique genomic regions identifies TSSs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Defining TSSs by CAGE tags",
+   "q": "How many CAGE libraries were sequenced?",
+   "a": "145 mouse libraries and 41 human libraries.",
+   "kw": [
+    "CAGE libraries"
+   ],
+   "info": "Most libraries had about 100,000 tags each, so they sampled many tissues and conditions at fairly low depth.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Defining TSSs by CAGE tags",
+   "q": "What is a CTSS and what is a tag cluster?",
+   "a": "A CTSS (CAGE tag starting site) groups CAGE tags that share the same 5' start position. A tag cluster (TC) is formed by CTSSs that overlap on the same strand.",
+   "kw": [
+    "CTSS",
+    "tag cluster"
+   ],
+   "info": "A tag cluster is defined by its start and end positions, a tag count and the distribution of those counts. Tags were mapped using a hierarchical data structure.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Defining TSSs by CAGE tags",
+   "q": "How many potential TSSs did they identify?",
+   "a": "729,504 potential TSSs in mouse and 665,278 in human. Of these, 593,290 in mouse and 629,716 in human were defined by CAGE tag clusters.",
+   "kw": [
+    "TSS"
+   ],
+   "info": "The other TSSs came from cDNAs, ESTs and GIS and GSC ditags. Table 1 gives 7,151,511 CAGE tags for mouse and 5,312,921 for human.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Defining TSSs by CAGE tags",
+   "q": "Which tag clusters were used for the detailed analyses, and why?",
+   "a": "Tag clusters supported by two or more tags (159,075 mouse and 177,563 human, the clustering set), because most of them came from independent libraries.",
+   "kw": [
+    "clustering set"
+   ],
+   "info": "Most singleton tags reflect undersampling: the roughly 100,000 tags per library is fewer than the total number of transcripts per cell, so rare transcripts were picked up at random.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Defining TSSs by CAGE tags",
+   "q": "What evidence shows that CAGE tags mark real TSSs?",
+   "a": "Seven lines of evidence: reproducibility within and across species, primer extension validation, agreement with TSSs found by other methods, sequence bias around tags, correlation with ChIP sites of a TATA-binding protein-associated factor, conserved start-site architecture between mouse and human orthologs, and enrichment over noncapped RNAs.",
+   "kw": [
+    "validation"
+   ],
+   "info": "The details are in the Supplementary Note, not in the main text.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - CAGE tags identify transcription from unconventional sites",
+   "q": "Where do CAGE tags map apart from known 5' ends?",
+   "a": "There is usually a second, smaller peak in 3' UTRs, and tags between the two peaks map mostly to exons. Of the 159,075 CAGE TSSs, 34,229 map within exons and would give transcripts that truncate or remove the predicted protein.",
+   "kw": [
+    "exonic promoters",
+    "3' UTR"
+   ],
+   "info": "For highly expressed genes, the internal tags are backed by many 5' ESTs and were confirmed by RACE using an alternative oligo-capping method.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - CAGE tags identify transcription from unconventional sites",
+   "q": "What determines how much exonic promoter activity a gene has?",
+   "a": "It varies between genes and is conserved across species. It does not correlate with tag numbers at the major promoter, but it is highest in tissue-specific genes and goes with a single dominant initiation site.",
+   "kw": [
+    "Alb1",
+    "Col3a1"
+   ],
+   "info": "Albumin (Alb1 in mouse, ALB in human) has high exonic initiation in both species. Col3a1 and COL3A1 have negligible levels.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Promoter coverage",
+   "q": "How many mouse protein-coding genes have CAGE support at their annotated 5' end?",
+   "a": "13,767 of 20,639 mouse protein-coding transcriptional units (67%) had at least one tag cluster within 20 nt of the reported 5' end of a full-length cDNA. Counting tags in the 5' UTR raises this to 73%, and counting tags in the rest of the transcript raises it to 81%.",
+   "kw": [
+    "promoter coverage"
+   ],
+   "info": "Many of the remaining loci have candidate TSSs supported only by single tags. In CpG islands, TSSs are spread out, so tags from weakly expressed genes often do not overlap enough to form a cluster.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Promoter coverage",
+   "q": "How were CAGE tags assigned to genes?",
+   "a": "Each tag was annotated with the closest gene on the same strand.",
+   "kw": [
+    "annotation"
+   ],
+   "info": "The authors say specific cases can be confirmed with additional experiments. Because CAGE is reliable, they treat single tags as candidate TSSs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - CAGE tag distribution shape defines distinct promoter groups",
+   "q": "Which tag clusters were used to classify TSS distribution shapes?",
+   "a": "8,185 mouse and 5,928 human tag clusters, each supported by at least 100 CAGE tags. Their cluster widths had a biphasic distribution.",
+   "kw": [
+    "tag cluster width"
+   ],
+   "info": "Cluster width is the shortest stretch containing more than 80% of the tags. Table 1 gives slightly different numbers for clusters with at least 100 tags (8,242 mouse, 5,561 human), and the paper does not explain the difference.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - CAGE tag distribution shape defines distinct promoter groups",
+   "q": "What are the four TSS shape classes?",
+   "a": "SP (single dominant peak): most tags fall in no more than four consecutive positions. BR: a general broad distribution. PB: broad with a dominant peak. MU: bi- or multimodal.",
+   "kw": [
+    "SP",
+    "BR",
+    "PB",
+    "MU"
+   ],
+   "info": "The SP versus BR split is the key comparison. PB and MU were created to hold the ambiguous cases.",
+   "concl": "Shape classes are highly conserved between orthologous mouse and human promoters, even at single-nucleotide level."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Shape classes identify different promoter contexts",
+   "q": "How did they identify promoter elements for each shape class?",
+   "a": "They found putative TATA, CCAAT and GC boxes with position-specific weight matrices and took CpG island positions from the UCSC Genome Browser. Over- or underrepresentation in each class was tested against all promoters with Fisher's exact test.",
+   "kw": [
+    "PWM",
+    "Fisher exact test",
+    "UCSC"
+   ],
+   "info": "TATA boxes were searched within 50 bp upstream of the cluster start, and CCAAT, GC and CpG within 200 bp. Significance cutoff was P < 0.01.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Shape classes identify different promoter contexts",
+   "q": "Which promoter features go with sharp TSSs and which with broad TSSs?",
+   "a": "TATA boxes are strongly overrepresented in SP promoters (P = 3.1 x 10^-73). Broad TSS regions are strongly associated with CpG islands, while CpG islands are depleted in SP (P = 1.0 x 10^-137).",
+   "kw": [
+    "TATA box",
+    "CpG island"
+   ],
+   "info": "Among promoters outside CpG islands, CCAAT and GC boxes are also preferentially associated with SP-type TSSs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Shape classes identify different promoter contexts",
+   "q": "How often does TATA-independent initiation happen inside a CpG island?",
+   "a": "In about 90% of cases.",
+   "kw": [
+    "TATA-less promoters"
+   ],
+   "info": "This share of TATA-independent initiation is much larger than earlier estimates.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Re-estimation of spacing of core TATA-promoter elements",
+   "q": "What is the exact distance between the TATA box and the TSS?",
+   "a": "Of 1,315 putative TATA boxes within 50 bp of a sharply defined TSS, more than 70% start between positions -33 and -28, and -31 and -30 are the preferred positions.",
+   "kw": [
+    "TATA box",
+    "RNA polymerase II"
+   ],
+   "info": "This fits structural evidence that the TATA box lies 30 bp from the active center of RNA polymerase II. The TATA box anchors the preinitiation complex upstream of the TSS.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - The consensus mammalian initiator sequence",
+   "q": "What sequence is found at the TSS itself?",
+   "a": "Transcription usually starts at a purine at +1, with a pyrimidine preferred at -1. 58.6% of tags have a pyrimidine-purine (PyPu) dinucleotide at -1,+1.",
+   "kw": [
+    "Inr",
+    "initiator",
+    "PyPu"
+   ],
+   "info": "The PyPu dinucleotide partly matches the classical Inr or Cap motif (Py Py A(+1) N T/A Py Py), which was defined by mutagenesis of individual promoters.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - The consensus mammalian initiator sequence",
+   "q": "Is A at +1 really the preferred start base?",
+   "a": "No. Across all mouse TSSs, only the central pyrimidine-purine shows any bias, and the most preferred initiators are CG, CA and TG.",
+   "kw": [
+    "initiator"
+   ],
+   "info": "CA, CG and TG become more frequent in higher tag-frequency classes.",
+   "concl": "The initiator sequence does not by itself determine initiation, but CG, TG and CA are associated with more active TSSs."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Sequence of TSSs for different shape classes of promoters",
+   "q": "What do the sequence logos show for each shape class?",
+   "a": "SP promoters have a clear initiator at -1,+1 and a TATA-like signal around -30. BR promoters also prefer PyPu at -1,+1 but are GC-rich throughout, with more G than C on the plus strand upstream and downstream of the TSS (GC anisotropy).",
+   "kw": [
+    "sequence logo",
+    "GC anisotropy"
+   ],
+   "info": "Each tag plus its flanking region was counted as one sequence. The authors suggest the excess of plus-strand G might help set promoter orientation, but they see no clear mechanism.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Sequence of TSSs for different shape classes of promoters",
+   "q": "Which transcription factor sites are enriched in broad promoters?",
+   "a": "Consensus Sp1 sites are overrepresented in broad promoters, but their position relative to individual TSSs is less precise than for TATA boxes.",
+   "kw": [
+    "Sp1"
+   ],
+   "info": "This fits earlier work showing that Sp1 can recruit TATA-binding protein when no TATA box is present.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Sequence of TSSs for different shape classes of promoters",
+   "q": "What are the PB and MU promoters?",
+   "a": "Their logos look like BR, but they contain more TATA boxes, often TATA boxes inside CpG islands. MU clusters probably represent separate core promoters less than 20 bp apart that were merged into one tag cluster.",
+   "kw": [
+    "PB",
+    "MU"
+   ],
+   "info": "In PB promoters the peak TSS is more tissue-specific than the other tags in the cluster (P < 2.2 x 10^-16, Wilcoxon test), and even more so when a clear TATA box is present (P < 3.823 x 10^-7).",
+   "concl": "PB and MU probably share the initiation mechanism of BR promoters rather than SP."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Start site preference and bidirectional promoters in CpG islands",
+   "q": "Do different tissues use different TSSs within the same CpG island promoter?",
+   "a": "Yes. Statistically significant tissue-specific TSS preference was found for 34% of 5,607 testable CpG island promoters (P < 0.01, Kruskal-Wallis test).",
+   "kw": [
+    "CpG island",
+    "tissue-specific TSS"
+   ],
+   "info": "The underlying data (H. Kawaji et al.) are not shown.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Start site preference and bidirectional promoters in CpG islands",
+   "q": "What did they find for bidirectional promoters?",
+   "a": "In the adenosine kinase-AP3m1 region there are two tag clusters in each direction with no overlap between TSS regions. In the mouse Gabpa-Atp5j region, by contrast, there are two promoters in each direction, supported by cDNAs and by GIS and GSC data.",
+   "kw": [
+    "bidirectional promoter",
+    "Gabpa",
+    "Atp5j"
+   ],
+   "info": "The authors note that such arrangements could cause transcriptional interference, as described in yeast and bacteria, and they add to the many known sense-antisense interactions.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Promoter evolution in mammalian genomes",
+   "q": "How conserved are promoter sequences around the TSS?",
+   "a": "Using 30,898 mouse and 26,290 human promoters, each with at least ten tags per TSS, percentage identity dropped sharply within 200 nt upstream of the TSS. The 70 nt flanking the TSS show peaks and troughs of conservation, and the highest peak is the TATA box.",
+   "kw": [
+    "phylogenetic footprinting",
+    "conservation"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Promoter evolution in mammalian genomes",
+   "q": "Which promoter class evolves most slowly?",
+   "a": "TATA-containing promoters had a lower substitution rate than the other three classes in all comparisons, measured over 1,000 bp upstream of the TSS.",
+   "kw": [
+    "substitution rate"
+   ],
+   "info": "Mouse promoters were compared with rat, human and dog, and human promoters with chimpanzee, dog, mouse and rat. The human-chimpanzee comparison was uninformative because the two are too closely related. The data also support higher substitution rates in human BR promoters (relative to mutation rate) than in mouse promoter regions.",
+   "concl": "TATA promoters are evolutionarily constrained, and CpG/BR promoters evolve faster."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Pyrimidine-purine dinucleotides drive promoter expression",
+   "q": "What happens to TSS usage when the PyPu dinucleotide mutates between mouse and human?",
+   "a": "Transversions at -1,+1 go with large changes in TSS usage. Py to Pu at -1 (P = 4.34 x 10^-5) and Pu to Py at +1 (P = 5.82 x 10^-12) had similar effects, and double transversions had the strongest effect (P = 4.39 x 10^-12, two-sided t-test against unmutated PyPu TSSs).",
+   "kw": [
+    "PyPu",
+    "Ptprn"
+   ],
+   "info": "The expression ratio was (mouse tags / total mouse tags) / (human tags / total human tags). The mouse Ptprn core promoter is shown as an example. Figure 4b axis labels were corrected after publication.",
+   "concl": "Mutations that create a PyPu dinucleotide also create new TSSs, so PyPu helps set exact TSS positions in BR promoters."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Dynamic expression and functional association of promoters",
+   "q": "How did they cluster promoters by expression?",
+   "a": "The 159,075 mouse tag clusters were hierarchically clustered by normalized expression in parts per million, using libraries with at least 1,500 mapped tags. This gave 70 supergroups.",
+   "kw": [
+    "hierarchical clustering",
+    "tpm",
+    "supergroups"
+   ],
+   "info": "The supergroups separated tissue-specific promoters and also grouped broadly expressed genes by function or family. They merged into five larger bodies: ubiquitous, liver, lung, macrophages and brain.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Dynamic expression and functional association of promoters",
+   "q": "How does promoter type relate to expression pattern?",
+   "a": "Ubiquitously expressed transcripts tend to have broad TSSs and CpG islands, while tightly regulated transcripts tend to have sharp TSSs and TATA boxes. Central nervous system-specific promoters are the exception: they are especially CpG-rich.",
+   "kw": [
+    "tissue specificity",
+    "TFBS density"
+   ],
+   "info": "TFBS density in the 300 bp upstream of each cluster was measured with representative binding models, and it correlated directly with these global promoter properties.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Impact of alternative promoter usage on the proteome",
+   "q": "How common are alternative promoters?",
+   "a": "58% of protein-coding transcriptional units (11,264 of 19,142) had two or more non-overlapping tag clusters, compared with earlier estimates of 18-20%. These units had 63,060 alternative tag clusters.",
+   "kw": [
+    "alternative promoters"
+   ],
+   "info": "",
+   "concl": "Alternative promoter usage is the norm, not the exception, in mammalian protein-coding genes."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Impact of alternative promoter usage on the proteome",
+   "q": "Do alternative promoters change the protein product?",
+   "a": "92.9% of protein-coding units with at least two putative TSSs are predicted to use different methionine start codons. For example, the UDP-glucuronyl transferase gene has seven tissue-preferential promoters driving six alternative ATGs.",
+   "kw": [
+    "alternative N termini",
+    "UGT"
+   ],
+   "info": "At least one alternative promoter overlapped the coding sequence in 48% (5,331) of units from oligo-dT-primed libraries and in 34% (925) of units from random-primed libraries.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Impact of alternative promoter usage on the proteome",
+   "q": "Are alternative promoters of the same gene regulated differently?",
+   "a": "Yes. In 97% of cases, at least two alternative promoters of the same unit fell into different expression supergroups.",
+   "kw": [
+    "Gsn"
+   ],
+   "info": "Gelsolin (Gsn) has two promoters that give the same protein in macrophages and in liver, and a third that gives a protein with a different function in heart and cerebellum.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Promoters in 3' UTRs of known protein-coding genes",
+   "q": "What sequence features do 3' UTR TSSs have?",
+   "a": "Three consecutive guanines at positions -3 to -1 in 785 of 1,327 cases, and a highly conserved region at +40 to +90 relative to the TSS.",
+   "kw": [
+    "3' UTR TSS",
+    "GGG motif",
+    "phastCons"
+   ],
+   "info": "These TSSs were validated by a separate RACE method and are supported by GIS and GSC ditags. Conservation was measured as median phastCons scores and compared with random start sites in the same exons.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Promoters in 3' UTRs of known protein-coding genes",
+   "q": "Can 3' UTR TSSs actually drive transcription?",
+   "a": "Yes. In luciferase reporter assays of four 3' UTR promoters (in ALDOC, ILK, LASS2 and KLHL5), the upstream region drove reporter expression in every case.",
+   "kw": [
+    "luciferase reporter"
+   ],
+   "info": "Two fragments were tested, -100 to +10 and -100 to +120 relative to the TSS, against an empty vector control.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Promoters in 3' UTRs of known protein-coding genes",
+   "q": "Are 3' UTR promoters regulated separately from the main promoter?",
+   "a": "In 43% (168 of 391) of testable transcripts, tag distributions in the 5' and 3' terminal exons differed significantly in at least one tissue (P < 0.05, Bonferroni-corrected Fisher's exact test).",
+   "kw": [
+    "noncoding RNA",
+    "sense-antisense"
+   ],
+   "info": "3' TSSs are tissue-specific: common in cerebellum and lung libraries, rarer in embryo. Downstream genes on the opposite strand lie closer than expected, so these transcripts might act through sense-antisense regulation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Promoting the macrophage-specific transcriptome",
+   "q": "What did the macrophage case study show?",
+   "a": "In bone marrow-derived macrophages, they found two tight promoter clusters: constitutive macrophage-specific promoters (including Csf1r) and macrophage-restricted promoters induced by LPS or CpG DNA (including many inflammatory cytokines). Ets and NF-kB binding sites were overrepresented.",
+   "kw": [
+    "BMM",
+    "Csf1r",
+    "Ets",
+    "NF-kB"
+   ],
+   "info": "This fits the known roles of Ets and NF-kB in macrophage transcriptional control. A more detailed TFBS analysis is in the supplement.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion - Broad promoters are the major class in mammals",
+   "q": "Which promoter class is most common in mammals, and what does this mean for annotation?",
+   "a": "BR promoters, mostly CpG island-based, are the majority, and classical TATA promoters are a minority linked to tissue-specific, conserved genes. So the most 5' end of the longest cDNA should not be treated as the true full-length transcript, as reference mRNA sequences currently assume.",
+   "kw": [
+    "ENCODE",
+    "RefSeq"
+   ],
+   "info": "This matters for cross-species comparison because the initiator sequence often changes between mammals. The study contributes to ENCODE.",
+   "concl": "Broad CpG promoters dominate mammalian transcription initiation."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion - Promoters on exons",
+   "q": "What could exonic promoters be for?",
+   "a": "The authors say they can only speculate. Pol II binding to exons might help recruit RNA processing machinery or bring genes into transcription factories, and it might be linked to exonic splicing enhancers and SR proteins.",
+   "kw": [
+    "exonic promoters",
+    "transcription factories"
+   ],
+   "info": "Independent ChIP work shows hypophosphorylated Pol II concentrated over exons, but not introns, in a subset of human genes.",
+   "concl": "Truncated transcripts from exonic promoters form a major new class of noncoding RNAs."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion - Evolutionary implications",
+   "q": "How might CpG promoters relate to epigenetic control?",
+   "a": "CpG promoters evolve quickly and are linked to epigenetic regulation. The authors propose that newly evolved CpG promoters may be more epigenetically controlled, and that opposing transcripts from bidirectional promoters could form sense-antisense pairs that affect each other's promoter state.",
+   "kw": [
+    "epigenetics",
+    "antisense"
+   ],
+   "info": "This is a hypothesis without direct experimental support in the paper.",
+   "concl": "Locus-level epigenetic regulation of multi-TSS promoters, fine-tuned by initiation signals, may have been important in vertebrate adaptive evolution."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion - Importance of proximal promoters as regulatory determinants",
+   "q": "Why do precise TSSs help motif discovery?",
+   "a": "Motif searches usually scan arbitrary lengths of sequence upstream of the longest cDNA. Precise TSSs in two species narrow the search window to the conserved promoter actually used in a tissue.",
+   "kw": [
+    "motif discovery"
+   ],
+   "info": "Proximal promoters may not hold all the information for precise spatiotemporal control, but core promoter sequence correlates strongly with tissue-specific use.",
+   "concl": "Analysing promoters alone can already give meaningful models of transcriptional regulatory networks."
+  },
+  {
+   "type": "qa",
+   "section": "Methods",
+   "q": "Where are the methods described?",
+   "a": "Almost entirely in the Supplementary Note, Supplementary Figures 6-8 and Supplementary Tables 5-7. The main text gives no software versions or detailed parameters.",
+   "kw": [
+    "FANTOM3"
+   ],
+   "info": "The supplement is available at fantom3.gsc.riken.jp and macrophages.com. Alternative promoter details are at gerg01.gsc.riken.jp/altp. A 2007 corrigendum fixed two duplicated plots in Figure 1e (Zfp385 and Txndc7) without changing the conclusions.",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Results - CAGE tags identify transcription from unconventional sites",
+   "text": "Are exonic and 3' UTR CAGE peaks real independent promoters or partly recapping or degradation products? The paper argues for validation, but the functions of these transcripts are left open."
+  },
+  {
+   "type": "note",
+   "section": "Discussion - Evolutionary implications",
+   "text": "Does the sharp TATA versus broad CpG promoter split, and the PyPu initiator, hold in teleosts such as zebrafish and Astyanax? Worth checking CAGE data in fish."
+  }
+ ]
+}

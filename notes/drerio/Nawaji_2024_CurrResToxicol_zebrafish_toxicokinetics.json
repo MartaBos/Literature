@@ -1,0 +1,566 @@
+{
+ "id": "Nawaji_2024",
+ "title": "Toxicokinetics of a developmental toxicity test in zebrafish embryos and larvae: Relationship with drug exposure in humans and other mammals",
+ "link": "https://doi.org/10.1016/j.crtox.2024.100187",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/drerio/Nawaji_2024_CurrResToxicol_zebrafish_toxicokinetics.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What gap does this paper address?",
+   "a": "There is no clear relationship between drug concentration in whole zebrafish embryos/larvae (Ce) and in the aqueous solution (Cw), nor between the drug exposure causing developmental toxicity in zebrafish and that needed in mammals.",
+   "kw": [
+    "Ce",
+    "Cw",
+    "toxicokinetics"
+   ],
+   "info": "Relevant for accepting the zebrafish embryo test as an alternative to mammalian embryo/fetal development (EFD) studies.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What was the main correlation found?",
+   "a": "A high correlation (R2 0.87-0.96) between log [Ce/Cw] and the n-octanol-water distribution coefficient at pH 7 (logD) of each drug, at all time points up to 120 hpf.",
+   "kw": [
+    "logD"
+   ],
+   "info": "Ce was measured every 24 h starting at 24 hpf.",
+   "concl": "Lipophilicity (logD) predicts how much drug accumulates in the embryo relative to water."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is zAUC?",
+   "a": "The area under the Ce-time curve in zebrafish, calculated for each drug from the regression equation between log [Ce/Cw] and logD.",
+   "kw": [
+    "zAUC"
+   ],
+   "info": "It is the zebrafish analogue of systemic exposure (AUC) used in mammalian toxicokinetics.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What was the headline result of comparing zAUC with mammalian AUC?",
+   "a": "For the 14 drugs scored positive in the zebrafish developmental toxicity test, log [zAUC] correlated relatively highly and positively with log [AUC] for rats, rabbits and humans.",
+   "kw": [
+    "AUC"
+   ],
+   "info": "Mammalian AUCs were taken at the NOAEL (rats, rabbits) and at the effective dose (humans), as listed in ICH S5.",
+   "concl": "Supports the applicability of the zebrafish embryo test as an alternative EFD method."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why are zebrafish embryos attractive for toxicity screening?",
+   "a": "Low cost, small amounts of drug needed, high throughput, continuous monitoring of morphology, and rapid organogenesis within 72 hpf.",
+   "kw": [
+    "Danio rerio"
+   ],
+   "info": "70 % of zebrafish genes have identifiable human orthologs, with similarities in organogenesis and functional mechanisms.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why do zebrafish embryos fit the 3Rs?",
+   "a": "In Europe they are considered non-protected animals until independent feeding at 120 hpf, under EU Directive 2010/63/EU.",
+   "kw": [
+    "3Rs",
+    "EU Directive 2010/63/EU"
+   ],
+   "info": "3Rs = reduction, refinement, replacement. Cosmetics animal testing has been banned in the EU since 2013.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What changed in ICH S5 in 2020?",
+   "a": "The guideline for reproductive and developmental toxicity studies was revised to allow alternative methods to mammalian animal studies for embryo/fetal development (EFD) testing.",
+   "kw": [
+    "ICH S5",
+    "EFD"
+   ],
+   "info": "ICH = International Council for Harmonization of Technical Requirements for Pharmaceuticals for Human Use.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What are the ICH S5 positive-control reference drugs for?",
+   "a": "ICH S5 lists 29 drugs shown to induce morphological abnormalities or embryo-fetal lethality without apparent maternal toxicity (or in humans); they are used to confirm the eligibility of an EFD test alternative.",
+   "kw": [
+    "positive-control reference drugs"
+   ],
+   "info": "Earlier zebrafish validations reported 81-90 % concordance with in vivo mammalian results.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why is nominal Cw a poor exposure metric?",
+   "a": "Most phenotype-based assessments use nominal aqueous concentration without measuring it, but more lipophilic drugs (higher logP) accumulate more in fish, so Cw does not reflect the concentration driving developmental toxicity.",
+   "kw": [
+    "logP",
+    "bioaccumulation"
+   ],
+   "info": "Few studies have measured Ce or related Ce to Cw per timepoint according to lipophilicity.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How is bioaccumulation in fish usually modelled?",
+   "a": "By two first-order kinetic processes, uptake and excretion, based on a one-compartment model (OECD 2012).",
+   "kw": [
+    "one-compartment model"
+   ],
+   "info": "Bioconcentration factors and kinetic parameters for zebrafish embryos/larvae have been reported on this basis.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why can't the usual toxicokinetic readouts be used in zebrafish embryos?",
+   "a": "Embryos and larvae are too small for blood concentration measurement, which is technically difficult, and observations must be made under the microscope.",
+   "kw": [
+    "Cmax",
+    "AUC"
+   ],
+   "info": "In mammals/humans, blood concentrations over time give Cmax or AUC as systemic exposure parameters.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What were the specific aims?",
+   "a": "To establish concentration-response relationships for various drugs, to measure Ce every 24 hpf and relate Ce, Cw and lipophilicity, and then to estimate Ce and zAUC for the ICH S5 reference drugs and compare with mammalian/human AUC.",
+   "kw": [
+    "NOEC",
+    "NOAEL"
+   ],
+   "info": "Ce of the 21 ICH S5 drugs was estimated at the no observed effect concentration (NOEC).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - fish and eggs",
+   "q": "Which zebrafish were used and how were they kept?",
+   "a": "Wild-type NIES-R strain from the National Institute for Environmental Studies, bred in dechlorinated tap water at 26 +/- 1 C with a 16 h light / 8 h dark cycle.",
+   "kw": [
+    "NIES-R"
+   ],
+   "info": "Fed newly hatched (<24 h) Artemia two or three times per day; eggs selected under a Nikon SMZ800 stereomicroscope for normal stage and no abnormalities.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - developmental toxicity test",
+   "q": "Which drugs were tested?",
+   "a": "22 of the 29 ICH S5 positive-control reference drugs plus 5 other drugs known to be teratogenic in zebrafish, so 27 in total.",
+   "kw": [],
+   "info": "The 5 extra drugs were sumatriptan succinate, diclofenac sodium, caffeine, testosterone and diethylstilbestrol.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - developmental toxicity test",
+   "q": "What were the exposure conditions?",
+   "a": "Fertilized eggs were exposed from 5 to 120 hpf in 24-well polystyrene plates, 2 mL per well, 1 egg per well, 12 replicates, at 28 +/- 1 C under a 14 h light / 10 h dark cycle without solution renewal.",
+   "kw": [
+    "24-well plate"
+   ],
+   "info": "Solutions made with reconstituted water (ISO 6341-1982) containing 0.5 % (v/v) DMSO. Upper concentration limit 10,000 uM.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - developmental toxicity test",
+   "q": "What endpoints were scored?",
+   "a": "Heart (heartbeat, size, chamber anomalies), facial shape (eye, otic, lower jaw), body shape (notochord, tail), blood circulation (facial and abdominal edema, circulation anomalies) and hatching retardation.",
+   "kw": [
+    "morphological score"
+   ],
+   "info": "Criteria from Yamashita et al. 2014; hatching judged abnormal if not hatched after 72 hpf. Larvae anaesthetized with 0.03 % MS-222 and observed on an Olympus CKX53 inverted microscope.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - developmental toxicity test",
+   "q": "How was NOEC defined?",
+   "a": "The maximum concentration at which no morphological or functional abnormality was observed in any individual; if none appeared up to the upper limit or solubility limit, that concentration was used as NOEC.",
+   "kw": [
+    "NOEC"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - evaluation of developmental toxicity",
+   "q": "What is MS50 and how does it define a positive drug?",
+   "a": "MS50 is the mean total morphological score at the highest concentration where survival was 50 % or higher; a drug with MS50 of 10 or more was judged positive for developmental toxicity in zebrafish.",
+   "kw": [
+    "MS50"
+   ],
+   "info": "Each parameter scored 0 if normal and 10 if abnormal, following Yamashita et al. 2014.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Ce sampling",
+   "q": "How was exposure done for the concentration measurements?",
+   "a": "5-hpf eggs at a density of at most 1 egg/mL were exposed in 500-mL or 1000-mL glass containers at 28 +/- 1 C, and 3 to 100 embryos/larvae per replicate, 3 replicates per level per time point, were sampled every 24 hpf up to 120 hpf.",
+   "kw": [],
+   "info": "Solutions were renewed at 48 hpf for testosterone and every 24 hpf for diethylstilbestrol; other drugs were not renewed because no concentration decrease was seen in preliminary work.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Ce sampling",
+   "q": "How were samples prepared for analysis?",
+   "a": "Chorions were removed with forceps, embryos/larvae were rinsed through four beakers of 500 mL fresh dechlorinated tap water (about 10 s each), homogenized with a silicone pestle, centrifuged at 20,000 x g for 10 min at 10 C, and the supernatant filtered through a 0.2-um membrane filter.",
+   "kw": [],
+   "info": "Extraction was done twice and the pooled supernatants brought to 1 or 2 mL with solvent matching the LC eluent.",
+   "concl": "Rinsing removes drug residues on the body surface so Ce reflects internal concentration."
+  },
+  {
+   "type": "qa",
+   "section": "Methods - quantification",
+   "q": "How was drug concentration quantified?",
+   "a": "By HPLC with UV-VIS detection (Shimadzu SPD-20AV, L-column ODS) or by LC-MS/MS (Shimadzu LCMS-8060 triple quadrupole with Nexera X2 and ACQUITY UPLC BEH C18, 50 mm x 2.1 mm, 1.7 um).",
+   "kw": [
+    "HPLC",
+    "LC-MS/MS"
+   ],
+   "info": "Calibration curves used 4 or more standard concentrations; accepted if r > 0.995 and intercept within 5 % of maximum response.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - quantification",
+   "q": "How did they handle matrix effects?",
+   "a": "For drugs where a matrix effect (loss of analytical response) from embryo/larval tissue had been confirmed, calibration standards were prepared in control or vehicle-control matrix with the same matrix content as the samples.",
+   "kw": [
+    "matrix effect"
+   ],
+   "info": "Matrix-free standards were used where no matrix effect existed.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Ce calculation",
+   "q": "How was Ce actually calculated?",
+   "a": "By dividing the measured amount of drug in the whole embryo or larva by the average wet weight, measured individually for five control embryos/larvae every 24 hpf up to 120 hpf on a Sartorius Cubis MSU 6.6S-DM microbalance.",
+   "kw": [
+    "wet weight"
+   ],
+   "info": "Ce is expressed in mg/kg.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - calculated Ce and zAUC",
+   "q": "How was Ce(cal) obtained?",
+   "a": "By substituting each drug's logD into the regression equation of log [Ce/Cw] versus logD at each time point, using the NOEC from the toxicity test as Cw.",
+   "kw": [
+    "Ce(cal)"
+   ],
+   "info": "Ce(cal) was computed for the nine drugs used in the regression (caffeine excluded) and then for 21 ICH S5 reference drugs; methotrexate was dropped because ICH S5 lists no human/mammalian AUC for it.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - calculated Ce and zAUC",
+   "q": "How was zAUC(cal) computed?",
+   "a": "From Ce(cal) at 24, 48, 72, 96 and 120 hpf using the linear trapezoidal rule, with the first interval from 5 to 24 hpf, giving zAUC at 120 hpf.",
+   "kw": [
+    "trapezoidal rule"
+   ],
+   "info": "Trapezoidal method after Chiou 1978. Measured-Ce zAUC was also plotted to check deviation from zAUC(cal).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - concentration-response",
+   "q": "Which drugs showed no developmental toxicity at all?",
+   "a": "Cytarabine and trimethadione had no developmental toxicity at the upper limit of 10,000 uM; phenytoin (150 uM) and thalidomide (400 uM) showed none, likely because of aqueous solubility limits.",
+   "kw": [],
+   "info": "For the other drugs, concentration-dependent incidence of effects and mortality was obtained.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - concentration-response",
+   "q": "What typical abnormalities were seen?",
+   "a": "Reduced heart size, abdominal or facial edema, kinked tail and notochord anomalies, for example under all-trans-retinoic acid, ibuprofen, carbamazepine and methotrexate.",
+   "kw": [
+    "notochord",
+    "edema"
+   ],
+   "info": "Fig. 1 shows larvae at 120 hpf after exposure from 5 hpf; scale bars 200 um.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - concentration-response",
+   "q": "How good was the zebrafish test at detecting the ICH S5 positives?",
+   "a": "Of the 22 positive-control reference drugs, 15 were correctly judged positive, giving a sensitivity of 68 % (15/22) and a false negative rate of 32 % (7/22).",
+   "kw": [
+    "sensitivity"
+   ],
+   "info": "Drugs judged negative were cytarabine, imatinib, phenytoin, aspirin, thalidomide, trimethadione and busulfan.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - concentration-response",
+   "q": "Some example MS50 values?",
+   "a": "13-cis-retinoic acid 73.6, all-trans-retinoic acid 68.3, 5-fluorouracil 63.8, dasatinib 63.6, topiramate 57.3, methotrexate 55.7, valproic acid 53.3, carbamazepine 25.5, while cytarabine, phenytoin and thalidomide scored 0.",
+   "kw": [
+    "MS50"
+   ],
+   "info": "MS50 of 10 or more means positive.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Ce and Cw",
+   "q": "How did Ce change over time for hydrophilic drugs?",
+   "a": "For drugs with logD below 1 (cytarabine, sumatriptan succinate, caffeine, fluconazole, imatinib) Ce increased roughly linearly over the whole exposure up to 120 hpf.",
+   "kw": [
+    "logD<1"
+   ],
+   "info": "For example fluconazole at 1530 mg/L reached about 300 mg/kg at 120 hpf.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Ce and Cw",
+   "q": "How did Ce change over time for lipophilic drugs?",
+   "a": "For drugs with logD above 1 (diclofenac sodium, carbamazepine, phenytoin, testosterone, diethylstilbestrol) Ce peaked between 48 and 96 hpf and then decreased.",
+   "kw": [
+    "logD>1"
+   ],
+   "info": "Carbamazepine at 47.3 mg/L peaked near 200 mg/kg at 72 hpf; diethylstilbestrol peaked near 60 mg/kg at 48 hpf.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Ce and Cw",
+   "q": "What did the log [Ce/Cw] versus logD plots give?",
+   "a": "For all 10 drugs except caffeine the plot was linear at each time point, with R2 ranging from 0.87 to 0.96.",
+   "kw": [
+    "regression"
+   ],
+   "info": "Slopes decreased with age: y = 0.7109x - 1.6116 at 24 hpf, 0.7246x - 1.3505 at 48 hpf, 0.6854x - 1.2227 at 72 hpf, 0.5831x - 1.0957 at 96 hpf and 0.4944x - 1.002 at 120 hpf.",
+   "concl": "Ce can be estimated from logD and Cw alone."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Ce and Cw",
+   "q": "Why was caffeine excluded from the regression?",
+   "a": "Caffeine's plot lay clearly above the regression line at every time point, i.e. it was more concentrated in embryos/larvae than its logD predicts; the reason is unclear so it was excluded.",
+   "kw": [
+    "caffeine"
+   ],
+   "info": "Two caffeine exposure levels (5.00 and 10.0 mg/L) gave almost the same Ce/Cw and little replicate variation, so experimental error is unlikely.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Ce and Cw",
+   "q": "Were the aqueous concentrations stable?",
+   "a": "Yes; the time-weighted mean Cw of each drug was 86.9 % to 110 % of the nominal concentration, so nominal concentrations were largely maintained.",
+   "kw": [
+    "Cw"
+   ],
+   "info": "Values are in Table S1.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - prediction accuracy",
+   "q": "How well did Ce(cal) match measured Ce?",
+   "a": "The temporal patterns generally matched, and regression of log [Ce(cal)] versus log [Ce] gave R2 between 0.72 and 0.89 across time points.",
+   "kw": [
+    "Ce(cal)"
+   ],
+   "info": "Agreement was poor for imatinib and diclofenac sodium, probably because their residuals from the log [Ce/Cw] versus logD regression were larger than the others.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - prediction accuracy",
+   "q": "Did calculated Ce reproduce the logD-dependent time course?",
+   "a": "Yes; Ce(cal) for drugs with logD below 1 increased up to 120 hpf, while Ce(cal) for drugs with logD above 1 peaked between 48 and 96 hpf and then fell, as in the measured data.",
+   "kw": [],
+   "info": "Shown in Tables S5 (14 positive drugs) and S6 (7 negative drugs).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - zAUC versus mammalian AUC",
+   "q": "How well did zAUC correlate with mammalian AUC for the positive drugs?",
+   "a": "For the 14 drugs judged positive in zebrafish, R2 of log [zAUC(cal)] versus log [AUC] was 0.73 for rat, 0.92 for rabbit and 0.74 for human.",
+   "kw": [
+    "zAUC"
+   ],
+   "info": "Regression equations: rat y = 0.6654x + 0.364; rabbit y = 0.7218x - 0.0804; human y = 0.5642x + 0.4591.",
+   "concl": "zAUC tracks mammalian exposure for drugs that are developmentally toxic in both systems."
+  },
+  {
+   "type": "qa",
+   "section": "Results - zAUC versus mammalian AUC",
+   "q": "What about the drugs judged negative in zebrafish?",
+   "a": "For the seven negative drugs the correlation was poor: R2 of 0.49 for rat, 0.032 for rabbit and 0.31 for human.",
+   "kw": [],
+   "info": "The plot range for these seven drugs was also narrow.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - zAUC versus mammalian AUC",
+   "q": "Did the use of calculated rather than measured Ce distort zAUC?",
+   "a": "No; for the five ICH S5 drugs with measured Ce (fluconazole, carbamazepine, cytarabine, imatinib, phenytoin), log [zAUC(cal)] versus log [zAUC] gave R2 = 0.92.",
+   "kw": [],
+   "info": "Measured-Ce points plotted close to the calculated ones in Fig. 6.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "How could the false negatives be reduced?",
+   "a": "By dechorionation with protease, raising the upper concentration limit, forced exposure such as microinjection or electroporation instead of immersion, or additional readouts such as Alcian blue staining for craniofacial defects.",
+   "kw": [
+    "microinjection",
+    "Alcian blue"
+   ],
+   "info": "Liu et al. 2020 detected craniofacial defects from imatinib, phenytoin and busulfan by Alcian blue staining.",
+   "concl": "Combining multiple methods may reduce false negatives."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why were phenytoin and thalidomide negative?",
+   "a": "No developmental toxicity appeared at concentrations at their water solubility limit (phenytoin 150 uM, thalidomide 400 uM), so low water solubility is the likely cause of the false negatives.",
+   "kw": [
+    "solubility"
+   ],
+   "info": "Thalidomide is known to cause pectoral fin malformations in wild-type zebrafish, but effects by simple soaking were reported to be very weak.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why might the authors' results differ from Weiner et al. 2024 for imatinib and busulfan?",
+   "a": "Weiner et al. used 1 % DMSO in their preparation, which may have increased solubility enough to detect developmental toxicity; these authors used 0.5 % DMSO.",
+   "kw": [
+    "DMSO"
+   ],
+   "info": "For trimethadione the reason for the discrepancy is unclear; test conditions, observation items or zebrafish strain may differ.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why does Ce of lipophilic drugs decline after the peak?",
+   "a": "Because the total lipid concentration in whole embryos/larvae declines with age through the energetic costs of growth and development, as the authors showed previously.",
+   "kw": [
+    "lipid content"
+   ],
+   "info": "No chromatogram peaks other than the test drugs were seen, so biotransformation is unlikely to explain the decline.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why is log [Ce/Cw] so tightly related to logD?",
+   "a": "Because the degree of drug concentration in embryos and larvae depends strongly on total fat (lipid) content, and that content is nearly the same at each developmental stage in zebrafish.",
+   "kw": [
+    "logD"
+   ],
+   "info": "The authors argue the relation should hold broadly since the drugs span varied mechanisms of action and were tested at non-toxic concentrations, but this needs verification with more drug classes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why was ribavirin an outlier against rat AUC?",
+   "a": "Its rat AUC at NOAEL was very low (0.00828 ug.h/mL), reflecting high mammalian sensitivity: mammalian denucleated erythrocytes accumulate ribavirin triphosphate because they lack 5'-nucleotidase and alkaline phosphatase.",
+   "kw": [
+    "ribavirin",
+    "RTP"
+   ],
+   "info": "Teleost erythrocytes keep their nuclei even when mature and may retain dephosphorylation activity, so RTP accumulation is unlikely. ICH S5 lists no rabbit or human AUC for ribavirin.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why was valproic acid an outlier?",
+   "a": "Its human and rabbit AUC values were so high that the point fell off the plot; the authors cannot explain why blood levels in humans are so high, suggesting tissue binding affinity or other factors.",
+   "kw": [
+    "valproic acid"
+   ],
+   "info": "Valproic acid causes severe developmental abnormalities in humans, mammals and zebrafish alike.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "How do the zebrafish-mammal correlations compare with mammal-mammal ones?",
+   "a": "R2 between human AUC and rat or rabbit AUC was 0.79 and 0.66 respectively, so the zebrafish values (0.73-0.92) were equal to or higher than these.",
+   "kw": [],
+   "info": "The authors note the R2 values cannot be compared simply.",
+   "concl": "Zebrafish exposure predicts human exposure about as well as rodent/rabbit exposure does."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why did the negative drugs correlate poorly?",
+   "a": "Because zAUC is the exposure at the NOEC, and the NOEC was distorted by low water solubility, interspecies differences in toxicity sensitivity, and low drug uptake into embryos and larvae.",
+   "kw": [
+    "NOEC"
+   ],
+   "info": "Only seven drugs with a narrow plot range were available, so further experiments are needed.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Conclusion",
+   "q": "What do the authors conclude?",
+   "a": "log [zAUC(cal)] for the 14 ICH S5 drugs positive in zebrafish correlated relatively highly with rat, rabbit and human values, so zAUC may serve as an indicator of developmental toxicant exposure in zebrafish embryos and larvae.",
+   "kw": [
+    "zAUC"
+   ],
+   "info": "They state this is the first report of a drug-exposure relationship between zebrafish and mammals using an original exposure index in the zebrafish developmental toxicity test.",
+   "concl": "Zebrafish may have an exposure-response relationship similar to rats, rabbits and humans."
+  },
+  {
+   "type": "qa",
+   "section": "Conclusion",
+   "q": "What limitation do the authors flag?",
+   "a": "zAUC(cal) is derived from a regression equation, so actual Ce and zAUC data for many more drugs must be collected to verify whether the correlation holds.",
+   "kw": [],
+   "info": "Three of the authors are employed by CERI (declared competing interest); no data were deposited.",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Results - Ce and Cw",
+   "text": "Caffeine accumulates above what logD predicts and the authors have no explanation; worth checking whether transporters or caffeine's physicochemical properties explain this and whether other drugs of similar logD behave the same."
+  },
+  {
+   "type": "note",
+   "section": "Discussion",
+   "text": "The slope of log [Ce/Cw] versus logD falls from 0.71 at 24 hpf to 0.49 at 120 hpf. The paper attributes the Ce decline in lipophilic drugs to falling lipid content but does not directly discuss the slope change - worth going back to."
+  }
+ ]
+}

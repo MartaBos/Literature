@@ -1,0 +1,45 @@
+# Drive folder 1Kf3ykKVtGAdotaMPIanXytB4tmWFjqsA, main folder + 2026/ only (other subfolders already in library).
+# Skipped: 11 already in library; 2026/Patel_2025 (= DART-Eval arXiv, NeurIPS version in library); Wragg 2020 supplement.
+# Nguyen_2023 (HyenaDNA arXiv) replaced by NeurIPS 2023 version from papers.nips.cc.
+source	folder	subcategory	filename	doi	tags
+main/An_2019.pdf	regulatiory_genomics	3D genome organisation	An_2019_GenomeBiol_OnTAD_hierarchical_TADs.pdf	10.1186/s13059-019-1893-y	
+main/Avsec_2021.pdf	regulatiory_genomics	Deep learning & sequence models	Avsec_2021_NatMethods_Enformer.pdf	10.1038/s41592-021-01252-x	
+main/Carninci_2007.pdf	regulatiory_genomics	Transcription initiation & promoters	Carninci_2006_NatGenet_mammalian_promoter_architecture.pdf	10.1038/ng1789	
+main/Chen_2024.pdf	regulatiory_genomics	3D genome organisation	Chen_2024_BriefBioinform_TAD_boundary_stratification.pdf	10.1093/bib/bbae306	
+main/Cochran_2024..pdf	regulatiory_genomics	Deep learning & sequence models	Cochran_2024_bioRxiv_transcription_initiation_syntax_deep_learning.pdf	10.1101/2024.05.28.596138	
+main/Cvetesic_2018.pdf	regulatiory_genomics	Transcription initiation & promoters	Cvetesic_2018_GenomeRes_SLIC-CAGE.pdf	10.1101/gr.235937.118	
+main/Dekker_2024.pdf	regulatiory_genomics	3D genome organisation	Dekker_2024_Cell_chromosome_folding_problem.pdf	10.1016/j.cell.2024.10.026	
+main/Fulco_2019.pdf	regulatiory_genomics	Enhancers & enhancer–gene maps	Fulco_2019_NatGenet_activity-by-contact_model.pdf	10.1038/s41588-019-0538-0	
+main/Haberle_2015.pdf	regulatiory_genomics	Transcription initiation & promoters	Haberle_2015_NAR_CAGEr.pdf	10.1093/nar/gkv054	
+main/Harbers_2005.pdf	regulatiory_genomics	Transcription initiation & promoters	Harbers_2005_NatMethods_tag-based_transcriptome_approaches.pdf	10.1038/nmeth768	
+main/Harmston_2017.pdf	regulatiory_genomics	Regulatory evolution	Harmston_2017_NatCommun_ancient_TADs_conserved_noncoding.pdf	10.1038/s41467-017-00524-5	
+main/Kawaji_2014.pdf	regulatiory_genomics	Transcription initiation & promoters	Kawaji_2014_GenomeRes_CAGE_vs_RNA-seq.pdf	10.1101/gr.156232.113	
+main/Lajoie_2015.pdf	regulatiory_genomics	3D genome organisation	Lajoie_2015_Methods_HiC_analysis_guide.pdf	10.1016/j.ymeth.2014.10.031	
+main/Mandic_2026.pdf	regulatiory_genomics	Regulatory variants & atlases	Mandic_2026_bioRxiv_long-range_regulation_noncoding_variants.pdf	10.64898/2026.06.15.731051	
+main/Moribe_2026_D.pdf	regulatiory_genomics	Transcription initiation & promoters	Moribe_2026_bioRxiv_CpG_islands_TSS_selection.pdf	10.64898/2026.05.04.722487	
+neurips/Nguyen_2023_NeurIPS_HyenaDNA.pdf	regulatiory_genomics	Deep learning & sequence models	Nguyen_2023_NeurIPS_HyenaDNA.pdf	10.52202/075280-1872	
+main/Novakovsky_2023_nature_reviews.pdf	regulatiory_genomics	Deep learning & sequence models	Novakovsky_2023_NatRevGenet_explainable_AI_genetics.pdf	10.1038/s41576-022-00532-2	
+main/Parry_2010.pdf	regulatiory_genomics	Transcription initiation & promoters	Parry_2010_GenesDev_TCT_motif.pdf	10.1101/gad.1951110	
+main/Peleke_2024.pdf	regulatiory_genomics	Deep learning & sequence models	Peleke_2024_NatCommun_plant_cis-regulatory_code_deep_learning.pdf	10.1038/s41467-024-47744-0	
+main/Shiraki_2003.pdf	regulatiory_genomics	Transcription initiation & promoters	Shiraki_2003_PNAS_CAGE.pdf	10.1073/pnas.2136655100	
+main/Zhu_2020.pdf	regulatiory_genomics	Regulatory variants & atlases	Zhu_2024_NatCommun_rice_regulome.pdf	10.1038/s41467-024-50787-y	
+main/Bakrac_Mandic_2026.pdf	general	Human genetics	MeglajBakrac_2026_npjParkinsons_peripheral_immune_single-cell.pdf	10.1038/s41531-026-01283-1	
+main/Conesa_2006.pdf	general	Computational methods	Conesa_2006_Bioinformatics_maSigPro.pdf	10.1093/bioinformatics/btl056	
+main/Nueda_2014.pdf	general	Computational methods	Nueda_2014_Bioinformatics_Next_maSigPro.pdf	10.1093/bioinformatics/btu333	
+main/Gu_2022.pdf	general	Computational methods	Gu_2022_Bioinformatics_rGREAT.pdf	10.1093/bioinformatics/btac745	
+main/Subramaniana_2005.pdf	general	Computational methods	Subramanian_2005_PNAS_GSEA.pdf	10.1073/pnas.0506580102	
+main/Wu_2021.pdf	general	Computational methods	Wu_2021_Innovation_clusterProfiler4.pdf	10.1016/j.xinn.2021.100141	
+main/Xu_2024.pdf	general	Computational methods	Xu_2024_NatProtoc_clusterProfiler_multiomics.pdf	10.1038/s41596-024-01020-z	
+2026/Wang_2024.pdf	general	Computational methods	Wang_2025_NatMethods_GeneAgent.pdf	10.1038/s41592-025-02748-6	
+main/Zargari_2023.pdf	general	Computational methods	Zargari_2023_CellRepMethods_DeepSea_cell_segmentation.pdf	10.1016/j.crmeth.2023.100500	
+main/Suryanarayanan_2025_JC.pdf	general	Computational methods	Suryanarayanan_2026_AdvSci_multi-view_biomedical_foundation_models.pdf	10.1002/advs.202517840	Journal Club
+main/Huang_2022.pdf	general	RNA & transcriptomics	Huang_2022_CellDeathDiscov_snoRNAs.pdf	10.1038/s41420-022-01056-8	
+2026/Han_2025.pdf	general	RNA & transcriptomics	Han_2025_bioRxiv_IsoformSwitchAnalyzeR_v2.pdf	10.64898/2025.12.08.693027	
+main/Young_2020.pdf	general	RNA & transcriptomics	Young_2020_PeerJ_RNA_FISH_guide.pdf	10.7717/peerj.8806	
+main/Schartl_2024.pdf	general	Genome & chromosome evolution	Schartl_2024_Nature_lungfish_genomes.pdf	10.1038/s41586-024-07830-1	
+main/Bauer_2021.pdf	drerio	Toxicology & exposures	Bauer_2021_IJMS_zebrafish_toxicity_testing.pdf	10.3390/ijms222413417	
+main/Hamm_2024.pdf	drerio	Toxicology & exposures	Hamm_2024_Toxics_SEAZIT_interlaboratory_study.pdf	10.3390/toxics12010093	
+main/Nawaji_2024.pdf	drerio	Toxicology & exposures	Nawaji_2024_CurrResToxicol_zebrafish_toxicokinetics.pdf	10.1016/j.crtox.2024.100187	
+main/Pandelides_2023.pdf	drerio	Toxicology & exposures	Pandelides_2023_EnvironToxicolChem_PFOS_chronic_zebrafish.pdf	10.1002/etc.5768	
+main/Warren_2024.pdf	amexicanus	Genomes & structural variation	Warren_2024_G3_chromosome-scale_assemblies.pdf	10.1093/g3journal/jkae103	
+main/Teven_2014.pdf	signaling	FGF	Teven_2014_GenesDis_FGF_signaling.pdf	10.1016/j.gendis.2014.09.005	

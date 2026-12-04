@@ -1,0 +1,445 @@
+{
+ "id": "Nueda_2014",
+ "title": "Next maSigPro: updating maSigPro bioconductor package for RNA-seq time series",
+ "link": "https://doi.org/10.1093/bioinformatics/btu333",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/general/Nueda_2014_Bioinformatics_Next_maSigPro.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is maSigPro and why did it need an update?",
+   "a": "maSigPro is an R package for analysing time-course gene expression data. It was originally developed for microarrays, so it could not properly handle RNA-seq count data.",
+   "kw": [
+    "maSigPro",
+    "time course"
+   ],
+   "info": "Freely available from Bioconductor under the LGPL license.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What did the authors change in maSigPro to support RNA-seq?",
+   "a": "They added generalized linear models (GLMs) to the algorithm so that it can model count data, while keeping all the traditional functions of the package.",
+   "kw": [
+    "GLM",
+    "RNA-seq"
+   ],
+   "info": "They tested the new maSigPro-GLM method on several simulated time-course scenarios and on one real experimental dataset.",
+   "concl": "maSigPro-GLM performs well on simulated and real RNA-seq time series."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How does RNA-seq expression data differ statistically from microarray data?",
+   "a": "RNA-seq expression comes from the number of reads mapped to transcripts, so the values are discrete with skewed distributions. Microarray signals are scanned fluorescence intensities, which give continuous and nearly normal data.",
+   "kw": [
+    "count data",
+    "microarray"
+   ],
+   "info": "The Introduction calls the count distributions 'left-skewed', but the Discussion says that 'right asymmetry' remains after normalization. The paper is inconsistent on the direction of the skew.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which distributions fit count data better than the normal distribution?",
+   "a": "Poisson and negative binomial (NB). Linear models assume normality, which worked for microarrays.",
+   "kw": [
+    "Poisson",
+    "negative binomial"
+   ],
+   "info": "edgeR and DESeq adapted microarray analysis to RNA-seq by using appropriate statistical models. Other tools were built specifically for RNA-seq.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which RNA-seq-specific biases need dedicated normalization?",
+   "a": "Sequencing depth, transcript length, GC content and non-uniform transcript distributions.",
+   "kw": [
+    "normalization"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why did early RNA-seq statistical methods focus on case-control designs?",
+   "a": "Sequencing was expensive compared with microarrays, so early experiments were mostly case-control studies with low replication. Time-course designs with more samples appeared only once the technology became cheaper.",
+   "kw": [
+    "experimental design"
+   ],
+   "info": "",
+   "concl": "This left a gap: there were few dedicated methods for RNA-seq time courses."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is the goal of a time-course expression analysis?",
+   "a": "To find genes whose expression changes over time and/or follows a specific expression pattern, after a treatment or during development.",
+   "kw": [
+    "time course"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How does the original maSigPro method work?",
+   "a": "It models gene expression with polynomial regression and uses dummy variables to find changes along one time series or across several. It works in two regression steps: step one selects genes with non-flat profiles, and step two builds the best regression model for each gene to find time- or series-specific changes.",
+   "kw": [
+    "polynomial regression",
+    "dummy variables",
+    "two-step regression"
+   ],
+   "info": "The package also includes clustering algorithms and visualization tools for grouping genes with similar patterns. It has been used in biomedicine, biotechnology and plant research, in web services, with multivariate statistics for multifactorial designs, and as a batch-filtering technique.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Model",
+   "q": "How is the maSigPro regression model set up for T time points and S series?",
+   "a": "Expression is modelled as a polynomial in time, with S - 1 binary dummy variables (z) that compare each experimental group with a reference group. For two series with a quadratic fit: y = b0 + b1 t + b2 t^2 + b3 z + b4 t z + b5 t^2 z + error.",
+   "kw": [
+    "polynomial model",
+    "dummy variables"
+   ],
+   "info": "Series can be different treatments, strains or tissues.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Model",
+   "q": "What are GLMs and how do they relate to linear models?",
+   "a": "GLMs generalize classical linear models to any distribution in the exponential family, such as normal, Poisson, binomial, gamma and NB. A linear model is the special case of a GLM with a normal distribution.",
+   "kw": [
+    "GLM",
+    "exponential family"
+   ],
+   "info": "One common maximum likelihood method estimates the parameters for all family members. It usually uses iterative numerical methods based on Newton-Raphson.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Model",
+   "q": "How are significance and goodness of fit tested in GLMs?",
+   "a": "With the log-likelihood ratio statistic, called the deviance D, which follows a chi-square distribution. The difference between the deviance of a model without covariates and the deviance of the model of interest (D0 - D1) tests the significance of each gene's fit.",
+   "kw": [
+    "deviance",
+    "likelihood ratio"
+   ],
+   "info": "D = 2[l(b_max) - l(b)], which is approximately chi-square with m - p degrees of freedom. Here m is the maximum number of parameters that can be estimated.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Model",
+   "q": "What changed in the code of the package?",
+   "a": "In p.vector() (first regression step) and T.fit() (second step), lm() was replaced by glm(). A new argument, counts, selects the type of model: counts=FALSE (the default) keeps the linear models, and counts=TRUE uses GLMs with an NB distribution.",
+   "kw": [
+    "p.vector",
+    "T.fit",
+    "counts"
+   ],
+   "info": "A further argument, family, lets the user choose any other exponential-family distribution. The other functions of the package are unchanged.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Model",
+   "q": "Why is the negative binomial recommended for RNA-seq data?",
+   "a": "It allows overdispersion: the variance exceeds the mean and is linked to it through the theta parameter, Var(Y) = mu + mu^2/theta.",
+   "kw": [
+    "negative binomial",
+    "overdispersion",
+    "theta"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Model",
+   "q": "How should theta be chosen?",
+   "a": "It can be estimated with existing software such as edgeR. If it cannot be estimated, the authors recommend the default theta = 10.",
+   "kw": [
+    "theta",
+    "edgeR"
+   ],
+   "info": "In the authors' experience, maSigPro results do not change much with different theta values. They give no systematic data to support this.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Model",
+   "q": "What does R2 mean in maSigPro-GLM?",
+   "a": "In the GLM version, goodness of fit is the percentage of deviance explained by the model, not the residual-sum-of-squares R2 of linear models. The package still calls it R2 for consistency with older versions.",
+   "kw": [
+    "R-squared",
+    "goodness of fit"
+   ],
+   "info": "R2 is computed in the second step and used to select genes with clear expression trends.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Model",
+   "q": "Does maSigPro normalize the data?",
+   "a": "No. maSigPro has no built-in normalization, so data must be normalized beforehand. All results in the paper used TMM normalization.",
+   "kw": [
+    "TMM",
+    "normalization"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Evaluation strategy",
+   "q": "Which methods did they compare?",
+   "a": "maSigPro-LM, maSigPro-GLM and edgeR. maSigPro-LM was included to show the limits of linear models on count data with few replicates, even after normalization.",
+   "kw": [
+    "edgeR",
+    "maSigPro-LM",
+    "maSigPro-GLM"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Evaluation strategy",
+   "q": "What are the main differences between maSigPro and edgeR?",
+   "a": "maSigPro is specialized for serial data: it treats time as a quantitative variable in a polynomial model. Its second stepwise regression also keeps only the significant coefficients for each gene. edgeR fits the same model to every gene.",
+   "kw": [
+    "edgeR",
+    "stepwise regression"
+   ],
+   "info": "Both use GLMs. The Discussion adds that edgeR treats time as a factor, not as a continuous variable.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Simulated data",
+   "q": "How were the counts simulated?",
+   "a": "Counts were drawn from NB distributions with mean mu and size theta. The expected count for gene g in sample i was mu_gi = N x p_gi, where N is the target total number of reads and p_gi is the gene's relative abundance.",
+   "kw": [
+    "simulation",
+    "negative binomial"
+   ],
+   "info": "Proportions were computed afterwards as p_gi = v_gi / sum(v_gi), so the composition of the RNA population changes with the modelled expression changes. All genes were assumed to be 1 kb long and no length correction was applied.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Simulated data",
+   "q": "Which expression-level classes did the simulated genes have?",
+   "a": "There were 4 classes of 20,000 genes in total. Low: reference value 5, 10,000 genes (50%). Median: 50, 8,000 (40%). High: 500, 1,900 (9.5%). Very high: 5,000, 100 (0.5%).",
+   "kw": [
+    "simulation"
+   ],
+   "info": "The reference value is the expression at time 1.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Simulated data",
+   "q": "How were differentially expressed genes (DEGs) and time scenarios simulated?",
+   "a": "5% of genes were DEGs with a nonzero slope b_g in v_gi = v_k1 + b_g v_k1 t_i. In scenario A all DEGs increase (b = 0.2). In B half increase (0.2) and half decrease (-0.2). In C genes are strongly up at the second time point and then decrease (b = -0.2).",
+   "kw": [
+    "DEG",
+    "simulation scenarios"
+   ],
+   "info": "Datasets had one or two series. In the two-series case the second series was flat. Each design was simulated with 1, 2, 3 or 5 replicates.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Experimental data",
+   "q": "Which real dataset did they use?",
+   "a": "Arabidopsis thaliana immunocompromised lines (pen2 pad4 sag101), with (pps) or without (B12) an MLA1-HA construct, infected with barley powdery mildew (Blumeria graminis, Bgh) isolate K1 (carries the cognate AVRA1 effector) or A6. There were 3 biological replicates at 6, 12, 18 and 24 h post-inoculation, with 6477 genes.",
+   "kw": [
+    "Arabidopsis",
+    "Blumeria graminis",
+    "MLA1"
+   ],
+   "info": "GEO accession GSE43163. The MLA1 covariate had little effect and was dropped, so the analysis became a 4-time-point course with two series (A6 vs K1).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Simulation studies",
+   "q": "How large was the simulation experiment?",
+   "a": "24 datasets: 3 scenarios x 1 or 2 series x 4 replication levels. All had theta = 10, 6 time points and 20,000 genes.",
+   "kw": [
+    "simulation"
+   ],
+   "info": "A smaller set of 6,000 genes gave similar results.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Simulation studies",
+   "q": "How did they choose the R2 cutoff for maSigPro-GLM?",
+   "a": "They measured FDR (false positives / selected) and FNR (false negatives / non-selected) over a range of R2 values at a fixed FDR of 0.05. R2 = 0.7 generally controlled FDR well with negligible FNR.",
+   "kw": [
+    "R-squared cutoff",
+    "FDR",
+    "FNR"
+   ],
+   "info": "FDR and FNR fall as replicates increase, and two series perform slightly better than one. With 3 replicates and two series, or with 5 replicates, R2 = 0.5 also controls FDR. The simulation metrics used R2 = 0.7.",
+   "concl": "Use R2 = 0.7 by default; 0.5 is acceptable for well-replicated, multi-series designs."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Simulation studies",
+   "q": "What happens without replication?",
+   "a": "Time-course modelling fails without replicates. maSigPro-LM finds almost no DEGs, and maSigPro-GLM calls far too many false positives. edgeR was not run because it is not recommended for unreplicated data.",
+   "kw": [
+    "replication"
+   ],
+   "info": "Example from scenario A, one series, 1 replicate: maSigPro-LM selected 1 gene (999 false negatives). maSigPro-GLM selected 2210 genes, of which 1496 were false positives.",
+   "concl": "One replicate is not enough."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Simulation studies",
+   "q": "How did maSigPro-LM perform on simulated RNA-seq data?",
+   "a": "Poorly, in all scenarios and conditions, mainly through many false negatives.",
+   "kw": [
+    "maSigPro-LM"
+   ],
+   "info": "For example, scenario A, one series, 3 replicates: 589 selected, 5 FP, 416 FN. Its best case was scenario A with two series and 5 replicates (995 selected, 0 FP, 5 FN).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Simulation studies",
+   "q": "How did maSigPro-GLM compare with edgeR given 2 or more replicates?",
+   "a": "maSigPro-GLM kept FDR below 5%, while edgeR made more false positives, between 11 and 20% false calls. edgeR had zero false negatives, and maSigPro-GLM had an FNR below 1%.",
+   "kw": [
+    "maSigPro-GLM",
+    "edgeR",
+    "FDR"
+   ],
+   "info": "Example from scenario A, one series, 3 replicates: maSigPro-GLM selected 975 genes (2 FP, 27 FN), and edgeR selected 1173 (173 FP, 0 FN). Results were similar for one or two series and for the different DEG patterns. Some edgeR rows in Table 2 seem slightly above 20% (for example, 284 FP of 1284 selected in scenario C, two series, 2 replicates).",
+   "concl": "maSigPro-GLM controls false positives better than edgeR at a small cost in false negatives."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Experimental study",
+   "q": "How was the Arabidopsis dataset filtered and analysed?",
+   "a": "Genes with fewer than 100 reads in all samples were removed, leaving 5838 genes. maSigPro-GLM was run with an R2 threshold of 0.5 (chosen from the simulation results), with two series defined by the Bgh isolate.",
+   "kw": [
+    "filtering",
+    "R-squared cutoff"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Experimental study",
+   "q": "How many DEGs did each method find on the real data?",
+   "a": "edgeR found 2870 DEGs and maSigPro-GLM found 2158 (FDR = 0.05). 1629 were shared, 529 were found only by maSigPro and 1241 only by edgeR.",
+   "kw": [
+    "DEG",
+    "edgeR",
+    "maSigPro-GLM"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Experimental study",
+   "q": "Why did maSigPro miss the edgeR-only genes?",
+   "a": "Of the 1241 edgeR-only DEGs, 1194 passed the first maSigPro step but were dropped in the second because R2 was below 0.5. The other 47 did not pass the first step.",
+   "kw": [
+    "R-squared filter"
+   ],
+   "info": "",
+   "concl": "Most of the difference comes from maSigPro's goodness-of-fit filter, not from significance testing."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Experimental study",
+   "q": "What did the expression profiles of each gene set look like?",
+   "a": "Genes found by both methods or only by maSigPro had good regression fits, clean trends and strong changes. edgeR genes that did not pass maSigPro step one had small fold changes and high variance. edgeR genes dropped by the R2 filter tended to show variance and differences at single time points.",
+   "kw": [
+    "expression profiles"
+   ],
+   "info": "Based on only 3 randomly chosen genes per set (Fig. 2), so this is an illustration, not a systematic analysis. The Discussion says the genes dropped by the R2 filter tended to have outliers or highly variable measurements.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why might edgeR give more false calls in time courses?",
+   "a": "edgeR treats time as a multi-level factor and fits the same full model to every gene. These models have more variables and may be prone to false calls. maSigPro keeps only the significant coefficients for each gene and also requires a good R2 fit.",
+   "kw": [
+    "edgeR",
+    "model complexity"
+   ],
+   "info": "",
+   "concl": "maSigPro selects genes with models that are both significant and well fitted."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why not just normalize counts and use linear models?",
+   "a": "Normalized data are still not normally distributed; the right skew remains. GLM fitting depends mainly on the variance-to-mean relationship, which linear transformations do not change. maSigPro-LM did perform poorly in most simulated scenarios.",
+   "kw": [
+    "normalization",
+    "linear model"
+   ],
+   "info": "By the central limit theorem, normal models can work with large samples. maSigPro-LM did control FDR with 5 replicates and two series, but still had a substantial false-negative rate.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "How many replicates are needed according to the simulations?",
+   "a": "maSigPro-GLM controls FDR and false negatives from two replicates onward, and performance improves with more replicates and more series.",
+   "kw": [
+    "replication"
+   ],
+   "info": "This holds within the simulation's parameter settings. The authors cite other studies stressing the importance of replication in RNA-seq.",
+   "concl": "Replicate RNA-seq time courses; at least 2 replicates are needed."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What is the overall conclusion?",
+   "a": "maSigPro-GLM is suitable for finding DEGs in time-course RNA-seq data across a wide range of experimental settings, and it controls both false-positive and false-negative rates. maSigPro is now one package for both microarray and RNA-seq time courses.",
+   "kw": [
+    "maSigPro-GLM"
+   ],
+   "info": "The analysis is switched with the single counts argument. Clustering and visualization work the same as before.",
+   "concl": "Use counts=TRUE (NB GLM) with an R2 cutoff of 0.7, or 0.5 for well-replicated multi-series designs."
+  },
+  {
+   "type": "note",
+   "section": "Methods - Model",
+   "text": "The claim that results do not change much with theta is based only on 'experience'. How sensitive is the method to theta when the real dispersion differs a lot from 10?"
+  },
+  {
+   "type": "note",
+   "section": "Methods - Simulated data",
+   "text": "The simulations used theta = 10 (the same as the default), linear trends, 1 kb genes and only 6 time points. Would edgeR and maSigPro compare the same way with gene-specific dispersion or more complex patterns?"
+  },
+  {
+   "type": "note",
+   "section": "Results - Experimental study",
+   "text": "There is no ground truth for the Arabidopsis data. Are the 1194 edgeR genes removed by the R2 filter really false positives, or real time-point-specific responses that a polynomial model cannot capture?"
+  }
+ ]
+}

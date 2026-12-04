@@ -1,0 +1,464 @@
+{
+ "id": "Conesa_2006",
+ "title": "maSigPro: a method to identify significantly differential expression profiles in time-course microarray experiments",
+ "link": "https://doi.org/10.1093/bioinformatics/btl056",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/general/Conesa_2006_Bioinformatics_maSigPro.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What problem does maSigPro address?",
+   "a": "It finds genes whose expression profiles over time differ between experimental groups in multi-series time-course microarray experiments.",
+   "kw": [
+    "maSigPro",
+    "time-course"
+   ],
+   "info": "The authors say the large amount of data, the many experimental conditions and the dynamic nature of these experiments make the analysis hard.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "How does maSigPro work in short?",
+   "a": "It runs two regression steps, with the experimental groups coded as dummy variables. First a global regression model is fitted to find differentially expressed genes. Then variable selection is used to find which groups differ and to pick out significantly different profiles.",
+   "kw": [
+    "two-step regression",
+    "dummy variables"
+   ],
+   "info": "They show the method on one real dataset and one simulated microarray dataset. It is an R package, available from Bioconductor and from the IVIA website.",
+   "concl": "maSigPro is a general regression framework for single or multiple time series."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What does a typical microarray time-course (MTC) design look like?",
+   "a": "Several experimental treatments, each followed over a fairly small number of time points (fewer than 6).",
+   "kw": [
+    "MTC"
+   ],
+   "info": "The researcher wants to find biologically meaningful expression trends and to spot differences between the experimental groups.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why is clustering alone not enough for time-course data?",
+   "a": "Clustering groups profiles by a distance metric. It is useful for visualisation and for finding co-regulated genes, but it usually gives no proper framework for testing whether trends differ significantly between conditions.",
+   "kw": [
+    "clustering"
+   ],
+   "info": "With many genes, clustering results are also hard to interpret. The authors therefore suggest selecting significant genes statistically first and clustering only that selection afterwards.",
+   "concl": "Statistical selection first, clustering second."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is the limitation of SAM and LIMMA for time courses?",
+   "a": "They are powerful and easy to use, but they focus mainly on pairwise comparisons. With multiple series this becomes tedious and does not capture the dynamics of the data well.",
+   "kw": [
+    "SAM",
+    "LIMMA"
+   ],
+   "info": "SAM is Significance Analysis of Microarrays (Tusher 2001). LIMMA is Linear Models for Microarray Data (Smyth 2004).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What other time-course methods existed, and what were their problems?",
+   "a": "Bar-Joseph et al. (2003) compared continuous representations of two time series, which works for long series (more than 10 time points) but may not suit short ones. ANOVA-based models (Park 2003) need modifications for quantitative variables and unbalanced designs.",
+   "kw": [
+    "ANOVA",
+    "Bar-Joseph"
+   ],
+   "info": "Xu et al. (2002) used regression with variables built for their specific system, so the variables would have to be redefined for every other biological system.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why is regression a good fit for time-course data?",
+   "a": "Regression treats time as a quantitative variable. It can detect differentially expressed genes and also changes in trend, and the size of those changes can be read from the model coefficients.",
+   "kw": [
+    "regression"
+   ],
+   "info": "",
+   "concl": "Regression is presented as more straightforward and flexible than ANOVA for this kind of data."
+  },
+  {
+   "type": "qa",
+   "section": "Methods - definition of the model",
+   "q": "What kinds of variables go into the model?",
+   "a": "Time, a quantitative variable, plus one or more qualitative variables (treatment, strain, tissue and so on) that define the experimental groups.",
+   "kw": [
+    "quantitative variable",
+    "factor"
+   ],
+   "info": "Another continuous variable, such as a measured physiological parameter, could replace time. To keep the explanation simple, the paper describes only one qualitative factor.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - definition of the model",
+   "q": "How are the experimental groups coded?",
+   "a": "With I minus 1 binary dummy variables for I groups. Each dummy marks one group against a reference group, which has all dummies set to 0.",
+   "kw": [
+    "dummy variables",
+    "reference group"
+   ],
+   "info": "Table 1 in the paper.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - definition of the model",
+   "q": "What does the full regression model look like?",
+   "a": "It is a polynomial in time up to degree J minus 1, where J is the number of time points. It includes the dummies, the time terms and every dummy-by-time interaction. Reference-group coefficients describe the baseline profile, and coefficients on the dummies describe how each group differs from the reference (intercept, linear, quadratic and so on).",
+   "kw": [
+    "polynomial regression",
+    "interaction"
+   ],
+   "info": "The model implicitly defines one model per group. For example, group 2 has intercept (b0+b1), linear term (d0+d1) and so on, so b1, d1 and the other group-2 coefficients measure the differences from the reference.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - first regression: gene selection",
+   "q": "What happens in the first regression step?",
+   "a": "The full model is fitted to each gene by least squares. The null hypothesis is that all coefficients except the intercept are zero. The P-value of the overall F-statistic from each gene's ANOVA table is used to select genes.",
+   "kw": [
+    "F-statistic",
+    "least squares"
+   ],
+   "info": "This produces N ANOVA tables, one per gene (Table 2). A gene whose profile differs between any group and the reference will have a significant model.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - first regression: gene selection",
+   "q": "How is multiple testing handled in step 1?",
+   "a": "The F-test P-values are corrected with the Benjamini-Hochberg linear step-up FDR procedure. Genes below a chosen FDR threshold are selected.",
+   "kw": [
+    "FDR",
+    "Benjamini-Hochberg"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - second regression: variable selection",
+   "q": "What happens in the second regression step?",
+   "a": "For the selected genes only, a new model is built by stepwise regression. Only variables whose coefficient P-value is below a threshold set by the researcher are kept, and the remaining variables show which group differences are significant.",
+   "kw": [
+    "stepwise regression",
+    "variable selection"
+   ],
+   "info": "Options are backward, forward, stepwise backward and stepwise forward. FDR is hard to apply here because coefficient P-values change as the model evolves, so the authors recommend correcting the significance level for the total number of possible variables.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - second regression: variable selection",
+   "q": "What does step 2 produce?",
+   "a": "A results matrix with one row per significant gene and one column per model parameter. Each cell holds the estimated coefficient and its P-value, or NA if that variable was dropped.",
+   "kw": [
+    "results matrix"
+   ],
+   "info": "Each gene and group can end up with a polynomial of a different degree, up to the maximum set at the start (Table 3).",
+   "concl": "Step 2 gives both the significant group differences and a well-fitting model for each gene."
+  },
+  {
+   "type": "qa",
+   "section": "Methods - second regression: variable selection",
+   "q": "How do you find genes that differ between group 2 and the reference?",
+   "a": "Select genes with significant coefficients on any variable linked to Dummy1: D1, Time x D1, up to Time^(J-1) x D1.",
+   "kw": [],
+   "info": "Single variables can also be used. For example, the sign of the Time x D1 coefficient splits genes into induction or repression in the linear component, relative to the reference group.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - second regression: variable selection",
+   "q": "What is the optional R-squared filter?",
+   "a": "An extra selection step that keeps only genes whose second-step model fits well (high R-squared), so that only clear trends remain.",
+   "kw": [
+    "R-squared",
+    "goodness of fit"
+   ],
+   "info": "Without this filter, all significant genes are selected.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - visualization",
+   "q": "Which visualization options does maSigPro have?",
+   "a": "Per-gene profile plots by group with the fitted regression curves on top, and several clustering algorithms for large gene sets. For each cluster it shows the profile across all conditions and the average profile per group.",
+   "kw": [
+    "clustering",
+    "visualization"
+   ],
+   "info": "One option clusters genes on their estimated regression coefficients instead of the raw data, which groups genes by significant profile changes and removes the noise the model filtered out.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - case 1: toxicogenomics dataset",
+   "q": "What real dataset did they analyze?",
+   "a": "A published toxicogenomics study (Heijne et al. 2003) of the liver toxicant bromobenzene in rats. It had 5 groups: untreated (UT), corn oil vehicle (CO), and low (LO), medium (ME) and high (HI) dose of bromobenzene in corn oil.",
+   "kw": [
+    "bromobenzene",
+    "rat",
+    "toxicogenomics"
+   ],
+   "info": "Samples were taken at 6, 24 and 48 h, with 1 to 3 rats picked at random from each group at each time point.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - case 1: toxicogenomics dataset",
+   "q": "How were the arrays designed and preprocessed?",
+   "a": "Each rat RNA was co-hybridized against an external reference, with dye-swap duplicates. This gave 54 slides and 2665 genes. Preprocessing was background subtraction, log2 ratios and Lowess normalization, and a dye effect was estimated and removed for each gene.",
+   "kw": [
+    "dye swap",
+    "Lowess"
+   ],
+   "info": "There were 2 or 6 observations per group-time combination.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - case 1: toxicogenomics dataset",
+   "q": "Which reference group and model were used for the bromobenzene data?",
+   "a": "Corn oil (CO) was the reference, because it is the true control for the treatments. Four dummies (UT, LO, ME, HI) were used in a quadratic model with linear and quadratic time terms and all their interactions with the dummies, 15 coefficients in total.",
+   "kw": [
+    "quadratic model"
+   ],
+   "info": "Equation 3, coefficients b0 to b14.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - case 1: toxicogenomics dataset",
+   "q": "How many significant genes did maSigPro find?",
+   "a": "155 genes at FDR 0.01 with an R-squared threshold of 0.6, which means about 1.5 expected false positives. All 155 differed between HI and CO. Of these, 28 also differed at the low dose and 91 at the medium dose.",
+   "kw": [],
+   "info": "",
+   "concl": "The response depends on dose: more genes are affected at higher doses."
+  },
+  {
+   "type": "qa",
+   "section": "Results - case 1: toxicogenomics dataset",
+   "q": "How were induced and repressed genes separated?",
+   "a": "By the sign of b9, the D_HI x Time coefficient. Positive meant induced and negative meant repressed, giving 59 induced and 86 repressed genes. Each set was then clustered.",
+   "kw": [
+    "induction",
+    "repression"
+   ],
+   "info": "b9 is the slope difference between HI and CO when the D_HI x T^2 term is not significant. When the quadratic term is significant, it is the slope difference at Time 0. Note that 59 + 86 = 145, not 155; the paper does not say what happened to the other 10 genes. In Fig. 1 the induced clusters hold 12, 35 and 12 genes and the repressed clusters 42, 22 and 22.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - case 1: toxicogenomics dataset",
+   "q": "What biological functions were found in the clusters?",
+   "a": "Cluster 1 was rich in drug-response genes. Clusters 2 and 3 held protein synthesis, degradation and cell-structure maintenance genes. The down-regulated genes included acute-phase, fatty acid metabolism and oxidative genes, and cluster 4 had many retinol-signalling and tumorigenesis genes.",
+   "kw": [
+    "functional classification",
+    "retinol signalling"
+   ],
+   "info": "Most of the cluster 4 genes were not found in the original analysis.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - case 1: toxicogenomics dataset",
+   "q": "How does maSigPro compare with the original Heijne et al. analysis?",
+   "a": "maSigPro found 104 new genes with significant differences between groups.",
+   "kw": [
+    "t-test"
+   ],
+   "info": "Heijne et al. ran a two-tailed Student's t-test per gene, comparing all bromobenzene-treated rats pooled (LO, ME, HI) against CO, with no FDR correction.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - case 1: toxicogenomics dataset",
+   "q": "How did they set up LIMMA to mimic maSigPro?",
+   "a": "They looked only at HI versus CO and needed four contrasts: HI_6h vs CO_6h, then the changes 6 to 24 h, 24 to 48 h and 6 to 48 h in HI vs CO. The results were merged into one gene list.",
+   "kw": [
+    "LIMMA",
+    "contrasts"
+   ],
+   "info": "The authors note that many pairwise comparisons had to be set up to reproduce the maSigPro analysis.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - case 1: toxicogenomics dataset",
+   "q": "What did the LIMMA vs maSigPro comparison show?",
+   "a": "At FDR 0.01, LIMMA found 63 genes and maSigPro 155. 53 were shared, 10 were LIMMA-only and 102 were maSigPro-only.",
+   "kw": [
+    "LIMMA"
+   ],
+   "info": "LIMMA-only genes had more variable data. They were significant in maSigPro's first step but were removed by the low R-squared filter. maSigPro-only genes showed clear HI vs CO differences.",
+   "concl": "The difference comes from how significance is defined: LIMMA applies FDR to the estimated coefficients, while maSigPro controls false positives on each gene's whole model."
+  },
+  {
+   "type": "qa",
+   "section": "Results - case 2: simulated data",
+   "q": "Why did they use simulated data?",
+   "a": "With real data you cannot know which genes are truly differentially expressed, so the detection power cannot be measured.",
+   "kw": [
+    "simulation"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - case 2: simulated data",
+   "q": "How was the simulated dataset built?",
+   "a": "It copied the bromobenzene design (5 groups, 3 time points) with 2600 genes. 600 genes had profile differences in 3 patterns: (A) continuous induction in one group, (B) transient repression in one group and (C) different induction across several groups. The other 2000 genes had flat profiles.",
+   "kw": [
+    "simulated data"
+   ],
+   "info": "Replicates were drawn independently from normal distributions, with higher variance for highly expressed genes, and outliers were added. There were 100 independent simulations, run at FDR 0.05.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - case 2: simulated data",
+   "q": "How well did maSigPro control false positives compared with LIMMA?",
+   "a": "maSigPro kept false positives within the set FDR of 0.05, while LIMMA often went over it (Fig. 4). The difference was significant at 95% confidence (0.02 ± 0.002).",
+   "kw": [
+    "FDR control"
+   ],
+   "info": "In the Fig. 4 box plots, LIMMA's median FDR is about 0.06 and maSigPro's about 0.035 (read from the figure). The paper does not clearly say what the 0.02 ± 0.002 value is; it seems to be the difference in FDR.",
+   "concl": "maSigPro controlled the FDR, and LIMMA did not."
+  },
+  {
+   "type": "qa",
+   "section": "Results - case 2: simulated data",
+   "q": "What about false negatives and the variable selection step?",
+   "a": "maSigPro had no false negatives (type II errors), while 16% of LIMMA simulations had at least one. All true effects were kept in the maSigPro models, and about 2.8% of significant genes had an extra variable.",
+   "kw": [
+    "type II error"
+   ],
+   "info": "The authors take this to mean that false positives are well controlled in the variable selection step too.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why use two regression steps instead of one stepwise model per gene?",
+   "a": "First, stepwise model building is slow, and running it for thousands of genes becomes practically impossible, so a fast global fit screens genes first. Second, P-values from stepwise models are biased toward low values (Harrell 2002) and are hard to correct.",
+   "kw": [
+    "stepwise bias",
+    "computation"
+   ],
+   "info": "A model with all variables can be significant overall but have no significant coefficient, for example with multicollinearity. That is why variable selection is still used to remove correlated variables.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Does the stepwise P-value bias matter in practice?",
+   "a": "When they compared maSigPro with stepwise-only selection on several datasets, Harrell's bias appeared only when R-squared was ignored. Once model R-squared was above about 0.5 the two approaches converged, so with an R-squared cutoff of 0.6 the results are similar and the two-step method is cheaper to compute.",
+   "kw": [
+    "R-squared"
+   ],
+   "info": "The paper does not name the datasets used for this check.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "How should the R-squared threshold be chosen?",
+   "a": "It depends on the goal. A high threshold keeps genes with clear, biologically meaningful trends. A low threshold allows any detectable difference, including poorly fitted models that still have significant coefficients.",
+   "kw": [
+    "R-squared threshold"
+   ],
+   "info": "The authors leave the choice to the researcher's knowledge and the aims of the study.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Which regression assumptions might microarray data violate?",
+   "a": "Independence of observations, homoscedasticity (equal variance) and normality. In the simulation, maSigPro still found the true differences despite unequal variance and influential values.",
+   "kw": [
+    "homoscedasticity",
+    "assumptions"
+   ],
+   "info": "The package includes tools to check for influential data points.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "When does the independence assumption fail?",
+   "a": "When the same subjects are sampled repeatedly over time. Such data should be analyzed with repeated-measures or longitudinal models.",
+   "kw": [
+    "repeated measures",
+    "longitudinal"
+   ],
+   "info": "In the bromobenzene study each rat was removed after RNA extraction, so all observations came from different individuals and were independent.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What polynomial degree should be used?",
+   "a": "With few time points (fewer than 6) and simple responses, quadratic or cubic models are usually enough. The degree is only a maximum, and variable selection then finds the best-fitting lower-degree model.",
+   "kw": [
+    "polynomial degree"
+   ],
+   "info": "Patterns such as induction or repression, saturation kinetics and transient responses can be modelled with low-degree polynomials.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What is the limitation for long time series?",
+   "a": "With many time points, profiles can be too complex for simple polynomials. Piecewise or spline regression could be used instead, by adding dummy variables that define time intervals.",
+   "kw": [
+    "splines",
+    "piecewise regression"
+   ],
+   "info": "The authors leave the feasibility of this for future studies.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What are the authors' overall conclusions?",
+   "a": "maSigPro finds significant profile differences without many tedious pairwise comparisons. It handles unbalanced designs and uneven sampling times, and it measures how large the differences are. Variables can be added (for example dye) or removed (for example to study a single group over time).",
+   "kw": [
+    "maSigPro"
+   ],
+   "info": "",
+   "concl": "maSigPro is a flexible, powerful and accessible R or Bioconductor tool for time-course expression analysis."
+  },
+  {
+   "type": "note",
+   "section": "Results - case 1: toxicogenomics dataset",
+   "text": "59 induced plus 86 repressed genes is 145, not the 155 reported as significant. Were 10 genes left out because the b9 (D_HI x Time) coefficient was not significant for them?"
+  },
+  {
+   "type": "note",
+   "section": "Methods - second regression: variable selection",
+   "text": "The P-value threshold for step 2 is left to the researcher and is not FDR-controlled. How sensitive are the per-group results to this choice?"
+  },
+  {
+   "type": "note",
+   "section": "Discussion",
+   "text": "Repeated-measures designs, where the same individual is sampled over time, break the independence assumption. Worth checking how later maSigPro versions handle this, for example for zebrafish or cavefish time courses."
+  }
+ ]
+}

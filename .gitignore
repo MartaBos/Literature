@@ -16,3 +16,4 @@ notes_builder/.server_token
 notes_builder/.server.pid
 notes_builder/.lock
 notes/_failed/
+notes_builder/DEVELOPMENT_NOTES.md

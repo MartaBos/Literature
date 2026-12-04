@@ -1,0 +1,529 @@
+{
+ "id": "Zargari_2023",
+ "title": "DeepSea is an efficient deep-learning model for single-cell segmentation and tracking in time-lapse microscopy",
+ "link": "https://doi.org/10.1016/j.crmeth.2023.100500",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/general/Zargari_2023_CellRepMethods_DeepSea_cell_segmentation.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is DeepSea?",
+   "a": "A trainable deep-learning model and user-friendly software that segments and tracks single cells in phase-contrast time-lapse microscopy images. The authors report higher precision than existing models.",
+   "kw": [
+    "DeepSea",
+    "cell segmentation",
+    "cell tracking"
+   ],
+   "info": "As a showcase, they used it to analyse cell size regulation in mouse embryonic stem cells.",
+   "concl": "DeepSea automates segmentation and tracking in one platform, so live-cell imaging can be analysed quantitatively at the single-cell level."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "Why is time-lapse microscopy needed for single-cell studies?",
+   "a": "It is the only method that directly captures the dynamics and heterogeneity of cellular processes in single cells with high temporal resolution.",
+   "kw": [
+    "time-lapse microscopy",
+    "heterogeneity"
+   ],
+   "info": "To use it well, hundreds of cells have to be segmented and tracked automatically over many time points.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why do we need single-cell analysis over time?",
+   "a": "Even in a clonal population under identical conditions, individual cells respond differently to environmental cues. Following single cells over time reveals these dynamics and this heterogeneity.",
+   "kw": [
+    "cell-to-cell heterogeneity"
+   ],
+   "info": "Label-free phase-contrast live microscopy is widely available and can monitor morphological features such as cell size and shape.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What makes automated segmentation and tracking of live cells hard?",
+   "a": "Images have a low signal-to-noise ratio, small non-cell particles in the background, and cells close together. Cells also move unpredictably, are non-rigid so they change shape, and divide into two daughter cells.",
+   "kw": [
+    "segmentation",
+    "mitosis"
+   ],
+   "info": "Mitosis has no equivalent in conventional object-tracking applications. A typical multi-day experiment produces several gigabytes of images from thousands of cells.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why use deep learning instead of traditional image processing?",
+   "a": "Traditional segmentation approaches often need parameter tuning for each experiment. Deep-learning methods are adaptive and trainable, and they have outperformed rule-based techniques in segmentation and tracking.",
+   "kw": [
+    "deep learning"
+   ],
+   "info": "The gap the authors point to is that deep-learning segmentation and tracking have to be combined in one platform to automate the analysis of long image sequences.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Designing and training a cell segmentation and tracking model",
+   "q": "Which cell types were in the training dataset?",
+   "a": "Phase-contrast time-lapse images of three cell types: mouse embryonic stem cells, human bronchial epithelial cells, and mouse C2C12 muscle progenitor cells.",
+   "kw": [
+    "mESC",
+    "HBEC3kt",
+    "C2C12"
+   ],
+   "info": "Ground-truth masks were annotated by hand with a MATLAB-based annotation software the authors developed.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Designing and training a cell segmentation and tracking model",
+   "q": "How did they enlarge the training dataset?",
+   "a": "With image augmentation. They used six conventional techniques (cropping, contrast and brightness changes, blurring, vertical and horizontal flips, Gaussian noise) plus a new random cell movement method.",
+   "kw": [
+    "image augmentation",
+    "random cell movement"
+   ],
+   "info": "Random cell movement creates new cell images, with matching masks, that differ more from the originals than conventional augmentations do.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Designing and training a cell segmentation and tracking model",
+   "q": "Which architecture is the DeepSea segmentation model based on, and what did they change?",
+   "a": "It is inspired by UNET. They scaled down 2D UNET and added convolutional residual connections to cut parameters and memory cost. They also added an auxiliary edge-detection layer for touching cells and used progressive learning.",
+   "kw": [
+    "UNET",
+    "residual connections",
+    "progressive learning"
+   ],
+   "info": "Table S1 shows how each modification improves precision on simple and crowded samples.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Designing and training a cell segmentation and tracking model",
+   "q": "What is the auxiliary edge-detection layer for?",
+   "a": "It is trained on the edge area between touching cells. This makes the model focus on separating touching cells and improves segmentation of dense images.",
+   "kw": [
+    "touching cells",
+    "edge detection"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Designing and training a cell segmentation and tracking model",
+   "q": "What is progressive learning in this context?",
+   "a": "The model first learns coarse features at low resolution and then finer information at higher resolutions. This idea comes from progressive GANs.",
+   "kw": [
+    "progressive GAN"
+   ],
+   "info": "It helps the model generalise across image resolutions and produce large high-resolution masks that separate touching cell edges better.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Designing and training a cell segmentation and tracking model",
+   "q": "How does the DeepSea tracking model work?",
+   "a": "It uses an architecture similar to the segmentation model and takes two consecutive segmented images (time t-tau and time t). It outputs a binary mask that locates the same target cell, or its daughter cells, in the current frame.",
+   "kw": [
+    "tracking model",
+    "mitosis detection",
+    "lineage tree"
+   ],
+   "info": "Linking cells across frames and detecting divisions makes it possible to build lineage trees over several division cycles.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Designing and training a cell segmentation and tracking model",
+   "q": "What can users do in the DeepSea software?",
+   "a": "Through a graphical interface, users can run segmentation and tracking with no machine-learning background, correct outputs by hand, and train a new model on their own annotated cell type.",
+   "kw": [
+    "GUI",
+    "manual correction"
+   ],
+   "info": "The software, instructions and datasets are at deepseas.org.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - DeepSea performance evaluation",
+   "q": "How was segmentation performance measured?",
+   "a": "Predictions were matched to manually segmented cells at several intersection over union (IoU) thresholds, and average precision was computed. DeepSea was compared with CellPose, StarDist and 2D-UNET, all trained and tested on the same sets.",
+   "kw": [
+    "IoU",
+    "average precision",
+    "CellPose"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - DeepSea performance evaluation",
+   "q": "How did DeepSea compare with CellPose, StarDist and 2D-UNET?",
+   "a": "DeepSea had higher mean average precision at every IoU threshold and lower latency per image. In Figure 1B, its AP at 0.5 is about 91% at roughly 90 ms, while CellPose is about 86% at roughly 240 ms.",
+   "kw": [
+    "CellPose",
+    "StarDist",
+    "latency"
+   ],
+   "info": "The Figure 1B values are read from the plot and are approximate. In Figure 2 examples, DeepSea's AP at 0.5 was 0.98, 0.80 and 0.92, against 0.87, 0.61 and 0.61 for CellPose.",
+   "concl": "DeepSea is both more accurate and faster than the compared models on this dataset."
+  },
+  {
+   "type": "qa",
+   "section": "Results - DeepSea performance evaluation",
+   "q": "Does DeepSea still work on dense images with touching cells?",
+   "a": "Yes. Its precision was close between hard (high-density, touching cells) and easy (sparse) images, and higher than CellPose in both. It also outperformed CellPose separately for each of the three cell types.",
+   "kw": [
+    "cell density",
+    "generalizability"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - DeepSea performance evaluation",
+   "q": "Does DeepSea measure cell size accurately?",
+   "a": "Its median cell area was closer to the manual ground-truth median than the CellPose median was.",
+   "kw": [
+    "cell size"
+   ],
+   "info": "Based on cell area distributions (Figure 3).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - DeepSea performance evaluation",
+   "q": "How accurate is the tracking model?",
+   "a": "At an IoU threshold of 0.5, precision was 0.98 ± 0.2 for tracking single cells from frame to frame and about 0.89 ± 0.3 for mitosis detection.",
+   "kw": [
+    "tracking precision",
+    "mitosis detection"
+   ],
+   "info": "Mitosis detection was especially hard in stem cell images (Figure S7B).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - DeepSea performance evaluation",
+   "q": "Does the imaging interval affect tracking?",
+   "a": "Yes. When bronchial epithelial frames were down-sampled to 5, 10 and 15 min intervals, precision changed with the interval. More frequent imaging reduced failures, especially for cells that move and change quickly.",
+   "kw": [
+    "frame sampling rate"
+   ],
+   "info": "Figure S7C.",
+   "concl": "Tracking precision is sensitive to the time between frames."
+  },
+  {
+   "type": "qa",
+   "section": "Results - DeepSea performance evaluation",
+   "q": "How did they compare DeepSea with other tracking tools?",
+   "a": "The other tools segmented these images with less than 50% precision, so all tools were given DeepSea segmentations as input. Only tracking was compared, on full cell-cycle tracks from birth to division, using MOTA.",
+   "kw": [
+    "Trackmate",
+    "MOTA"
+   ],
+   "info": "Some tools only track single cells (CellTracker, CellTracking), one only detects mitosis (MDMLM), and Trackmate does both (Table S2).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - DeepSea performance evaluation",
+   "q": "What MOTA did DeepSea reach compared with Trackmate?",
+   "a": "DeepSea reached a MOTA of 0.94 ± 0.2 and Trackmate 0.29 ± 0.7, evaluated on 228 ground-truth cell-cycle trajectories of more than three consecutive frames each.",
+   "kw": [
+    "MOTA",
+    "Trackmate"
+   ],
+   "info": "Trackmate scored low mainly because it often missed mitotic events, which gave many false positives and false negatives. Rule-based tools like Trackmate also cannot be retrained for a new dataset. The Discussion gives the DeepSea MOTA as 0.94 ± 0.3, which does not match the Results.",
+   "concl": "DeepSea tracks whole cell cycles much better than Trackmate."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Cell cycle duration is adjusted based on birth size",
+   "q": "What is unusual about the mESC cell cycle?",
+   "a": "mESCs divide about every 10 h, mainly because G1 lasts only about 2 h, compared with about 10 h in skin fibroblasts. Their daughter cells are also born at different sizes.",
+   "kw": [
+    "mESC",
+    "G1 phase",
+    "cell size control"
+   ],
+   "info": "Somatic cells usually control their size in G1, but the typical G1 control mechanisms are altered in mESCs. The question was whether mESCs still control their size in such a short G1.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Cell cycle duration is adjusted based on birth size",
+   "q": "Why can cell area stand in for cell size?",
+   "a": "Confocal microscopy showed that the area of each mESC correlates closely with its volume.",
+   "kw": [
+    "confocal microscopy",
+    "cell volume"
+   ],
+   "info": "Figure 7C shows a linear fit of volume against area.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Cell cycle duration is adjusted based on birth size",
+   "q": "How often do mESC daughters differ in size, and what does that do to their cell cycle?",
+   "a": "42% of divisions gave daughter cells of different sizes. The smaller-born sister had a cell cycle about 2 h longer than its larger sister.",
+   "kw": [
+    "birth size",
+    "cell cycle duration"
+   ],
+   "info": "G1 duration was measured automatically with the Fucci Geminin-GFP sensor, whose signal rises as cells enter S phase (Figure 7B).",
+   "concl": "mESCs adjust cell cycle duration to birth size, which suggests size control by an unknown molecular mechanism."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why is phase-contrast segmentation difficult?",
+   "a": "Phase-contrast images have bright halo artifacts at cell edges and noise from an uneven refractive index.",
+   "kw": [
+    "phase-contrast",
+    "halo artifact"
+   ],
+   "info": "Phase-contrast imaging is non-invasive and widely used for live cells, which is why it is worth solving.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What resource does the paper give the community besides the model?",
+   "a": "Large, manually annotated, public time-lapse datasets of three cell types, expanded by augmentation.",
+   "kw": [
+    "annotated dataset"
+   ],
+   "info": "The authors argue that the lack of comprehensive annotated datasets has held back deep learning for microscopy.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Which three improvements made DeepSea better than existing segmentation models?",
+   "a": "An auxiliary model trained on where cell edges meet, residual blocks that reduce parameters without losing accuracy, and progressive learning that generalises across image resolutions.",
+   "kw": [
+    "residual blocks",
+    "auxiliary edge model",
+    "progressive learning"
+   ],
+   "info": "The authors report an IoU value of 0.90 ± 0.2 at an IoU matching threshold of 0.5. Elsewhere this kind of number is reported as average precision, so the metric name here is unclear.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What do the authors conclude about cell size control in mESCs?",
+   "a": "Across hundreds of division cycles, smaller-born mESCs spent more time growing in G1. This supports active size monitoring and size control in the short embryonic G1.",
+   "kw": [
+    "size control",
+    "G1"
+   ],
+   "info": "",
+   "concl": "Embryonic stem cells control their size despite a very short G1."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion - Limitations of the study",
+   "q": "What are the limitations?",
+   "a": "The dataset and models cover only 2D phase-contrast images of three cell types. Tracking is also sensitive to the frame sampling interval.",
+   "kw": [
+    "limitations"
+   ],
+   "info": "Users can retrain the model on their own images. Planned work: test larger datasets with other cell types and imaging modalities; try detection and tracking models such as Recurrent Yolo, TrackR-CNN, JDE, RetinaNet and CenterPoint; and feed more previous frames (t, t-tau, t-2tau, t-3tau) into the tracker.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Cell culture and microscopy",
+   "q": "How were the mESCs grown and imaged?",
+   "a": "V6.5 mESCs were grown on 0.1% gelatin in 2i medium with penicillin-streptomycin and passaged every 3 to 4 days with Accutase. For imaging, 5,000 to 10,000 cells were seeded on laminin-coated glass microwells and imaged at 37 C with 5% CO2 on a Zeiss AxioVert 200M (5x/0.16NA or 10x/0.25NA Ph1 objectives).",
+   "kw": [
+    "V6.5 mESC",
+    "2i medium"
+   ],
+   "info": "For confocal imaging, cells were stained with CellTracker Green CMFDA and CellMask Orange and imaged on a Zeiss 880 with a 20x/0.4 NA objective and 1 micrometre z steps.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Cell culture and microscopy",
+   "q": "What were the bronchial epithelial cells?",
+   "a": "Immortalized human HBEC3kt cells, wild-type for U2AF1, transduced with a lentivirus to stably express KRAS G12V.",
+   "kw": [
+    "HBEC3kt",
+    "KRAS G12V"
+   ],
+   "info": "Passage 11 cells were grown in Keratinocyte SFM, re-seeded as biological duplicates at 0.2M, 0.3M and 0.5M cells per well in 6-well plates, and imaged live for 48 h.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Dataset",
+   "q": "How large is the dataset?",
+   "a": "mESC: 31 sets, 1074 images. Bronchial epithelial: 7 sets, 2010 images. C2C12: 7 sets, 540 images.",
+   "kw": [
+    "dataset"
+   ],
+   "info": "The mESC and bronchial sets are in-house. The C2C12 set comes from an external published resource.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Dataset",
+   "q": "How does the random cell movement augmentation work?",
+   "a": "Each stem cell body is shifted by a random vector (theta, d) from its centre point. Theta is a direction angle between 0 and 360 and d is a displacement in pixels.",
+   "kw": [
+    "random cell movement"
+   ],
+   "info": "It improved performance on unseen test imaging sets, which suggests less overfitting. Augmentation functions were picked and set at random for each training image.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Segmentation model",
+   "q": "How well did pre-trained existing tools segment these images?",
+   "a": "Poorly. The pre-trained models reached an average precision of about 43% and 5% on the test sets.",
+   "kw": [
+    "CellPose",
+    "StarDist"
+   ],
+   "info": "The text names them as StraDist and StarDist, which is probably a typo for CellPose and StarDist (Figure S7A shows CellPose and StarDist outputs). Which number belongs to which tool is not certain.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Segmentation model",
+   "q": "How many parameters does the segmentation model have?",
+   "a": "Only 1.9 million, much smaller than typical segmentation models such as UNET, PSPNET and SEGNET.",
+   "kw": [
+    "model size"
+   ],
+   "info": "Residual connections make up for the compression and help avoid underfitting. They also speed up training and reduce the vanishing gradient problem.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Segmentation model",
+   "q": "Which resolutions were used in progressive training?",
+   "a": "Training started at 95x128, moved to 191x256, and ended at 384x512.",
+   "kw": [
+    "progressive learning"
+   ],
+   "info": "When higher-resolution blocks were added, the learning rate of the parts already trained was lowered, so each part learns from its own resolution.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Segmentation model",
+   "q": "How was the touching-cell edge mask made?",
+   "a": "A weight map was computed from the ground-truth masks as w(x) = w0 exp(-(d1+d2)^2 / 2 sigma^2), with w0 = 10 and sigma = 25. It was then binarised at a threshold of 1.0.",
+   "kw": [
+    "weight map"
+   ],
+   "info": "d1 and d2 are the distances to the borders of the nearest and second-nearest cells. Hard images with touching cells were repeated in training until they roughly matched the number of non-touching samples.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Segmentation model",
+   "q": "What training setup and loss function were used?",
+   "a": "RMSprop with a OneCycleLR scheduler (LR = 1e-3), early stopping, batch normalization and dropout. The loss is CE + Dice + EdgeCE + EdgeDice.",
+   "kw": [
+    "Dice loss",
+    "cross-entropy",
+    "RMSprop"
+   ],
+   "info": "Cross-entropy handles pixel-wise accuracy. Dice loss increases overlap with the true area, which matters because background pixels far outnumber cell pixels.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Segmentation model",
+   "q": "How is average precision defined here?",
+   "a": "AP = TP / (TP + FN + FP). A prediction counts as a true positive if its IoU (Jaccard index) with a ground-truth cell is above the threshold.",
+   "kw": [
+    "IoU",
+    "Jaccard index",
+    "average precision"
+   ],
+   "info": "Unmatched ground-truth cells are false negatives. Unmatched predictions, such as non-cell objects, are false positives.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Tracking model",
+   "q": "How does the tracker narrow down where to look for a cell?",
+   "a": "It searches only a square 5 times the target cell size, centred on the cell's centroid in the previous frame, because cells move slowly.",
+   "kw": [
+    "search window"
+   ],
+   "info": "The output mask is matched to segmented cells by IoU. Above a threshold such as 0.5, the match counts as a valid link.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Tracking model",
+   "q": "How big is the tracking model, and how did they handle how rare divisions are?",
+   "a": "The tracking model has 2.1 million parameters, compared with more than 20 million for trackers such as ROLO, DeepSort and TrackRCNN. Division events were repeated 50 times more often in training to balance them against single-cell links.",
+   "kw": [
+    "class imbalance",
+    "model size"
+   ],
+   "info": "The optimiser and hyperparameters are the same as for the segmentation model.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Tracking model",
+   "q": "What is MOTA and the other tracking metrics?",
+   "a": "MOTA = 1 - sum over frames of (FP + FN + IDS) / sum of the number of cells. A perfect tracker scores 1.",
+   "kw": [
+    "MOTA",
+    "IDS",
+    "MT/ML"
+   ],
+   "info": "IDS counts how often a cell gets a new label. MT counts cells that keep the same label in at least 80% of frames, and ML in at most 20%. Frag counts how often a cell is lost and later found again. The authors say this is the first use of MOTA to evaluate cell tracking.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Quantification and statistical analysis",
+   "q": "How was reproducibility tested?",
+   "a": "With cross-validation: five random training, validation and test splits, reporting the mean and variance of each metric.",
+   "kw": [
+    "cross-validation"
+   ],
+   "info": "Code: github.com/abzargar/DeepSea. Zenodo DOI 10.5281/zenodo.7906713.",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Results - Cell cycle duration is adjusted based on birth size",
+   "text": "What molecular mechanism lets mESCs lengthen the cycle of smaller-born cells? The authors call it unknown. Does the extra ~2 h fall in G1 itself?"
+  },
+  {
+   "type": "note",
+   "section": "Discussion - Limitations of the study",
+   "text": "Could DeepSea be retrained for other label-free imaging, such as zebrafish or cavefish cell cultures? It is currently limited to 2D phase-contrast of three cell types."
+  },
+  {
+   "type": "note",
+   "section": "Results - DeepSea performance evaluation",
+   "text": "The standard deviations are large (for example 0.98 ± 0.2, MOTA 0.29 ± 0.7), and the MOTA SD differs between Results (0.2) and Discussion (0.3). Check Tables S1 to S3 for how these were computed."
+  }
+ ]
+}

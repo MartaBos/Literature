@@ -1,0 +1,411 @@
+{
+ "id": "Gu_2022",
+ "title": "rGREAT: an R/bioconductor package for functional enrichment on genomic regions",
+ "link": "https://doi.org/10.1093/bioinformatics/btac745",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/general/Gu_2022_Bioinformatics_rGREAT.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is GREAT?",
+   "a": "GREAT (Genomic Regions Enrichment of Annotations Tool) is a widely used online tool for functional enrichment analysis on genomic regions.",
+   "kw": [
+    "GREAT",
+    "functional enrichment"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What are the limitations of the online GREAT tool?",
+   "a": "Its annotation data are outdated, it supports few organisms and gene set collections, and users cannot extend it.",
+   "kw": [
+    "GREAT"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is rGREAT and what does it offer?",
+   "a": "rGREAT is an R/Bioconductor package that runs the GREAT algorithm locally. By default it supports more than 600 organisms and many gene set collections, and users can add their own gene sets and organisms.",
+   "kw": [
+    "rGREAT",
+    "Bioconductor"
+   ],
+   "info": "It also implements a general method for handling background regions. Available from Bioconductor, with the development version on GitHub (jokergoo/rGREAT).",
+   "concl": "rGREAT brings GREAT-style region enrichment to any organism and any gene set collection, with up-to-date annotations."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "Where do the GO gene sets for the 600+ organisms come from?",
+   "a": "They were retrieved from Ensembl BioMart and are distributed in a separate R package called BioMartGOGeneSets.",
+   "kw": [
+    "BioMartGOGeneSets",
+    "Ensembl BioMart",
+    "GO"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What kinds of genomic region lists do genomics and epigenomics studies produce?",
+   "a": "Examples are SNVs from whole-genome or exome sequencing, peaks of a chromatin modification from ChIP-seq, and differentially methylated regions (DMRs) from whole-genome bisulfite sequencing.",
+   "kw": [
+    "SNV",
+    "ChIP-seq",
+    "DMR"
+   ],
+   "info": "The natural next step is to link biological functions to these regions.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is the common naive approach to functional enrichment on genomic regions?",
+   "a": "Annotate each region to its nearest gene, then run over-representation analysis (ORA) on those genes against a gene set collection.",
+   "kw": [
+    "ORA",
+    "nearest gene"
+   ],
+   "info": "ORA tests whether a gene list, for example differentially expressed genes, is enriched in a gene set. It usually uses Fisher's exact test or the hypergeometric distribution.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why is ORA on nearest genes not appropriate for genomic regions?",
+   "a": "ORA assumes that genes are independent and equally likely to be picked. With regions the null becomes 'regions are uniformly distributed on the genome', and because genes are unevenly distributed and differ in length, genes are not picked with equal probability.",
+   "kw": [
+    "ORA",
+    "null hypothesis",
+    "false positives"
+   ],
+   "info": "Genes far from any region are rarely picked. Genes near a cluster of regions, or long genes, are picked more often.",
+   "concl": "Applying ORA directly violates its null assumption and gives false positives and misleading enrichment results."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What was GREAT originally designed for?",
+   "a": "To link biological functions to cis-regulatory elements such as transcription factor binding sites (TFBS). The algorithm can be applied to any type of genomic region.",
+   "kw": [
+    "GREAT",
+    "cis-regulatory elements",
+    "TFBS"
+   ],
+   "info": "GREAT was published by McLean et al. in 2010.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How does GREAT differ conceptually from ORA?",
+   "a": "ORA is gene-centric. GREAT is region-centric: it builds region sets (genomic domains) associated with each biological function and tests the input regions against them.",
+   "kw": [
+    "region-centric",
+    "GREAT"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How does GREAT define the regulatory domain of a gene?",
+   "a": "First a basal domain is set around the TSS, for example 5 kb upstream and 1 kb downstream, to capture short-range associations. It is then extended in both directions up to a maximum of 1 Mb, or until it reaches the neighbouring gene's basal domain, to capture distal associations.",
+   "kw": [
+    "basal domain",
+    "extended TSS",
+    "TSS"
+   ],
+   "info": "The extended TSSs of all genes in a gene set make up the region set for that biological term (Fig. 1A, B).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What statistical test does GREAT use without a background?",
+   "a": "A binomial test. With p the fraction of the genome covered by the term's merged domains, N the number of input regions and n the number that fall in those domains, X follows B(p, N) and the P-value is Pr(X >= n).",
+   "kw": [
+    "binomial test",
+    "GREAT"
+   ],
+   "info": "Overlapping domains in the region set are merged before p is computed (Fig. 1C). In the Fig. 1D example, N = 20, p = 0.548 and the test is Pr(X >= 10).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which organisms and gene set collections does the current online GREAT support?",
+   "a": "Version 4.0.4 supports only human and mouse, and only seven gene set collections, which have not been updated to the latest versions.",
+   "kw": [
+    "GREAT 4.0.4"
+   ],
+   "info": "All annotation resources are controlled by the GREAT developers.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What are the two ways rGREAT runs GREAT analysis?",
+   "a": "It can act as an R client to the GREAT web service, submitting regions and retrieving results. It can also run the GREAT algorithm locally, integrated with the Bioconductor annotation ecosystem.",
+   "kw": [
+    "online GREAT",
+    "local GREAT"
+   ],
+   "info": "Because Bioconductor annotation packages are well maintained and updated, local analysis always uses up-to-date annotations.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods and results - Online GREAT",
+   "q": "Which rGREAT functions interact with the GREAT web service?",
+   "a": "submitGreatJob() submits input regions, getEnrichmentTables() retrieves the results, and plotRegionGeneAssociations() draws the same region-gene association plots as the web service.",
+   "kw": [
+    "submitGreatJob",
+    "getEnrichmentTables",
+    "plotRegionGeneAssociations"
+   ],
+   "info": "submitGreatJob() supports all historical versions of GREAT.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods and results - Local GREAT",
+   "q": "Which function runs local GREAT, and which gene sets are built in?",
+   "a": "great() runs local GREAT for a given gene set collection and organism. It includes GO gene sets for all supported organisms and MSigDB gene sets for human.",
+   "kw": [
+    "great()",
+    "GO",
+    "MSigDB"
+   ],
+   "info": "It supports more than 600 organisms, and a simple API lets users add their own gene sets and organisms.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods and results - Local GREAT",
+   "q": "How can you browse local enrichment results interactively?",
+   "a": "With shinyReport(), which opens the results in a Shiny web application.",
+   "kw": [
+    "shinyReport",
+    "Shiny"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods and results - Working with background regions",
+   "q": "How does the original GREAT test enrichment when background regions are given?",
+   "a": "It uses a hypergeometric test. The input regions must be a subset of the background regions, and the number of foreground regions in the term's domains, Xfg, follows Hyper(Nbg, Nfg, nbg), with P-value Pr(Xfg >= nfg).",
+   "kw": [
+    "hypergeometric test",
+    "background"
+   ],
+   "info": "Nbg is the number of background regions, Nfg the number of input regions, and nbg and nfg the numbers of background and input regions in the term's domains. LOLA uses a similar strategy.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods and results - Working with background regions",
+   "q": "Give an example where a hypergeometric background is useful.",
+   "a": "For a TF profiled by ChIP-seq, take the union of its peaks across all tissues as the background and the peaks from one tissue as the input. This tests which functions are enriched for tissue-specific TFBS.",
+   "kw": [
+    "TFBS",
+    "tissue-specific peaks"
+   ],
+   "info": "Such backgrounds can be hard to obtain because they must be a superset of the input and come from the same kind of measurement.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods and results - Working with background regions",
+   "q": "Why should gap or unsequenced regions be excluded?",
+   "a": "The GREAT binomial model assumes input regions are uniformly distributed across the genome. Unsequenced regions are never measured, so the authors strongly advise excluding them.",
+   "kw": [
+    "assembly gaps",
+    "null hypothesis"
+   ],
+   "info": "Supplementary File S1 shows that excluding gap regions reduces the number of enriched terms.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods and results - Working with background regions",
+   "q": "Besides gaps, what other kinds of background do the authors suggest?",
+   "a": "For DMRs, regions with CpG density similar to the input DMRs. Or only autosomes, when sex causes a large batch effect.",
+   "kw": [
+    "DMR",
+    "CpG density",
+    "autosomes"
+   ],
+   "info": "The background should be chosen based on the attributes of the input regions and the biological question.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods and results - Working with background regions",
+   "q": "What happens if the background is too large or inappropriate?",
+   "a": "It usually underestimates the fraction of the genome covered by term-associated domains. This gives lower P-values and possibly more false positives.",
+   "kw": [
+    "false positives",
+    "background"
+   ],
+   "info": "Shown in Supplementary File S1.",
+   "concl": "Choosing a proper background matters for the reliability of region enrichment results."
+  },
+  {
+   "type": "qa",
+   "section": "Methods and results - Working with background regions",
+   "q": "Which great() arguments control the background?",
+   "a": "background takes pre-selected background regions, and exclude takes regions to remove from the genome. If either is set, the input regions and extended TSSs are intersected with the background, and the binomial model is applied only to the reduced regions.",
+   "kw": [
+    "great()",
+    "background",
+    "exclude"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods and results - Working with background regions",
+   "q": "How does rGREAT's binomial test with a background work?",
+   "a": "N2 is the number of input regions overlapping the background, p2 the fraction of the background covered by the term's domains, and n2 the number of input regions in those restricted domains. X2 follows B(p2, N2) and the P-value is Pr(X2 >= n2).",
+   "kw": [
+    "binomial test",
+    "background"
+   ],
+   "info": "In the Fig. 1F example, N2 = 15, p2 = 0.619 and the test is Pr(X2 >= 8).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods and results - Working with background regions",
+   "q": "How does the rGREAT binomial background method relate to GREAT's hypergeometric method?",
+   "a": "The hypergeometric method can be approximated by the binomial one, because N2 equals Nfg and n2 equals nfg. If regions do not overlap, p2 is the summed width of input regions divided by the summed width of background regions, which is about nbg/Nbg when widths are similar.",
+   "kw": [
+    "hypergeometric",
+    "binomial",
+    "approximation"
+   ],
+   "info": "The paper's notation here is a bit confusing: B is described as the input index set, but p2 is defined in the text as the term-domain fraction of the background.",
+   "concl": "The binomial method is more general because it does not require the input regions to be an exact subset of the background."
+  },
+  {
+   "type": "qa",
+   "section": "Methods and results - Working with background regions",
+   "q": "What did the chromatin-state background analysis show?",
+   "a": "When TFBS enrichment was run with regions of different chromatin states as backgrounds, TFBSs were enriched in more biological functions with enhancers as background than with promoters.",
+   "kw": [
+    "chromatin states",
+    "enhancers",
+    "promoters"
+   ],
+   "info": "Details are in Supplementary File S1. The main text does not give numbers.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods and results - Comparison of online and local GREAT",
+   "q": "How do the GO gene sets in online GREAT compare with those in local rGREAT?",
+   "a": "The GO gene sets in the GREAT web service are outdated and inconsistent with the newest ones. Local GREAT uses the latest GO annotations from the GO.db package, which the Bioconductor core team updates twice a year.",
+   "kw": [
+    "GO.db",
+    "GO"
+   ],
+   "info": "Supplementary File S2.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods and results - Comparison of online and local GREAT",
+   "q": "Do online and local GREAT give similar enrichment results?",
+   "a": "Yes. On four TFBS datasets, the results from online and local GREAT were generally very consistent.",
+   "kw": [
+    "validation",
+    "TFBS"
+   ],
+   "info": "Supplementary File S3.",
+   "concl": "Local rGREAT reproduces online GREAT while using up-to-date annotations."
+  },
+  {
+   "type": "qa",
+   "section": "Methods and results - Different TSS annotations",
+   "q": "Which TSS sources does great() support?",
+   "a": "Four sources: Bioconductor TxDb packages (for example TxDb.Hsapiens.UCSC.hg19.knownGene), RefSeq genes (Select or Curated subsets), GENCODE annotations, and the TSSs provided by GREAT itself.",
+   "kw": [
+    "TxDb",
+    "RefSeq",
+    "GENCODE"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods and results - Different TSS annotations",
+   "q": "How much do TSS locations differ between sources, and does it matter?",
+   "a": "The four sources cover almost the same genes, but exact TSS positions vary. GENCODE and RefSeq TSSs differ by a mean of 1255 bp and a median of 14 bp. This has very little effect on enrichment, because the differences are small compared with the size of the extended TSS domains.",
+   "kw": [
+    "TSS annotation",
+    "GENCODE",
+    "RefSeq"
+   ],
+   "info": "Supplementary File S4 shows highly consistent enrichment across the four TSS sources for a TFBS dataset.",
+   "concl": "Results are robust to the choice of TSS annotation."
+  },
+  {
+   "type": "qa",
+   "section": "Methods and results - GO gene sets from Ensembl BioMart",
+   "q": "How did they support non-model organisms?",
+   "a": "They compiled gene annotations and GO gene sets for more than 600 organisms from Ensembl BioMart using the biomaRt package, and released them in the Bioconductor package BioMartGOGeneSets.",
+   "kw": [
+    "BioMartGOGeneSets",
+    "biomaRt",
+    "non-model organisms"
+   ],
+   "info": "The package is integrated with rGREAT and will be updated regularly.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Conclusion",
+   "q": "What do the authors conclude?",
+   "a": "rGREAT integrates many gene set collections for many organisms and should be useful for interpreting genomics and epigenomics data, especially in non-model organisms.",
+   "kw": [
+    "rGREAT"
+   ],
+   "info": "",
+   "concl": "rGREAT is a local, extensible and up-to-date version of GREAT, with broad organism support and better background handling."
+  },
+  {
+   "type": "note",
+   "section": "Methods and results - GO gene sets from Ensembl BioMart",
+   "text": "Check whether Astyanax mexicanus and zebrafish are in BioMartGOGeneSets. GREAT-style enrichment could then be run directly on cavefish ATAC or ChIP peaks."
+  },
+  {
+   "type": "note",
+   "section": "Methods and results - Working with background regions",
+   "text": "How should a proper background be chosen for cavefish peak sets, for example the union of peaks across morphs or tissues, and should assembly gaps be excluded? Look at the Supplementary File S1 examples."
+  },
+  {
+   "type": "note",
+   "section": "Introduction",
+   "text": "The basal-plus-extension rule (5 kb up, 1 kb down, up to 1 Mb) is a default. How sensitive are the results to these parameters in gene-sparse or gene-dense regions? The main text does not test this."
+  }
+ ]
+}

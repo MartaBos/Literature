@@ -1,0 +1,627 @@
+{
+ "id": "Schartl_2024",
+ "title": "The genomes of all lungfish inform on genome expansion and tetrapod evolution",
+ "link": "https://doi.org/10.1038/s41586-024-07830-1",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/general/Schartl_2024_Nature_lungfish_genomes.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What did this paper sequence, and why does it matter?",
+   "a": "They de novo sequenced the genomes of the African lungfish (Protopterus annectens) and the South American lungfish (Lepidosiren paradoxa). Together with the published Australian lungfish genome, this gives genomes for all living lungfish lineages, which can show the molecular and developmental basis of the Devonian fish-to-tetrapod transition.",
+   "kw": [
+    "Protopterus annectens",
+    "Lepidosiren paradoxa",
+    "fish-tetrapod transition"
+   ],
+   "info": "The Australian lungfish (Neoceratodus forsteri) genome was published earlier and was re-annotated in this study.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "How big is the South American lungfish genome?",
+   "a": "About 91 Gb, roughly 30 times the human genome. It is the largest animal genome sequenced so far and more than twice the size of the Australian and African lungfish genomes.",
+   "kw": [
+    "genome size",
+    "Lepidosiren"
+   ],
+   "info": "The extra size comes from enlarged intergenic regions and introns with high repeat content (about 90%).",
+   "concl": "Lepidosiren's genome grew extremely fast over the past 100 Myr, adding the equivalent of one human genome every 10 Myr."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What do the authors link the massive genome expansion to?",
+   "a": "To a reduction of PIWI-interacting RNAs (piRNAs) and of C2H2 zinc-finger KRAB-domain protein (KZFP) genes, both of which normally suppress TE expansion.",
+   "kw": [
+    "piRNA",
+    "KZFP",
+    "transposable elements"
+   ],
+   "info": "Some TEs are still active today, so all lungfish genomes are still expanding.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is the main developmental finding of the paper?",
+   "a": "The secondary loss of limb-like appendages in the common ancestor of Lepidosiren and Protopterus was probably caused by loss of the limb-specific sonic hedgehog enhancer.",
+   "kw": [
+    "shh",
+    "ZRS",
+    "fin reduction"
+   ],
+   "info": "Neoceratodus fins still resemble those of their extinct relatives and have stayed phenotypically static for about 100 Myr.",
+   "concl": "Although TE abundance can facilitate chromosomal rearrangements, lungfish chromosomes still conservatively reflect the ur-tetrapod karyotype."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Where do lungfishes sit in vertebrate phylogeny?",
+   "a": "Lungfishes and the coelacanth are the only remaining fish lineages of the Sarcopterygii (lobe-finned fishes), from which tetrapods arose. Lungfishes are more closely related to tetrapods than the coelacanth is.",
+   "kw": [
+    "Sarcopterygii",
+    "phylogeny"
+   ],
+   "info": "Lungfishes were most diverse in the Devonian, about 425 Ma, with about 70 to 100 species. Only a few sarcopterygian lineages survived the end-Devonian extinction.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How are the three living lungfish lineages related?",
+   "a": "The African genus Protopterus (four species) and the South American Lepidosiren paradoxa form the family Lepidosirenidae and last shared an ancestor about 100 Ma. The Australian Neoceratodus forsteri split from them about 200 Ma.",
+   "kw": [
+    "Lepidosirenidae",
+    "Gondwana"
+   ],
+   "info": "Their relationships mirror the pattern and timing of the Gondwana break-up.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How do the lungfish lineages differ morphologically?",
+   "a": "The Australian lungfish has large scales, internal gills and limb-like fins and has stayed morphologically static for about 100 Myr. Over the same time, the African and South American lungfishes lost almost all their scales and reduced their fins to thin filament-like threads.",
+   "kw": [
+    "morphological stasis",
+    "Neoceratodus"
+   ],
+   "info": "Neoceratodus closely resembles Ceratodus, which went extinct more than 70 Ma.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What questions about genome evolution did the authors ask?",
+   "a": "What role does TE expansion play in genome size evolution? Are TEs still expanding in living lungfish, and why can the genome not control them? Does the overabundance of TEs cause genome instability and erosion of synteny? Can lungfish help reconstruct the ur-tetrapod karyotype?",
+   "kw": [
+    "genome size",
+    "transposable elements",
+    "synteny"
+   ],
+   "info": "Their biological questions were about gene loss and positive selection linked to a terrestrial lifestyle, the genetic basis of sarcopterygian adaptations, and the developmental basis of the simplified fins in African and South American lungfish.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Genome sequencing, assembly and annotation",
+   "q": "How were the two new genomes sequenced?",
+   "a": "With long reads. South American lungfish: 2,199 Gb from 103 Sequel II HiFi SMRT cells (25x coverage). African lungfish: 2,850 Gb from 21 Sequel II CLR SMRT cells (69x coverage).",
+   "kw": [
+    "PacBio HiFi",
+    "CLR",
+    "Hi-C"
+   ],
+   "info": "Hi-C was used for scaffolding in both species. For the African lungfish, 10x Genomics linked reads were also used for scaffolding and error correction. Full details are in Supplementary Information section 1.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Genome sequencing, assembly and annotation",
+   "q": "How complete and contiguous are the assemblies?",
+   "a": "Assemblies have 19 chromosomes (South American) and 17 (African), with scaffold N50 of 4.3 Gb and 2.7 Gb. Of each assembly, 94.3% and 97.5% were assigned to full-length chromosomes. Total assembly sizes are 87.2 Gb and 40.5 Gb.",
+   "kw": [
+    "scaffold N50",
+    "chromosome-level assembly"
+   ],
+   "info": "These sizes roughly match the k-mer estimates (91.2 Gb and 47.5 Gb) and the flow cytometry and Feulgen photometry estimates (80-120 Gb and 40-60 Gb).",
+   "concl": "18 of the 19 South American lungfish chromosomes are each individually larger than the whole 3.055 Gb human genome."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Genome sequencing, assembly and annotation",
+   "q": "How many protein-coding genes were annotated?",
+   "a": "There are 19,777 in the South American lungfish and 19,181 in the African lungfish. Re-annotating the Australian lungfish with the same improved strategy gave 21,552 genes.",
+   "kw": [
+    "gene annotation",
+    "BUSCO"
+   ],
+   "info": "Annotation used transcriptome evidence, homologous vertebrate proteins and ab initio prediction. BUSCO suggested the new Australian annotation is less fragmented than the previous one, which may explain the difference in gene number.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Genome sequencing, assembly and annotation",
+   "q": "Did adding the new genomes change the phylogeny?",
+   "a": "No. The phylogenomic analysis confirmed lungfishes as the closest living relatives of tetrapods.",
+   "kw": [
+    "phylogenomics"
+   ],
+   "info": "A recent tip-dating analysis suggested that the divergence of the extant lineages coincided with the break-up of Gondwana.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Synteny and reconstruction of the ur-tetrapod karyotype",
+   "q": "How conserved is synteny among the lungfish genomes?",
+   "a": "Highly conserved. The Australian lungfish's 17 large chromosomal scaffolds plus 10 microchromosomes can be fully represented as combinations of ancestral linkage groups (ALGs). The chromosomes of the three lineages also show a high degree of collinearity.",
+   "kw": [
+    "ALG",
+    "collinearity",
+    "macrosynteny"
+   ],
+   "info": "This is notable given the large, independent expansions over more than 200 Myr since the lineages last shared an ancestor.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Synteny and reconstruction of the ur-tetrapod karyotype",
+   "q": "What are CARs, and what did they show about ur-tetrapod chromosomes?",
+   "a": "CARs are contiguous ancestral regions reconstructed for ancestral nodes. Entire lungfish chromosomes correspond to ancestral tetrapod linkage groups and to one or several CARs, and more than 90% of homologous regions stay in the same CAR.",
+   "kw": [
+    "CAR",
+    "ur-tetrapod karyotype",
+    "AGORA"
+   ],
+   "info": "This is clearest in the Australian lungfish, which has the most chromosomes; all of them except chromosomes 2 and 5 preserve the ancestral tetrapod complement.",
+   "concl": "Whole chromosomes were retained and acted as distinct evolutionary units during early tetrapod evolution."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Synteny and reconstruction of the ur-tetrapod karyotype",
+   "q": "Which lungfish best retains the ancestral karyotype?",
+   "a": "The Australian lungfish. It has the fewest new chromosomal fusions, and most of its small chromosomes are conserved microchromosomes. In the common ancestor of the South American and African lungfishes, these fused into larger macrochromosomes.",
+   "kw": [
+    "chromosomal fusion",
+    "microchromosomes"
+   ],
+   "info": "Species-specific fusions were found in all three lineages. An example is African lungfish chromosome PAN10.8, a recent fusion of ancestral chromosomes 10 and 8.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Synteny and reconstruction of the ur-tetrapod karyotype",
+   "q": "Does a higher TE content cause more chromosomal rearrangements in lungfish?",
+   "a": "No. The number of collinearity breaks did not differ significantly between Neoceratodus-Lepidosiren and Neoceratodus-Protopterus (Mann-Whitney U-test, P = 0.2861).",
+   "kw": [
+    "genome stability",
+    "Mann-Whitney U-test"
+   ],
+   "info": "This holds even though TE content is about 85 Gb in Lepidosiren, about 40 Gb in Protopterus and about 35 Gb in Neoceratodus.",
+   "concl": "There is no relationship between TE abundance and genome stability, which is why the ur-tetrapod karyotype can still be reconstructed."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Loss of duplicate genes",
+   "q": "What are alpha and beta chromosomes after the 2R whole-genome duplication?",
+   "a": "After the 2R WGD, the four homeologs did not retain duplicates equally. Alpha is the high-retention chromosome pair and beta the low-retention pair, which has been argued to reflect an ancient vertebrate allotetraploidy.",
+   "kw": [
+    "2R WGD",
+    "homeologs",
+    "allotetraploidy"
+   ],
+   "info": "All lungfish genomes contain both alpha and beta chromosomes, but some alpha chromosomes have lost a substantial share of the ancient duplicates.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Loss of duplicate genes",
+   "q": "Which lungfish shows the ancestral pattern of duplicate retention?",
+   "a": "Only the Australian lungfish shows the ancestral two-peaked pattern of alpha and beta copies. Lungfish chromosomes are generally more prone than those of other vertebrates to losing genes on at least one homeolog.",
+   "kw": [
+    "duplicate gene retention"
+   ],
+   "info": "",
+   "concl": "The Australian lungfish keeps a more conserved ur-tetrapod state, in both synteny and gene complement, than the more dynamic genomes of the other two lungfish lineages."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Massive genome expansions",
+   "q": "How fast did lungfish genomes expand?",
+   "a": "Assuming constant rates: 124 Mb per Myr in early lungfish (probably before the extant common ancestor), 152 Mb per Myr in the Lepidosirenidae lineage and 371 Mb per Myr (3.71 Gb per 10 Myr) in the Lepidosiren lineage.",
+   "kw": [
+    "genome expansion rate",
+    "Lepidosiren"
+   ],
+   "info": "Rates come from ancestral genome size reconstruction on a Bayesian time-calibrated phylogeny. Lungfishes and salamanders had two independent bouts of large-scale expansion.",
+   "concl": "This is the fastest rate of diploid genome expansion reported for any vertebrate lineage: more than one human genome every 10 Myr."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Massive genome expansions",
+   "q": "What did cell size reconstruction in fossil lungfish show?",
+   "a": "Cell size, and therefore genome size, expanded only after modern lungfishes split from their extinct ancestors.",
+   "kw": [
+    "cell size",
+    "osteocyte"
+   ],
+   "info": "Cell size and genome size are strongly correlated, so fossil cell sizes were used to approximate genome size in extinct lungfishes.",
+   "concl": "Like morphology, genome size seems to have stayed comparatively static for long periods."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Massive genome expansions",
+   "q": "Which TE types drove the expansion in lungfish compared with the axolotl?",
+   "a": "In both, mainly TE accumulation, but of different kinds: mostly LINEs in lungfishes (though not uniformly in all three lineages) and LTRs in the axolotl.",
+   "kw": [
+    "LINE",
+    "LTR",
+    "axolotl"
+   ],
+   "info": "Repeats were annotated in the three lungfish, the coelacanth and the axolotl with two rounds of standard repeat masking at default parameters.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Massive genome expansions",
+   "q": "Are lungfish TEs expressed?",
+   "a": "Yes. In the African lungfish, SINEs are expressed more strongly than any other TE subclass in all tissues. In the South American lungfish, LINEs and especially SINEs are expressed disproportionately strongly (R2 > 0.5).",
+   "kw": [
+    "TE expression",
+    "SINE"
+   ],
+   "info": "The main text says transcriptomes from six tissues were analysed. The Methods list brain, kidney, liver and lung for the TE expression analysis, so it is unclear which six tissues were used.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Massive genome expansions",
+   "q": "How did they show that TEs are still active?",
+   "a": "Young TE copies (by Kimura distance) are expressed significantly more than old ones, mainly LINEs, LTRs and SINEs. Full-length copies with intact coding features are also more highly expressed than fragmented ones.",
+   "kw": [
+    "Kimura distance",
+    "full-length TEs"
+   ],
+   "info": "No full-length autonomous DNA transposons were found, so these have low or no activity. The South American lungfish has more than 75,000 full-length LINEs, with CR1 the most highly expressed. Full-length LINEs and LTRs are most numerous in the African lungfish, and LTRs dominate in the Australian lungfish.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Massive genome expansions",
+   "q": "What is the direct evidence for current TE activity?",
+   "a": "Intraspecific LINE/CR1 insertion polymorphisms between two African lungfish genomes. Of 27 presumably complete CR1 copies in their genome (only 4 in the other individual), 13 were syntenic, and 6 of these were present only in their individual.",
+   "kw": [
+    "insertion polymorphism",
+    "LINE/CR1",
+    "GraffiTE"
+   ],
+   "info": "Expression alone does not prove activity, so they compared their genome with the previously published P. annectens genome (Wang et al.).",
+   "concl": "TEs are still spreading in living lungfish genomes."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Deficiencies in TE expansion control",
+   "q": "What are piRNAs, and how can they be identified?",
+   "a": "piRNAs are small single-stranded non-coding RNAs (23-31 bp) that protect germline DNA integrity by silencing TE transcription, which controls TE copy number, activity and genome size. A 3' modification makes them resistant to chemical oxidation, so they can be identified reliably.",
+   "kw": [
+    "piRNA",
+    "oxidation",
+    "2'-O-methylation"
+   ],
+   "info": "Oxidized small RNA libraries were sequenced from testes of 9 species.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Deficiencies in TE expansion control",
+   "q": "How do the lungfish piRNA profiles differ?",
+   "a": "The Australian lungfish has the expected peak at about 28 nt and about 80% uracil at position 1. In the African and South American lungfishes, the 28-nt peak is missing, shorter reads dominate (piRNAs appear degraded) and 1U is under-represented, which suggests corrupted processing of piRNA precursors.",
+   "kw": [
+    "1U bias",
+    "piRNA processing"
+   ],
+   "info": "Longer reads may come from failed trimming during piRNA generation. Read diversity was strongly reduced: the 25 most abundant reads made up 9.3% and 19.3% of clean reads in the South American and African lungfishes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Deficiencies in TE expansion control",
+   "q": "Is there evidence for ping-pong amplification in lungfish?",
+   "a": "Reduced. Only teleosts showed the adenine bias at position 10. In lungfishes and in the amphibians with much larger genomes, adenine was not over-represented.",
+   "kw": [
+    "ping-pong cycle",
+    "10A bias"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Deficiencies in TE expansion control",
+   "q": "How much piRNA do lungfish have?",
+   "a": "Measured with a spike-in RNA, all three lungfish have only 5% piRNA content compared with teleosts. The Australian lungfish keeps apparently intact piRNAs, but at much lower abundance.",
+   "kw": [
+    "spike-in",
+    "piRNA quantification"
+   ],
+   "info": "The axolotl also has fewer piRNAs than teleosts with typically sized (0.5-2 Gb) genomes, which suggests that low piRNA content goes with large genome size. Since the piRNA pathway differs between organisms, the axolotl result may involve other mechanisms. The meaning of '5% compared with teleosts' is not fully spelled out in the main text.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Deficiencies in TE expansion control",
+   "q": "Are lungfish piRNA clusters large enough to control TEs?",
+   "a": "Barely or not at all. Relative to genome size, piRNA cluster size and density are reduced more than tenfold. Modelling says clusters must exceed 0.2% of genome size to repress TE invasion: N. forsteri just reaches 0.2%, the other two lungfish are much smaller, and all other species measured are above 4%.",
+   "kw": [
+    "piRNA clusters",
+    "proTRAC"
+   ],
+   "info": "All lungfish had about 100% main-strand-encoded reads. All known piRNA pathway genes are present and expressed in all three lungfish, but whether their expression and protein structure are normal needs further work.",
+   "concl": "Low piRNA silencing of TEs may partly explain the massive lungfish genome expansion."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Deficiencies in TE expansion control",
+   "q": "What did they find for KRAB zinc-finger genes?",
+   "a": "The Australian and African lungfishes have more than 300 KZFP genes, as humans do. The giant South American lungfish genome has only 23, similar to the TE-poor chicken and other birds.",
+   "kw": [
+    "KZFP",
+    "KRAB",
+    "TE silencing"
+   ],
+   "info": "KZFPs recognize TEs and silence their transcription.",
+   "concl": "The lineage-specific loss of KZFP genes may be related to the further TE-driven growth of the South American lungfish genome."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Gene and genome evolution: retrogenes",
+   "q": "How many retrogenes do lungfish have?",
+   "a": "There are 1,847 parent-retrocopy pairs in the South American lungfish, 1,201 in the African and 1,159 in the Australian. Other non-mammalian vertebrates have only about 50 to 400.",
+   "kw": [
+    "retrogenes",
+    "retroposition",
+    "LINE-1"
+   ],
+   "info": "Retroposition (reverse transcription of mRNA into intronless copies) is mainly mediated by LINE-1/L1 in mammals. LINE-1 is the most common repeat superfamily in the South American lungfish, so more retrogenes were expected.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Gene and genome evolution: positive selection",
+   "q": "Which kinds of genes are under positive selection in lungfish?",
+   "a": "49 genes in site class 3 and 474 in site class 4. They relate to a more terrestrial lifestyle (obligate air breathing, an incipient double circulation), enhanced olfaction, articulated fins, the hypothalamic-pituitary-thyroid axis (neoteny), immunity (ETosis) and managing a giant genome, including DNA damage response and apoptosis.",
+   "kw": [
+    "positive selection",
+    "branch-site model"
+   ],
+   "info": "Other genes act in lung, skeletal muscle, kidney and bone metabolism, including ossification, calcium metabolism and the parathyroid. The main text says 'site class 3 and 4', but the Methods describe site classes 2a and 2b; this is unclear.",
+   "concl": "The DNA damage response genes are likely related to transposon hyperactivity."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Gene and genome evolution: gene losses",
+   "q": "Which gene losses did they find in African and South American lungfish?",
+   "a": "Ten losses related to the DNA damage response, which could ease genome expansion by reducing somatic selection against TE-induced genotoxic stress. They also found losses around BMP3 (RASGEF1B, PRKG2, FGF5, PRDM8).",
+   "kw": [
+    "gene loss",
+    "BMP3",
+    "scales"
+   ],
+   "info": "BMP3 is involved in scale formation, which fits the near-complete scale loss in these lungfish. Losses of PRKG2, RASGEF1B, TTC23 and hoxd12 may relate to fin reduction.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Gene and genome evolution: hox clusters",
+   "q": "How did hox clusters change during genome growth?",
+   "a": "They expanded strongly: South American lungfish hox clusters are about 20 times larger than in the mouse. Constrained sub-clusters escaped expansion in all four clusters (hoxa4-hoxa11, hoxb2-hoxb9, hoxc4-hoxc11, hoxd8-hoxd11) and stay TE-poor, while the expanded parts are full of TEs.",
+   "kw": [
+    "hox clusters",
+    "purifying selection"
+   ],
+   "info": "Hox clusters usually have the lowest TE content in vertebrate genomes; only squamates showed some TE-driven expansion before.",
+   "concl": "Constraints on functional hox sub-clustering and selection against TE insertion stay strong even in hugely expanded genomes."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Gene and genome evolution: hox clusters",
+   "q": "Are the hox 3D regulatory landscapes preserved despite the expansion?",
+   "a": "Yes. Hi-C in Midas cichlid, human and African lungfish showed that, despite a roughly 80-fold size difference, the hoxa and hoxd clusters still sit at the junction of a 3' and a 5' TAD.",
+   "kw": [
+    "Hi-C",
+    "TAD",
+    "enhancers"
+   ],
+   "info": "Known fin and limb enhancers are conserved, except the hoxa-related elements e10 and mm406, which are lost in lepidosirenids and may relate to their vestigial fins.",
+   "concl": "Long-range regulatory landscapes stay preserved even under massive genome expansion."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Sonic hedgehog modifications lead to fin reduction",
+   "q": "What is the ZRS, and why look at it?",
+   "a": "The ZRS is an ultraconserved long-range enhancer inside an intron of LMBR1. It drives shh expression in the zone of polarizing activity (ZPA), the posterior fin or limb domain. Shh activity determines digit and fin radial number.",
+   "kw": [
+    "ZRS",
+    "ZPA",
+    "LMBR1"
+   ],
+   "info": "In the Australian lungfish, whose fins resemble the ancestral tetrapod condition, shh is expressed in the ZPA as expected. Lepidosirenid fins lack distal radials (a condition already seen in the fossil Gnathorhiza).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Sonic hedgehog modifications lead to fin reduction",
+   "q": "What did the ZRS comparison and mouse transgenics show?",
+   "a": "The South American and African lungfish ZRS sequences have changes that disrupt ETS transcription factor binding sites, similar to those linked to limblessness in snakes. In mouse limbs, the Australian lungfish ZRS drove ZPA expression in 16/16 embryos and the South American lungfish ZRS in 0/15.",
+   "kw": [
+    "ETS binding sites",
+    "enhancer-reporter assay",
+    "lacZ"
+   ],
+   "info": "ZRS orthologs were aligned with MAFFT v7. ZRS fragments were cloned into PCR4-Shh::lacZ-H11 and tested in FVB mice with X-gal staining.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Sonic hedgehog modifications lead to fin reduction",
+   "q": "Can activating Shh signalling rescue the fin phenotype?",
+   "a": "Partly, in the African lungfish only. The Smoothened agonist SAG during pectoral fin regeneration produced enlarged, segmented post-axial radials resembling Australian lungfish radials (n = 7 treated, n = 7 untreated). South American lungfish fins regained no radials.",
+   "kw": [
+    "SAG",
+    "fin regeneration",
+    "Smoothened"
+   ],
+   "info": "200 nM SAG was given from week 2 to week 7 after amputation, with DMSO as control, and fins were stained with Alcian blue at week 8. In African lungfish the downstream network is still partly responsive; in South American lungfish it is probably eroded beyond function.",
+   "concl": "The inactive ZRS is a causal disruption and a driver of fin reduction, not degeneration through relaxed selection after the fins had already simplified."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Sonic hedgehog modifications lead to fin reduction",
+   "q": "Which other genes link fin reduction to Shh signalling?",
+   "a": "PRKG2 (its loss reduces long bone size in mice, humans and cattle), RASGEF1B (a Shh target in limb development), TTC23 (needed to transmit the Shh signal through primary cilia) and hoxd12 (regulates fin and limb development).",
+   "kw": [
+    "TTC23",
+    "PRKG2",
+    "sall1"
+   ],
+   "info": "sall1, a gene implicated in the sarcopterygian lobed fin, is downstream of shh; failing to activate it enough could contribute to the reduced fins. Snakes and caecilians partly or fully lost the ZRS, but it seems unaffected in limbless lizards.",
+   "concl": "This supports deep homology between digits and post-axial fin radials."
+  },
+  {
+   "type": "qa",
+   "section": "Conclusion",
+   "q": "What are the paper's overall conclusions?",
+   "a": "TEs drove massive genome expansions that differed among the three lungfish lineages and salamanders, and they are still spreading. The South American lungfish genome is twice as large and has twice as many TEs, probably because of reduced or missing intact piRNAs.",
+   "kw": [
+    "genome gigantism",
+    "TE control"
+   ],
+   "info": "TE abundance was not related to genome instability, which allowed the ur-tetrapod karyotype to be reconstructed. Modified Shh signalling explains the secondary fin simplification in lepidosirenids.",
+   "concl": "Chromosome-level genomes now exist for all living lungfish lineages, a resource for studying the lobe-finned ancestors of tetrapods."
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Biological materials",
+   "q": "Which species were sampled?",
+   "a": "The three lungfish (N. forsteri, P. annectens, L. paradoxa), the axolotl, Xenopus laevis and five teleosts (Tetraodon nigroviridis, Astatotilapia burtoni, Amphilophus amarillo, Xiphophorus maculatus, Poecilia reticulata).",
+   "kw": [
+    "samples"
+   ],
+   "info": "Mitochondrial DNA placed the South American lungfish specimen in the southern basin clade and confirmed the African specimen as P. annectens.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Repeats and TE annotation",
+   "q": "How were repeats annotated and dated?",
+   "a": "With RepeatMasker v4.1.2, using Dfam v3.3 plus a de novo library per species from RepeatModeler v2.0.2, then a second round on the hard-masked genome. Kimura two-parameter divergence from consensus (calcDivergenceFromAlign.pl) was used for repeat landscapes.",
+   "kw": [
+    "RepeatMasker",
+    "RepeatModeler",
+    "Kimura distance"
+   ],
+   "info": "RepeatModeler included TRF v4.10, RECON v1.0.8, RepeatScout v1.0.6 and rmblast v2.9.0. TE expression was measured with RediscoverTE v3.15, running the genome in 2 Gb chunks, and locus-specific expression with SQuiRE v0.9.9.93.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Full-length TE detection",
+   "q": "How did they define full-length and transcribed TEs?",
+   "a": "LINEs needed ORFs of at least 600 bp covering 90% of both the endonuclease and reverse transcriptase domains. DNA transposons needed ORFs of at least 1 kb covering 90% of the transposase domain. LTRs were found with LTRHARVEST and LTRDIGEST v1.6.1.",
+   "kw": [
+    "LTRHARVEST",
+    "Pfam",
+    "full-length TEs"
+   ],
+   "info": "A copy counted as transcribed if uniquely mapped RNA-seq reads covered at least 80% of it. For the CR1 polymorphisms, copies had to show more than 99% identity and more than 80% coverage of the consensus; ±100 kb flanks were analysed with GraffiTE.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - KZFP and retrocopy identification",
+   "q": "How were KZFPs and retrocopies identified?",
+   "a": "KZFPs: six-frame genome translation with EMBOSS v6.6.0, then HMMER2 searches for C2H2 (score threshold 0) and KRAB (threshold 13) domains lying close together. Retrocopies: multi-exon proteins aligned with GenblastA v1.0.4, intronless hits checked with fasty36 and GeneWise.",
+   "kw": [
+    "HMMER",
+    "GenblastA",
+    "GeneWise"
+   ],
+   "info": "Parent-retrocopy pairs with less than 70% coverage of the parent or less than 50% identity were discarded.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - piRNA analyses",
+   "q": "How was the piRNA fraction enriched and quantified?",
+   "a": "Testis small RNA was oxidized with sodium periodate together with a 30-nt spike-in carrying a 3' 2'-O-methyl group, added at 0.5% of input. Only oxidation-protected RNAs such as piRNAs survive, and the spike-in allows quantification.",
+   "kw": [
+    "sodium periodate oxidation",
+    "spike-in",
+    "Bowtie2"
+   ],
+   "info": "About 20 million clean reads per sample. Reads were mapped with Bowtie2 v2.4.1, rRNA removed with RiboDetector 0.2.7, reads collapsed with fastx_toolkit, and clusters predicted with proTRAC v2.4.4. Lungfish samples had no extra PCR cycles.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Phylogeny and genome size evolution",
+   "q": "How were the phylogeny and genome size rates inferred?",
+   "a": "Phylogeny: PhyloBayes MPI v1.9 under the site-heterogeneous CAT model with gene jackknifing (100 sets of at least 200,000 amino acid positions). Dating: MCMCTree (PAML 4.9j) on 4,593 loci, 100 taxa and 31 calibrations. Ancestral genome size: phytools fastAnc.",
+   "kw": [
+    "PhyloBayes",
+    "MCMCTree",
+    "phytools"
+   ],
+   "info": "The CAT model counters artefacts such as long branch attraction. Dating used the JTT+G substitution model and an autocorrelated relaxed clock. Genome sizes came from assemblies or the Animal Genome Size Database. Orthogroups were inferred with OrthoFinder v2.4.0.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Macrosynteny analysis",
+   "q": "How was the ur-tetrapod genome reconstructed?",
+   "a": "Macrosynteny used 6,766 core orthologous groups forming ALGs (mutual best BLAST hits). AGORA v3.1 inferred 25,967 orthogroups at the ur-tetrapod node, of which 17,279 were assigned to 811 CARs.",
+   "kw": [
+    "AGORA",
+    "ALG",
+    "mutual best hit"
+   ],
+   "info": "33 CARs held more than 100 genes and 273 more than 10. A lungfish chromosome counted as ancestral if it had one-to-one homology with at least one ingroup and one outgroup species.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Positive selection and gene loss",
+   "q": "How were positive selection and gene loss tested?",
+   "a": "Positive selection: codon alignments (pal2nal, MUSCLE, Gblocks) and ETE3 branch-site models bsA vs bsA1, with genes kept if probability > 0.95 for site class 2a or 2b. Gene loss: genes present in coelacanth, spotted gar and Neoceratodus but absent from both Lepidosiren and Protopterus.",
+   "kw": [
+    "ETE3",
+    "OrthoFinder",
+    "ViroBLAST"
+   ],
+   "info": "Losses were confirmed with ViroBLAST against transcriptomes and genomes and, for TTC23 and BMP3/RASGEF1B/PRKG2, with synteny analysis. The Methods write 'TTTC23', apparently a typo for TTC23.",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Results - Deficiencies in TE expansion control",
+   "text": "The piRNA pathway genes are all present and expressed, yet piRNAs look degraded in African and South American lungfish. What actually breaks piRNA biogenesis in these lineages?"
+  },
+  {
+   "type": "note",
+   "section": "Results - Sonic hedgehog modifications lead to fin reduction",
+   "text": "ZRS loss of ETS sites parallels snake limblessness. Worth comparing with regulatory loss-of-function and trait regression in cavefish (e.g. eye loss): is enhancer disruption the driver, or does degeneration follow relaxed selection?"
+  },
+  {
+   "type": "note",
+   "section": "Results - Synteny and reconstruction of the ur-tetrapod karyotype",
+   "text": "Why does a large TE load not cause more chromosomal rearrangements in lungfish, contrary to the idea that TEs drive genome rearrangements?"
+  }
+ ]
+}

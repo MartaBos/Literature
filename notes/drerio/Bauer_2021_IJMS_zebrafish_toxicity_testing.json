@@ -1,0 +1,679 @@
+{
+ "id": "Bauer_2021",
+ "title": "Zebrafish Embryos and Larvae as Alternative Animal Models for Toxicity Testing",
+ "link": "https://doi.org/10.3390/ijms222413417",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/drerio/Bauer_2021_IJMS_zebrafish_toxicity_testing.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What kind of paper is this?",
+   "a": "A review on the use of zebrafish (Danio rerio) embryos and larvae before free-feeding stages as alternative animal models for toxicological testing.",
+   "kw": [
+    "review",
+    "Danio rerio"
+   ],
+   "info": "Focus on cardio-, neuro-, hepato- and nephrotoxicity, plus toxicokinetics and advanced laboratory methods.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is the 3R-principle and why does it matter here?",
+   "a": "It is the pivotal scientific standard of animal experimentation worldwide, formulated from considerations of necessity, feasibility, ethics and potential harm, and it drives the development of alternative methods.",
+   "kw": [
+    "3R"
+   ],
+   "info": "The rising number of animal experiments, for regulatory concerns and for basic science, demands alternatives that reduce experiments in mammals.",
+   "concl": "Zebrafish embryos and larvae are proposed as one such alternative vertebrate model."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How large is the group of ray-finned fish used as alternatives?",
+   "a": "Actinopterygii comprise approximately 30,000 different species, including laboratory fish species such as zebrafish.",
+   "kw": [
+    "Actinopterygii"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which small fish models dominate biomedical labs?",
+   "a": "Zebrafish (Danio rerio) predominantly, and to a lesser extent killifish species such as Japanese medaka (Oryzias latipes).",
+   "kw": [
+    "medaka"
+   ],
+   "info": "Zebrafish are used for cardiovascular disorders, bone research, immunology and cancer.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What practical advantages make zebrafish attractive?",
+   "a": "Extracorporeal fertilization, fast embryonic development, small body size, easy and cost-efficient handling, optical transparency of embryos and adults, established genetic and molecular protocols, and high-throughput potential.",
+   "kw": [
+    "high-throughput"
+   ],
+   "info": "They also share the basic chordate body plan: notochord/vertebral column, neurocranium, neural crest cells, epidermal structures, sensory placodes and a balance/labyrinth organ.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is the current zebrafish genome version cited?",
+   "a": "GRCz11; the genome is fully sequenced and shares a high degree of genetic homology with higher vertebrates.",
+   "kw": [
+    "GRCz11"
+   ],
+   "info": "Referenced to the NCBI GRC zebrafish page, accessed 9 December 2021.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which genomic caveat limits direct fish-to-mammal comparison?",
+   "a": "Gene loss, neo-functionalization and gene duplication following a teleost-specific (and salmonid-specific) whole genome duplication caused gene expression changes, signalling pathway alterations and gene function adaptations.",
+   "kw": [
+    "whole genome duplication",
+    "teleost"
+   ],
+   "info": "Evolutionary distance plus several WGD events have to be considered when comparing fish and higher vertebrate genomes.",
+   "concl": "Transition of findings from fish to mammals and humans is seldom straightforward and still needs validation in mammals."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What other biological differences from mammals are listed?",
+   "a": "Aquatic adaptations (gills, swim bladder, scales, external fertilization), lifelong organ regeneration (fins, heart, neurons), and differences in sex differentiation, adaptive immunology, behaviour and neurology (lack of a neocortex).",
+   "kw": [
+    "regeneration"
+   ],
+   "info": "Gills and lungs show some developmental similarities but differ in structural organization, developmental origin and physiological function.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which OECD guidelines include fish toxicity testing?",
+   "a": "OECD 203, the Fish Acute Toxicity Test, and OECD 236, the Fish Embryo Acute Toxicity Test (FET).",
+   "kw": [
+    "OECD 236",
+    "OECD 203"
+   ],
+   "info": "Fish species are also widely used in ecotoxicology to study chemicals and environmental contaminants in fish populations.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why is the 5 dpf limit so important legally?",
+   "a": "EU Directive 2010/63/EU permits experimentation in fish embryos at earliest life stages without it counting as an animal experiment, covering zebrafish embryos and larvae until free-swimming and independent feeding, which corresponds to 5 dpf when raised at 28.5 degrees C.",
+   "kw": [
+    "2010/63/EU",
+    "5 dpf"
+   ],
+   "info": "This allows toxicological studies as an alternative to rodents, but often limits the work to developmental and acute toxic effects.",
+   "concl": "The non-protected window up to 5 dpf defines the scope of the whole review."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction - 3R implementation",
+   "q": "How do zebrafish fit into a replacement screening strategy?",
+   "a": "They are suggested as a second line of screening for hit-to-lead identification and optimization of drug candidates, after a first line of cell culture-based high-throughput assays.",
+   "kw": [
+    "replacement"
+   ],
+   "info": "Only the top three candidate compounds remaining after embryonic or larval zebrafish tests are suggested to go into traditional mammalian systems.",
+   "concl": "This tiered scheme reduces the number of mammals used."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction - 3R implementation",
+   "q": "What counts as reduction and refinement in fish work?",
+   "a": "Reduction examples are non-invasive imaging, intravital time-lapse investigations and proper selection or combination of fluorescent transgenic animals; refinement means minimizing pain, suffering or distress.",
+   "kw": [
+    "reduction",
+    "refinement"
+   ],
+   "info": "General pain scoring methods and analgesics for zebrafish are sparse at present but under development.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Toxicokinetics - absorption and distribution",
+   "q": "What is the chorion and how does it limit uptake?",
+   "a": "An acellular fetal envelope of 1.5-2.5 micrometres thickness that shields the embryo until hatching at around 72 hpf; its pores are 0.5-0.7 micrometres in diameter and prevent compounds larger than 3 kDa from freely passing.",
+   "kw": [
+    "chorion"
+   ],
+   "info": "Barrier function varies between embryonic stages and may differ between compounds and exposure durations, so chorion removal facilitates uptake but is not obligatory for every compound.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Toxicokinetics - absorption and distribution",
+   "q": "When does oral uptake become relevant?",
+   "a": "From 60 hpf, when the mouth starts to open, oral uptake gains increasing importance as a route of exposure to xenobiotics.",
+   "kw": [
+    "oral uptake"
+   ],
+   "info": "Small diatomic molecules such as oxygen cross the epidermis easily even in larval stages, while large compounds may not penetrate it.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Toxicokinetics - absorption and distribution",
+   "q": "Why must internal exposure be verified?",
+   "a": "Compounds may be differentially absorbed by the embryonic and larval body, giving low internal doses and correspondingly false negative findings.",
+   "kw": [
+    "internal dose"
+   ],
+   "info": "Bioanalysis by LC-MS/MS of whole-body homogenates or nanoscale blood samples is used to verify internal exposure.",
+   "concl": "Immersion is the most common treatment route, but bioavailability must be checked."
+  },
+  {
+   "type": "qa",
+   "section": "Toxicokinetics - absorption and distribution",
+   "q": "What injection routes can overcome poor absorption?",
+   "a": "Microinjection into the cardiac ventricle, caudal vein, hindbrain, yolk sac, or into the intestinal lumen (microgavage).",
+   "kw": [
+    "microinjection",
+    "microgavage"
+   ],
+   "info": "Summarized in Figure 1 together with immersion-driven uptake via mouth and epidermis.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Toxicokinetics - absorption and distribution",
+   "q": "Where do compounds accumulate in the larva?",
+   "a": "In the melanin of the eye, suggested as a binding site for basic drugs, and especially in the yolk, which acts as a major compound depository.",
+   "kw": [
+    "yolk"
+   ],
+   "info": "Yolk storage leads to overestimation of internal doses in the larval body; sites of accumulation shift with age as organs mature and yolk is consumed.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Toxicokinetics - absorption and distribution",
+   "q": "Which methods show compound distribution in the body?",
+   "a": "Fluorescent dyes, radio-scintillation, and more recently MALDI-MS imaging.",
+   "kw": [
+    "MALDI-MS imaging"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Toxicokinetics - metabolism and excretion",
+   "q": "Which drug metabolising enzymes do zebrafish express?",
+   "a": "Phase I enzymes such as cytochromes P450 (CYPs) and phase II enzymes including sulfotransferases (SULTs), UDP-glucuronosyltransferases (UGTs) and glutathione-S-transferases (GSTs).",
+   "kw": [
+    "CYP",
+    "UGT",
+    "GST"
+   ],
+   "info": "GST detoxification capacity in the mercapturic acid pathway was shown in embryos and larvae exposed to the model substrate 2,4-dinitrochlorobenzene.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Toxicokinetics - metabolism and excretion",
+   "q": "Does synteny of a CYP gene guarantee the same metabolism?",
+   "a": "No. Genetic synteny between a human CYP gene and its zebrafish ortholog does not necessarily mean the same substrate is metabolised, and conversely a missing ortholog can be substituted by other zebrafish CYPs.",
+   "kw": [
+    "synteny",
+    "orthologs"
+   ],
+   "info": "Zebrafish CYPs also show spatiotemporal differences in expression, with a strong increase in CYP expression after hatching.",
+   "concl": "Despite this, zebrafish CYP orthologs frequently produce the same metabolites as mammals."
+  },
+  {
+   "type": "qa",
+   "section": "Toxicokinetics - metabolism and excretion",
+   "q": "How are xenobiotics excreted in zebrafish larvae?",
+   "a": "Renal excretion is speculated to be the predominant route, because bile production and gills are not fully functional during the first 4 and 14 days of development respectively.",
+   "kw": [
+    "renal excretion"
+   ],
+   "info": "In humans clearance occurs via kidneys, bile/faeces and lungs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Target organ toxicity - general",
+   "q": "Why focus on cardio-, neuro-, hepato- and nephrotoxicity?",
+   "a": "These are among the most common toxicities observed during human clinical trials and are responsible for the withdrawal of many drugs.",
+   "kw": [],
+   "info": "Ocular, intestinal and endocrine toxicity in zebrafish are covered elsewhere in the literature.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Target organ toxicity - general",
+   "q": "What confounder must be controlled when scoring organ toxicity?",
+   "a": "Even after 3 dpf larvae still undergo developmental processes, so developmental toxicity (altered growth, malformations, cardiovascular defects, high death rates) can mask or mimic organ-specific effects.",
+   "kw": [
+    "developmental toxicity"
+   ],
+   "info": "Requires careful choice of application start, exposure windows, developmental stages, doses and extensive controls.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - cardiotoxicity",
+   "q": "How is the embryonic zebrafish heart built and when?",
+   "a": "It is two-chambered with four distinguishable structures: atrium, ventricle, sinus venosus and bulbus arteriosus; it starts beating at 20 hpf, the heart tube is complete at 24 hpf and chamber division occurs at 48 hpf.",
+   "kw": [
+    "heart tube"
+   ],
+   "info": "Valves are absent at 48 hpf and develop only until 5 dpf, so blood flow regurgitation is possible in early stages.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - cardiotoxicity",
+   "q": "Why can severe cardiac phenotypes be studied in zebrafish but not in rodent embryos?",
+   "a": "Blood circulation is not essential until 7 dpf, when oxygen demand can no longer be covered by dermal diffusion alone; in rodent embryos circulatory dysfunction would be lethal.",
+   "kw": [],
+   "info": "A trade-off: this also principally limits the zebrafish embryo as a model for ischemic cardiac events.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - cardiotoxicity",
+   "q": "How similar is the zebrafish ECG to the human one?",
+   "a": "Measurements in adult zebrafish showed that the zebrafish electrocardiogram is more similar to the human ECG than that of rats and mice.",
+   "kw": [
+    "ECG"
+   ],
+   "info": "Further similarity: zerg, the zebrafish ortholog of the hERG channel, an important target in preclinical cardiotoxicity testing.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - cardiotoxicity",
+   "q": "How sensitive is the model for cardiotoxicity?",
+   "a": "Several studies support a good sensitivity ranging between 85% and 100% (Alzualde 2015 85%, Milan 2003 96% with 77% specificity, Burns 2005 and Zhu 2014 both 100% sensitivity and specificity).",
+   "kw": [
+    "sensitivity"
+   ],
+   "info": "Treatment periods in these studies were short: 4 h at 48-52 hpf or at 2 dpf, or 24 h from 2-3 dpf.",
+   "concl": "Cardiotoxicity is the best-validated endpoint in Table 1."
+  },
+  {
+   "type": "qa",
+   "section": "Results - cardiotoxicity",
+   "q": "Which cardiotoxic compounds were reproduced in zebrafish?",
+   "a": "Kinase inhibitors intended for chemotherapy, the antiarrhythmic verapamil, and the antihistamine terfenadine, which was withdrawn from the market because QT prolongation caused potentially lethal ventricular arrhythmia.",
+   "kw": [
+    "terfenadine",
+    "verapamil"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - cardiotoxicity",
+   "q": "What is the problem with anaesthesia during heartbeat measurement?",
+   "a": "Tricaine (TMS, MS-222, Finquel; 3-aminobenzoic acid ethyl ester methanesulfonate), the commonly used anaesthetic, itself alters the embryo's heart function.",
+   "kw": [
+    "tricaine"
+   ],
+   "info": "Alternatives under debate are 2-phenoxyethanol, lidocaine and ketamine hydrochloride.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - cardiotoxicity",
+   "q": "Which transgenic lines are used for the cardiovascular system?",
+   "a": "myl7:GFP (formerly cmlc2:GFP) for cardiac muscle, gata1:DsRed for erythrocytes and blood flow, cmlc2:gCaMP as a heart-specific calcium sensor, and fli1:EGFP for vasculature.",
+   "kw": [
+    "myl7:GFP",
+    "fli1:EGFP",
+    "gata1:DsRed"
+   ],
+   "info": "Table 2 lists ZFIN line and construct IDs for each.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - neurotoxicity",
+   "q": "How conserved is the zebrafish nervous system?",
+   "a": "Gross organisation of the peripheral and central nervous system and its neurochemistry are conserved with mammals; differences are the absence of a neocortex and stellate astrocytes and different telencephalon development in teleosts.",
+   "kw": [
+    "neocortex"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - neurotoxicity",
+   "q": "When is the blood-brain barrier functional?",
+   "a": "It starts functioning at 3 dpf and prevents high molecular weight compounds from entering the CNS, but is not fully developed until 10 dpf.",
+   "kw": [
+    "blood-brain barrier"
+   ],
+   "info": "Loosely myelinated axons are present at 3 dpf; with age myelin tightens and increases in amount.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - neurotoxicity",
+   "q": "How well does zebrafish detect neurotoxins in large screens?",
+   "a": "Studies with the National Toxicology Program (NTP) 91-compound library gave a sensitivity above 66% and up to 95% when bioavailability is taken into account.",
+   "kw": [
+    "NTP 91 library"
+   ],
+   "info": "Dach et al. 2019 reported 60% specificity, Hagstrom et al. 2019 95% sensitivity; both used exposure up to 114 h (6 hpf to 5 dpf) without ensuring bioavailability.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - neurotoxicity",
+   "q": "Which behaviours serve as neurobiological endpoints?",
+   "a": "Startle responses to touch, abrupt light changes and noise, spontaneous tail contractions at 17-19 hpf, and thigmotaxis (wall-hugging behaviour) of 5 dpf larvae.",
+   "kw": [
+    "thigmotaxis",
+    "startle response"
+   ],
+   "info": "Quantified in multi-well plates with tracking systems such as Danio Scope (Noldus), MWP system (Zantiks) or ZebraLab (ViewPoint).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - neurotoxicity",
+   "q": "What makes behavioural assays poorly reproducible?",
+   "a": "They are easily influenced by methodological factors: zebrafish strain, light/dark housing condition, vehicle concentration such as DMSO, and enzymatic dechorionation.",
+   "kw": [
+    "reproducibility",
+    "DMSO"
+   ],
+   "info": "These factors increase outcome variance.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - hepatotoxicity",
+   "q": "How does zebrafish liver anatomy differ from mammalian?",
+   "a": "Zebrafish liver cells are arranged in tubules rather than hexagonal lobules of hepatocyte plates, and portal fields and metabolic zonation are missing, so divisions like the liver acinus cannot be translated.",
+   "kw": [
+    "liver acinus"
+   ],
+   "info": "Except for Kupffer cells, all hepatic mammalian cell types are found in zebrafish.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - hepatotoxicity",
+   "q": "When is the larval liver functional?",
+   "a": "The liver is perfused with blood at 72 hpf, metabolically functional at 4 dpf, and biliary excretion can be measured from 5 dpf.",
+   "kw": [],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - hepatotoxicity",
+   "q": "Which mammalian liver toxicity phenotypes are not seen in larvae?",
+   "a": "Cholestasis and inflammation have not yet been reported after toxin exposure, whereas steatosis and signs of fibrogenesis are observed.",
+   "kw": [
+    "steatosis",
+    "cholestasis"
+   ],
+   "info": "Absence of cholestasis is attributed to the late onset of bile production at 5 dpf; absence of inflammation to the lack of Kupffer cells and underdeveloped adaptive immune system. Cholestasis does occur in mutant larvae and drug-induced in adults.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - hepatotoxicity",
+   "q": "What is FXR and what was seen for it?",
+   "a": "Farnesoid X receptor is a nuclear receptor essential for de novo bile acid synthesis and a drug target in cholestatic conditions; alterations in bile acid regulation of glucose and lipid metabolism via FXR were detected in larvae after exposure to three model hepatotoxins for cholestasis, steatosis and necrosis.",
+   "kw": [
+    "FXR"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - hepatotoxicity",
+   "q": "How is liver toxicity scored in larvae?",
+   "a": "Mostly by morphological endpoints: transgenic lines labelling hepatocytes (fabp10:eGFP), biliary cells (krt18:eGFP) and stellate cells (hand2:eGFP), light microscopy of transparent wild types, whole-mount Oil Red staining for steatosis, and yolk retention as an indicator of hepatic function.",
+   "kw": [
+    "Oil Red",
+    "fabp10:eGFP"
+   ],
+   "info": "Yolk is used by the liver before external feeding starts, so retained yolk signals impaired function.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - hepatotoxicity",
+   "q": "What did the Hill et al. 2012 industry study show?",
+   "a": "A collaboration of Evotec, Pfizer and Johnson & Johnson scored liver size changes, tissue degeneration and dysfunction at 120 hpf after 48 h incubation and reached 91% sensitivity and 77% specificity for 33 drugs.",
+   "kw": [],
+   "info": "Supported the added value of larval zebrafish combined with cell-culture high content screening.",
+   "concl": "Embryonic zebrafish is an attractive alternative in vivo model for liver toxicity."
+  },
+  {
+   "type": "qa",
+   "section": "Results - nephrotoxicity",
+   "q": "What is the larval zebrafish kidney?",
+   "a": "A pronephros, the simplest form of vertebrate kidney, consisting of two nephrons that share a single glomerulus.",
+   "kw": [
+    "pronephros"
+   ],
+   "info": "It lacks the loop of Henle because freshwater fish do not concentrate their urine, and contains corpuscles of Stannius, endocrine glands for calcium and phosphorus homeostasis.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - nephrotoxicity",
+   "q": "How homologous is the pronephros to the human kidney?",
+   "a": "Highly: expression of conserved transporters such as slc20a1 and slc4a4 shows comparable nephron segmentation into proximal and distal parts, and the endocytic megalin/cubilin complex for tubular reabsorption is expressed cell type-specifically.",
+   "kw": [
+    "slc20a1",
+    "megalin/cubilin"
+   ],
+   "info": "Pronephros organogenesis is finished at 3 dpf and the shape is kept until 12 dpf; glomerular filtration already starts at 48 hpf.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - nephrotoxicity",
+   "q": "Which reporter line dominates kidney toxicity studies?",
+   "a": "wt1b:GFP, which marks the glomerulus and proximal tubule; other lines are PT:eGFP, cdh17:eGFP, enpep:eGFP, pax8:mCherry and pod:mCherry.",
+   "kw": [
+    "wt1b:GFP",
+    "cdh17:eGFP"
+   ],
+   "info": "Westhoff and colleagues built an automated imaging pipeline using this line in PTU (1-phenyl-2-thiourea) depigmented embryos.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - nephrotoxicity",
+   "q": "Do morphological changes capture kidney damage fully?",
+   "a": "No. Morphological alterations such as tubular distance, angle and degree of glomerular fusion correlated well with H&E histopathology, but the authors emphasise that impairment of pronephros function is not necessarily associated with morphological alterations.",
+   "kw": [],
+   "info": "",
+   "concl": "Functional assays are needed alongside morphology."
+  },
+  {
+   "type": "qa",
+   "section": "Results - nephrotoxicity",
+   "q": "How is pronephric function measured?",
+   "a": "By clearance experiments: fluorescent low molecular weight dextrans are injected into the circulation and the decrease in fluorescence directly reflects renal clearance, since zebrafish rely solely on the kidney for excretion until 14 dpf when gills become functional.",
+   "kw": [
+    "dextran clearance"
+   ],
+   "info": "Hentschel et al. first applied this to cisplatin and gentamicin, with clearance disturbance matching histopathology.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - nephrotoxicity",
+   "q": "How is glomerular barrier integrity tested?",
+   "a": "With higher molecular weight dextrans, which are only excreted if podocyte integrity is lost, allowing assessment of glomerular proteinuria; this was used for puromycin-induced slit diaphragm damage.",
+   "kw": [
+    "slit diaphragm",
+    "puromycin"
+   ],
+   "info": "A non-invasive variant by Zhou et al. detects leakage of fluorescence-tagged vitamin D binding protein into the medium by GFP-ELISA.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - nephrotoxicity",
+   "q": "Which nephrotoxicity biomarkers did Bauer et al. report?",
+   "a": "Upregulation of hmox1, kim-1, ctgf, clu and spp1 after 48 h treatment of 3 dpf larvae with aristolochic acid, gentamicin, ochratoxin A and cadmium chloride.",
+   "kw": [
+    "kim-1",
+    "hmox1",
+    "spp1"
+   ],
+   "info": "Upregulation was in concordance with histopathological alterations. That study reached 80% sensitivity with bioavailability only partially ensured (microinjection of gentamicin).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - transgenic lines and imaging",
+   "q": "Which advanced imaging techniques are highlighted?",
+   "a": "Light-sheet, multi-photon and second-harmonic imaging microscopy, enabling continuous three-dimensional, real-time investigation without interfering with molecular and physiological processes.",
+   "kw": [
+    "light-sheet"
+   ],
+   "info": "Small embryo size also allows automated imaging systems combined with fluorescent tissue markers.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - transgenic lines and imaging",
+   "q": "Why is PTU depigmentation problematic?",
+   "a": "Phenylthiourea applied before 24 hpf suppresses pigment but interferes with development, causing malformations through altered retinoic acid, insulin-like growth factor and thyroid hormone signalling, induces CYP1A1 transcription and was shown to alter the toxicity of mercury compounds.",
+   "kw": [
+    "PTU",
+    "CYP1A1"
+   ],
+   "info": "Alternatives are transparent lines nacre (mitfa w2/w2), casper (mitfa w2/w2; mpv17 a9/a9) and crystal (mitfa w2/w2; alb b4/b4; mpv17 a9/a9), or deletion of pigment cells by transient CRISPR/Cas9 injections.",
+   "concl": "PTU can itself change xenobiotic metabolism, a real confounder in toxicity assays."
+  },
+  {
+   "type": "qa",
+   "section": "Methods - transgenic lines and imaging",
+   "q": "What else can fluorescent lines be used for besides morphology?",
+   "a": "Isolation of tagged cells by FACS, which allows analysis specifically in target cells including single-cell gene expression analysis, something hardly possible otherwise given the small embryo size.",
+   "kw": [
+    "FACS"
+   ],
+   "info": "Some transgenic lines fluoresce only under certain conditions, e.g. pollutants in brackish water or CYP enzyme induction, offering biomarker-based organ toxicity readouts.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - reproducibility and standardization",
+   "q": "What sources of variation between labs are named?",
+   "a": "Different embryo culture media (E3 medium versus 0.3x Danieau's medium), different well-plate formats for incubation, and varying temperature or illumination conditions of incubators.",
+   "kw": [
+    "E3 medium",
+    "Danieau"
+   ],
+   "info": "Ionizable organic chemicals (IOCs) additionally require a well-defined setup with controlled pH and buffer conditions.",
+   "concl": "Lack of protocol standardization is a main obstacle to reproducible zebrafish toxicity testing."
+  },
+  {
+   "type": "qa",
+   "section": "Methods - reproducibility and standardization",
+   "q": "Which reporting frameworks are recommended?",
+   "a": "The ARRIVE guidelines for reporting husbandry and experimental conditions, and FELASA recommendations for harmonizing zebrafish housing and health monitoring, now being incorporated into local European regulations.",
+   "kw": [
+    "ARRIVE",
+    "FELASA"
+   ],
+   "info": "FELASA working groups are also preparing recommendations on severity classification, humane killing, pain management and health monitoring in fish.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Future perspectives",
+   "q": "Which automation steps are listed as removing bottlenecks?",
+   "a": "Automated zebrafish egg sorting, automated removal of chorions, automated imaging systems and automated microinjection, all reducing hands-on time and standardizing procedures.",
+   "kw": [
+    "automation"
+   ],
+   "info": "Follow-up assays include a cystic kidney disease model, the FISH inspector for automated morphological feature assessment, and a multiparametric renal function assay covering pronephric morphology, renal function and heart rate.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Future perspectives",
+   "q": "What do deep learning methods add?",
+   "a": "Deep learning-based feature recognition of cardiac function enables reliable and fast quantification of cardiac parameters from high resolution dynamic light-sheet fluorescence or light-field microscopy, in three dimensions over time.",
+   "kw": [
+    "deep learning"
+   ],
+   "info": "Image processing, computer-aided quantification and feature extraction give automatic and reproducible measurements essential for comparative toxicology.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Future perspectives",
+   "q": "Which genetic and omics methods are expected to matter?",
+   "a": "Next-generation CRISPR/Cas9 including single nucleotide/base editing, NGS resequencing for variant identification, whole-animal or tissue RNA-seq, and single-cell RNA-seq.",
+   "kw": [
+    "CRISPR/Cas9",
+    "scRNA-seq"
+   ],
+   "info": "scRNA-seq allows dissection of single cell lineages within organs, stage-specific expression changes and quantitative clustering of cell types; applied already in disease models and in toxicology (bisphenol A, nanoplastics). A gene expression atlas for zebrafish developmental stages is available at EBI Expression Atlas (E-ERAD-475).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Conclusions",
+   "q": "What is the overall conclusion?",
+   "a": "New techniques and refined measurements will expand the use of zebrafish embryo and early larval models in toxicological screens, with a positive impact on the 3Rs by reducing mammal numbers, enabling rapid generation of specialized models, screening large compound libraries and visualizing organ effects early in vertebrate development.",
+   "kw": [
+    "3R"
+   ],
+   "info": "",
+   "concl": "Standardized advanced methods could establish zebrafish as an alternative or even surrogate toxicological model species to mammals."
+  },
+  {
+   "type": "qa",
+   "section": "Conclusions",
+   "q": "Which complications do the authors foresee?",
+   "a": "Growth of complex data sets and their correct statistical processing, technical demands on the experimental setup, increased experimental costs, and the need for detailed reporting of experimental processes.",
+   "kw": [],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Toxicokinetics - metabolism and excretion",
+   "text": "The review states only that renal excretion is 'speculated' to be the main elimination route in larvae; it gives no measured clearance data for this, so the claim rests on the late functionality of bile (4 d) and gills (14 d)."
+  },
+  {
+   "type": "note",
+   "section": "Target organ toxicity - general",
+   "text": "Table 1 reports sensitivity for almost all studies but specificity as n.a. for most; a model validated mainly on sensitivity may still produce many false positives. Worth checking the original studies for the compound sets used."
+  },
+  {
+   "type": "note",
+   "section": "Results - hepatotoxicity",
+   "text": "Cholestasis and inflammation have never been induced by toxins in larvae, so what fraction of human drug-induced liver injury phenotypes can the up-to-5-dpf model actually capture?"
+  }
+ ]
+}

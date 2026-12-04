@@ -1,0 +1,506 @@
+{
+ "id": "Han_2025",
+ "title": "IsoformSwitchAnalyzeR v2: Analysis of Functional Isoform Changes in Long-read and Single-cell Sequencing Data",
+ "link": "https://doi.org/10.64898/2025.12.08.693027",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/general/Han_2025_bioRxiv_IsoformSwitchAnalyzeR_v2.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is isoform switching?",
+   "a": "Isoform switching is the differential usage of the transcripts (isoforms) of one gene between conditions. It happens widely in both normal physiology and disease.",
+   "kw": [
+    "isoform switching",
+    "alternative splicing"
+   ],
+   "info": "Alternative splicing lets a single gene produce several mRNA transcripts, which greatly increases protein diversity in higher eukaryotes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What does IsoformSwitchAnalyzeR do, and why did it need an update?",
+   "a": "It finds isoform switches and predicts their functional consequences. Long-read and single-cell RNA-seq, together with newer computational tools, now allow more accurate switch detection and consequence prediction, so the tool was updated.",
+   "kw": [
+    "IsoformSwitchAnalyzeR"
+   ],
+   "info": "Version 2.0 improves the robustness of switch detection, adds new types of functional annotation and works better with other bioinformatics tools.",
+   "concl": "IsoformSwitchAnalyzeR v2 handles long-read and single-cell data, which was shown in two case studies: long-read data from Alzheimer's disease and single-cell data from glioblastoma."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How common is alternative splicing in human genes?",
+   "a": "More than 95% of human multi-exon genes undergo alternative splicing. Spliced isoforms of the same gene can differ in structure, cellular localization and biological function.",
+   "kw": [
+    "alternative splicing"
+   ],
+   "info": "Isoform switching is widely accepted as a hallmark of cancer.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What are some classic examples of functional isoform switches?",
+   "a": "During T cell development and activation, CD45 switches from the CD45RA isoform to CD45RO, which lacks exon 4. Among p120 catenin isoforms, only the full-length isoform inhibits RhoA activity and increases cellular invasiveness.",
+   "kw": [
+    "CD45",
+    "p120 catenin",
+    "RhoA"
+   ],
+   "info": "Isoform switches are also enriched in cell membrane proteins. This can affect which targets CAR therapy can use, but it can also provide new targets.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How often do RNA-seq papers actually analyze isoforms?",
+   "a": "Only 7% of 2024 articles that analyzed RNA-seq data considered isoforms or splicing. Within Alzheimer's disease papers it was only about 4%.",
+   "kw": [
+    "literature survey"
+   ],
+   "info": "The same low rate is seen for single-cell RNA-seq and glioblastoma papers (Figure 1A) and in genetic variation studies.",
+   "concl": "Isoforms are rarely analyzed even though most researchers already have isoform-level quantification. Tools for functional isoform analysis are needed."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How does the IsoformSwitchAnalyzeR framework work?",
+   "a": "It identifies isoform switches, collects functional annotation such as protein domains, and then compares the annotations of the isoforms in each switch to find differences, for example a lost domain.",
+   "kw": [
+    "IsoformSwitchAnalyzeR",
+    "functional consequences"
+   ],
+   "info": "The tool was first developed in 2017. In 2019 a genome-wide module was added that summarizes all switches and tests for significant skews in their consequences, for example more domain losses than domain gains.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which other tools analyze isoform switches with functional consequences?",
+   "a": "tappAS (2020), which uses an aggregation approach that may give more power for differential feature analysis, and IsoTV (2021), which offers a streamlined processing pipeline.",
+   "kw": [
+    "tappAS",
+    "IsoTV"
+   ],
+   "info": "The authors state that IsoformSwitchAnalyzeR is still the most widely used of these tools. It has been applied to neurodegeneration, cardiovascular disease, viral infection, sepsis, venom evolution, several cancers and differentiation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which technical developments made a new version necessary?",
+   "a": "Long-read sequencing profiles full-length RNA molecules without error-prone assembly and keeps finding thousands of new isoforms. Single-cell RNA-seq reveals cellular heterogeneity, and a few studies already use it to look at isoforms.",
+   "kw": [
+    "long-read sequencing",
+    "scRNA-seq"
+   ],
+   "info": "Most current single-cell datasets cannot be used to quantify isoforms. Long-read single-cell studies are starting to appear.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which computational developments made a new version necessary?",
+   "a": "Salmon and kallisto became the main RNA-seq quantification tools, so most researchers have isoform-level estimates. New methods for differential transcript usage (DTU) were developed, and existing methods were repurposed for DTU.",
+   "kw": [
+    "Salmon",
+    "kallisto",
+    "DTU"
+   ],
+   "info": "Prediction tools also improved, including tools for protein domains, coding potential, signal peptides, intrinsically disordered regions, protein topology and subcellular localization.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Major updates in v2",
+   "q": "How much has changed since the last published version?",
+   "a": "Since v1.1.10 (2019) there have been more than 350 individual changes, from bug fixes to major new capabilities. The full list is distributed with the package.",
+   "kw": [
+    "IsoformSwitchAnalyzeR v2"
+   ],
+   "info": "Figure 1B shows the workflow: import full-length isoform quantification, identify switches, annotate ORFs and PTCs, integrate external annotation, analyze alternative splicing, predict switch consequences, then analyze individual switches and genome-wide patterns.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Major updates in v2",
+   "q": "How does v2 deal with batch effects?",
+   "a": "Besides covariates supplied by the user, v2 uses SVA by default to infer surrogate variables for unknown sources of variation such as hidden batch effects. All covariates are included in the statistical test.",
+   "kw": [
+    "SVA",
+    "batch effects",
+    "surrogate variables"
+   ],
+   "info": "The authors had earlier shown that almost all RNA-seq datasets have quite severe batch effects that make differential analysis untrustworthy if they are not corrected.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Major updates in v2",
+   "q": "Which values are batch-corrected for plotting and for calculating dIF?",
+   "a": "limma's removeBatchEffect removes unwanted covariates from the isoform expression values (TPM). These corrected values are used for plotting and to calculate the switch effect size, dIF.",
+   "kw": [
+    "limma removeBatchEffect",
+    "dIF",
+    "TPM"
+   ],
+   "info": "dIF is the isoform switch effect size, i.e. the difference in isoform fraction (IF) between conditions.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Major updates in v2",
+   "q": "Which statistical test does v2 use for differential transcript usage?",
+   "a": "v1 used a test the authors derived themselves. v2 uses DEXSeq for smaller studies and satuRn for larger studies, where DEXSeq's runtime is prohibitive.",
+   "kw": [
+    "DEXSeq",
+    "satuRn",
+    "DTU"
+   ],
+   "info": "The change follows community benchmarking of DTU methods. The authors also keep using effect-size (dIF) cutoffs.",
+   "concl": "v2 detects more isoform switches and has a much lower false discovery rate."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Major updates in v2",
+   "q": "How much better is v2 at controlling false discoveries?",
+   "a": "In the GTEx-based simulation at a nominal FDR of 5%, ISAR v1 had an observed FDR of about 0.30. ISAR v2 with DEXSeq had about 0.13 and ISAR v2 with satuRn was close to the 0.05 target, while v2 found more significant genes.",
+   "kw": [
+    "benchmark",
+    "FDR"
+   ],
+   "info": "These values are read from Figure 1C (gene level) and are approximate. At the transcript level (Supplementary Figure 1C), v1 had about 0.27 observed FDR with about 1750 true positives, DEXSeq about 0.09 with about 2500, and satuRn about 0.02 with about 2000. On the TPR-FDR curves both v2 variants have clearly higher TPR than v1.",
+   "concl": "Only v2 with satuRn stays near the nominal FDR. v1 underestimated its FDR severalfold."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Major updates in v2",
+   "q": "How many functional consequences can v2 analyze?",
+   "a": "37 types of functional consequences, compared with 23 in v1.",
+   "kw": [
+    "functional consequences"
+   ],
+   "info": "Most consequences come from external predictions, for example Pfam domains and SignalP signal peptides, followed by comparison of the isoforms in a switch. Support was kept up to date through SignalP4, SignalP5 and SignalP6.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Major updates in v2",
+   "q": "What are intrinsically disordered regions (IDRs), and why were they added?",
+   "a": "IDRs are protein regions without a stable 3D structure, the opposite of domains. They are widespread and important for protein-protein interactions, signaling and liquid-liquid phase separation.",
+   "kw": [
+    "IDR",
+    "NetSurfP-3",
+    "IUPred3"
+   ],
+   "info": "Both NetSurfP-3 and IUPred3 are supported. NetSurfP-3 is more accurate, while IUPred3 can also predict IDRs that facilitate binding, which helps interpretation. 53% of protein-coding genes have at least one isoform with an IDR.",
+   "concl": "The authors consider IDRs a major but underappreciated source of isoform annotation."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Major updates in v2",
+   "q": "What are protein domain isotypes, and how does v2 handle them?",
+   "a": "Domain isotypes are different sub-types of the same protein domain. 80% of human protein-coding genes use different isotypes, and v2 analyzes them through pfamAnalyzeR.",
+   "kw": [
+    "domain isotypes",
+    "pfamAnalyzeR",
+    "Pfam"
+   ],
+   "info": "93% of protein-coding genes have at least one isoform with a protein domain. Treating a domain as a single fixed unit turned out to be too simple.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Major updates in v2",
+   "q": "How does v2 predict subcellular localization and topology?",
+   "a": "Subcellular localization is predicted with DeepLoc2. Topology, meaning which parts of a protein are intracellular, extracellular or transmembrane helices, is annotated with DeepTMHMM.",
+   "kw": [
+    "DeepLoc2",
+    "DeepTMHMM",
+    "topology"
+   ],
+   "info": "The authors had earlier shown that isoform switches in cancer often shrink the extracellular part of surface proteins, which matters for immunotherapy. Topology also helps explain localization changes, for example losing a transmembrane helix can explain a change in subcellular localization.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Major updates in v2",
+   "q": "What is pairedGSEA, and how does it connect to IsoformSwitchAnalyzeR?",
+   "a": "pairedGSEA is an R package that runs paired differential gene expression (DGE) and DTU analyses and then gene set enrichment analysis (GSEA) on both. IsoformSwitchAnalyzeR v2 can export data to pairedGSEA and import its results back.",
+   "kw": [
+    "pairedGSEA",
+    "GSEA",
+    "DGE"
+   ],
+   "info": "The suggested workflow is to use pairedGSEA for a high-level biological overview and then IsoformSwitchAnalyzeR for the details of individual switches.",
+   "concl": "Gene expression and splicing carry distinct biological signals, so isoform analysis adds a second dimension to gene-level analysis."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Long-read RNA-seq (Alzheimer's disease)",
+   "q": "Which long-read dataset was reanalyzed?",
+   "a": "Oxford Nanopore long-read RNA-seq of frontal cortex from 6 Alzheimer's disease (AD) patients and 6 healthy controls, from Heberle et al. 2024.",
+   "kw": [
+    "Oxford Nanopore",
+    "Alzheimer's disease",
+    "frontal cortex"
+   ],
+   "info": "The workflow was the standard IsoformSwitchAnalyzeR v2 workflow with satuRn for DTU.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Long-read RNA-seq (Alzheimer's disease)",
+   "q": "How many isoform switches did they find in AD?",
+   "a": "2384 significant isoform switches in 1396 genes (FDR < 0.05). Of these, 2134 switches in 1208 genes had predicted functional consequences.",
+   "kw": [
+    "satuRn"
+   ],
+   "info": "Isoforms were annotated with protein domains, signal peptides, IDRs, protein topology and subcellular localization, among others.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Long-read RNA-seq (Alzheimer's disease)",
+   "q": "What is the STX1A isoform switch in AD?",
+   "a": "Gene expression of STX1A does not differ between AD and controls, but there is a large isoform switch (FDR-corrected p = 0.015). Healthy brains use ENST00000222812, while AD brains use ENST00000395156, which lacks the SNARE domain.",
+   "kw": [
+    "STX1A",
+    "Syntaxin-1",
+    "SNARE"
+   ],
+   "info": "STX1A encodes Syntaxin-1, a component of the SNARE complex. The complex fuses neurotransmitter-containing synaptic vesicles with the presynaptic membrane, and its disruption has been linked to AD and neurodegeneration.",
+   "concl": "This switch is invisible to gene-level analysis."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Long-read RNA-seq (Alzheimer's disease)",
+   "q": "Besides the SNARE domain, what else does the AD-specific STX1A isoform lose?",
+   "a": "It is predicted to lack the transmembrane helix that anchors the protein to membranes. Its predicted localization shifts from membrane-bound (with lysosome) to Golgi.",
+   "kw": [
+    "transmembrane helix",
+    "subcellular localization"
+   ],
+   "info": "Based on DeepTMHMM topology and DeepLoc2 predictions.",
+   "concl": "Hypothesis: the AD isoform of Syntaxin-1 cannot join the SNARE complex, which would inhibit synaptic vesicle release and could contribute to AD pathogenesis."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Long-read RNA-seq (Alzheimer's disease)",
+   "q": "What genome-wide pattern of consequences did they see in AD?",
+   "a": "The consequences across the 1208 genes are not random. AD isoforms clearly and significantly tend to lose functional features such as domains and IDRs.",
+   "kw": [
+    "genome-wide analysis",
+    "binomial test"
+   ],
+   "info": "For each pair of opposite consequences (for example domain loss vs domain gain), the fraction of genes with each is tested with a binomial test, with FDR correction and 95% confidence intervals.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Long-read RNA-seq (Alzheimer's disease)",
+   "q": "Why do AD isoforms tend to lose features?",
+   "a": "Part of the explanation is that AD isoforms use alternative transcription termination sites (ATTS) much more often than control isoforms, which produces shorter isoforms.",
+   "kw": [
+    "ATTS",
+    "alternative transcription termination"
+   ],
+   "info": "Supplementary Figure 2A also shows significant skews for other splice event types (A5, A3, ES, MES, ATSS), while IR and MEE were not significant. The legend says 'control to cancer', which looks like a typo for control to AD.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Single-cell RNA-seq (Glioblastoma)",
+   "q": "Why compare glioblastoma core and peripheral cells?",
+   "a": "Surgery is limited by the tumour's location in the brain, so infiltrating peripheral tumour cells are often left behind and the tumour recurs within 6 to 9 months. These residual cells are known to differ transcriptionally from core cells.",
+   "kw": [
+    "glioblastoma",
+    "tumour periphery"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Single-cell RNA-seq (Glioblastoma)",
+   "q": "Which single-cell data and processing did they use?",
+   "a": "SMART-seq2 scRNA-seq from 4 glioblastoma patients with paired tumour core and periphery samples (Darmanis et al. 2017, GSE84465). Isoforms were quantified with kallisto and pseudo-bulked per cell type with Seurat before running IsoformSwitchAnalyzeR with satuRn.",
+   "kw": [
+    "SMART-seq2",
+    "pseudo-bulk",
+    "Seurat"
+   ],
+   "info": "SMART-seq2 is full-length scRNA-seq, which is what makes isoform quantification possible here.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Single-cell RNA-seq (Glioblastoma)",
+   "q": "How many switches did they find between glioblastoma core and periphery?",
+   "a": "302 isoform switches with predicted functional consequences in 249 genes.",
+   "kw": [],
+   "info": "The comparison shown is Periphery_Neoplastic_cells_3 vs Tumor_Neoplastic_cells_3.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Single-cell RNA-seq (Glioblastoma)",
+   "q": "What is the GJC1 switch in glioblastoma?",
+   "a": "GJC1 gene expression is identical in core and peripheral cells, but there are substantial isoform-level differences (FDR-corrected p < 0.001). Peripheral cells express more of a non-coding isoform and less of the protein-coding isoform.",
+   "kw": [
+    "GJC1",
+    "gap junction",
+    "connexin"
+   ],
+   "info": "GJC1 encodes a gap junction component that binds cells together and is associated with poor prognosis. Overexpression of GJC1 has been shown to reduce migration and invasion. The figure legend misspells it as CJC1.",
+   "concl": "Hypothesis: the effective downregulation of protein-coding GJC1 in peripheral cells could contribute to their invasive phenotype. The authors say this still needs experimental testing."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Single-cell RNA-seq (Glioblastoma)",
+   "q": "Is GJC1 an isolated case?",
+   "a": "No. Hundreds of genes show similar functionally relevant isoform changes, including loss of coding regions, domains and regulatory features.",
+   "kw": [],
+   "info": "Figure 3D shows the genome-wide overview of consequences between core and periphery.",
+   "concl": "Gene-level analysis has clear limits, and isoform-resolved approaches are needed for scRNA-seq and glioblastoma."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Which v2 features made the case-study insights possible?",
+   "a": "Most of the insights depend on the new consequence types in v2: subcellular localization, isoform topology and intrinsically disordered regions.",
+   "kw": [],
+   "info": "The plots produced by IsoformSwitchAnalyzeR were used directly to form mechanistic hypotheses. The global analysis covers both predicted functional outcomes and the underlying splicing changes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "How many human genes use multiple isoforms according to the latest estimates?",
+   "a": "According to the ENCODE long-read RNA-seq collection, about 89.9% of human protein-coding genes use multiple expressed isoforms.",
+   "kw": [
+    "ENCODE",
+    "long-read"
+   ],
+   "info": "The authors expect this number to rise as more tissues and cell types are profiled with long reads.",
+   "concl": "Tools for biologically interpreting isoform-level changes are essential. pairedGSEA plus IsoformSwitchAnalyzeR v2 is only a baseline."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "How many changes would gene-level analysis miss?",
+   "a": "In the authors' earlier meta-analyses, about 45-50% of significantly affected genes have isoform-level changes, and about 25% have only isoform-level changes, which standard gene-level analysis does not detect.",
+   "kw": [
+    "gene-level vs isoform-level"
+   ],
+   "info": "Both highlighted switches (STX1A, GJC1) show no change in gene expression.",
+   "concl": "The authors argue for moving from a gene-centric to an isoform-centric research paradigm."
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Literature survey",
+   "q": "How was the isoform-analysis frequency in Figure 1A measured?",
+   "a": "Articles were retrieved from PubMed with the RISmed R package (v2.3.0) using filters for date, journal article, human and RNA-seq or disease terms. A random subset (100 for the RNA-seq survey, 50 per disease survey) was reviewed manually for isoform or transcript-level analysis.",
+   "kw": [
+    "RISmed",
+    "PubMed"
+   ],
+   "info": "A study counted as analyzing splicing if it included isoform or transcript quantification, alternative splicing events, or other analyses beyond gene-level expression. The Figure 1A legend says 300 articles in total, but the Methods only specify n = 100 and n = 50 per survey, so the exact breakdown is unclear.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - IsoformSwitchAnalyzeR",
+   "q": "Which version of the package was used?",
+   "a": "IsoformSwitchAnalyzeR 2.11.1 from the Bioconductor devel branch.",
+   "kw": [
+    "Bioconductor"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - DTU benchmarking",
+   "q": "How was the DTU benchmark set up?",
+   "a": "Bulk RNA-seq was simulated from GTEx profiles, with 5 replicates of 10 randomly sampled samples each (5 vs 5). DTU was introduced in silico by swapping transcript proportions within multi-isoform genes, flagged as txSwapped (the ground truth).",
+   "kw": [
+    "GTEx",
+    "simulation",
+    "iCOBRA"
+   ],
+   "info": "ISAR v2 with DEXSeq, ISAR v2 with satuRn and ISAR v1 were run on identical inputs. Gene-level q-value is the minimum isoform q-value in the gene. TPR-FDR curves were made with iCOBRA v1.30.0, and summary results were evaluated at q <= 0.05 with edgeR filtering.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Long-read data",
+   "q": "Where did the long-read input data come from?",
+   "a": "Quantified data from Zenodo (record 8180677): a transcript count matrix in which isoforms were discovered and quantified by Bambu on Ensembl GRCh38 release 107, plus transcriptome.fa and extended_annotations.gtf.",
+   "kw": [
+    "Bambu",
+    "Ensembl 107"
+   ],
+   "info": "Sample conditions were taken from the sample metadata on Synapse (syn52047893).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Single-cell data",
+   "q": "How was the glioblastoma single-cell data processed?",
+   "a": "Transcript-level counts were taken from ARCHS4 (v2.2) by GEO sample accession, with cell type and region metadata from the original authors. Seurat's AggregateExpression() summed counts over all cells of the same sample and cell type to make pseudo-bulk profiles.",
+   "kw": [
+    "ARCHS4",
+    "AggregateExpression",
+    "GSE84465"
+   ],
+   "info": "Quantification was based on the Ensembl GRCh38.107 annotation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - External analysis",
+   "q": "Which external tools and versions were used for annotation?",
+   "a": "pfam_scan.pl v1.6 against Pfam-A for domains, SignalP 6.0 for signal peptides, IUPred3 for IDRs, DeepLoc2 v2.0 (High-throughput Fast model) for localization, and DeepTMHMM v1.0.24 on BioLib Cloud for topology.",
+   "kw": [
+    "Pfam",
+    "SignalP6",
+    "DeepLoc2"
+   ],
+   "info": "SignalP6 and IUPred3 were run with default settings. Outputs are imported into the switchAnalyzeRlist with the analyze* functions, for example analyzePFAM and analyzeSignalP.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Structural feature prevalence",
+   "q": "How were the 93% (domains) and 53% (IDR) figures calculated?",
+   "a": "A switchAnalyzeRlist was built from all GENCODE v41 transcripts and annotated with Pfam (pfam_scan.pl v1.6) and IUPred3. The percentage is the number of protein-coding genes with at least one isoform carrying a domain or an IDR, divided by all protein-coding genes.",
+   "kw": [
+    "GENCODE v41"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Results - Long-read RNA-seq (Alzheimer's disease)",
+   "text": "The STX1A and GJC1 mechanisms are only predictions from computational annotation, with no protein-level or functional validation. Could isoform-level analysis like this be applied to cavefish vs surface fish data (for example with long reads) to find switches that gene-level DE misses?"
+  },
+  {
+   "type": "note",
+   "section": "Results - Single-cell RNA-seq (Glioblastoma)",
+   "text": "Most scRNA-seq datasets (3' or 5' tag based) cannot quantify isoforms. Only full-length methods like SMART-seq2 or long-read single-cell work. Worth checking before planning an isoform analysis of single-cell data."
+  },
+  {
+   "type": "note",
+   "section": "Methods - DTU benchmarking",
+   "text": "The benchmark uses only one simulation design (GTEx 5 vs 5), and Figure 1C values have to be read off the plot. The DEXSeq vs satuRn trade-off (DEXSeq more hits but observed FDR above nominal) is worth rechecking in the satuRn paper."
+  }
+ ]
+}

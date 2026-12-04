@@ -1,0 +1,571 @@
+{
+ "id": "Pandelides_2023",
+ "title": "Establishing Chronic Toxicity Effect Levels for Zebrafish (Danio rerio) Exposed to Perfluorooctane Sulfonate",
+ "link": "https://doi.org/10.1002/etc.5768",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/drerio/Pandelides_2023_EnvironToxicolChem_PFOS_chronic_zebrafish.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What kind of paper is this?",
+   "a": "A critical review of PFOS (perfluorooctane sulfonate) toxicity studies in zebrafish (Danio rerio), synthesising chronic effect benchmarks for lethality, growth and reproduction from more than 20 studies.",
+   "kw": [
+    "PFOS",
+    "critical review",
+    "zebrafish"
+   ],
+   "info": "Published in Environmental Toxicology and Chemistry 2024, volume 43, pages 7-18; authors from Geosyntec Consultants.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "Why are zebrafish important for PFOS regulation?",
+   "a": "Zebrafish are among the aquatic species most sensitive to PFOS, so effect benchmarks from laboratory zebrafish PFOS-spiked water studies are used by regulators to calculate PFOS aquatic life criteria.",
+   "kw": [
+    "aquatic life criteria"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is the problematic threshold value the review targets?",
+   "a": "A threshold as low as 0.7 micrograms/L, identified in an early limited-scope study, which has been used in criteria derivation and site-specific ecological risk assessments.",
+   "kw": [
+    "0.7 ug/L"
+   ],
+   "info": "That value comes from Keiter et al. 2012.",
+   "concl": "The review argues 0.7 ug/L should not be used as a conservative screening threshold because a recent enhanced multigenerational study could not repeat effects at that concentration."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What screening levels do the authors recommend?",
+   "a": "A no-effect screening level of 31 micrograms/L and a low-effect screening level of 96 micrograms/L for developing PFOS aquatic life criteria and informing site-specific ecological risk assessments.",
+   "kw": [
+    "NOEC",
+    "LOEC"
+   ],
+   "info": "Chronic effects on lethality, growth and reproduction occur about two orders of magnitude above 0.7 ug/L.",
+   "concl": "Recommended screening values: NOEC 31 ug/L, LOEC 96 ug/L."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why is PFOS commonly found in aquatic systems?",
+   "a": "Because of its use in aqueous film-forming foam formulations and other products, its environmental behaviour, and the relatively large mass of releases.",
+   "kw": [
+    "PFAS",
+    "AFFF"
+   ],
+   "info": "PFOS is one of the per- and polyfluoroalkyl substances (PFAS) and has been considered bioaccumulative in aquatic species.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How sensitive is zebrafish compared with other species in regulatory data sets?",
+   "a": "In the recent draft ambient water quality chronic PFOS criterion by USEPA (2022), zebrafish were the most sensitive fish species and the fourth most sensitive aquatic species overall.",
+   "kw": [
+    "USEPA"
+   ],
+   "info": "Because of this, zebrafish results exert a large influence on calculated aquatic life screening values.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How much PFOS-zebrafish literature exists, and what is the problem with it?",
+   "a": "Over 130 peer-reviewed publications since 2008, but with substantial variation in experimental designs and study quality.",
+   "kw": [],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What was the stated purpose of the review?",
+   "a": "To review available spiked-PFOS toxicity studies with zebrafish and recommend PFOS thresholds in freshwater that can be used directly in screening-level ecological risk assessments of fish populations.",
+   "kw": [],
+   "info": "The intended audience is ecological risk assessors and ecotoxicologists developing aquatic life criteria.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methodology",
+   "q": "How were studies found?",
+   "a": "By searching online literature databases such as PubMed and Google Scholar with the keywords PFOS and zebrafish, and by checking references cited in recent PFOS ecotoxicity reviews and regulatory compilations.",
+   "kw": [
+    "literature search"
+   ],
+   "info": "Only single-chemical, PFOS-spiked water exposures in controlled laboratory studies were considered.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methodology",
+   "q": "Which endpoints were the focus?",
+   "a": "Apical endpoints generally considered to cause ecologically relevant population-level effects: growth (weight and length), reproduction, and survival.",
+   "kw": [
+    "apical endpoints"
+   ],
+   "info": "Condition factor was considered but not treated as a sensitive endpoint for PFOS exposure.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methodology",
+   "q": "What exposure duration qualified a study as chronic/subacute here?",
+   "a": "Continuous PFOS exposure of at least 14 days, because short-term/acute fish studies are generally considered to be less than 14 days.",
+   "kw": [
+    "14 days"
+   ],
+   "info": "Most excluded studies lasted only 96 to 120 h (standard acute duration) and focused on survival, with lethality generally at 1000 ug/L or more.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methodology",
+   "q": "How many studies met the criteria?",
+   "a": "Twelve studies met the requirements for the focused review.",
+   "kw": [],
+   "info": "Counting generations separately (two in Keiter et al. 2012, three in Gust et al. 2023), the 12 studies provide 15 data sets.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methodology",
+   "q": "At what time point were effects judged?",
+   "a": "At the termination of each PFOS exposure period, which the authors considered the most accurate threshold for representing incipient toxicity.",
+   "kw": [
+    "incipient toxicity"
+   ],
+   "info": "Zebrafish growth is most variable in the larval-to-adult transition, so earlier changes often did not persist.",
+   "concl": "Shorter-term studies are not representative of longer-term effects."
+  },
+  {
+   "type": "qa",
+   "section": "Methodology",
+   "q": "What example shows that early growth effects fade?",
+   "a": "In Keiter et al. 2012, males exposed to 0.73 to 268 ug/L weighed 20 to 33% less than controls at 90 days post fertilization, but only 3 to 11% less at 180 dpf.",
+   "kw": [
+    "dpf"
+   ],
+   "info": "Similarly, in Cheng et al. 2016 female body weight was down 10% at 90 days but only 3% at 150 days. In Du et al. 2008 at 250 ug/L body weight was +17% at day 30, 0% at day 70 and -34% after 30 days in clean water.",
+   "concl": "These patterns likely reflect natural variability in growth rather than an underlying PFOS effect."
+  },
+  {
+   "type": "qa",
+   "section": "Methodology",
+   "q": "How was effect magnitude calculated?",
+   "a": "As percentage change normalised to control: (V2 - V1)/V1 x 100, with V1 the control measurement and V2 the treatment measurement.",
+   "kw": [
+    "normalisation"
+   ],
+   "info": "Negative values indicate adverse performance; positive values better performance than controls. Values came from study tables or, in some cases, from visual analysis of figures using ImageJ.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methodology",
+   "q": "What counted as an ecologically significant effect?",
+   "a": "A result statistically different from controls (p of 0.05 or less) AND an adverse effect size of approximately 20% or greater.",
+   "kw": [
+    "effect size",
+    "20%"
+   ],
+   "info": "USEPA has used a 20% or greater adverse effect as the threshold for population-level ecological significance (cadmium 2016a, selenium 2016b criteria).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methodology",
+   "q": "How were NOEC and LOEC defined in this review?",
+   "a": "The lowest PFOS exposure meeting the significance criteria was the lowest observed effect concentration (LOEC); the highest exposure below the LOEC was the no observed effect concentration (NOEC).",
+   "kw": [
+    "NOEC",
+    "LOEC"
+   ],
+   "info": "Concentration-response relationships were also considered, following USEPA (2000) guidelines.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methodology",
+   "q": "Why do the authors not favour the 10% effect level?",
+   "a": "Natural variability in zebrafish growth can range up to 20% between experiments, so effects below 20% are not likely to be consistently distinguishable from natural biological variation.",
+   "kw": [
+    "EC10",
+    "EC20"
+   ],
+   "info": "Some agencies and USEPA's 2022 draft propose EC10 values; the authors still note effects between 10% and 20% in the discussion but flag the uncertainty.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - overview of selected studies",
+   "q": "Which zebrafish line was used across the studies?",
+   "a": "All studies used the pet shop A and B (AB) zebrafish line except Keiter et al. 2012, which used the West Aquarium (WA) line.",
+   "kw": [
+    "AB line",
+    "WA line"
+   ],
+   "info": "The authors state in the Supporting Information that strain does not explain the disparity in the values.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - overview of selected studies",
+   "q": "How well-designed were the 12 studies?",
+   "a": "Design varied a lot: only 3 of 12 verified nominal PFOS concentrations by analysing water samples, and only 2 of 12 (Gust et al. 2023, Krupa et al. 2022) had more than three replicates per concentration and/or more than three exposure concentrations.",
+   "kw": [
+    "replication"
+   ],
+   "info": "About half the studies ran 15 to 30 days, the other half 70 to 180 days. Survival, growth and reproduction were measured in 9, 10 and 8 of the 12 studies respectively. Studies were not formally scored or ranked.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - growth",
+   "q": "Is body weight or body length the more sensitive growth endpoint?",
+   "a": "Body weight: statistically significant dose-dependent effects on weight occurred at lower PFOS concentrations, and at the same concentration weight effects were larger than length effects.",
+   "kw": [
+    "body weight",
+    "body length"
+   ],
+   "info": "Example: in Krupa et al. 2022, 300 ug/L reduced body weight by 30% but length by only 13%. Length was more sensitive in only 1 of the 10 studies measuring both (Shi et al. 2009).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - growth",
+   "q": "What range of LOECs was found for body weight?",
+   "a": "In the four of ten studies with statistically significant effects of 20% or more on weight, LOECs ranged from 40 ug/L (26% adverse effect, Guo et al. 2019) to 260 ug/L (30% adverse effect, Krupa et al. 2022).",
+   "kw": [],
+   "info": "Other studies at 50 to 400 ug/L showed only about 10% statistically significant weight reductions, and some up to 200 ug/L showed no dose-dependent effect at all.",
+   "concl": "Exposure in the approximate 40 to 100 ug/L range may significantly impact growth."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - reproduction",
+   "q": "Which reproductive endpoints were used?",
+   "a": "Egg production, 24-hpf egg viability, egg hatchability (usually at 72 hpf), incidence of malformations in offspring, and survival of offspring attributed to the parents when no other offspring endpoint was measured.",
+   "kw": [
+    "hatchability",
+    "egg viability"
+   ],
+   "info": "Offspring survival was treated as a parental reproductive endpoint in Keiter et al. 2012 (F2) and in Wang 2011, Cui 2017, Chen 2013 and Du 2008 (F1).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - reproduction",
+   "q": "At what developmental stage does parental PFOS exposure harm offspring?",
+   "a": "PFOS did not impair fertilization rate, hatchability, egg number, or embryo survival in the first 96 h; impaired survival/viability begins around the time larvae absorb the yolk sac and start feeding (about 5 dpf).",
+   "kw": [
+    "yolk sac",
+    "5 dpf"
+   ],
+   "info": "In Wang et al. 2011, survival of F1 offspring at 50 ug/L was lower than that of the parents at the same concentration. In Chen et al. 2013 and Du et al. 2008, lower F1 survival occurred even when offspring were raised in clean water.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - reproduction",
+   "q": "At what concentrations was offspring survival significantly reduced?",
+   "a": "Statistically significant reductions in survival of offspring from parentally exposed fish occurred at 50 to 268 ug/L of PFOS; 50 ug/L gave a significant 38% reduction in F1 survival in two studies (Du et al. 2008, Wang et al. 2011).",
+   "kw": [],
+   "info": "Keiter et al. 2012 found 58% and 47% reductions in F1 and F2 survival at 107 ug/L, not statistically significant due to high variance. Gust et al. 2023 found a significant 36% decrease in larval F2 survival at 75.5 ug/L, but only 1% (not significant) in F1.",
+   "concl": "Reproducible 40 to 60% adverse effects around 50 to 100 ug/L suggest reproduction is impacted in that range."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - survival",
+   "q": "How sensitive is chronic survival compared with growth and reproduction?",
+   "a": "Survival was the least sensitive endpoint: statistically significant, biologically relevant decreases in parental survival occurred at about 100 ug/L (Gust et al. 2023) up to 600 ug/L or more (Krupa et al. 2022).",
+   "kw": [],
+   "info": "LOECs for adult survival were generally 100 ug/L or greater.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - survival",
+   "q": "What acute LC50 values are cited for embryos?",
+   "a": "An LC50 of 5847 ug/L at 96 hpf (Hagenaars et al. 2011) for directly exposed embryos, and 490 ug/L for a 30-day direct embryo exposure (Krupa et al. 2022).",
+   "kw": [
+    "LC50"
+   ],
+   "info": "Shi et al. 2008 saw no significant mortality to 120 hpf at 100 or 500 ug/L, with significant mortality at 1000 ug/L or higher. In Krupa et al. 2022 the 260 ug/L group was highly variable (10%-85% survival among replicates).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - survival",
+   "q": "Is PFOS more toxic through parental exposure or direct embryo exposure?",
+   "a": "Probably through parental exposure: LC50 values from direct embryo exposure are higher than the concentration (about 250 ug/L) causing 100% mortality of parentally exposed F1 offspring.",
+   "kw": [],
+   "info": "In Keiter et al. 2012 complete F1 larval mortality from parents at 250 ug/L was detectable at 6 dpf, below acute toxicity concentrations and in embryos raised in clean water. Acute tests rarely run past 120 hpf and may miss this.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - survival",
+   "q": "Why does chorion hatching matter for PFOS toxicity testing?",
+   "a": "Warner et al. 2022 showed PFOS toxicokinetics in zebrafish is complex and biphasic and is significantly influenced by hatching/shedding of the chorion.",
+   "kw": [
+    "toxicokinetics",
+    "chorion"
+   ],
+   "info": "This supports extending exposures beyond the usual 96 to 120 h acute window.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - recommended screening values",
+   "q": "What is the Keiter et al. 2012 study and why is it central?",
+   "a": "It is a multigenerational 180-day zebrafish study reporting statistically significant effects on body weight and length at its lowest concentration, 0.73 ug/L, and it has been used by regulators (for example Australia) to derive PFOS water quality guidelines.",
+   "kw": [
+    "Keiter 2012"
+   ],
+   "info": "USEPA (2022) excluded it from its draft criteria, citing a lack of concentration-response due to few concentrations and low replication.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - recommended screening values",
+   "q": "What were the design limitations of Keiter et al. 2012?",
+   "a": "Only two replicates per dose and only two PFOS doses (0.73 and 107 ug/L) across three generations, monthly-only confirmation of water PFOS, and control fish that were themselves exposed to 0.073 ug/L.",
+   "kw": [],
+   "info": "The control exposure was 10 times lower than the lowest spiked concentration rather than clean water.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - recommended screening values",
+   "q": "Was the 0.73 ug/L effect consistent within Keiter et al. 2012?",
+   "a": "No. It was an approximate 12% decrease in P generation female body weight, but F1 fish at 0.73 ug/L showed no significant weight effect (+6% in males, -5% in females), and F2 weight was not measured.",
+   "kw": [],
+   "info": "Only a 5% adverse effect on length was reported for P females, which the authors of that study called significant.",
+   "concl": "The effect was not consistent among sexes or generations."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - recommended screening values",
+   "q": "How did Gust et al. 2023 improve on Keiter et al. 2012?",
+   "a": "More replication (five replicates), more concentrations tested (five instead of two to three), and more frequent confirmation of PFOS in water (weekly instead of monthly).",
+   "kw": [
+    "Gust 2023",
+    "multigenerational"
+   ],
+   "info": "Gust et al. 2023 is a three-generation 180-day study by the US Army Corps of Engineers Engineer Research and Development Center.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - recommended screening values",
+   "q": "What did Gust et al. 2023 find at low concentrations?",
+   "a": "It could not reproduce any of the growth effects seen by Keiter et al. 2012 at 0.7 ug/L nominal or at 3.2 and 20 ug/L; consistent, statistically detectable dose-dependent effects appeared only at 100 ug/L nominal, the highest tested concentration.",
+   "kw": [],
+   "info": "Keiter had six replicates total at 0.73 ug/L across three generations, while Gust had 60 replicates total across 0.1, 0.7, 3.2 and 20 ug/L.",
+   "concl": "The weight of evidence outweighs the inconsistent Keiter effect at 0.73 ug/L."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - recommended screening values",
+   "q": "Do the two multigenerational studies agree anywhere?",
+   "a": "Yes, at about 100 ug/L: Gust et al. 2023 found significant growth and survival effects of 16% to 36%, and Keiter et al. 2012 also reported significant adverse effects of 17% to 18%.",
+   "kw": [],
+   "info": "The disagreement is confined to the 0.7 ug/L region.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - recommended screening values",
+   "q": "How were the 31 and 96 ug/L screening levels calculated?",
+   "a": "As geometric means of the NOEC and LOEC values from seven data sets: the P, F1 and F2 generations of Gust et al. 2023, plus Wang et al. 2011, Du et al. 2008, Krupa et al. 2022 and Guo et al. 2019, excluding Keiter et al. 2012.",
+   "kw": [
+    "geometric mean"
+   ],
+   "info": "Using only the two most reliable studies (Gust et al. 2023 and Krupa et al. 2022, n = 4-5 replicates, 5-6 doses, frequent water measurement) gives 28 ug/L for NOEC and 120 ug/L for LOEC, comparable values.",
+   "concl": "Recommended NOEC 31 ug/L, LOEC 96 ug/L."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - recommended screening values",
+   "q": "Which studies were excluded from the geometric mean and why?",
+   "a": "Cheng et al. 2016 and Chen et al. 2013 (only one concentration, 250 ug/L), Cui et al. 2017 (no data or statistical comparisons shown), and Sharpe et al. 2010 (only one control replicate, so no statistics possible).",
+   "kw": [],
+   "info": "Keiter et al. 2012 was excluded because of its extraordinary 0.7 ug/L result and design limitations.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - recommended screening values",
+   "q": "How protective are the recommended values across the data set?",
+   "a": "Nine of the 12 LOECs in Figure 3 are at or above the recommended 96 ug/L; three LOECs of 40 to 50 ug/L (Wang et al. 2011, Du et al. 2008, Guo et al. 2019) are lower but come from higher-uncertainty studies.",
+   "kw": [],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - recommended screening values",
+   "q": "Do the zebrafish values agree with another fish species?",
+   "a": "Yes: fathead minnow (Pimephales promelas) NOEC and LOEC were 44 and 88 ug/L (Suski et al. 2021), based on an 18% decrease in mass at 88 ug/L, indicating similar sensitivity among fish species.",
+   "kw": [
+    "fathead minnow"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - recommended screening values",
+   "q": "How should the screening levels be applied in practice?",
+   "a": "Not as default or mandatory action, permitting or remediation goals. Water at or below 31 ug/L should not be expected to cause population-level apical effects; at or above 96 ug/L, adverse effects of 20% or more are possible and further investigation may be warranted.",
+   "kw": [
+    "risk assessment"
+   ],
+   "info": "Exceedance of the LOEC does not guarantee population effects, only that further evaluation (aquatic community evaluation, fish community analysis, index of biological integrity, toxicity testing) is recommended.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - recommended screening values",
+   "q": "Does the duration of an exceedance matter?",
+   "a": "Yes. The LOEC screening level is meant to apply to long-term, steady-state water concentrations over the weeks-long time frames of the reviewed studies; short-term exceedances of a few hours or days may not be enough to elicit the effects.",
+   "kw": [],
+   "info": "The 31 to 96 ug/L range means known safe levels are exceeded but the 20% effect LOEC is not reached, and effects would be hard to separate from natural variation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - recommendations for future studies",
+   "q": "What evidence shows how variable zebrafish growth is even without PFOS?",
+   "a": "In Bao et al. 2019, two control groups from the same culture differed by 18% in body weight (and 4% in length) after the 21-day experiment, differing only in whether the test was started in the morning or the evening.",
+   "kw": [
+    "natural variability",
+    "controls"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - recommendations for future studies",
+   "q": "What control weight differences occurred between generations?",
+   "a": "In Keiter et al. 2012, control P females weighed 676 mg at 180 dpf versus 337 mg for F1 females (about 50% less). In Gust et al. 2023, control P females averaged 332 mg and F1 females 241 mg (about 25% less).",
+   "kw": [],
+   "info": "All were held under the same conditions with no PFOS added.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - recommendations for future studies",
+   "q": "Are the reviewed studies adequately powered for reproduction?",
+   "a": "No. Paull et al. 2008 found that at least six replicates per treatment are needed to detect a 40% change in egg output of female zebrafish, implying all the reviewed studies are underpowered to detect even a 20% change in egg production.",
+   "kw": [
+    "statistical power"
+   ],
+   "info": "Reproductive data are even more variable than growth data.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - recommendations for future studies",
+   "q": "What did the within-laboratory comparison from one research group show?",
+   "a": "Across five studies from the same group at Wenzhou Medical College where males were exposed to 250 ug/L for 120 to 180 days, the growth effect ranged from a 14% decrease (Wang et al. 2011) to a 16% increase (Cui et al. 2017), with the other two showing no detectable adverse effect.",
+   "kw": [
+    "reproducibility"
+   ],
+   "info": "Overall the changes at 250 ug/L fell within -20% to +20% of their controls.",
+   "concl": "There is high biological variation in growth responses to PFOS, even within one laboratory using the same design."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - recommendations for future studies",
+   "q": "Which effect level do the authors recommend as a target?",
+   "a": "The 20% effect level rather than lower levels such as 10%, because effects below 20% are difficult to attribute to a toxicant with high certainty given natural and laboratory-to-laboratory variation.",
+   "kw": [
+    "20% effect level"
+   ],
+   "info": "Choosing 10% instead of 20% would change only one LOEC among the 12 studies: the 12% decrease in female weight at 0.73 ug/L in Keiter et al. 2012 (LOEC 107 ug/L at 20% versus 0.73 ug/L at 10%).",
+   "concl": "The choice of 10% versus 20% does not change the overall conclusions."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - recommendations for future studies",
+   "q": "Are multigenerational designs necessary for PFOS thresholds?",
+   "a": "No. Based on Keiter et al. 2012 and Gust et al. 2023 there is little evidence of worsening or improvement over generations, and simple growth measurements in shorter exposures appear just as sensitive, both pointing to thresholds around 50 to 100 ug/L.",
+   "kw": [
+    "multigenerational design"
+   ],
+   "info": "Cases of higher lethal sensitivity in offspring than parents occurred at roughly 50 to 100 ug/L, comparable to the 40 to 100 ug/L range for body weight effects in single-generation tests.",
+   "concl": "Multigenerational studies do not appear required for identifying low-level protective screening thresholds."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - recommendations for future studies",
+   "q": "What is the proposed mechanism for latent offspring toxicity?",
+   "a": "Maternal transfer: Sharpe et al. 2010 reported that female zebrafish exposed to 72 ug/L transferred 10% of their PFOS body burden to their embryos during one reproductive cycle, which may cause latent toxicity when embryos absorb the yolk sac.",
+   "kw": [
+    "maternal transfer"
+   ],
+   "info": "The authors note this mechanism is not specific to PFOS and is well known for other organic compounds.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - recommendations for future studies",
+   "q": "Is the higher F1/F2 mortality clearly a multigenerational effect?",
+   "a": "It is uncertain. Keiter et al. 2012 saw about 40% lower 14 dpf survival in F1 and F2 at roughly 100 ug/L (not significant due to high variability), while Gust et al. 2023 saw no effect in F1 (+4% survival) but a significant 36% mortality increase in F2 at the same concentration.",
+   "kw": [],
+   "info": "The authors say it may equally be experiment-to-experiment variability.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - recommendations for future studies",
+   "q": "What general design drawbacks do the authors flag?",
+   "a": "Lack of a priori effect sizes, no consideration of concentration-response, poorly defined exposure and baseline, insufficient replication, and failure to quantify PFOS in the exposure groups.",
+   "kw": [
+    "study design"
+   ],
+   "info": "They cite Sumpter et al. 2014 on fluoxetine, where design limitations gave LOECs spanning pg/L to ug/L, and recommend the 12 principles of sound ecotoxicology of Harris et al. 2014.",
+   "concl": "These problems are not unique to PFOS-zebrafish work but are prevalent in published ecotoxicology."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Who funded this review and was there a conflict of interest?",
+   "a": "The review was funded by the Sediment Management Work Group; the authors declare no conflict of interest.",
+   "kw": [
+    "funding"
+   ],
+   "info": "All authors are from Geosyntec Consultants; all data used are provided in the Supporting Information.",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Results and discussion - reproduction",
+   "text": "The yolk-sac-absorption window (about 5 dpf) as the point where parentally transferred PFOS becomes lethal is worth following up: is the sensitivity metabolic (switch to exogenous feeding) or is it just when the internal dose peaks after chorion shedding? Warner et al. 2022 toxicokinetic modelling may answer this."
+  },
+  {
+   "type": "note",
+   "section": "Results and discussion - recommendations for future studies",
+   "text": "The 18% control-versus-control body weight difference in Bao et al. 2019 (morning vs evening start) is a sobering benchmark for any zebrafish phenotyping experiment, not just toxicology - worth remembering when setting effect-size expectations for our own growth measurements."
+  },
+  {
+   "type": "note",
+   "section": "Results and discussion - recommended screening values",
+   "text": "Note the review is funded by an industry-linked group (Sediment Management Work Group) and its conclusion raises the regulatory threshold by two orders of magnitude; the argument rests on study quality rather than new data, so it would be worth reading Keiter et al. 2012 and Gust et al. 2023 directly before accepting it."
+  }
+ ]
+}

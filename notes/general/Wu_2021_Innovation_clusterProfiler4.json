@@ -1,0 +1,499 @@
+{
+ "id": "Wu_2021",
+ "title": "clusterProfiler 4.0: A universal enrichment tool for interpreting omics data",
+ "link": "https://doi.org/10.1016/j.xinn.2021.100141",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/general/Wu_2021_Innovation_clusterProfiler4.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is clusterProfiler 4.0?",
+   "a": "An updated version of the Bioconductor R package clusterProfiler for functional enrichment analysis of omics data. It has been substantially enhanced since the original version was published 9 years earlier.",
+   "kw": [
+    "clusterProfiler",
+    "Bioconductor",
+    "enrichment analysis"
+   ],
+   "info": "Published in The Innovation 2(3), 100141, 2021. Lead group: Guangchuang Yu, Southern Medical University, Guangzhou.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What are the main new features of version 4.0?",
+   "a": "A universal interface for enrichment analysis in thousands of organisms using built-in ontologies and pathways or user-provided annotation. It also has tidy interfaces that extend dplyr and ggplot2, gene set enrichment analysis, and comparison of enrichment results from multiple gene lists.",
+   "kw": [
+    "universal interface",
+    "dplyr",
+    "ggplot2"
+   ],
+   "info": "",
+   "concl": "The authors expect it to be applied in many scenarios across diverse organisms."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What gap does the paper address?",
+   "a": "Most enrichment tools are made for model organisms or specific domains and rely on GO and KEGG, so non-model organisms and other annotations are poorly supported. Many tools also fail to keep their annotation databases up to date.",
+   "kw": [
+    "non-model organisms",
+    "outdated annotation"
+   ],
+   "info": "Examples of domain-specific tools are mentioned for fungi and plants.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How bad is the problem of outdated annotation?",
+   "a": "A previous study found that about 42% of tools were outdated by more than 5 years. Functional significance was severely underestimated: only 26% of biological processes or pathways were captured compared with up-to-date annotation.",
+   "kw": [
+    "outdated annotation"
+   ],
+   "info": "Negative effects of outdated annotation can carry over for years and hinder follow-up studies.",
+   "concl": "Up-to-date annotation matters for enrichment results."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What did reanalysis of GTEx data with clusterProfiler show?",
+   "a": "It found many new pathways that the analysis with out-of-date annotation had missed, and these pathways led to new hypotheses.",
+   "kw": [
+    "GTEx"
+   ],
+   "info": "Code is in the GitHub repo enrichment4GTEx_clusterProfiler. The paper attributes the GTEx dataset to the ENCODE consortium.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What could the original 2012 clusterProfiler do?",
+   "a": "Over-representation analysis (ORA) with GO and KEGG for several model organisms, and comparison of functional profiles across conditions at one level (e.g. treatment groups).",
+   "kw": [
+    "ORA"
+   ],
+   "info": "Version 4.0 supports both ORA and GSEA, and its comparison feature handles conditions at several levels (complex designs).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which companion packages did the group develop?",
+   "a": "ChIPseeker links functional analysis to genomic regions of interest, GOSemSim removes redundant GO terms, and enrichplot visualizes enrichment results.",
+   "kw": [
+    "ChIPseeker",
+    "GOSemSim",
+    "enrichplot"
+   ],
+   "info": "clusterProfiler is used in more than 30 CRAN and Bioconductor packages, pipelines (TCGA Workflow, ViralLink) and online platforms (NASQAR, ABioTrans).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Gene ontology",
+   "q": "Which functions do GO enrichment, and where does the GO annotation come from?",
+   "a": "enrichGO does ORA and gseGO does GSEA. Annotation comes from Bioconductor genome-wide annotation packages (OrgDb), not species-specific annotation built into clusterProfiler.",
+   "kw": [
+    "enrichGO",
+    "gseGO",
+    "OrgDb"
+   ],
+   "info": "Bioconductor has 20 OrgDb packages (e.g. human, mouse, fly, yeast, worm), updated twice a year.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Gene ontology",
+   "q": "How do you get GO annotation for a non-model organism?",
+   "a": "Query it online with AnnotationHub, which accesses genome-wide annotation from providers such as UCSC, Ensembl, NCBI, STRING and GENCODE. Alternatively, build an OrgDb from a GO annotation data frame with AnnotationForge, or pass the data frame to the universal interface.",
+   "kw": [
+    "AnnotationHub",
+    "AnnotationForge"
+   ],
+   "info": "The GO data frame can be retrieved e.g. from BiomaRt or UniProt using a taxonomic ID.",
+   "concl": "Relevant for Astyanax: custom GO tables can be used directly."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Gene ontology",
+   "q": "Why are GO enrichment results often redundant?",
+   "a": "GO is a directed acyclic graph of parent-child terms. A parent term can look significant only because it contains all the genes of an enriched child term, so the result list gets long and repetitive.",
+   "kw": [
+    "directed acyclic graph",
+    "GO redundancy"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Gene ontology",
+   "q": "How does the simplify function work?",
+   "a": "It uses GOSemSim to calculate semantic similarity between enriched GO terms, based on information content or graph structure. Among highly similar terms (e.g. similarity above 0.7) it keeps one representative, e.g. the most significant term.",
+   "kw": [
+    "simplify",
+    "GOSemSim",
+    "semantic similarity"
+   ],
+   "info": "Example call: simplify(ego, cutoff=0.7, by=\"p.adjust\", select_fun=min).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Gene ontology",
+   "q": "What example data was used for the GO demonstration?",
+   "a": "The geneList dataset from the DOSE package, which has fold changes between breast tumour and normal samples. DEGs were genes with absolute fold change above 2, and ORA was run on Biological Process terms.",
+   "kw": [
+    "geneList",
+    "DOSE",
+    "DEGs"
+   ],
+   "info": "enrichGO(de, OrgDb=\"org.Hs.eg.db\", ont=\"BP\", readable=TRUE).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Gene ontology",
+   "q": "What changed after simplifying the GO result?",
+   "a": "Before simplify, the top 30 terms were highly connected and looked like a single functional module. After removing redundant terms, several different modules appeared (e.g. chemokine and immune terms, DNA replication, mitotic division), giving a more global view.",
+   "kw": [
+    "enrichment map"
+   ],
+   "info": "Figure 1 shows enrichment map networks: nodes are GO terms and edges show gene overlap between terms.",
+   "concl": "Simplifying helps interpretation and avoids annotation and interpretation bias."
+  },
+  {
+   "type": "qa",
+   "section": "Results - KEGG",
+   "q": "What is the difference between a KEGG pathway and a KEGG module?",
+   "a": "Both represent molecular functions as networks of interactions and reactions. A KEGG module is a collection of manually defined functional units and can sometimes be easier to interpret.",
+   "kw": [
+    "KEGG module",
+    "enrichMKEGG"
+   ],
+   "info": "Functions: enrichKEGG and gseKEGG for pathways, enrichMKEGG and gseMKEGG for modules.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - KEGG",
+   "q": "Why do many tools use old KEGG data, and how does clusterProfiler avoid this?",
+   "a": "In July 2011, KEGG started an academic subscription model for FTP downloads, and many tools stopped updating. clusterProfiler includes no KEGG data and instead queries the latest online KEGG database through the web API.",
+   "kw": [
+    "KEGG API"
+   ],
+   "info": "This supports every species with KEGG annotation (more than 6,000 listed). KEGG Orthology is also supported, e.g. for functional profiling of microbiomes.",
+   "concl": "KEGG results always use current data."
+  },
+  {
+   "type": "qa",
+   "section": "Results - KEGG",
+   "q": "What does the normalized enrichment score (NES) in GSEA mean?",
+   "a": "It shows how genes of a pathway shift toward either end of the ranked list. A positive NES means the genes sit at the top (activation) and a negative NES means suppression.",
+   "kw": [
+    "NES",
+    "GSEA"
+   ],
+   "info": "Figure 2A shows the top 5 pathways by absolute NES from gseKEGG(geneList, organism=\"hsa\"): amino acid biosynthesis, cell cycle, DNA replication, IL-17 signaling and proteasome.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - KEGG",
+   "q": "What did the UpSet plot of core enrichment genes show?",
+   "a": "Genes shared by the cell cycle and DNA replication pathways had higher expression than genes in only one of them; these were mainly MCM genes, which could serve as tumour biomarkers. IL-17 signaling and proteasome shared only one gene, IFN-gamma.",
+   "kw": [
+    "UpSet plot",
+    "MCM",
+    "IFN-gamma"
+   ],
+   "info": "IL-17 signaling induces inflammation and IFN-gamma regulates proteasome formation. The authors say these effects reshape the tumour microenvironment.",
+   "concl": "UpSet plots of core genes can reveal crosstalk between pathways."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Universal interface for gene sets",
+   "q": "How can you use annotations other than GO and KEGG?",
+   "a": "The general functions enricher (ORA) and GSEA (GSEA) accept user-provided gene set annotation. Any ontology or pathway database can then serve as the background, e.g. Disease Ontology, Reactome, MeSH, WikiPathways, InterPro, COG or Mouse Phenotype Ontology.",
+   "kw": [
+    "enricher",
+    "GSEA",
+    "TERM2GENE"
+   ],
+   "info": "Suitable for newly sequenced species with electronic annotation from Blast2GO (GO) or KAAS (KEGG), and for new gene sets such as cell markers or COVID-19 gene sets.",
+   "concl": "This is the main way to analyse non-model organisms."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Universal interface for gene sets",
+   "q": "What input format do enricher and GSEA need?",
+   "a": "A two-column data frame: gene set name or ID in one column and genes in the other. GMT files can be imported with read.gmt, or with read.gmt.wp for WikiPathways.",
+   "kw": [
+    "GMT",
+    "read.gmt"
+   ],
+   "info": "Gene set libraries are available e.g. through Enrichr: MSigDB, Disease Signatures, CCLE. TERM2NAME can add descriptive names. The example used WikiPathways GMT 20210310 for Homo sapiens.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Functional interpretation of genomic ROIs",
+   "q": "What is the problem with functional analysis of non-coding genomic regions?",
+   "a": "Non-coding regions (cis-regulatory elements, ncRNAs, transposons) have poor functional annotation, so their function is usually inferred from nearby genes. Tools like GREAT support few species (human and mouse only), and many tools use only the host or nearest gene and ignore long-distance regulation.",
+   "kw": [
+    "GREAT",
+    "cis-regulatory elements"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Functional interpretation of genomic ROIs",
+   "q": "What does seq2gene in ChIPseeker do?",
+   "a": "It maps genomic regions to coding genes many-to-many: to host genes (exon or intron), proximal genes (promoter) and flanking genes up- and downstream within a user-set distance. The genes can then go into clusterProfiler enrichment.",
+   "kw": [
+    "seq2gene",
+    "ChIPseeker"
+   ],
+   "info": "Works for any species with a TxDb (UCSC-based) or EnsDb (Ensembl-based) object. Example parameters: tssRegion=c(-1000, 1000), flankDistance=3000, with TxDb.Hsapiens.UCSC.hg19.knownGene. ChIPseeker has also been used for DNase-seq and ATAC-seq regions.",
+   "concl": "Lets you do GREAT-like analysis for non-model species such as cavefish if a TxDb or EnsDb exists."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Functional interpretation of genomic ROIs",
+   "q": "What was the ChIP-seq example?",
+   "a": "CBX6 ChIP-seq peaks (GEO GSM1295076) were mapped to genes with seq2gene. IDs were converted with bitr, and enricher was run with the ENCODE and ChEA consensus TF gene sets to find transcription cofactors.",
+   "kw": [
+    "CBX6",
+    "bitr",
+    "ENCODE and ChEA"
+   ],
+   "info": "Results were shown as a category-gene network (cnetplot), Figure 3.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Functional interpretation of genomic ROIs",
+   "q": "Which cofactors came out for CBX6, and why do they make sense?",
+   "a": "CBX6-associated genes overlapped significantly with targets of POU5F1, TRIM28, SUZ12 and EZH2. OCT4 (POU5F1) and KAP1 (TRIM28) interact with PRC1, of which CBX6 is a subunit, and SUZ12 and EZH2 are PRC2 core components that negatively regulate CBX6.",
+   "kw": [
+    "PRC1",
+    "PRC2",
+    "POU5F1"
+   ],
+   "info": "",
+   "concl": "The region-to-gene mapping plus enrichment can identify unknown cofactors and characterize genomic regions."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Comparison among conditions",
+   "q": "What does compareCluster do, and what is new in 4.0?",
+   "a": "It applies an enrichment function (e.g. enricher) to each gene list in a collection and combines the results into one object to compare functional profiles. Version 4.0 adds an R formula interface for complex designs, such as time-course with several treatments.",
+   "kw": [
+    "compareCluster",
+    "formula interface"
+   ],
+   "info": "Enrichment functions from DOSE, ReactomePA and meshes can also be used inside compareCluster.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Comparison among conditions",
+   "q": "What dataset was used for the comparison example?",
+   "a": "DE_GSE8057, derived from GEO GSE8057: ovarian cancer cells at 0, 2, 6 and 24 h under cisplatin or oxaliplatin, with DEGs versus control. Eight DEG lists (formula Gene ~ Time + Treatment) were analysed together with WikiPathways.",
+   "kw": [
+    "GSE8057",
+    "cisplatin",
+    "oxaliplatin"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Comparison among conditions",
+   "q": "What did the cisplatin versus oxaliplatin comparison show?",
+   "a": "The two drugs had different effects early on but consistent effects at later stages. Pathways including DNA damage and cell-cycle progression were perturbed by both drugs.",
+   "kw": [
+    "time course",
+    "dot plot"
+   ],
+   "info": "Early cisplatin terms included VEGFA-VEGFR2 signaling (0 h) and oxidative stress and NRF2 survival signaling (2 h). The p53 network, DNA damage response and cell cycle appeared at 6 h and 24 h for both drugs (Figure 4).",
+   "concl": "Consistent with earlier data-driven modelling of this dataset."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Data frame interface",
+   "q": "What objects does clusterProfiler return, and how do you access them?",
+   "a": "ORA returns enrichResult, GSEA returns gseaResult and compareCluster returns compareClusterResult; these S4 objects hold input, settings and results. as.data.frame converts them for CSV export, and head, tail, nrow, ncol, dim, [ and $ work like on data frames.",
+   "kw": [
+    "enrichResult",
+    "gseaResult",
+    "S4"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Data frame interface",
+   "q": "What does the [[ operator return?",
+   "a": "The genes annotated to a selected term. For GSEA results it returns the core enriched (leading-edge) genes of that gene set.",
+   "kw": [
+    "leading edge",
+    "core enrichment"
+   ],
+   "info": "Example: ego[[\"GO:0140014\"]] gives 34 genes for mitotic nuclear division (e.g. CDCA8, CDC20, KIF23, CDK1, AURKA, BMP4).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Data frame interface",
+   "q": "What were the top GO BP terms in the breast cancer ORA example?",
+   "a": "Mitotic nuclear division (GO:0140014; GeneRatio 34/194, BgRatio 286/18866, p.adjust 6.7e-23) and nuclear division (GO:0000280; 36/194, 428/18866, p.adjust 1.7e-19).",
+   "kw": [
+    "GeneRatio",
+    "BgRatio"
+   ],
+   "info": "The result object has 197 enriched terms and 9 columns: ID, Description, GeneRatio, BgRatio, pvalue, p.adjust, qvalue, geneID, Count.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Tidy interface",
+   "q": "What does the tidy interface add?",
+   "a": "It extends dplyr verbs (filter, arrange, mutate, select, group_by, summarise, slice) to enrichment result objects, so they can be chained with the %>% pipe. The verbs return the same object type, so downstream analysis and plotting still work.",
+   "kw": [
+    "dplyr",
+    "tidy"
+   ],
+   "info": "Example: filter(ego, p.adjust < 0.001, Count > 10) reduced 197 terms to 44.",
+   "concl": "Makes pipelines reproducible and human-readable."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Tidy interface",
+   "q": "What are GeneRatio, BgRatio, rich factor and fold enrichment?",
+   "a": "GeneRatio is the proportion of input genes annotated in a term, and BgRatio is the proportion of all genes annotated in that term. The rich factor is the number of input genes in a term divided by all genes annotated in that term, and fold enrichment is GeneRatio divided by BgRatio.",
+   "kw": [
+    "rich factor",
+    "fold enrichment"
+   ],
+   "info": "The rich factor was added with mutate: Count divided by the numerator of BgRatio. The paper's wording of the fold enrichment definition is a bit unclear; the formula GeneRatio/BgRatio is the clear part.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Tidy interface",
+   "q": "How did they pick the top activated and suppressed pathways from GSEA?",
+   "a": "They sorted by absolute NES with arrange, grouped by the sign of NES with group_by, and took the first 5 per group with slice. This gave the 5 most activated and 5 most suppressed WikiPathways.",
+   "kw": [
+    "arrange",
+    "group_by",
+    "slice"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Visualization",
+   "q": "How is visualization handled?",
+   "a": "The enrichplot package, derived from DOSE and clusterProfiler, is the main visualization tool for results from clusterProfiler, DOSE, ReactomePA and meshes. All plots are ggplot2-based, and ggplot2 syntax can be applied directly to enrichment result objects.",
+   "kw": [
+    "enrichplot",
+    "ggplot2"
+   ],
+   "info": "enrichplot plots include dotplot, cnetplot, emapplot, upsetplot, heatplot, gseaplot, ridgeplot, barplot and goplot (Figure 6).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Visualization",
+   "q": "What custom plots did they show with ggplot2?",
+   "a": "A lollipop chart of rich factors for the top 10 GO BP terms (Figure 5A) and a bar chart of NES for activated and suppressed WikiPathways (Figure 5B). Neither plot type is built into clusterProfiler.",
+   "kw": [
+    "lollipop chart"
+   ],
+   "info": "Activated pathways included retinoblastoma gene in cancer, cell cycle and DNA replication. Suppressed pathways included miR-509-3p alteration of YAP1/ECM axis and miRNA targets in ECM and membrane receptors.",
+   "concl": "Tidy data handling plus ggplot2 lets users prototype new visualizations."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Package interoperability",
+   "q": "Which algorithms run under the hood for ORA and GSEA?",
+   "a": "ORA is implemented in the in-house DOSE package. GSEA is implemented in DOSE and fgsea.",
+   "kw": [
+    "DOSE",
+    "fgsea"
+   ],
+   "info": "Annotation from packages like msigdbr and clients like rWikiPathways can be used directly as background.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Package interoperability",
+   "q": "What other packages make up the suite?",
+   "a": "GOSemSim (more than five semantic similarity methods), DOSE (Disease Ontology, Network of Cancer Genes, disease gene network), ReactomePA (Reactome) and meshes (MeSH), plus ChIPseeker and enrichplot.",
+   "kw": [
+    "ReactomePA",
+    "meshes",
+    "DOSE"
+   ],
+   "info": "Figure 6 shows the whole suite with clusterProfiler as the core.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What do the authors conclude?",
+   "a": "clusterProfiler uses up-to-date GO and KEGG knowledge, supports thousands of organisms, and offers a universal interface for user annotations. Its tidy interface makes it easy to build modular analysis and visualization methods.",
+   "kw": [],
+   "info": "It is integrated into more than 30 packages covering ATAC-seq, multi-region sequencing, CRISPR/Cas9 screens and mass spectrometry, and into pipelines such as TCGA Workflow, recount workflow, RNASeqR and MAGeCKFlute.",
+   "concl": "A universal, up-to-date enrichment tool for any organism and omics data type."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Can it be used for non-model genomes such as plants?",
+   "a": "Yes. For example, GOMAP, which is optimized for GO annotation of large, repetitive plant genomes, can be combined with clusterProfiler for species like wheat, maize, soy and rice.",
+   "kw": [
+    "GOMAP"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Is the API stable between versions?",
+   "a": "Version 4.0 has no API change for enrichment functions and is fully compatible with downstream packages. If the API ever changes, backward compatibility will be kept for at least 1 year with a warning message.",
+   "kw": [
+    "API"
+   ],
+   "info": "Available on Bioconductor, with the development version on GitHub (YuLab-SMU/clusterProfiler) and full docs in the online Biomedical Knowledge Mining book. More than 2,500 citations in 2020 (Google Scholar).",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Results - Gene ontology",
+   "text": "The simplify cutoff (0.7) and semantic similarity method are user choices. How sensitive are the simplified results to them? The paper does not test this."
+  },
+  {
+   "type": "note",
+   "section": "Results - Functional interpretation of genomic ROIs",
+   "text": "seq2gene's many-to-many mapping with flankDistance could be used for cavefish ATAC-seq or CRE sets with an Ensembl EnsDb, as an alternative to GREAT. How should the gene universe or background be set for region-based enrichment? The paper does not discuss this."
+  },
+  {
+   "type": "note",
+   "section": "Discussion",
+   "text": "The paper is a software description. There is no benchmark of ORA or GSEA results against other tools; the quantitative claim about outdated tools comes from a previous study."
+  }
+ ]
+}

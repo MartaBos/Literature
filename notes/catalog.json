@@ -130,7 +130,10 @@
   "link": "https://doi.org/10.1093/nar/gkag637",
   "provided_link": "https://doi.org/10.1093/nar/gkag637",
   "preprint_doi": null,
-  "batch": "2026-11-17_damir"
+  "batch": "2026-11-17_damir",
+  "tags": [
+   "Shared by Katarina K"
+  ]
  },
  "regulatiory_genomics/Novakovsky_2022_NatRevGenet_explainable_AI_genomics": {
   "provided_link": "https://www.nature.com/articles/s41576-022-00532-2",
@@ -1127,7 +1130,8 @@
   "shared_by": "",
   "shared_year": "",
   "tags": [
-   "External notes"
+   "External notes",
+   "Journal Club"
   ]
  },
  "regulatiory_genomics/Gayoso_2026_bioRxiv_AlphaGenome2_cell_states": {
@@ -1142,5 +1146,459 @@
   "tags": [
    "External notes"
   ]
+ },
+ "regulatiory_genomics/An_2019_GenomeBiol_OnTAD_hierarchical_TADs": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "OnTAD: hierarchical domain structure reveals the divergence of activity among TADs and boundaries",
+  "category": "3D genome organisation",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1186/s13059-019-1893-y",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "regulatiory_genomics/Avsec_2021_NatMethods_Enformer": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "Effective gene expression prediction from sequence by integrating long-range interactions",
+  "category": "Deep learning & sequence models",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1038/s41592-021-01252-x",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "regulatiory_genomics/Carninci_2006_NatGenet_mammalian_promoter_architecture": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "Genome-wide analysis of mammalian promoter architecture and evolution",
+  "category": "Transcription initiation & promoters",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1038/ng1789",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "regulatiory_genomics/Chen_2024_BriefBioinform_TAD_boundary_stratification": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "Stratifying TAD boundaries pinpoints focal genomic regions of regulation, damage, and repair",
+  "category": "3D genome organisation",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1093/bib/bbae306",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "regulatiory_genomics/Cochran_2024_bioRxiv_transcription_initiation_syntax_deep_learning": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "Dissecting the cis-regulatory syntax of transcription initiation with deep learning",
+  "category": "Deep learning & sequence models",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1101/2024.05.28.596138",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "regulatiory_genomics/Cvetesic_2018_GenomeRes_SLIC-CAGE": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "SLIC-CAGE: high-resolution transcription start site mapping using nanogram-levels of total RNA",
+  "category": "Transcription initiation & promoters",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1101/gr.235937.118",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "regulatiory_genomics/Dekker_2024_Cell_chromosome_folding_problem": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "The chromosome folding problem and how cells solve it",
+  "category": "3D genome organisation",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1016/j.cell.2024.10.026",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "regulatiory_genomics/Fulco_2019_NatGenet_activity-by-contact_model": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "Activity-by-contact model of enhancer–promoter regulation from thousands of CRISPR perturbations",
+  "category": "Enhancers & enhancer–gene maps",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1038/s41588-019-0538-0",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "regulatiory_genomics/Haberle_2015_NAR_CAGEr": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "CAGEr: precise TSS data retrieval and high-resolution promoterome mining for integrative analyses",
+  "category": "Transcription initiation & promoters",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1093/nar/gkv054",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "regulatiory_genomics/Harbers_2005_NatMethods_tag-based_transcriptome_approaches": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "Tag-based approaches for transcriptome research and genome annotation",
+  "category": "Transcription initiation & promoters",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1038/nmeth768",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "regulatiory_genomics/Harmston_2017_NatCommun_ancient_TADs_conserved_noncoding": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "Topologically associating domains are ancient features that coincide with Metazoan clusters of extreme noncoding conservation",
+  "category": "Regulatory evolution",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1038/s41467-017-00524-5",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "regulatiory_genomics/Kawaji_2014_GenomeRes_CAGE_vs_RNA-seq": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "Comparison of CAGE and RNA-seq transcriptome profiling using clonally amplified and single-molecule next-generation sequencing",
+  "category": "Transcription initiation & promoters",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1101/gr.156232.113",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "regulatiory_genomics/Lajoie_2015_Methods_HiC_analysis_guide": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "The Hitchhiker’s guide to Hi-C analysis: Practical guidelines",
+  "category": "3D genome organisation",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1016/j.ymeth.2014.10.031",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "regulatiory_genomics/Mandic_2026_bioRxiv_long-range_regulation_noncoding_variants": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "The role of long-range transcriptional regulation in interpretation of non-coding variants associated with human disease",
+  "category": "Regulatory variants & atlases",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.64898/2026.06.15.731051",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "regulatiory_genomics/Moribe_2026_bioRxiv_CpG_islands_TSS_selection": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "Modular control of CpG islands by chromatin-opening transcription factors specifies transcription start sites",
+  "category": "Transcription initiation & promoters",
+  "shared_by": "Damir",
+  "shared_year": "2026",
+  "link": "https://doi.org/10.64898/2026.05.04.722487",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "regulatiory_genomics/Nguyen_2023_NeurIPS_HyenaDNA": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": "10.48550/arXiv.2306.15794",
+  "batch": "2026-12-04_drive",
+  "title": "HyenaDNA: Long-Range Genomic Sequence Modeling at Single Nucleotide Resolution",
+  "category": "Deep learning & sequence models",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.52202/075280-1872",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "regulatiory_genomics/Novakovsky_2023_NatRevGenet_explainable_AI_genetics": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "Obtaining genetics insights from deep learning via explainable artificial intelligence",
+  "category": "Deep learning & sequence models",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1038/s41576-022-00532-2",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "regulatiory_genomics/Parry_2010_GenesDev_TCT_motif": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "The TCT motif, a key component of an RNA polymerase II transcription system for the translational machinery",
+  "category": "Transcription initiation & promoters",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1101/gad.1951110",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "regulatiory_genomics/Peleke_2024_NatCommun_plant_cis-regulatory_code_deep_learning": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "Deep learning the cis-regulatory code for gene expression in selected model plants",
+  "category": "Deep learning & sequence models",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1038/s41467-024-47744-0",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "regulatiory_genomics/Shiraki_2003_PNAS_CAGE": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "Cap analysis gene expression for high-throughput analysis of transcriptional starting point and identification of promoter usage",
+  "category": "Transcription initiation & promoters",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1073/pnas.2136655100",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "regulatiory_genomics/Zhu_2024_NatCommun_rice_regulome": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "Comprehensive mapping and modelling of the rice regulome landscape unveils the regulatory architecture underlying complex traits",
+  "category": "Regulatory variants & atlases",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1038/s41467-024-50787-y",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "general/MeglajBakrac_2026_npjParkinsons_peripheral_immune_single-cell": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "Single-cell analysis of the peripheral immune landscape in Parkinson’s disease: insights into dendritic cell and CD4+ T-cell transcriptomics",
+  "category": "Human genetics",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1038/s41531-026-01283-1",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "general/Conesa_2006_Bioinformatics_maSigPro": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "maSigPro: a method to identify significantly differential expression profiles in time-course microarray experiments",
+  "category": "Computational methods",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1093/bioinformatics/btl056",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "general/Nueda_2014_Bioinformatics_Next_maSigPro": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "Next maSigPro: updating maSigPro bioconductor package for RNA-seq time series",
+  "category": "Computational methods",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1093/bioinformatics/btu333",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "general/Gu_2022_Bioinformatics_rGREAT": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "rGREAT : an R/bioconductor package for functional enrichment on genomic regions",
+  "category": "Computational methods",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1093/bioinformatics/btac745",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "general/Subramanian_2005_PNAS_GSEA": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles",
+  "category": "Computational methods",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1073/pnas.0506580102",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "general/Wu_2021_Innovation_clusterProfiler4": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "clusterProfiler 4.0: A universal enrichment tool for interpreting omics data",
+  "category": "Computational methods",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1016/j.xinn.2021.100141",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "general/Xu_2024_NatProtoc_clusterProfiler_multiomics": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "Using clusterProfiler to characterize multiomics data",
+  "category": "Computational methods",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1038/s41596-024-01020-z",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "general/Wang_2025_NatMethods_GeneAgent": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "GeneAgent: self-verification language agent for gene-set analysis using domain databases",
+  "category": "Computational methods",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1038/s41592-025-02748-6",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "general/Zargari_2023_CellRepMethods_DeepSea_cell_segmentation": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "DeepSea is an efficient deep-learning model for single-cell segmentation and tracking in time-lapse microscopy",
+  "category": "Computational methods",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1016/j.crmeth.2023.100500",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "general/Suryanarayanan_2026_AdvSci_multi-view_biomedical_foundation_models": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "Multi‐View Biomedical Foundation Models for Molecule‐Target and Property Prediction",
+  "category": "Computational methods",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1002/advs.202517840",
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "tags": [
+   "Journal Club"
+  ]
+ },
+ "general/Huang_2022_CellDeathDiscov_snoRNAs": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "snoRNAs: functions and mechanisms in biological processes, and roles in tumor pathophysiology",
+  "category": "RNA & transcriptomics",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1038/s41420-022-01056-8",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "general/Han_2025_bioRxiv_IsoformSwitchAnalyzeR_v2": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "IsoformSwitchAnalyzeR v2: Analysis of Functional Isoform Changes in Long-read and Single-cell Sequencing Data",
+  "category": "RNA & transcriptomics",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.64898/2025.12.08.693027",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "general/Young_2020_PeerJ_RNA_FISH_guide": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "A technical review and guide to RNA fluorescence in situ hybridization",
+  "category": "RNA & transcriptomics",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.7717/peerj.8806",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "general/Schartl_2024_Nature_lungfish_genomes": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "The genomes of all lungfish inform on genome expansion and tetrapod evolution",
+  "category": "Genome & chromosome evolution",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1038/s41586-024-07830-1",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "drerio/Bauer_2021_IJMS_zebrafish_toxicity_testing": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "Zebrafish Embryos and Larvae as Alternative Animal Models for Toxicity Testing",
+  "category": "Toxicology & exposures",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.3390/ijms222413417",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "drerio/Hamm_2024_Toxics_SEAZIT_interlaboratory_study": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "Interlaboratory Study on Zebrafish in Toxicology: Systematic Evaluation of the Application of Zebrafish in Toxicology’s (SEAZIT’s) Evaluation of Developmental Toxicity",
+  "category": "Toxicology & exposures",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.3390/toxics12010093",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "drerio/Nawaji_2024_CurrResToxicol_zebrafish_toxicokinetics": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "Toxicokinetics of a developmental toxicity test in zebrafish embryos and larvae: Relationship with drug exposure in humans and other mammals",
+  "category": "Toxicology & exposures",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1016/j.crtox.2024.100187",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "drerio/Pandelides_2023_EnvironToxicolChem_PFOS_chronic_zebrafish": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "Establishing Chronic Toxicity Effect Levels for Zebrafish (Danio rerio) Exposed to Perfluorooctane Sulfonate",
+  "category": "Toxicology & exposures",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1002/etc.5768",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "amexicanus/Warren_2024_G3_chromosome-scale_assemblies": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "Astyanax mexicanus surface and cavefish chromosome-scale assemblies for trait variation discovery",
+  "category": "Genomes & structural variation",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1093/g3journal/jkae103",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "signaling/Teven_2014_GenesDis_FGF_signaling": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_drive",
+  "title": "Fibroblast growth factor (FGF) signaling in development and skeletal diseases",
+  "category": "FGF",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1016/j.gendis.2014.09.005",
+  "pdf_from": "Google Drive (2026-12-04_drive)"
  }
 }

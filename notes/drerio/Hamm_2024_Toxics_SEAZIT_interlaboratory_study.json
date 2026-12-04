@@ -1,0 +1,636 @@
+{
+ "id": "Hamm_2024",
+ "title": "Interlaboratory Study on Zebrafish in Toxicology: Systematic Evaluation of the Application of Zebrafish in Toxicology's (SEAZIT's) Evaluation of Developmental Toxicity",
+ "link": "https://doi.org/10.3390/toxics12010093",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/drerio/Hamm_2024_Toxics_SEAZIT_interlaboratory_study.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What problem does this paper address?",
+   "a": "Exposure scenarios, endpoints captured and data analysis vary among laboratories that screen substances in embryonic zebrafish, and this lack of harmonization prevents comparison of potency and toxicity outcomes across labs.",
+   "kw": [
+    "harmonization",
+    "zebrafish"
+   ],
+   "info": "The authors argue this may also hinder broader regulatory adoption of the model.",
+   "concl": "Harmonization of exposure variables is needed for the zebrafish embryo model to be comparable across labs."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is SEAZIT?",
+   "a": "The Systematic Evaluation of the Application of Zebrafish in Toxicology initiative, developed to investigate the sources of variability in zebrafish toxicity testing.",
+   "kw": [
+    "SEAZIT"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What was the design of the interlaboratory study?",
+   "a": "Three diverse laboratories tested a set of 42 substances (3 of them in duplicate) in two phases: an initial dose-range-finding (DRF) study using in-house protocols, followed by a definitive (Def) study using four experimental conditions.",
+   "kw": [
+    "DRF",
+    "definitive study"
+   ],
+   "info": "The four Def conditions are chorion-on and chorion-off, each with static and static renewal exposure.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What was the headline agreement across labs?",
+   "a": "There was reasonable agreement: 33 of 42 test substances (78.6%) had the same activity call in all three laboratories.",
+   "kw": [
+    "activity call"
+   ],
+   "info": "Potency, however, differed between labs because of the variable in-house protocols.",
+   "concl": "Activity calls agree reasonably well while potency does not, which motivates harmonizing exposure variables."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why are zebrafish used so much in toxicology?",
+   "a": "They have high fertility rates, rapid development, a short intergenerational time and a completely annotated genome that is highly concordant with mammals, and they are easy to maintain and breed.",
+   "kw": [
+    "Danio rerio"
+   ],
+   "info": "70% of human genes have at least one zebrafish ortholog.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is the ZET?",
+   "a": "The zebrafish embryo teratogenicity test, developed by Brannen et al., which included a morphological scoring system for characterizing teratogenicity.",
+   "kw": [
+    "ZET"
+   ],
+   "info": "Since then many laboratories have developed their own in-house scoring systems, which is part of the harmonization problem.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why are zebrafish embryos convenient for high-throughput work?",
+   "a": "A breeding colony can produce thousands of developmentally synchronized embryos per day, and embryos with an intact chorion are only about 1 to 1.5 mm across, so they fit in the 96-well plates used in medium- to high-throughput platforms.",
+   "kw": [
+    "96-well plate"
+   ],
+   "info": "The chorion is transparent, which allows direct microscopic observation throughout development.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What did the 2014 Collaborative Workshop on Aquatic Models conclude?",
+   "a": "That the lack of standardization in exposure protocols, data capture and scoring systems creates variable data outputs, and that standardized protocols, validation and regulatory acceptance would increase use of aquatic models in toxicology.",
+   "kw": [
+    "standardization"
+   ],
+   "info": "SEAZIT was developed by the Division of Translational Toxicology at NIEHS in response to these discussions.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which two design parameters did the first SEAZIT project single out?",
+   "a": "(1) Whether the chorion is left intact or removed before exposure, and (2) whether the exposure media are static or renewed every 24 h.",
+   "kw": [
+    "chorion",
+    "static renewal"
+   ],
+   "info": "These came from a questionnaire and discussion with an information-gathering group of zebrafish researchers (Hamm et al., 2019).",
+   "concl": "These two parameters are the variables the definitive study is designed to test."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why might the chorion and media renewal matter?",
+   "a": "The chorion is a semipermeable membrane whose influence on test substance uptake is not completely characterized, and fresh media would supply extra test substance that could accumulate in the embryo or replace solution in which the substance had degraded.",
+   "kw": [
+    "chorion",
+    "uptake"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What are the two purposes of this specific manuscript?",
+   "a": "First, to briefly describe the overall design and rationale of the interlaboratory study, and second, to report the outcome of the DRF phase in which the three laboratories used their own in-house protocols.",
+   "kw": [
+    "DRF"
+   ],
+   "info": "The DRF also served to assess lab-specific performance (intralaboratory reproducibility) and refine exposure concentrations for the Def study.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - test substance selection",
+   "q": "Where did the test substances come from?",
+   "a": "From the ToxCast library, chosen to represent a variety of physicochemical and biological activity; logP, water solubility and molecular weights were collected from ChemSpider and PubChem.",
+   "kw": [
+    "ToxCast",
+    "logP"
+   ],
+   "info": "Padilla reported that logP correlates with the likelihood that a substance is toxic in zebrafish and with its potency.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - test substance selection",
+   "q": "What kinds of biological activity were deliberately included?",
+   "a": "Vascular disruptors, androgen receptor agonists and antagonists, substances active in cell stress or cytotoxicity assays, estrogen receptor agonists and antagonists, and substances previously tested in zebrafish.",
+   "kw": [
+    "vascular disruptors",
+    "endocrine"
+   ],
+   "info": "A small number of substances were added on recommendation of the information group because their toxicity is thought to depend on the exposure scenario.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - test substance selection",
+   "q": "What was the positive control and why?",
+   "a": "3,4-dichloroaniline, the positive control of the Fish Embryo Acute Toxicity (FET) test, selected because of its extensive use as a positive control in the FET.",
+   "kw": [
+    "3,4-dichloroaniline",
+    "FET"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - test substance procurement",
+   "q": "How was the 42-substance library assembled and blinded?",
+   "a": "38 test substances were procured and blind-coded as 100 mM DMSO stocks; 3 of them (aldicarb, bisphenol A, valproic acid) were included twice as duplicates, giving 41 blinded substances, plus unblinded 3,4-dichloroaniline as positive control.",
+   "kw": [
+    "blinding",
+    "duplicates"
+   ],
+   "info": "Substances were supplied in 1.4 mL polypropylene screw cap vials and stored at -20 C; DMSO for dilution was also supplied centrally to remove variability from different DMSO sources.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - laboratory selection",
+   "q": "How were the laboratories chosen?",
+   "a": "A request for proposals was distributed by Battelle; labs had to represent different sectors (academia, industry, CROs) and be able to dechorionate embryos with acceptable viability (at least 20%) per experiment.",
+   "kw": [
+    "CRO"
+   ],
+   "info": "Four labs (A, B, C, D) were selected, but Lab D's data were still under evaluation and are not in this publication.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - interlaboratory study design",
+   "q": "What exposure parameters were fixed in both phases?",
+   "a": "One embryo at about 4-6 hpf per well of a 96-well plate, 200 microlitre exposure media, exposure for 5 days to 120 hpf, 0.5% DMSO vehicle control (12 embryos per plate) and 7 embryos for the positive control per plate.",
+   "kw": [
+    "hpf",
+    "DMSO"
+   ],
+   "info": "In limited cases DMSO was raised to 1% for substances with low solubility or low stock concentration.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - interlaboratory study design",
+   "q": "What strains and media did the labs use?",
+   "a": "Labs A and C used the AB strain in E3 media, while Lab B used the Tropical 5D strain in E2 media.",
+   "kw": [
+    "AB",
+    "Tropical 5D"
+   ],
+   "info": "E3: 5 mM NaCl, 0.17 mM KCl, 0.33 mM CaCl2, 0.33 mM MgSO4, 0.1% methylene blue. E2 is a richer buffered salt solution with phosphate and bicarbonate.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - interlaboratory study design",
+   "q": "What concentrations were tested?",
+   "a": "At least 7 concentrations in triplicate, up to 100 microM or to the limit of solubility.",
+   "kw": [],
+   "info": "This maximum is comparable to the 80 microM used by the Padilla laboratory in the ToxCast zebrafish screen.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - interlaboratory study design",
+   "q": "What was the plate acceptance criterion?",
+   "a": "At least 80% survival of vehicle-control embryos at 120 hpf on each plate; if not met, the data were discarded and the test repeated.",
+   "kw": [
+    "quality control"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - interlaboratory study design",
+   "q": "Which phenotypes were labs required to record?",
+   "a": "At a minimum edema (swollen pericardial tissue or yolk sac), craniofacial defects (eye, snout, jaw), axis curvature, abnormal trunk length, abnormal pigmentation, and mortality.",
+   "kw": [
+    "edema",
+    "craniofacial"
+   ],
+   "info": "Mortality was scored at 24 and 120 hpf, phenotypic alterations at 120 hpf. Otherwise labs were free to collect their usual in-house endpoints.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - DRF study",
+   "q": "Which single exposure condition did each lab use in the DRF?",
+   "a": "Lab A used chorionated embryos with static renewal every 24 h (SR-C), Lab B removed the chorion and used static exposure (S-DC), and Lab C used static exposure of chorionated embryos (S-C).",
+   "kw": [
+    "S-C",
+    "SR-C",
+    "S-DC"
+   ],
+   "info": "For renewal, Lab A withdrew 100 microlitre of media and added 100 microlitre of 1x working solution, repeated 4 times to ensure proper replenishment.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - DRF study",
+   "q": "How many different phenotypic alterations did each lab record?",
+   "a": "Lab A recorded 21, Lab B 9, and Lab C 12 phenotypic alterations.",
+   "kw": [
+    "phenotype scoring"
+   ],
+   "info": "Only phenotypes used in the MalformedAny+Mort@120 calculation are listed in Table 1; the labs' terminologies differ in number, label and definition.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - definitive study design",
+   "q": "What four exposure conditions will the Def study use?",
+   "a": "Static chorionated (S-C), static renewal chorionated (SR-C), static dechorionated (S-DC) and static renewal dechorionated (SR-DC).",
+   "kw": [
+    "Def study"
+   ],
+   "info": "Labs will keep the same strain, embryo numbers per concentration and exposure media as in the DRF; dose selection is informed by the DRF results. Results will appear in a future publication.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - data analysis",
+   "q": "What were the three primary endpoints?",
+   "a": "Mortality@24 (percent mortality at 24 hpf), Mortality@120 (percent mortality at 120 hpf) and MalformedAny+Mort@120 (percent of embryos dead or malformed at 120 hpf).",
+   "kw": [
+    "MalformedAny+Mort@120"
+   ],
+   "info": "An affected embryo is one that is either dead or malformed.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - data analysis",
+   "q": "What is a BMC and why was it used instead of a LOAEL?",
+   "a": "The benchmark concentration is the point of departure of an effect at a pre-defined benchmark response (BMR); unlike a lowest observed adverse effect level it is not restricted to the tested concentrations, which lets results be compared across labs using different dose spacing.",
+   "kw": [
+    "BMC",
+    "BMR",
+    "POD"
+   ],
+   "info": "The BMR is interpreted as the lowest threshold giving the best point estimate of potency given the intrinsic data variance of an endpoint.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - data analysis",
+   "q": "How were BMCs and activity calls actually computed?",
+   "a": "For each plate, 1000 concentration-response curves were generated by bootstrapping the incidences, processed with Curvep (a noise-filtering algorithm detecting monotonic patterns) using an endpoint-specific BMR; if the fraction of non-noise curves f > 0.5 the effect was called active and the BMC plus confidence interval was calculated by a quantile approach.",
+   "kw": [
+    "Curvep",
+    "Rcurvep",
+    "bootstrapping"
+   ],
+   "info": "Implemented in the R package Rcurvep. For noise curves the BMC is set to the highest tested concentration.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - data analysis",
+   "q": "Which statistical tests were used?",
+   "a": "Pairwise Welch's two-sample t-tests on log BMC values, with pairwise Wilcoxon tests when group sizes were at least 6, Shapiro-Wilk for normality, and Bonferroni-adjusted p-values; one-way ANOVA with Tukey post hoc (and a trimmed means test with linear contrasts) for the positive control data.",
+   "kw": [
+    "Welch t-test",
+    "ANOVA"
+   ],
+   "info": "Analyses used the R packages rstatix (version 0.7.2) and WRS2. The Wilcoxon test was not run for small groups because it is deemed uninformative there.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - test substance characteristics",
+   "q": "How broad were the physicochemical properties of the library?",
+   "a": "logP ranged from -3.01 to 6.7 and molecular weights from 44.05 to 873.09.",
+   "kw": [
+    "logP"
+   ],
+   "info": "A parent compound/metabolite pair was included: chlorpyrifos and chlorpyrifos oxon. Substance classes included drugs, flame retardants, fungicides, herbicides, industrial compounds, insecticides, PAHs and preservatives.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - test substance characteristics",
+   "q": "How much prior reference data existed for the substances?",
+   "a": "25 substances had zebrafish embryo data in ToxCast (median logAC50 of 1.06 microM for phenotypic alterations or mortality), 24 had been tested in zebrafish by DTT, 26 had in vivo rodent developmental toxicity studies, and 31 had a vascular disruption evaluation in ToxCast.",
+   "kw": [
+    "ToxCast",
+    "ToxRefDB"
+   ],
+   "info": "Endocrine activity: 3 ER agonists, 9 ER antagonists, 24 with some ER modulation; 7 active for AR binding, 24 with some AR modulation. Activity was obtained from the Integrated Chemical Environment v3.7.1.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - test substance activity",
+   "q": "Which substances were inactive everywhere?",
+   "a": "Six of the 39 test substances were inactive at all three labs: 6-propyl-2-thiouracil, acetaldehyde, caffeine, hydroxyurea, resorcinol and thalidomide.",
+   "kw": [
+    "inactive"
+   ],
+   "info": "All six have relatively low logP values and are therefore relatively soluble in aqueous solutions.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - test substance activity",
+   "q": "Which laboratory generally reported the most potent BMCs?",
+   "a": "Lab A: of the 33 substances active in at least one lab, the BMC was lowest at Lab A for 28 of them; 24 of the 33 were active in all three labs.",
+   "kw": [
+    "BMC",
+    "potency"
+   ],
+   "info": "Atrazine, dibenz(a,h)anthracene, phorate and propofol were active only in Lab A (p < 0.0001 for both Lab A/B and A/C comparisons).",
+   "concl": "Lab A, the only lab using static renewal, systematically produced the most potent results."
+  },
+  {
+   "type": "qa",
+   "section": "Results - test substance activity",
+   "q": "Were any substances most potent elsewhere?",
+   "a": "Four substances had their lowest BMC at Lab C, with aspirin (p < 0.01) and sodium valproate (p < 0.0001) active only there; the only substance most potent at Lab B was the positive control 3,4-dichloroaniline.",
+   "kw": [
+    "aspirin",
+    "sodium valproate"
+   ],
+   "info": "Five substances, including the positive control, were active at the lowest concentration tested at Lab B and would need retesting at lower concentrations for an accurate BMC.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - test substance activity",
+   "q": "How did the DRF results compare with ToxCast zebrafish data?",
+   "a": "Of the 25 substances previously tested in ToxCast, 21 had the same activity call (active versus inactive) in the three laboratories as reported in ToxCast.",
+   "kw": [
+    "concordance"
+   ],
+   "info": "Some discordance may be a concentration issue: amoxicillin was active in ToxCast and at Labs A and C with BMCs above 65 microM, but inactive at Lab B where it was only tested up to 64 microM.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - vehicle control performance",
+   "q": "How did the vehicle control (0.5% DMSO) perform?",
+   "a": "All plates met the requirement of less than 20% mortality at 24 hpf, and only two plates (one in Lab B and one in Lab C) slightly exceeded the 20% threshold at 120 hpf.",
+   "kw": [
+    "DMSO",
+    "vehicle control"
+   ],
+   "info": "Each lab ran 123 plates with 12 vehicle control embryos per plate.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - vehicle control performance",
+   "q": "What differences between labs showed up in the vehicle controls?",
+   "a": "Lab B had more plates with dead embryos at 24 hpf (N = 31 versus 23 for Lab A and 14 for Lab C), while at 120 hpf Lab A had most plates with at least one dead embryo (N = 84 versus 42 for Lab B and 29 for Lab C).",
+   "kw": [
+    "background mortality"
+   ],
+   "info": "Median Mortality@120 was 8.33 for Lab A and 0.00 for Labs B and C. Ten of Lab B's 31 plates had 2 dead embryos at 24 hpf, versus none at Lab C and one plate at Lab A.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - vehicle control performance",
+   "q": "Which lab had the highest background of malformations?",
+   "a": "Lab C: it had 22 plates with three or more affected embryos (MalformedAny+Mort@120), while Lab A had one plate with three and Lab B one with three and one with five.",
+   "kw": [
+    "baseline malformation"
+   ],
+   "info": "In the Discussion the authors state Lab C had 30 plates with more than 20% affected embryos, suggesting possible husbandry or phenotype-recording issues, to be re-examined in the Def study.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - positive control performance",
+   "q": "How were positive control BMCs derived?",
+   "a": "3,4-dichloroaniline was run on every plate and the data were pooled weekly, and each week's pooled data were modelled to derive a BMC.",
+   "kw": [
+    "3,4-dichloroaniline"
+   ],
+   "info": "N = 10 weekly BMCs for Lab A, 7 for Lab B, 9 for Lab C.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - positive control performance",
+   "q": "What were the positive control BMCs for mortality?",
+   "a": "At 24 hpf the median BMCs were 31.79, 5.10 and 22.53 microM in Labs A, B and C; at 120 hpf they were 17.68, 3.16 and 15.21 microM, so the 120 hpf BMC was 1.88-, 1.43- and 1.47-fold more potent respectively.",
+   "kw": [
+    "Mortality@120"
+   ],
+   "info": "The 120 hpf endpoint was significantly more potent than 24 hpf in all labs (p < 0.0001 Lab A, p < 0.001 Lab B, p < 0.05 Lab C).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - positive control performance",
+   "q": "What were the positive control BMCs for the combined endpoint?",
+   "a": "Median MalformedAny+Mort@120 BMCs were 7.82 microM (Lab A), 2.0 microM (Lab B) and 15.93 microM (Lab C), so Lab B was 3.89- and 6.60-fold more potent than Labs A and C (p < 0.0001).",
+   "kw": [
+    "MalformedAny+Mort@120"
+   ],
+   "info": "Lab C showed the most week-to-week variability (BMCs 5.40 to 18.54 microM), which may explain why its combined endpoint did not differ significantly from Mortality@120. Lab B's apparent low variability came from all embryos being affected at the lowest concentration, so it needs retesting lower.",
+   "concl": "The positive control itself behaved very differently across labs, which complicates interpretation."
+  },
+  {
+   "type": "qa",
+   "section": "Results - reproducibility of duplicates",
+   "q": "Which substances were run as blinded duplicates and how?",
+   "a": "Aldicarb, bisphenol A and valproic acid; each lab screened each substance twice with three plates per run, giving six BMC values per substance per lab.",
+   "kw": [
+    "intralaboratory reproducibility"
+   ],
+   "info": "This allows both intralaboratory and interlaboratory reproducibility to be assessed.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - reproducibility of duplicates",
+   "q": "How reproducible was bisphenol A?",
+   "a": "Very reproducible: for Mortality@120 it was active in all plates, all duplicates and all three laboratories with comparable BMCs (around 40.54 microM at Lab A, 46.38-79.16 at Lab B, 17.47-38.18 at Lab C).",
+   "kw": [
+    "bisphenol A"
+   ],
+   "info": "For MalformedAny+Mort@120 the BMCs were about 8.10-14.37 (Lab A), 32.86-40.29 (Lab B) and 14.48-45.73 microM (Lab C).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - reproducibility of duplicates",
+   "q": "What happened with valproic acid?",
+   "a": "It was the least consistent: potently active in all six plates at Lab C (BMC 0.98 to 20.94 microM), inactive at Lab B, and inconclusive at Lab A where duplicate 1 was active (46.65-58.17 microM) but duplicate 2 was inactive in all plates.",
+   "kw": [
+    "valproic acid"
+   ],
+   "info": "Lab C was also the only lab recording mortality for valproic acid, with BMCs varying from 3.63 to 38.18 microM between plates. The duplicate difference was significant for valproic acid in Lab A (p < 0.01).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - reproducibility of duplicates",
+   "q": "What about aldicarb?",
+   "a": "Aldicarb produced phenotypic alterations at all three labs at similar concentrations (BMCs roughly 0.53 to 3.58 microM) but produced mortality only at Lab A and only at high concentrations (around 86-90 microM).",
+   "kw": [
+    "aldicarb"
+   ],
+   "info": "The duplicate difference was significant for aldicarb in Lab B (p < 0.05); adding phenotypic alterations to mortality generally produced more potent BMCs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - interlaboratory variability",
+   "q": "How was potency ranking compared across labs?",
+   "a": "Using the MalformedAny+Mort@120 median BMCs of the 24 substances active in all three labs, ranks were generated per laboratory and visualized as a bump chart (Figure 5).",
+   "kw": [
+    "potency ranking"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - interlaboratory variability",
+   "q": "Which substances were most consistently potent?",
+   "a": "By average rank across the three labs: ziram (mean 1.33), rotenone (2.67), chlorpyrifos oxon (3.67), abamectin (3.67) and pentachlorophenol (5.00).",
+   "kw": [
+    "ziram",
+    "rotenone"
+   ],
+   "info": "The least potent across labs were pyriproxyfen (22.67), iprodione (22.00) and bisphenol A (20.33).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - interlaboratory variability",
+   "q": "Which substances had the most and least variable ranks?",
+   "a": "Least variable by SD of ranks: ziram (SD = 0), rotenone (0.58), diethylstilbestrol (0.58), triclosan (0.58) and pentachlorophenol (1.00); most variable: 3,4-dichloroaniline (7.51), chlorpyrifos (7.21), paclobutrazol (6.43), bis(tributyltin)oxide (5.86) and fluazifop-butyl (5.51).",
+   "kw": [
+    "rank SD"
+   ],
+   "info": "Paclobutrazol for example ranked 7th, 5th and 17th at Labs A, B and C.",
+   "concl": "The in-house protocols produce a realistic picture of intralab and interlab variability."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "How does the agreement compare with other toxicology tests?",
+   "a": "30 of 39 substances (33 of 42 including duplicates, 78.6%) had the same activity call in all three labs, while Karmaus et al. reported that replicate rat oral LD50 studies produced the same hazard categorization only about 60% of the time.",
+   "kw": [
+    "LD50",
+    "reproducibility"
+   ],
+   "info": "This is also consistent with Beekhuijzen et al., who concluded that activity calls are generally consistent across labs while reported potencies vary with experimental design.",
+   "concl": "The zebrafish embryo model's across-lab agreement on activity calls compares favourably with an accepted regulatory in vivo test."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why was it surprising that 3,4-dichloroaniline was most potent at Lab B?",
+   "a": "Schiwy et al. showed 3,4-dichloroaniline rapidly dissipates over 24 h, so static renewal (Lab A) would be expected to give greater potency, but it did not; Lab B was the only lab to remove the chorion, which may instead explain the potency.",
+   "kw": [
+    "3,4-dichloroaniline",
+    "dechorionation"
+   ],
+   "info": "The authors also suggest the first 24 h may be a critical exposure window for this chemical, or that other methodological differences account for it.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What other protocol differences beyond chorion and renewal could matter?",
+   "a": "Zebrafish strain, exposure apparatus, method of chemical preparation and delivery, phenotypes scored and the scoring system.",
+   "kw": [
+    "strain",
+    "digital dispensing"
+   ],
+   "info": "Truong et al. showed digital dispensing gives greater reproducibility than pipet delivery; in this study one lab used digital dispensing and the others pipetting. Two labs used AB, one Tropical 5D; strain effects are documented for ethanol exposure.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What was the problem with phenotype terminology?",
+   "a": "Each lab used its own terms, differing in number, label and definition; for the requested craniofacial endpoint Lab A measured five phenotypes none labelled craniofacial, Lab B reported a single composite craniofacial phenotype, and Lab C reported five with craniofacial in the label.",
+   "kw": [
+    "ontology"
+   ],
+   "info": "Phenotypes were discussed with the labs and mapped to standard terms using the EBI Ontology Search site. Thessen et al. showed that standardized terminology increases agreement and repeatability between laboratories.",
+   "concl": "Greater uniformity in phenotype definition and terminology should foster broader acceptance of the model."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What limitation do the authors place on the conclusions of this paper?",
+   "a": "They state that conclusions and recommendations for protocol harmonization are not advised based on this study design, and that such discussion points will be generated after the Def study results are reviewed.",
+   "kw": [
+    "limitation"
+   ],
+   "info": "The DRF deliberately let labs use in-house protocols, so chorion status and renewal were confounded with strain, media and delivery method.",
+   "concl": "The DRF demonstrates the scale of variability but cannot attribute it to specific parameters."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What will the definitive study deliver?",
+   "a": "It will (1) confirm and quantify whether chorion status and media renewal notably affect chemical potency, (2) give a more robust assessment of within- and across-lab variability as a baseline for harmonization, (3) give insight into chemical-specific phenotypes for mechanistic research, and (4) use standardized ontology terms for cross-lab phenotype comparison.",
+   "kw": [
+    "Def study",
+    "ontology"
+   ],
+   "info": "The ultimate aim is a foundation for discussions on protocol harmonization and broader adoption of the model by the toxicology community.",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Results - test substance activity",
+   "text": "Lab A (static renewal, chorion on) gave the lowest BMC for 28 of 33 active substances, but renewal is confounded with strain, media and lab technique in the DRF - the Def study is the place to check whether renewal alone drives this."
+  },
+  {
+   "type": "note",
+   "section": "Discussion",
+   "text": "Why was valproic acid potently active only at Lab C (static, chorion on) while the labs with renewal or dechorionation saw nothing? The authors say it is unclear; worth revisiting once the Def data are published."
+  },
+  {
+   "type": "note",
+   "section": "Methods - data analysis",
+   "text": "Look up Hsieh et al. 2023 (Toxics 11, 407) for the SEAZIT data analysis pipeline, the dose spacing used by each lab, and how the lab-specific phenotype lists were aligned."
+  }
+ ]
+}

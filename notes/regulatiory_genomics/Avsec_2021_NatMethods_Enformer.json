@@ -1,0 +1,561 @@
+{
+ "id": "Avsec_2021",
+ "title": "Effective gene expression prediction from sequence by integrating long-range interactions",
+ "link": "https://doi.org/10.1038/s41592-021-01252-x",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/regulatiory_genomics/Avsec_2021_NatMethods_Enformer.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is Enformer and what does it do?",
+   "a": "Enformer is a deep learning architecture that predicts gene expression and chromatin states from DNA sequence alone. It integrates information from long-range interactions, up to 100 kb away in the genome.",
+   "kw": [
+    "Enformer",
+    "deep learning"
+   ],
+   "info": "The name combines enhancer and transformer. Authors are from DeepMind, Calico Life Sciences and Google.",
+   "concl": "Predicts gene expression from sequence more accurately than earlier models because it can use distal elements."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "Which downstream tasks did the better expression prediction improve?",
+   "a": "Variant effect prediction on gene expression, for both natural genetic variants (eQTLs) and saturation mutagenesis measured by MPRAs. Enformer also predicted enhancer-promoter interactions from sequence about as well as methods that take experimental data as input.",
+   "kw": [
+    "variant effect prediction",
+    "MPRA",
+    "eQTL"
+   ],
+   "info": "",
+   "concl": "The authors expect this to help fine-map human disease associations and to give a framework for interpreting cis-regulatory evolution."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why are sequence-to-expression models useful in human genetics?",
+   "a": "They can help explain how noncoding variants associated with disease affect transcriptional regulation. Population association studies are often limited to common variants and have trouble separating causality from association because of linkage disequilibrium (LD).",
+   "kw": [
+    "linkage disequilibrium",
+    "noncoding variants"
+   ],
+   "info": "Experimental validation is laborious and limited to cell types or tissues that can be reproduced in the lab, so testing every variant of interest in the relevant context is not feasible.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What was the main limitation of the previous best models, like Basenji2 and ExPecto?",
+   "a": "They are deep convolutional neural networks (CNNs) that can only use sequence elements up to about 20 kb from the TSS. Convolutions are local, which limits information flow between distal elements.",
+   "kw": [
+    "CNN",
+    "Basenji2",
+    "ExPecto"
+   ],
+   "info": "Many enhancers, repressors and insulators can act on gene expression from much further away than 20 kb.",
+   "concl": "Getting more information flow between distal elements was the gap this paper set out to fill."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How did the authors frame the machine learning problem?",
+   "a": "As multitask prediction of thousands of epigenetic and transcriptional datasets across long DNA sequences. They trained on most of the human and mouse genomes and tested on held-out sequences.",
+   "kw": [
+    "multitask learning"
+   ],
+   "info": "Benchmarks included CRISPRi enhancer assays, direct mutagenesis assays (MPRA) and population eQTL studies.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Enformer improves gene expression prediction",
+   "q": "What is a transformer, and why does it help with long-range regulation?",
+   "a": "A transformer is built from attention layers. These layers update each position by taking a weighted sum over the representations of all other positions, with weights that depend on the content and on the distance between positions. Because every position attends directly to every other position, information flows easily between distal elements, for example from an enhancer to a TSS.",
+   "kw": [
+    "transformer",
+    "self-attention"
+   ],
+   "info": "Convolutional layers need many stacked layers to reach distal elements because each layer only sees a local receptive field. Transformers were first developed for natural language processing (NLP).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Enformer improves gene expression prediction",
+   "q": "How large is Enformer's receptive field, and why does it matter?",
+   "a": "Enformer reaches elements up to 100 kb away, compared with 20 kb for Basenji2 and ExPecto. Based on high-confidence enhancer-gene pairs, this raises the share of relevant enhancers the model can see from 47% (<20 kb) to 84% (<100 kb).",
+   "kw": [
+    "receptive field"
+   ],
+   "info": "The figure legend describes this as a five times larger receptive field.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Enformer improves gene expression prediction",
+   "q": "How much better is Enformer than Basenji2 at predicting CAGE expression?",
+   "a": "Mean correlation for CAGE at the TSS of human protein-coding genes rose from 0.81 to 0.85. That gain is twice the gain from Basenji1 to Basenji2, and it closes one-third of the gap to experimental-level accuracy, which is estimated at 0.94 from replicates.",
+   "kw": [
+    "CAGE",
+    "Basenji2"
+   ],
+   "info": "Exact values in Fig. 1b across genes: 0.849 versus 0.808. Across CAGE experiments (tissue specificity), the gain was larger for high-variance genes. Enformer was significantly better in all comparisons (paired Wilcoxon P < 1e-38).",
+   "concl": "Enformer predicts gene expression from sequence better, including tissue and cell-type specificity."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Enformer improves gene expression prediction",
+   "q": "Did the improvement hold across assay types?",
+   "a": "Yes. Enformer beat Basenji2 for all four track types on held-out chromosomes: CAGE, histone ChIP, TF ChIP and DNase/ATAC. The gain was largest for CAGE, possibly because tissue-specific expression depends strongly on distal elements.",
+   "kw": [
+    "CAGE",
+    "ChIP-seq",
+    "DNase"
+   ],
+   "info": "Fig. 1c shows Pearson correlation across all 128-bp bins for 5,313 human tracks. Approximate Enformer vs Basenji2 means from the figure: CAGE 0.459 vs 0.398 or so. The figure numbers are hard to pair with panels in the extracted text, so check the figure.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Enformer improves gene expression prediction",
+   "q": "How does Enformer compare with ExPecto on RNA-seq expression?",
+   "a": "Enformer was more accurate both across genes (Spearman r 0.850 vs 0.812) and across tissues (0.451 vs 0.368).",
+   "kw": [
+    "ExPecto",
+    "RNA-seq"
+   ],
+   "info": "For this comparison, a linear model was trained on top of Enformer CAGE predictions, and Enformer was retrained on human only using the same training chromosomes as ExPecto (Extended Data Fig. 4).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Enformer improves gene expression prediction",
+   "q": "How did they show that the attention layers themselves cause the improvement?",
+   "a": "In an ablation, they replaced the attention layers with dilated convolutions and tuned the learning rate. Attention beat dilated convolutions across all model sizes, layer counts and training set sizes. Restricting Enformer's receptive field to Basenji2's (local instead of global attention) caused a large performance drop.",
+   "kw": [
+    "ablation",
+    "dilated convolutions"
+   ],
+   "info": "Adding parameters also improved performance, consistent with trends in NLP. The ablation models were limited by TPU memory.",
+   "concl": "Attention layers suit gene expression prediction better than dilated convolutions, and the large receptive field is crucial."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Enformer improves gene expression prediction",
+   "q": "Why does Enformer use custom relative positional encodings?",
+   "a": "They make it easier to tell proximal from distal regulatory elements and upstream from downstream of the TSS. Both properties noticeably improved performance over the standard relative basis functions and absolute positional encodings used in NLP.",
+   "kw": [
+    "positional encoding"
+   ],
+   "info": "Extended Data Fig. 6: models using only symmetric basis functions, with no directionality, performed much worse. The authors suggest the custom functions better capture how enhancer importance falls with distance.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Enformer attends to cell-type-specific enhancers",
+   "q": "Which contribution scores did they use to see which sequences Enformer relies on?",
+   "a": "Input gradients (gradient x input), attention weights and in silico mutagenesis (ISM). Gradient x input and ISM are cell-type-specific because they are computed for one output CAGE track, such as K562. Attention weights are internal to the model and shared across all outputs.",
+   "kw": [
+    "gradient x input",
+    "attention weights",
+    "ISM"
+   ],
+   "info": "Contribution scores highlight which input sequences are most predictive of a given gene's expression.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Enformer attends to cell-type-specific enhancers",
+   "q": "What did the contribution scores show at genes with CRISPRi-validated enhancers?",
+   "a": "They correlated with H3K27ac and highlighted both local promoters and distal enhancers more than 20 kb away. Basenji2's scores were zero beyond 20 kb from the TSS, so it missed several enhancers.",
+   "kw": [
+    "H3K27ac",
+    "HNRNPA1"
+   ],
+   "info": "The example in Fig. 2a is the HNRNPA1 locus in K562 using the Fulco et al. enhancers.",
+   "concl": "Enformer looks at biologically relevant regions, and its contribution scores could be used to prioritize enhancers."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Enformer attends to cell-type-specific enhancers",
+   "q": "Which data did they use to test enhancer-gene linking?",
+   "a": "Two large CRISPRi studies in K562 cells (Gasperini et al. and Fulco et al.). Together they suppressed more than 10,000 candidate enhancers and measured the effect on gene expression.",
+   "kw": [
+    "CRISPRi",
+    "K562",
+    "enhancer-gene linking"
+   ],
+   "info": "Linking candidate enhancers to target genes is an unsolved problem. Computational models have historically had low accuracy because of noisy labels and class imbalance. Imbalance is about 1:10 in Gasperini and 1:4 in Fulco.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Enformer attends to cell-type-specific enhancers",
+   "q": "How well did Enformer prioritize validated enhancer-gene pairs?",
+   "a": "Better than Basenji2 or random scores at almost all distances and for all contribution score types. It was comparable to, and sometimes better than, the ABC score, even though ABC uses experimental data (Hi-C and H3K27ac) and Enformer uses only DNA sequence.",
+   "kw": [
+    "ABC score",
+    "auPRC"
+   ],
+   "info": "Enformer was never trained to find enhancers explicitly, so it can also be applied to sequence variants that lack experimental data. Performance was measured as auPRC across four distance bins (0-3, 3-12.5, 12.5-34.5, 34.5-131 kb).",
+   "concl": "Enformer contribution scores work for prioritizing candidate enhancers in the cell types used for training."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Enformer attends to cell-type-specific enhancers",
+   "q": "Did cell-type-specific contribution scores beat cell-type-agnostic ones?",
+   "a": "Yes. Cell-type-specific scores prioritized enhancers better, which suggests the model uses different enhancer sequences in different cell types.",
+   "kw": [
+    "cell-type specificity"
+   ],
+   "info": "Extended Data Fig. 7c.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Enformer attends to cell-type-specific enhancers",
+   "q": "Did Enformer learn anything about insulators and TAD boundaries?",
+   "a": "Yes. Across 1,500 sequences centred on TAD boundaries, Enformer paid more attention to the boundaries than to random positions (P = 1e-133) and less attention across them (P = 1e-60). Attention within TADs barely differed from random sequences (P = 0.04).",
+   "kw": [
+    "TAD",
+    "insulator",
+    "CTCF"
+   ],
+   "info": "They used attention matrices because these were cheaper to compute than input gradients given the many output targets. Comparisons were made against 1,500 validation sequences with no particular centring, using a two-sided Mann-Whitney U test. The figure legend calls the within-TAD difference not significant, although the panel shows P = 0.04.",
+   "concl": "The model learned the role of insulators in blocking information flow between genomic compartments."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Enformer attends to cell-type-specific enhancers",
+   "q": "Which motif did Enformer use at TAD boundaries?",
+   "a": "CTCF was one of the key motifs at TAD boundaries for DNase and CAGE predictions. It appeared with both positive and negative contribution scores.",
+   "kw": [
+    "CTCF",
+    "TF-MoDISco"
+   ],
+   "info": "Motifs were found with TF-MoDISco on gradient x input scores and matched to HOCOMOCO v11 with Tomtom (q < 1e-5, at least 200 seqlets).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Enformer improves variant effect prediction on eQTL data",
+   "q": "What is SLDP regression, and why was it used?",
+   "a": "Signed linkage disequilibrium profile (SLDP) regression measures genome-wide concordance between signed variant annotations (here, model predictions) and GWAS-style summary statistics (here, GTEx eQTLs) while accounting for LD.",
+   "kw": [
+    "SLDP",
+    "GTEx",
+    "LD"
+   ],
+   "info": "LD transfers the causal eQTL's effect to nearby co-occurring variants, which makes direct validation hard.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Enformer improves variant effect prediction on eQTL data",
+   "q": "How did Enformer compare with Basenji2 in the SLDP analysis?",
+   "a": "For 379 of 648 CAGE datasets (59.4%), the maximum SLDP Z-score across GTEx tissues was higher with Enformer. For 228 datasets it rose by more than one s.d., versus 46 where it fell by that much. The average maximum Z-score went from 6.3 to 6.9.",
+   "kw": [
+    "SLDP",
+    "Z-score"
+   ],
+   "info": "The paper is inconsistent: the main text says 648 CAGE datasets, while the figure legend and Methods say 638 CAGE samples. Binomial test P = 1.2e-6. Increases are not expected for CAGE samples with no matching GTEx tissue.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Enformer improves variant effect prediction on eQTL data",
+   "q": "Did the eQTL predictions become more tissue-specific?",
+   "a": "Yes. The top-ranked CAGE sample matched the GTEx tissue more closely, for example muscle samples for GTEx skeletal muscle and adipose samples for subcutaneous adipose. Enformer's DNase variant predictions also showed greater SLDP concordance with GTEx than DeepSEA Beluga, the model used in ExPecto.",
+   "kw": [
+    "DeepSEA Beluga",
+    "tissue specificity"
+   ],
+   "info": "Against DeepSEA, 100 matched DNase datasets were compared, and Enformer Z-scores were higher for 60.8% of pairs. Fibroblast DNase samples scored highest and improved most for GTEx fibroblasts.",
+   "concl": "Variant predictions mainly improve for samples whose cell-type composition is similar."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Enformer improves variant effect prediction on eQTL data",
+   "q": "How did they test whether Enformer can identify causal eQTL variants?",
+   "a": "For each tissue they set up a classification task: likely causal variants from SuSiE fine-mapping (causal probability > 0.9) versus likely spurious eQTLs (< 0.01), matched for the eGene where possible. Each variant was represented by its reference-minus-alternative prediction difference across all 5,313 human tracks, and a random forest was trained on these features.",
+   "kw": [
+    "SuSiE",
+    "fine-mapping",
+    "random forest"
+   ],
+   "info": "GTEx v8 fine-mapping was used. Positive variants ranged from 166 (substantia nigra) to 2,740 (tibial nerve).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Enformer improves variant effect prediction on eQTL data",
+   "q": "How did Enformer do at classifying fine-mapped GTEx eQTLs?",
+   "a": "Enformer features gave a more accurate classifier than Basenji2 features in 47 of 48 GTEx tissues, raising mean auROC from 0.729 to 0.747. The gain held at all distances from the TSS.",
+   "kw": [
+    "auROC",
+    "GTEx"
+   ],
+   "info": "Four TSS distance bins: <3 kb, 3-12 kb, 12-35 kb, >35 kb (one-sided paired Wilcoxon P < 1e-4). Enformer also predicted the direction of expression change of fine-mapped eQTLs better than Basenji2.",
+   "concl": "Enformer not only handles long-range enhancer variants better but also parses promoters and short-range enhancers better."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Enformer improves variant effect prediction on eQTL data",
+   "q": "What is the NLRC5 example?",
+   "a": "rs11644125 lies in an intron about 35 kb downstream of the NLRC5 TSS and is fine-mapped as likely causal for monocyte and lymphocyte counts. The minor T allele lowers NLRC5 expression in whole blood, and Enformer correctly predicts lower expression in relevant CAGE samples such as PBMCs. ISM showed that the variant disrupts an SP1 motif.",
+   "kw": [
+    "NLRC5",
+    "SP1",
+    "rs11644125"
+   ],
+   "info": "NLRC5 is involved in viral immunity and the cytokine response. The variant's causal probability is >0.99 in UK Biobank fine-mapping. The Enformer eQTL probability for this variant rose relative to Basenji2.",
+   "concl": "Enformer proposes a mechanism: perturbed SP1 binding in hematopoietic cells changes NLRC5 expression."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Enformer improves MPRA mutation effect prediction",
+   "q": "Which dataset did they use for the MPRA benchmark?",
+   "a": "Saturation mutagenesis MPRAs that measured the effects of variants in several enhancers and promoters across various cell types. They used the training and test sets from the CAGI5 competition, so they could compare directly with other groups' submissions.",
+   "kw": [
+    "MPRA",
+    "saturation mutagenesis",
+    "CAGI5"
+   ],
+   "info": "Competing approaches included deltaSVM, CADD, and regression models combining conservation with DeepBind and DeepSEA predictions (Groups 3, 5 and 7). The benchmark covered 15 loci, including LDLR, TERT, HBB, MYC, F9, SORT1 and IRF4.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Enformer improves MPRA mutation effect prediction",
+   "q": "Which two ways of using Enformer did they compare on the MPRA data?",
+   "a": "(1) Lasso regression trained per gene on all 5,313 reference-minus-alternative features. (2) A training-free summary statistic built from preselected cell-type-matched or cell-type-agnostic CAGE and DNase features.",
+   "kw": [
+    "lasso regression"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Enformer improves MPRA mutation effect prediction",
+   "q": "How did Enformer perform on the CAGI5 MPRA benchmark?",
+   "a": "Lasso on Enformer features had the best average correlation across loci of all seven competition submissions it was compared with, and it beat the winning team, Group 3 (P = 0.002, paired one-sided Mann-Whitney U test). The training-free Enformer scores performed about as well and also beat the other submissions, including deltaSVM trained on matched-cell-type DNase and H3K4me1 data.",
+   "kw": [
+    "CAGI5",
+    "deltaSVM"
+   ],
+   "info": "Average correlations from Fig. 4b: about 0.564 for Enformer lasso versus 0.452 for Group 3. Treat these as approximate, because the values come from figure text.",
+   "concl": "Enformer gives better noncoding variant effect predictions, even without additional training."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Enformer improves MPRA mutation effect prediction",
+   "q": "What happened at the LDLR promoter?",
+   "a": "Training-free Enformer captured the effects of two of the four TF binding sites, plus an extra site with smaller but still significant effects. deltaSVM caught only one site and missed the other three, giving about 50% lower Pearson and Spearman correlations than Enformer.",
+   "kw": [
+    "LDLR",
+    "deltaSVM"
+   ],
+   "info": "From the figure: Enformer (DNase, cell-type agnostic) r = 0.62, rho = 0.42, versus deltaSVM r = 0.26, rho = 0.21. Two significant elements match known motifs, and the two unknown ones partly resemble SP1.",
+   "concl": "Cell-type-matched predictions mirrored agnostic ones, so the detected sites probably bind general TFs present in most cell types."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What advantages do the authors claim for a sequence-only model over other variant effect predictors?",
+   "a": "(1) It gives signed predictions, so it can tell activating from repressive mutations. (2) It does not rely on conservation, so it is not limited to conserved enhancers, which are a small fraction of all enhancers. (3) It can score arbitrary sequences, which enables design of synthetic, cell-type-specific enhancers.",
+   "kw": [
+    "signed prediction",
+    "conservation"
+   ],
+   "info": "",
+   "concl": "This opens ways to study disease-linked variants and enhancer biology in development and evolution."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What are the main limitations of Enformer?",
+   "a": "It can only predict for the cell types and assays in its training data and cannot generalize to new ones. CRISPR and MPRA datasets are still too small to use for training, so they only served for evaluation.",
+   "kw": [
+    "limitations"
+   ],
+   "info": "Extended Data Fig. 10 shows that both Enformer and Basenji2 struggle to predict eQTL sign for variants beyond the promoter (TSS distance >1,000 bp). Fold changes between highly correlated CAGE samples are also harder to predict.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "How do the authors suggest improving the model further?",
+   "a": "Use higher-resolution, higher-quality target tracks and data from more organisms; combine Enformer with models that predict 3D DNA contacts from sequence; learn representations of cell types and assays; train on growing CRISPR and MPRA datasets; and scale up with more efficient transformers and better hardware.",
+   "kw": [
+    "3D genome",
+    "future work"
+   ],
+   "info": "Proposed applications include fine-mapping existing GWAS, prioritizing rare or de novo variants in rare disorders, and imputing regulatory activity across species to study cis-regulatory evolution.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Model architecture",
+   "q": "What are the main parts of the Enformer architecture?",
+   "a": "(1) Seven convolutional blocks with pooling, (2) 11 transformer blocks, and (3) a cropping layer followed by pointwise convolutions that branch into two organism-specific heads (human and mouse).",
+   "kw": [
+    "architecture"
+   ],
+   "info": "Differences from Basenji2: transformer blocks instead of dilated convolutions, attention pooling instead of max pooling, twice as many channels, and a 1.5 times longer input (197 kb instead of 131 kb).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Model architecture",
+   "q": "What are Enformer's inputs and outputs?",
+   "a": "Input is a one-hot-encoded DNA sequence of 196,608 bp. Output is 5,313 human or 1,643 mouse tracks, each 896 bins of 128 bp covering 114,688 bp.",
+   "kw": [
+    "one-hot encoding",
+    "128-bp bins"
+   ],
+   "info": "N is encoded as [0,0,0,0]. The conv tower reduces 196,608 bp to 1,536 positions of 128 bp each. Cropping removes 320 positions on each side, because the edges can only see regulatory elements on one side.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Model architecture",
+   "q": "Why does Enformer work at 128-bp resolution?",
+   "a": "128 bp is roughly the length of a well-studied regulatory element with several motifs, and it is a suitable bin size for aggregating the experimental data. Finer resolution would make the sequence entering the quadratic-cost attention longer, which is intractable on current hardware.",
+   "kw": [
+    "resolution"
+   ],
+   "info": "The conv tower acts like word embedding in NLP and builds in the assumption that adjacent nucleotides work together in motifs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Model architecture",
+   "q": "What are the multi-head attention settings and positional encodings?",
+   "a": "Eight heads, value size 192, key/query size 64. Relative positional encodings in the Transformer-XL formulation use 192 basis functions from three classes (exponential, central mask, gamma), each with symmetric and asymmetric versions (32 + 32 per class).",
+   "kw": [
+    "multi-head attention",
+    "Transformer-XL"
+   ],
+   "info": "The asymmetric versions, sign(x) times f(|x|), give directionality (upstream vs downstream). Dropout was 0.01 on positional features and 0.05 on the attention matrix. Attention pooling uses window 2 and stride 2, initialized to behave like max pooling.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Model training and evaluation",
+   "q": "How were the training, validation and test sets built to avoid leakage between human and mouse?",
+   "a": "Both genomes were cut into 1 Mb regions. Regions were linked in a bipartite graph when they shared >100 kb of aligning sequence in the hg38-mm10 syntenic net, and connected components were randomly assigned to training, validation or test.",
+   "kw": [
+    "data split",
+    "synteny"
+   ],
+   "info": "Targets, intervals and the Poisson negative log-likelihood loss were the same as for Basenji2. Human: 34,021 training, 2,213 validation and 1,937 test sequences. Mouse: 29,295, 2,209 and 2,017.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Model training and evaluation",
+   "q": "Which tracks were in the training data?",
+   "a": "Human: 2,131 TF ChIP-seq, 1,860 histone ChIP-seq, 684 DNase/ATAC-seq and 638 CAGE tracks (5,313 total). Mouse: 308 TF ChIP-seq, 750 histone ChIP-seq, 228 DNase/ATAC-seq and 357 CAGE tracks (1,643 total).",
+   "kw": [
+    "CAGE",
+    "ChIP-seq",
+    "ATAC-seq"
+   ],
+   "info": "The Basenji2 dataset was extended from 131,072 to 196,608 bp of input using hg38.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Model training and evaluation",
+   "q": "What were the training details?",
+   "a": "Built in Sonnet v2 and TensorFlow 2.4.0 and trained on 64 TPU v3 cores with batch size 64 for 150,000 steps (about 3 days), alternating human and mouse batches. They used Adam with learning rate 0.0005 (5,000-step linear warmup) and gradient clipping at global norm 0.2, then fine-tuned on human data for 30,000 steps at learning rate 0.0001.",
+   "kw": [
+    "TensorFlow",
+    "Sonnet",
+    "TPU"
+   ],
+   "info": "Augmentation: random shifts of up to 3 bp and reverse-complementing. Test-time augmentation averaged 8 augmented sequences. The ablation models used 768 channels, 131 kb input and 500,000 steps.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Model training and evaluation",
+   "q": "How was gene-level CAGE expression evaluated?",
+   "a": "Observed and predicted CAGE counts were summed over all unique TSSs of a gene, using the bin overlapping each TSS plus one neighbouring bin on each side. The values were log(1+x)-transformed and standardized, then Pearson correlation was computed across genes per experiment (main metric) or across experiments per gene.",
+   "kw": [
+    "Pearson correlation",
+    "evaluation"
+   ],
+   "info": "The test set was used only once, to make Fig. 1, and never during model development.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Enhancer prioritization",
+   "q": "How were the enhancer-gene scores computed?",
+   "a": "The gene's major TSS was taken as the highest predicted K562 CAGE value. Gradient x input and attention scores were summed over a 2-kb window centred on the enhancer. ISM was the absolute change in K562 CAGE at the TSS when the 2-kb enhancer was replaced by random sequence.",
+   "kw": [
+    "gradient x input",
+    "ISM",
+    "auPRC"
+   ],
+   "info": "Gasperini et al. measured expression by scRNA-seq and Fulco et al. by Flow-FISH. Coordinates were lifted from hg19 to hg38. For the ABC reimplementation they used K562 H3K27ac and DNase from ENCODE. A fixed 2-kb window worked better than the original ~500 bp, and H3K27ac/distance alone was a good proxy for ABC.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Variant effect scoring",
+   "q": "How did they score a genetic variant with Enformer?",
+   "a": "They ran the model on the reference and the alternative allele, took the difference and summed it across the sequence, giving one signed score per training dataset. Scores were averaged over forward and reverse-complement sequences and small shifts.",
+   "kw": [
+    "variant scoring"
+   ],
+   "info": "All 1000 Genomes SNPs were scored for SLDP with GTEx v7a (48 tissues). For MPRA, the difference was summed over four flanking bins (512 bp) after log(1+x) transformation, and lasso lambda was chosen by 10-fold CV with cv.glmnet in R.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Variant effect scoring",
+   "q": "How were the fine-mapped eQTL classifiers set up?",
+   "a": "Positives had SuSiE PIP > 0.9. Negatives had PIP < 0.01 with |Z| > 4 for the same gene, or |Z| > 6 genome-wide if no same-gene variant existed. Per-tissue random forests (scikit-learn 0.22, defaults, max features log2 of the total) were run with 8-fold CV repeated 100 times.",
+   "kw": [
+    "random forest",
+    "scikit-learn",
+    "SuSiE"
+   ],
+   "info": "Model comparisons used the 8 x 100 test-set auROCs. For the sign analysis, FANTOM5 CAGE samples were matched to GTEx tissues by hand.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Code and data availability",
+   "q": "Where can the model and the precomputed predictions be found?",
+   "a": "Code is on GitHub (deepmind-research/enformer) under Apache 2.0, the pretrained model is on TF-Hub, and layer components are in the Basenji repository. Variant effect predictions for all frequent 1000 Genomes variants (MAF > 0.5%) were released, compressed by PCA into 20 scores.",
+   "kw": [
+    "TF-Hub",
+    "1000 Genomes"
+   ],
+   "info": "The 20 PCA scores kept files under 1 GB for 10 M variants instead of 100 GB, and still gave a GTEx fine-mapping auROC of 0.743 versus 0.747 with all features.",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Discussion",
+   "text": "Enformer only predicts for human and mouse cell types in its training set. How well would it, or cross-species imputation as the authors suggest, work for cis-regulatory evolution in fish such as cavefish versus surface fish?"
+  },
+  {
+   "type": "note",
+   "section": "Discussion",
+   "text": "Both models struggle to predict the sign of eQTL effects beyond the promoter (>1 kb from the TSS), so distal variant interpretation is still weak despite the larger receptive field."
+  },
+  {
+   "type": "note",
+   "section": "Results - Enformer attends to cell-type-specific enhancers",
+   "text": "CTCF motifs at TAD boundaries had both positive and negative contribution scores. Worth going back to how insulator activity is represented in the model."
+  }
+ ]
+}

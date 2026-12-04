@@ -1,0 +1,478 @@
+{
+ "id": "Xu_2024",
+ "title": "Using clusterProfiler to characterize multiomics data",
+ "link": "https://doi.org/10.1038/s41596-024-01020-z",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/general/Xu_2024_NatProtoc_clusterProfiler_multiomics.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is clusterProfiler and what does this protocol cover?",
+   "a": "clusterProfiler is a Bioconductor R package for functional enrichment analysis of omics data, using over-representation analysis (ORA) and gene set enrichment analysis (GSEA) against databases such as GO and KEGG. The protocol shows three applications: integrating metabolomics and metagenomics, finding and characterizing transcription factors under stress, and annotating cell types in single-cell data.",
+   "kw": [
+    "clusterProfiler",
+    "ORA",
+    "GSEA"
+   ],
+   "info": "The authors say the computational steps of each example take about 2 min. The Timing section gives Procedure 3 as about 167 s, so this is approximate.",
+   "concl": "One tool and one interface can cover enrichment for very different omics types and species."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is functional enrichment analysis?",
+   "a": "A computational approach that tests whether specific gene lists or gene sets are associated with certain biological functions, pathways or classifications. It is commonly used to find patterns in gene expression, protein expression or other large-scale data.",
+   "kw": [
+    "functional enrichment"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is over-representation analysis (ORA)?",
+   "a": "ORA takes a predefined list of genes, for example significant DEGs, and tests which functions or pathways appear in it more often than expected given the whole genome or a reference set. It is best suited to genes with substantial effects.",
+   "kw": [
+    "ORA",
+    "DEGs"
+   ],
+   "info": "Box 1: ORA uses Fisher's exact test. The input can be DEGs, single-cell marker genes or proteins from immunoprecipitation interactions.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is gene set enrichment analysis (GSEA) and how does it differ from ORA?",
+   "a": "GSEA uses the whole ranked expression profile instead of a cut-off gene list. It tests whether the members of a gene set cluster at the top or the bottom of the ranking, which tells you whether the set is activated or suppressed.",
+   "kw": [
+    "GSEA",
+    "ranked gene list"
+   ],
+   "info": "The ranking can be by log2 fold change, t statistic or P value. GSEA can detect pathways where every gene changes only a little but the changes are consistent, so it does not depend only on DEGs.",
+   "concl": "Use ORA when you have a list of genes of interest. Use GSEA when you have a full ranked list."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What gap do the authors say clusterProfiler fills?",
+   "a": "Many enrichment tools are limited to conventional pathway enrichment in mainstream scenarios, such as stimulus responses, common signaling pathways and general disease mechanisms. clusterProfiler combines ORA and GSEA and lets users plug in custom databases and annotations, so it can reach newer areas such as single-cell cell types, bacterial metabolomes and transcription factor analyses.",
+   "kw": [
+    "custom annotation"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How has clusterProfiler developed since it was first released?",
+   "a": "It was introduced in 2012 to do ORA for model organisms and to compare functional profiles between groups. It has since had four major upgrades: GSEA was added alongside ORA, annotation libraries were expanded, auxiliary modules were added, and the interface was simplified.",
+   "kw": [
+    "clusterProfiler 4.0"
+   ],
+   "info": "The 2012 paper is in OMICS. The upgraded version (clusterProfiler 4.0) is described in Wu et al. 2021, Innovation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How do GO and KEGG differ?",
+   "a": "GO describes the roles of gene products in the cell (functions, cellular components, biological processes) in a hierarchical system. KEGG describes how metabolic pathways and signal transduction networks operate as a whole.",
+   "kw": [
+    "GO",
+    "KEGG"
+   ],
+   "info": "Box 4: GO suits first broad studies of gene function. KEGG suits questions about a gene's role in metabolic or signaling pathways.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which annotation sources can the current clusterProfiler use, including for nonmodel organisms?",
+   "a": "It uses Bioconductor OrgDb packages for model organisms, which are updated twice a year, and AnnotationHub for nonmodel organisms. It also has interfaces to MSigDB and WikiPathways. The generic functions enricher and GSEA accept any custom annotation, including output from Blast2GO or KAAS.",
+   "kw": [
+    "OrgDb",
+    "AnnotationHub",
+    "enricher"
+   ],
+   "info": "Custom gene sets can be given as GMT, gson or a data frame that maps genes to gene sets.",
+   "concl": "The generic enricher and GSEA functions are what make nonmodel organisms (e.g. cavefish annotations) usable."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which companion packages extend clusterProfiler, and what does each add?",
+   "a": "ReactomePA adds Reactome pathways, meshes adds enrichment of MeSH literature and biomedical concepts, and DOSE adds Disease Ontology. ChIPseeker extends enrichment to noncoding regions and epigenomic data. GOSemSim removes redundancy from GO results.",
+   "kw": [
+    "ChIPseeker",
+    "DOSE",
+    "GOSemSim"
+   ],
+   "info": "Visualization comes from enrichplot, built on ggplot2, which includes enrichment maps and hierarchical clustering of results. Data handling uses tidyverse and dplyr.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How does clusterProfiler compare with other enrichment tools?",
+   "a": "According to the authors, Enrichr, WebGestalt and fgsea do not support all species or the latest KEGG updates. GOstats, gprofiler2, DAVID, Enrichr and Metascape only do ORA and cannot use a ranked list without a threshold. Most tools have little or no visualization. clusterProfiler adds a tidy interface, gene ID conversion, custom annotation formats and ggplot2-based plots.",
+   "kw": [
+    "Enrichr",
+    "DAVID",
+    "fgsea"
+   ],
+   "info": "The full comparison is in Supplementary Table 1, which I did not read. clusterProfiler is used by more than 40 CRAN and Bioconductor packages (Table 1) and by platforms such as ViralLink and ICARUS.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which of the packages that use clusterProfiler are relevant to regulatory genomics?",
+   "a": "Table 1 includes esATAC (ATAC-seq pipeline), enrichTF (TF enrichment), CeTF (TF co-expression), methylGSA (gene sets from differential methylation), seqArchRplus (promoter architectures) and EasyCellType (single-cell annotation).",
+   "kw": [
+    "esATAC",
+    "enrichTF",
+    "methylGSA"
+   ],
+   "info": "Table 1 lists 41 packages in total, including MicrobiomeProfiler, MAGeCKFlute and TCGAWorkflow.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which three example applications does the protocol use?",
+   "a": "1. Comparing functional profiles across diseases: metagenome and metabolome of two IBD subtypes. 2. Transcription factor analysis in a nonmodel organism: Moso bamboo under cold stress. 3. Automated cell type annotation of single-cell data: PBMCs annotated with MSigDB C8.",
+   "kw": [
+    "IBD",
+    "Moso bamboo",
+    "PBMC"
+   ],
+   "info": "Other applications the authors mention include cancer, evolutionary genomics, metabolomics, microbiomics and spatial transcriptomics.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why use enrichment for single-cell cell type annotation instead of manual annotation?",
+   "a": "Manual annotation with known markers becomes difficult when subtypes of one cell type share overlapping expression signatures. Testing cluster markers against curated cell-type gene sets such as MSigDB C8 helps avoid human bias and can serve as a starting point for manual annotation.",
+   "kw": [
+    "MSigDB C8",
+    "cell type annotation"
+   ],
+   "info": "The authors note that, in single-cell work, clusterProfiler has mostly been used for DEG and pathway interpretation, so this use of it is underused.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - experimental design",
+   "q": "What are the general steps for ORA and for GSEA in clusterProfiler?",
+   "a": "ORA: get a list of features of interest (e.g. differential genes or metabolites), choose an annotation database (e.g. GO or KEGG), then run enrichGO, enrichKEGG or enricher. GSEA: rank all features by fold change, t statistic or adjusted P value, then run gseGO, gseKEGG or GSEA.",
+   "kw": [
+    "enrichGO",
+    "gseGO",
+    "compareCluster"
+   ],
+   "info": "compareCluster runs the same analysis on several groups in one call (e.g. treatments or time points) so they can be compared directly. ORA is used in all three examples and GSEA only in example 2.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - limitations",
+   "q": "What do the authors say about choosing an annotation database?",
+   "a": "Databases differ a lot in how often they are updated and in which gene sets they contain. Inaccurate or outdated annotations can introduce severe and irreversible bias into conclusions. Because clusterProfiler relies on public annotations, its accuracy is limited by the database chosen.",
+   "kw": [
+    "outdated annotations"
+   ],
+   "info": "Box 4 also warns users to check database release dates.",
+   "concl": "Always record and check the database version and release date."
+  },
+  {
+   "type": "qa",
+   "section": "Methods - limitations",
+   "q": "What are the problems with the 'depth' and 'breadth' of annotations?",
+   "a": "Depth: many gene-function links rest on preliminary or high-throughput evidence, which may contain false positives and lack mechanistic support. Breadth: databases use different standards and update schedules, so the same gene may be in a pathway in one database and missing from another.",
+   "kw": [
+    "annotation quality"
+   ],
+   "info": "The authors recommend validating and comparing annotations from multiple sources where possible.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - limitations",
+   "q": "What is the gson format and why did the authors propose it?",
+   "a": "GMT files store only which genes belong to which gene set, not metadata such as source or release date. The authors suggest this is one reason outdated annotation files keep circulating. gson stores gene sets together with their metadata, and future clusterProfiler development will be based on it.",
+   "kw": [
+    "gson",
+    "GMT"
+   ],
+   "info": "gson is available on CRAN.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - materials",
+   "q": "Which software versions were used?",
+   "a": "R 4.3.1, Bioconductor 3.18, clusterProfiler 4.10.0, enrichplot 1.22.0, DESeq2 1.42.0, Seurat 5.0.1, CelliD 1.10.1, MicrobiotaProcess 1.14.0, ggsc 1.0.2, ggplot2 3.4.4, aplot 0.2.2, ggfun 0.1.4, tidyr 1.3.1 and yulab.utils 0.1.4.",
+   "kw": [
+    "R 4.3.1",
+    "Bioconductor 3.18"
+   ],
+   "info": "Packages are installed with BiocManager::install. macOS users need Xcode and a Fortran compiler. Data and code are at yulab-smu.top/clusterProfiler_protocol and github.com/YuLab-SMU/clusterProfiler_protocol.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Procedure 1 metabolome and metagenome",
+   "q": "Which data were used for the IBD example?",
+   "a": "Paired metagenomic and metabolomic data from the supplement of a previous IBD study (Franzosa et al. 2019): 56 controls, 76 ulcerative colitis (UC) patients and 88 Crohn's disease (CD) patients. The metagenome was supplied as a KEGG KO gene abundance table and the metabolome as a KEGG COMPOUND abundance table.",
+   "kw": [
+    "IBD",
+    "Crohn's disease",
+    "ulcerative colitis"
+   ],
+   "info": "Sample names (columns) must match the row names of the sample grouping table. If the matrix is the wrong way round, transpose it with t().",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Procedure 1 metabolome and metagenome",
+   "q": "How do they suggest preprocessing raw metagenomic and metabolomic data?",
+   "a": "Metagenome: quality control with fastp, removal of human reads with Bowtie2, taxonomic profiling with MetaPhlAn2 (keeping species above 0.1% relative abundance), and functional profiling with HUMAnN2 into KEGG KO or EC abundances. Metabolome: LC-MS/MS, with noise reduction, peak detection, alignment and identification in Genedata Expressionist.",
+   "kw": [
+    "HUMAnN2",
+    "MetaPhlAn2",
+    "LC-MS/MS"
+   ],
+   "info": "Box 2 is a general outline and not part of the protocol steps.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Procedure 1 metabolome and metagenome",
+   "q": "How were differential microbial genes and metabolites identified?",
+   "a": "With mp_diff_analysis from MicrobiotaProcess, which combines the Wilcoxon rank sum test with linear discriminant analysis. A wrapper function builds an MPSE object and compares each subtype (CD or UC) with controls separately, keeping features enriched in the disease group based on P value.",
+   "kw": [
+    "MicrobiotaProcess",
+    "Wilcoxon",
+    "LDA"
+   ],
+   "info": "Suggested alternatives: t-test or variance test for metabolome data, and Wilcoxon, edgeR or ALDEx2 for metagenomic genes. Parameter details are in Supplementary Note 1.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Procedure 1 metabolome and metagenome",
+   "q": "How was enrichment run on genes and on metabolites?",
+   "a": "compareCluster with fun = 'enrichKEGG', using organism = 'ko' (KEGG Orthology) for microbial genes and organism = 'cpd' (KEGG Compound) for metabolites. Results were plotted with dotplot(facet = 'intersect', showCategory = 10) to separate pathways shared by CD and UC from those unique to one subtype.",
+   "kw": [
+    "enrichKEGG",
+    "dotplot",
+    "KEGG Orthology"
+   ],
+   "info": "For EC, HMDB or SMPDB identifiers, MicrobiomeProfiler provides enrichKO, enrichHMDB and enrichSMPDB. enrichKEGG needs an internet connection, and the IDs must be clean K numbers such as K00004 (Troubleshooting table).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Procedure 2 bamboo TFs",
+   "q": "What were the samples and design of the bamboo cold-stress example?",
+   "a": "Moso bamboo (Phyllostachys edulis, PE) kept at 4 °C, with leaves sampled for RNA-seq at 0, 2, 24 and 168 h. Data are from Nie et al. 2022 (CNGBdb project CNP0002243). Each time point was compared with 0 h.",
+   "kw": [
+    "Phyllostachys edulis",
+    "cold stress"
+   ],
+   "info": "Box 3 describes standard RNA-seq preprocessing: FastQC, Trimmomatic or fastp for QC; TopHat, STAR, Bowtie2 or HISAT2 for alignment; and RSEM, featureCounts or HTSeq for counting.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Procedure 2 bamboo TFs",
+   "q": "Where did the TF annotation for bamboo come from?",
+   "a": "From PlantTFDB/PlantRegMap: TF-to-target regulation inferred from motifs (regulation_from_motif_CE_Phe.txt), TF family membership, and GO annotations for PE genes.",
+   "kw": [
+    "PlantTFDB",
+    "PlantRegMap"
+   ],
+   "info": "Columns 1 and 3 of the regulation file (TF ID and target gene ID) are passed as TERM2GENE, so each TF's target genes are treated as one gene set.",
+   "concl": "This is a general trick: any TF-to-target table can be used as a gene set database for GSEA."
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Procedure 2 bamboo TFs",
+   "q": "How was the ranked list for GSEA made?",
+   "a": "DESeq2 on raw counts with design ~ group. log2 fold changes were extracted for 168h, 24h and 2h versus 0h and sorted in decreasing order. No P value filtering was applied.",
+   "kw": [
+    "DESeq2",
+    "log2FC"
+   ],
+   "info": "DESeq2 normalizes for library size, fits a negative binomial model and estimates dispersion. The authors say edgeR or limma could be used instead, or genes could be ranked by P value.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Procedure 2 bamboo TFs",
+   "q": "How were perturbed TFs and their functions identified?",
+   "a": "compareCluster(fun = 'GSEA', pvalueCutoff = 0.05, TERM2GENE = tf_db, seed = 1234) found TFs whose target sets were enriched at each time point. Then compareCluster(fun = 'enricher') ran ORA of each significant TF's targets against PE GO annotations.",
+   "kw": [
+    "GSEA",
+    "enricher",
+    "TF target genes"
+   ],
+   "info": "The TFs passed on to the GO step were taken from the dot plot (showCategory = 25). This means the subset depends on how many categories are plotted.",
+   "concl": "This combines GSEA (which TFs) with ORA (what their targets do)."
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Procedure 2 bamboo TFs",
+   "q": "How was the combined figure built?",
+   "a": "With aplot: insert_top places the GSEA dot plot of TFs above a ribbon of TF families, and insert_bottom adds the GO dot plot of target genes below. aplot aligns the axes, not just the images.",
+   "kw": [
+    "aplot",
+    "enrichplot"
+   ],
+   "info": "If the dot plot shows fewer groups than were analyzed, some time points had no significant terms. The suggested fix is to relax the significance threshold.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Procedure 3 single-cell",
+   "q": "Which single-cell data and preprocessing were used?",
+   "a": "The 10x Genomics PBMC 3k dataset (2,700 PBMCs, Illumina NextSeq 500) processed in Seurat. Genes in fewer than 3 cells were removed. Cells were kept if they had 200 to 2,500 genes and less than 5% mitochondrial reads. Data were LogNormalized and scaled.",
+   "kw": [
+    "Seurat",
+    "PBMC 3k"
+   ],
+   "info": "Suggested alternatives: scater, scuttle and scran (Bioconductor) or scanpy (Python).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Procedure 3 single-cell",
+   "q": "What dimensionality reduction and clustering parameters were used?",
+   "a": "2,000 highly variable genes (vst method), then PCA. UMAP and the KNN graph used PCs 1 to 10, and FindClusters used resolution 0.5.",
+   "kw": [
+    "UMAP",
+    "PCA",
+    "clustering"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Procedure 3 single-cell",
+   "q": "How were cluster markers found and cell types assigned?",
+   "a": "CelliD's RunMCA (multiple correspondence analysis, which puts cells and genes in the same space) and GetGroupGeneSet took the top 20 genes per cluster. These were tested with compareCluster(fun = 'enricher') against MSigDB C8 v2023.1. Each cluster was given the cell type with the lowest adjusted P value.",
+   "kw": [
+    "CelliD",
+    "MSigDB C8",
+    "MCA"
+   ],
+   "info": "The text calls this 'cell GSEA', but the code runs enricher, which is ORA. If a cluster has no significant cell type, the predict function fails; check whether the cluster is too heterogeneous or the marker database has too little coverage. Plots were made with ggsc.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - timing",
+   "q": "How long does the protocol take to run?",
+   "a": "About 5 min in total on a 2017 laptop with a dual-core CPU and 4 GB RAM. Procedure 1 takes about 89 s, Procedure 2 about 84 s and Procedure 3 about 167 s. Most of Procedure 3's time (about 110 s) is clustering and marker identification.",
+   "kw": [],
+   "info": "The Procedure 1 header says about 29.88 s, but the Timing section says about 89.26 s, which matches the sum of its steps. This looks like an inconsistency in the paper.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - IBD microbiome and metabolome",
+   "q": "What did the microbial gene enrichment show for CD and UC?",
+   "a": "Pathways enriched in both subtypes included the TCA cycle, carbon, pyruvate, butanoate and glutathione metabolism, and the pentose phosphate pathway. UC-only pathways included tropane, piperidine and pyridine alkaloid biosynthesis and biosynthesis of amino acids. CD-only pathways included arginine and proline metabolism and beta-alanine metabolism.",
+   "kw": [
+    "TCA cycle",
+    "arginine and proline metabolism"
+   ],
+   "info": "In Fig. 2a the clusters are labeled CD (349) and UC (107). These are probably the numbers of differential KOs mapped, but the text does not say so explicitly.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - IBD microbiome and metabolome",
+   "q": "What did the metabolite enrichment show?",
+   "a": "Pathways shared by both subtypes were bile acid metabolism and secretion, fatty acid pathways (biosynthesis of unsaturated fatty acids), ferroptosis and necroptosis. Cholesterol metabolism was specific to CD. Linoleic acid metabolism and diabetic cardiomyopathy were specific to UC.",
+   "kw": [
+    "bile acids",
+    "ferroptosis"
+   ],
+   "info": "In Fig. 2b the clusters are labeled CD (40) and UC (21).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - IBD microbiome and metabolome",
+   "q": "Which pathway appeared in both omics layers?",
+   "a": "Arginine and proline metabolism was enriched in both the microbial gene and metabolite analyses. The authors suggest it plays an important role in IBD, consistent with reports of altered arginine metabolism and arginine deficiency in IBD patients.",
+   "kw": [
+    "arginine"
+   ],
+   "info": "This is a demonstration analysis. The authors present enriched pathways as starting points for further research, not as validated findings.",
+   "concl": "Running the same enrichment across omics layers with compareCluster can show where they converge."
+  },
+  {
+   "type": "qa",
+   "section": "Results - bamboo cold-response TFs",
+   "q": "Which TF families responded to cold, and how did the response change over time?",
+   "a": "Significant TFs came from the ERF, bHLH, bZIP, C2H2, CAMTA, MYB, NAC and WRKY families, with BES1, G2-like and TCP also shown in Fig. 3. At 2 h only three TFs were notably activated. Many more were activated at 24 and 168 h, including one ERF member perturbed at 168 h.",
+   "kw": [
+    "ERF",
+    "WRKY",
+    "bHLH"
+   ],
+   "info": "The authors interpret this as plants recruiting more TFs as cold exposure continues, and link the ERF result to a role in prolonged cold response.",
+   "concl": "The cold TF response widens over time."
+  },
+  {
+   "type": "qa",
+   "section": "Results - bamboo cold-response TFs",
+   "q": "What functions were enriched among the targets of the perturbed TFs?",
+   "a": "Mainly 'response to water deprivation' and 'protein heterodimerization activity', and also nucleosome and nucleosome assembly. Lignin biosynthetic and catabolic processes were also enriched, which suggests lignin and the cell wall matter in bamboo's adaptation to cold.",
+   "kw": [
+    "lignin",
+    "water deprivation"
+   ],
+   "info": "The q-value is described as the proportion of false positives incurred when that test is called significant. The authors connect water deprivation to dehydration and membrane damage during frost.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - single-cell annotation",
+   "q": "How well did clusterProfiler annotation agree with canonical marker annotation in PBMCs?",
+   "a": "The labels largely agreed for all 9 clusters: naive CD4 T, CD14+ monocytes, memory CD4 T, B, CD8 T, FCGR3A+ monocytes, NK, DC and platelets. Matching C8 sets came from Travaglini lung and Hay bone marrow signatures.",
+   "kw": [
+    "cell type annotation",
+    "PBMC"
+   ],
+   "info": "Some predictions were less specific. FCGR3A+ Mono was called 'Hay bone marrow monocyte', and CD8 T cells were called 'CD8 naive T cell'. The comparison is qualitative, with no accuracy metric.",
+   "concl": "ORA of cluster markers against curated cell-type gene sets can give a reasonable first-pass annotation."
+  },
+  {
+   "type": "note",
+   "section": "Methods - Procedure 2 bamboo TFs",
+   "text": "The TF-target GSEA approach could be applied to cavefish or zebrafish with motif-based or ATAC/footprinting-derived TF-target tables used as TERM2GENE. How much do the results depend on the quality of motif-inferred target sets?"
+  },
+  {
+   "type": "note",
+   "section": "Results - single-cell annotation",
+   "text": "The PBMC cell types were matched to lung and bone marrow signatures from C8. How well would this work for fish tissues with no matching C8 sets? A custom marker GMT would be needed."
+  },
+  {
+   "type": "note",
+   "section": "Methods - limitations",
+   "text": "Look into the gson format for storing version and source metadata with our own custom gene sets (e.g. Astyanax GO/KEGG annotations), to avoid using outdated annotations."
+  }
+ ]
+}

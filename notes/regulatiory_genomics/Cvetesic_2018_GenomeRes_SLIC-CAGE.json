@@ -1,0 +1,540 @@
+{
+ "id": "Cvetesic_2018",
+ "title": "SLIC-CAGE: high-resolution transcription start site mapping using nanogram-levels of total RNA",
+ "link": "https://doi.org/10.1101/gr.235937.118",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/regulatiory_genomics/Cvetesic_2018_GenomeRes_SLIC-CAGE.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is CAGE used for?",
+   "a": "Cap analysis of gene expression (CAGE) maps mRNA 5' ends genome-wide and quantitatively, capturing transcription start sites (TSSs) at single-nucleotide resolution.",
+   "kw": [
+    "CAGE",
+    "TSS"
+   ],
+   "info": "Combined with high-throughput sequencing, CAGE led to the discovery of new core promoter sequence features and of transcription initiation at enhancers genome-wide.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is the main limitation of CAGE that this paper addresses?",
+   "a": "Even the newest version, nAnT-iCAGE, needs a lot of total RNA (5 µg). This rules out scarce samples such as early embryonic stages or rare cell types.",
+   "kw": [
+    "nAnT-iCAGE",
+    "low input"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is SLIC-CAGE and how low can the input go?",
+   "a": "SLIC-CAGE (Super-Low Input Carrier-CAGE) captures the 5' ends of RNA polymerase II transcripts from as little as 5 to 10 ng of total RNA. That is about 1000-fold less than existing CAGE methods need.",
+   "kw": [
+    "SLIC-CAGE",
+    "carrier RNA"
+   ],
+   "info": "The gain in sensitivity comes from a specially designed carrier RNA that can be selectively degraded. As a demonstration, they made a library from mouse E11.5 primordial germ cells.",
+   "concl": "SLIC-CAGE gives genome-wide promoterome data from nanogram amounts of RNA."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is the core promoter?",
+   "a": "The region around a TSS, about 40 bp upstream and downstream, where the transcription initiation machinery and general transcription factors bind to direct initiation by RNA polymerase II.",
+   "kw": [
+    "core promoter",
+    "RNAPII"
+   ],
+   "info": "CAGE TSS profiles give a quantitative readout of promoter use. Their patterns reflect developmental, cell-type-specific and homeostatic dynamics, which makes promoter classification possible.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How does cap-trapping work?",
+   "a": "RNA is reverse transcribed with a random primer (N6TCT). Sodium periodate oxidises the vicinal ribose diols in the cap so the cap can be biotinylated. RNase I then digests RNA not protected by full-length cDNA, and the biotinylated RNA:cDNA hybrids are pulled down with streptavidin beads.",
+   "kw": [
+    "cap-trapper",
+    "sodium periodate",
+    "RNase I"
+   ],
+   "info": "This removes incompletely synthesised cDNA and cDNA made from uncapped RNA. Periodate also oxidises the 3' end of the mRNA, and RNase I removes that biotin as well.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How has the amount of input RNA for CAGE changed across protocol versions?",
+   "a": "The original CAGE needed 30 to 50 µg of total RNA and used restriction digestion to make 20 bp reads. Later versions cut the input 10-fold and gave 27 bp reads. nAnT-iCAGE still needs at least 5 µg.",
+   "kw": [
+    "nAnT-iCAGE"
+   ],
+   "info": "nAnT-iCAGE uses no PCR amplification and no restriction enzymes. The authors consider it the most unbiased method for genome-wide TSS identification, so they use it as the reference throughout.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is nanoCAGE and how does it work?",
+   "a": "nanoCAGE is a low-input alternative for 50 to 500 ng of total RNA. It uses template switching instead of cap-trapping: reverse transcriptase adds extra Cs opposite the cap, and a riboG-tailed template-switching oligo then hybridises to extend and barcode full-length cDNAs.",
+   "kw": [
+    "nanoCAGE",
+    "template switching"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What are the drawbacks of nanoCAGE?",
+   "a": "Template switching depends on sequence and is therefore biased, which can distort the preferred TSS positions. Libraries from 50 ng often need 20 to 35 PCR cycles, which gives low-complexity libraries with many duplicates.",
+   "kw": [
+    "PCR duplicates",
+    "UMI"
+   ],
+   "info": "nanoCAGE uses UMIs, but it is hard to synthesise truly random UMIs and sequencing errors also interfere, so removing duplicates is difficult.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is the core idea of SLIC-CAGE?",
+   "a": "The low-input sample is topped up with a predesigned carrier RNA so that cap-trapping, the step that limited downscaling, still works. Before sequencing, the carrier is removed with homing endonucleases that cut recognition sites built into the carrier.",
+   "kw": [
+    "carrier RNA",
+    "homing endonucleases"
+   ],
+   "info": "Applications they list: embryonic tissue, early embryos, rare cell types, FACS-sorted cells, heterogeneous tumours and diagnostic biopsies.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Development of SLIC-CAGE",
+   "q": "What is the carrier RNA based on, and why?",
+   "a": "It is based on the E. coli leucyl-tRNA synthetase sequence. A bacterial sequence avoids reads mapping to eukaryotic genomes, and a housekeeping gene from a mesophilic species should not form strong secondary structures that would reduce reverse transcription efficiency.",
+   "kw": [
+    "carrier RNA",
+    "leucyl-tRNA synthetase"
+   ],
+   "info": "The carrier is made by run-off in vitro transcription from a synthetic gene.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Development of SLIC-CAGE",
+   "q": "How is the carrier made selectively degradable?",
+   "a": "Multiple alternating recognition sites for two homing endonucleases, I-CeuI (27 bp site) and I-SceI (18 bp site), are embedded in the carrier sequence.",
+   "kw": [
+    "I-SceI",
+    "I-CeuI"
+   ],
+   "info": "Because the sites are long, random occurrence in a transcriptome is very unlikely, even allowing some degeneracy. Alternating two sites improves degradation and reduces sequence repetitiveness. Both enzymes work at the same temperature and in the same buffer, so they can be used in a single digestion step.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Development of SLIC-CAGE",
+   "q": "How was the carrier composition optimised?",
+   "a": "They ran the full protocol on 100 ng of S. cerevisiae total RNA plus different carrier mixes, up to 5 µg in total, and compared the results with nAnT-iCAGE from 5 µg. They tested 0.3 to 1 kb lengths against a uniform 1 kb length, and a capped/uncapped mix against capped carrier only.",
+   "kw": [
+    "carrier optimisation",
+    "Vaccinia capping"
+   ],
+   "info": "Part of the carrier was capped with the Vaccinia Capping System (NEB) and mixed with uncapped carrier. With no carrier, or with capped carrier only, the correlation with nAnT-iCAGE did not improve.",
+   "concl": "The best mix was 10% capped and 90% uncapped carrier, 0.3 to 1 kb long. It mimics the composition of cellular total RNA."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Development of SLIC-CAGE",
+   "q": "What is a CTSS?",
+   "a": "A CAGE-supported TSS: a unique 5' end position supported by CAGE tags. The number of tags at it represents its expression level.",
+   "kw": [
+    "CTSS"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - SLIC-CAGE allows genome-wide TSS identification from nanogram-scale samples",
+   "q": "How well does SLIC-CAGE agree with nAnT-iCAGE in yeast?",
+   "a": "In a titration with 1 to 100 ng of S. cerevisiae RNA, CTSS-level Pearson correlation with the 5 µg nAnT-iCAGE library was 0.968 for 5 ng and 0.959 for 10 ng. Technical replicates at 10 ng correlated at 0.955.",
+   "kw": [
+    "Pearson correlation",
+    "S. cerevisiae"
+   ],
+   "info": "Correlations were calculated on raw, non-log-transformed TPM values. The plots show log10(TPM+1).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - SLIC-CAGE allows genome-wide TSS identification from nanogram-scale samples",
+   "q": "Does it also work for mammalian RNA?",
+   "a": "Yes. With E14 mouse ES cell RNA, libraries from 5, 10 and 25 ng correlated with nAnT-iCAGE at about 0.9 (0.893, 0.906 and 0.889). Using more input did not improve the correlation.",
+   "kw": [
+    "mESC E14",
+    "M. musculus"
+   ],
+   "info": "The 5 ng mouse library showed small differences at the level of individual CTSSs because of lower complexity. Mapping efficiency showed that the carrier was degraded very efficiently.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Complexity and resolution of SLIC-CAGE libraries",
+   "q": "What are a tag cluster and a dominant CTSS?",
+   "a": "Nearby CTSSs reflect functionally equivalent transcripts, so they are grouped into one transcriptional unit called a tag cluster. The CTSS with the highest TPM in a tag cluster is the dominant CTSS.",
+   "kw": [
+    "tag cluster",
+    "dominant CTSS"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Complexity and resolution of SLIC-CAGE libraries",
+   "q": "How specific are SLIC-CAGE tag clusters for promoters?",
+   "a": "About 80% of tag clusters fall in known promoter regions in both yeast and mouse, whatever the input amount. This is the same level as nAnT-iCAGE.",
+   "kw": [
+    "specificity"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Complexity and resolution of SLIC-CAGE libraries",
+   "q": "How is library complexity judged from tag cluster widths?",
+   "a": "From the interquantile width (IQ-width), which spans the 10th to 90th percentile (q0.1 to q0.9) of the tag cluster signal. In low-complexity libraries, CTSSs are missed, so tag clusters look artificially sharp.",
+   "kw": [
+    "IQ-width",
+    "library complexity"
+   ],
+   "info": "Using the interquantile range excludes extreme outlier CTSSs. They simulated the low-complexity effect by randomly subsampling a high-complexity nAnT-iCAGE library.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Complexity and resolution of SLIC-CAGE libraries",
+   "q": "What is the lowest input that still gives full complexity?",
+   "a": "In yeast, 5 ng recapitulates nAnT-iCAGE complexity, with about 70% CTSS overlap and 90% tag cluster overlap. Artificially sharp clusters appear only at 1 to 2 ng. In mouse, complexity is already lower at 5 ng, so high-complexity libraries need 10 ng.",
+   "kw": [
+    "input titration"
+   ],
+   "info": "The authors expect that deeper sequencing would recover full complexity at 5 ng in mouse, because the higher coverage in yeast allowed high complexity at 5 ng.",
+   "concl": "Minimum input for high-complexity libraries: about 5 ng for yeast and about 10 ng for mouse."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Complexity and resolution of SLIC-CAGE libraries",
+   "q": "Does SLIC-CAGE introduce biases in TSS nucleotide or initiator composition?",
+   "a": "No. Nucleotide composition of the CTSSs and the [-1,+1] initiator dinucleotides match nAnT-iCAGE at all input amounts. The preferred initiators are CA, TA, TG and CG, similar to mammalian initiators.",
+   "kw": [
+    "initiator",
+    "Inr",
+    "YR dinucleotide"
+   ],
+   "info": "For dominant CTSSs, the top initiators were the pyrimidine-purine (YR, Inr-like) dinucleotides CA, TG and TA in yeast and CA, CG and TG in mouse. Similar dominant-TSS composition at all inputs shows that PCR amplification does not obscure which TSS is dominant.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Complexity and resolution of SLIC-CAGE libraries",
+   "q": "How close are SLIC-CAGE dominant TSSs to the nAnT-iCAGE ones?",
+   "a": "In high-complexity libraries (10 ng or more), the same dominant TSS is found in 50 to 60% of shared tag clusters, and 75 to 80% are within 10 bp of the nAnT-iCAGE dominant TSS.",
+   "kw": [
+    "dominant TSS",
+    "resolution"
+   ],
+   "info": "Some variation is expected even between nAnT-iCAGE technical replicates: only 70% of their dominant TSSs are within 10 bp, especially in broad clusters with several similarly expressed TSSs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Complexity and resolution of SLIC-CAGE libraries",
+   "q": "Did they find positional biases or missed TSSs?",
+   "a": "Heat maps of per-CTSS expression ratios, centred on the nAnT-iCAGE dominant CTSS, showed no positional bias at any input. The 1 and 2 ng yeast libraries missed more nAnT-iCAGE CTSSs, mostly in the lower two expression quartiles.",
+   "kw": [
+    "positional bias",
+    "ROC"
+   ],
+   "info": "CTSSs shared between low-complexity libraries and nAnT-iCAGE had higher TPM ratios, probably because of PCR amplification. ROC curves, with true positives defined by nAnT-iCAGE, gave similar true and false positive rates for all high-complexity libraries.",
+   "concl": "SLIC-CAGE raises CAGE sensitivity 1000-fold over nAnT-iCAGE without loss of signal quality."
+  },
+  {
+   "type": "qa",
+   "section": "Results - SLIC-CAGE generates superior quality libraries compared to existing low-input methods",
+   "q": "How well does nanoCAGE agree with nAnT-iCAGE?",
+   "a": "Poorly. Across 5 to 500 ng of yeast RNA, Pearson correlation with nAnT-iCAGE was only about 0.5 to 0.6, whatever the input. nanoCAGE replicates were reproducible with each other (0.885).",
+   "kw": [
+    "nanoCAGE"
+   ],
+   "info": "nanoCAGE systematically failed to capture all the CTSSs found by nAnT-iCAGE. It also missed an upstream minus-strand tag cluster that SLIC-CAGE (5 ng) detected.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - SLIC-CAGE generates superior quality libraries compared to existing low-input methods",
+   "q": "Is nanoCAGE specific and complex?",
+   "a": "It is specific: about 85% of its tag clusters fall in promoter regions, similar to nAnT-iCAGE. It has low complexity: there are more sharp tag clusters at 1 to 50 ng, and it does not reach nAnT-iCAGE complexity even at 500 ng.",
+   "kw": [
+    "library complexity"
+   ],
+   "info": "ROC curves showed low ratios of true to false positives in nanoCAGE, and these ratios depended strongly on input amount.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - SLIC-CAGE generates superior quality libraries compared to existing low-input methods",
+   "q": "What sequence bias does nanoCAGE have?",
+   "a": "It strongly prefers TSSs that contain G. CA and TA initiators are severely depleted and G-containing initiators (TG, CG) are enriched, for all CTSSs and for dominant CTSSs.",
+   "kw": [
+    "G bias",
+    "template switching"
+   ],
+   "info": "This is not caused by the extra C added opposite the cap, which all CAGE protocols share and CAGEr corrects. Two consecutive 5' G mismatches were not significant. The bias appeared regardless of genomic location or expression quartile, so the authors attribute it to sequence-dependent template switching, which favours capped RNAs that start with G.",
+   "concl": "nanoCAGE is unsuitable for finding dominant CTSSs and base-pair-resolution promoter architecture."
+  },
+  {
+   "type": "qa",
+   "section": "Results - SLIC-CAGE generates superior quality libraries compared to existing low-input methods",
+   "q": "How well does nanoCAGE find the dominant TSSs?",
+   "a": "It captures only 30% of dominant TSSs, and only about 60% of its dominant TSSs are within 10 bp of the nAnT-iCAGE ones, regardless of input.",
+   "kw": [
+    "dominant TSS"
+   ],
+   "info": "The biases were confirmed on public K562 nanoCAGE XL and nAnT-iCAGE data from Adiconis et al. 2018. nanoCAGE showed no position-specific biases. Its biases come from the nucleotide composition of the 5' ends.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Using SLIC-CAGE to uncover promoter architecture",
+   "q": "What distinguishes sharp and broad promoters?",
+   "a": "Sharp promoters (small IQ-width) usually sit at a fixed distance from a core motif, such as a TATA-box or TATA-like element at -30, or a DPE at +28 to +32 in Drosophila. Broad vertebrate promoters have multiple CTSSs, are GC-rich, overlap CpG islands and have precisely positioned +1 nucleosomes.",
+   "kw": [
+    "sharp promoter",
+    "broad promoter",
+    "TATA-box"
+   ],
+   "info": "In Figure 4, the boundary for sharp promoters was set empirically at IQ-width of 3 or less. Artificially sharp clusters from low-complexity libraries can dilute the sequence-feature signal of true sharp promoters.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Using SLIC-CAGE to uncover promoter architecture",
+   "q": "Does 10 ng SLIC-CAGE recover the TA/TATA signal at -30?",
+   "a": "Yes. Heat maps of TA dinucleotides and TATA-boxes ordered from sharp to broad match nAnT-iCAGE: 14.3% of tag clusters have a TATA-box around -30 in SLIC-CAGE and 14.5% in nAnT-iCAGE. The 5 ng library gives a weaker signal.",
+   "kw": [
+    "TATA-box",
+    "PWM"
+   ],
+   "info": "Mouse E14 mESC SLIC-CAGE libraries from 5 to 100 ng were used. TATA scanning used at least an 80th percentile match to the TATA-box PWM, and heat map similarity was tested by permutation. The sharpest clusters at 5 ng are probably artificially sharp.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Using SLIC-CAGE to uncover promoter architecture",
+   "q": "What nucleosome-related signals were recovered?",
+   "a": "Broad promoters showed GC enrichment within 250 bp downstream of the dominant TSS and a strong 10.5 bp WW (AA/AT/TA/TT) periodicity downstream of the TSS. Both point to a well-positioned +1 nucleosome and matched nAnT-iCAGE.",
+   "kw": [
+    "+1 nucleosome",
+    "WW periodicity",
+    "H3K4me3"
+   ],
+   "info": "WW periodicity is only visible across promoters if the dominant TSS is identified accurately, so it serves as a quality readout. ENCODE H3K4me3 data supported +1 nucleosome positioning in broad promoters.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Using SLIC-CAGE to uncover promoter architecture",
+   "q": "Are broad SLIC-CAGE promoters associated with CpG islands?",
+   "a": "Yes. 68.1% of SLIC-CAGE tag clusters overlap a CpG island, compared with 64.4% for nAnT-iCAGE, and the CpG island density is much higher in broad promoters.",
+   "kw": [
+    "CpG islands"
+   ],
+   "info": "",
+   "concl": "10 ng SLIC-CAGE is equivalent to nAnT-iCAGE for discovering promoter architecture."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Uncovering the TSS landscape of mouse primordial germ cells using SLIC-CAGE",
+   "q": "Why use PGCs as the test case, and what material was used?",
+   "a": "The transcriptome and epigenome of PGCs have been studied, but promoter activity and TSS usage had not been addressed because there are very few cells per embryo. They used about 10 ng of total RNA from 5000 to 6000 E11.5 PGCs per litter (7 to 8 embryos).",
+   "kw": [
+    "primordial germ cells",
+    "E11.5"
+   ],
+   "info": "This is the first promoterome/TSS landscape of E11.5 PGCs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Uncovering the TSS landscape of mouse primordial germ cells using SLIC-CAGE",
+   "q": "How was the PGC library validated?",
+   "a": "CAGE-derived expression correlated with published E11.5 PGC RNA-seq with Spearman 0.81. This was significantly and reproducibly higher than the correlation with mESC E14 data (0.764). IQ-widths, genomic locations and dinucleotide composition matched the mESC nAnT-iCAGE library.",
+   "kw": [
+    "RNA-seq",
+    "Spearman correlation"
+   ],
+   "info": "The text describes the comparison as PGC SLIC-CAGE vs mESC RNA-seq, but the Figure 5A panel shows mESC nAnT-iCAGE vs PGC RNA-seq, so the comparison is somewhat unclear. 14.3% of PGC tag clusters had a TATA-box and 67% overlapped CpG islands.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Uncovering the TSS landscape of mouse primordial germ cells using SLIC-CAGE",
+   "q": "Does SLIC-CAGE work on degraded RNA?",
+   "a": "Yes, with some cost. A second PGC replicate made from about 10 to 15 ng of highly degraded RNA had somewhat lower replicate correlation and lower mapping to promoters, but no bias in CTSS composition, and canonical promoter features were still detected.",
+   "kw": [
+    "degraded RNA"
+   ],
+   "info": "Because of higher background noise, higher filtering thresholds may be needed. Using paired-end random-priming information for de-duplication kept 47% of uniquely mapped reads, and the IQ-width distributions did not change.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Uncovering the TSS landscape of mouse primordial germ cells using SLIC-CAGE",
+   "q": "What biology came out of the PGC vs mESC comparison?",
+   "a": "SOM expression profiling found a PGC-specific cluster (0_0) enriched for reproduction and meiosis GO terms, and an mESC-specific cluster (3_1) enriched for tissue and embryo development terms. Nine germline reprogramming-responsive (GRR) genes, including Dazl, Hormad1 and Rad51c, were in the PGC-specific class 0_0.",
+   "kw": [
+    "SOM",
+    "GRR genes",
+    "GO"
+   ],
+   "info": "Three GRR genes (Mael, Sycp, Pnldc) were in PGC-specific class 0_1 and two were in ubiquitous class 2_0. No GRR genes were in mESC-specific classes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Uncovering the TSS landscape of mouse primordial germ cells using SLIC-CAGE",
+   "q": "Did they find TSS switching between PGCs and mESCs?",
+   "a": "Yes. They found seven switching events within the same promoter region, with a median distance of 29 bp between dominant TSSs. For example, the dominant CTSSs in the Srsf9 promoter are 180 bp apart.",
+   "kw": [
+    "TSS switching",
+    "Srsf9"
+   ],
+   "info": "Possible explanations: different preinitiation machinery in gametogenesis, alternative isoforms, or changes in translation efficiency or transcript stability through 5' UTR variation. None of these was tested.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What input does SLIC-CAGE need, and what is the recommended RNA quality?",
+   "a": "5 to 10 ng of total RNA (about 10^3 cells) with RIN of 7 or more. It gives quality and complexity equal to nAnT-iCAGE from 5 µg (about 10^6 cells). Low-quality RNA can be used, but more input may be needed.",
+   "kw": [
+    "RIN"
+   ],
+   "info": "The carrier is designed to saturate non-specific adsorption sites on surfaces and matrices and to reduce material loss across the many protocol steps.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "How many PCR cycles does SLIC-CAGE need compared with nanoCAGE?",
+   "a": "SLIC-CAGE needs 15 to 18 cycles for 10 to 1 ng of input. nanoCAGE at its 50 ng lower limit can need up to 30 cycles.",
+   "kw": [
+    "PCR cycles"
+   ],
+   "info": "Fewer cycles mean less amplification bias and fewer duplicates. Paired-end SLIC-CAGE reads carry random-priming information that can serve as a UMI for collapsing duplicates.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "How much carrier is left in the final library, and how does this compare with FARP-ChIP-seq?",
+   "a": "Starting from 1 ng of RNA plus 5 µg of carrier, 27% of the final library is still carrier. That is more than a 10,000-fold reduction.",
+   "kw": [
+    "FARP-ChIP-seq",
+    "carrier removal"
+   ],
+   "info": "FARP-ChIP-seq uses a biotinylated DNA carrier and blocker oligos, which reduce carrier amplification by 99%. According to the authors, that approach would leave much more carrier to sequence.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What future applications do the authors propose?",
+   "a": "Promoter analysis in rare cell types and early embryos of many model organisms, unbiased promoteromes from isolated nascent RNA, and detection of active enhancers through bidirectional capped RNA with deep sequencing.",
+   "kw": [
+    "enhancers",
+    "nascent RNA"
+   ],
+   "info": "They suggest the degradable-carrier idea could be extended to other protocols where RNA or DNA is limiting. A patent has been filed for SLIC-CAGE.",
+   "concl": "SLIC-CAGE outperforms nanoCAGE in sensitivity, resolution and absence of bias."
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Preparation of the carrier RNA",
+   "q": "How is the carrier RNA produced?",
+   "a": "A 1 kb template in plasmid pJ241 is PCR-amplified with a forward primer that adds a T7 promoter and 5 random nucleotides, and with reverse primers that set the length and add 6 random nucleotides at the 3' end. Templates of 386 to 1034 bp are then transcribed with the HiScribe T7 kit.",
+   "kw": [
+    "T7 in vitro transcription",
+    "Phusion"
+   ],
+   "info": "Part of the carrier is capped with the Vaccinia Capping System. Capping efficiency is checked with RNA 5' Polyphosphatase plus Terminator exonuclease, which degrade uncapped RNA. The mix can be made in 2 days and stored at -80°C.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - SLIC-CAGE library preparation",
+   "q": "How is the carrier removed during library prep?",
+   "a": "The sample is digested with I-SceI and I-CeuI (5 U each, CutSmart, 37°C for 3 h, heat-inactivated at 65°C for 20 min) and purified with 1.8x AMPure XP. It is then PCR-amplified (KAPA HiFi) and digested again, with a 1:1 AMPure cleanup.",
+   "kw": [
+    "I-SceI",
+    "I-CeuI",
+    "AMPure XP"
+   ],
+   "info": "For example, 10 ng of sample is mixed with 4990 ng of carrier. The number of PCR cycles is set by the qPCR Ct with adapter primers, and leftover carrier is measured with carrier-specific primers. Expected Ct is 12 to 13 with adapter primers and 23 to 30 with carrier primers for 100 to 1 ng input. An extra 0.8x AMPure step is used if fragments under 300 bp remain. Doing two digestion rounds with PCR in between avoids sample loss.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Sequencing and processing of CAGE tags",
+   "q": "How were the reads sequenced and processed?",
+   "a": "Reads were sequenced single-end at 50 bp, on MiSeq for yeast and HiSeq 2500 for mouse. They were mapped with Bowtie 2 (default settings, 0 mismatches in the 22 nt seed) to sacCer3 or mm10, and only uniquely mapped reads were kept. CAGEr was used for import, 5' G correction and power-law normalisation to TPM.",
+   "kw": [
+    "Bowtie 2",
+    "CAGEr",
+    "TPM"
+   ],
+   "info": "For nanoCAGE, the first 15 bp (linker and UMI) were trimmed. K562 data from Adiconis et al. were mapped to hg19. PGC replicate 2 was de-duplicated with Clumpify (BBMap) using paired-end reads from the TCTN6 primer. Data are in ArrayExpress (E-MTAB-6519, E-MTAB-7056) and code is at github.com/ncvetesic/SLIC-CAGE.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - PGC E11.5 isolation",
+   "q": "How were the PGCs isolated?",
+   "a": "Embryos came from a cross of 129Sv females with GOF18deltaPE-EGFP males. Genital ridges from one litter were digested with TrypLE and GFP-positive cells were FACS-sorted on an Aria Fusion. RNA was extracted with the Zymo DNA/RNA Duet kit.",
+   "kw": [
+    "FACS",
+    "Oct4-GFP"
+   ],
+   "info": "About 10 ng of RNA, measured on a Bioanalyzer, was mixed with 5 µg of carrier.",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Results - Uncovering the TSS landscape of mouse primordial germ cells using SLIC-CAGE",
+   "text": "What are the functional consequences of the TSS switching events between PGCs and mESCs (isoforms, 5' UTR and translation, stability)? Not followed up in this paper."
+  },
+  {
+   "type": "note",
+   "section": "Discussion",
+   "text": "Could SLIC-CAGE give TSS landscapes for early cavefish or zebrafish embryos or for sorted rare cell populations? In mouse, about 10 ng was needed for full complexity, and the needed input may depend on genome size and sequencing depth."
+  },
+  {
+   "type": "note",
+   "section": "Discussion",
+   "text": "Check whether deeply sequenced SLIC-CAGE detects enhancer bidirectional transcription in rare cell types, as the authors propose."
+  }
+ ]
+}

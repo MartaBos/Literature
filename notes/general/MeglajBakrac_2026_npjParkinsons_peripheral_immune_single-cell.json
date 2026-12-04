@@ -1,0 +1,551 @@
+{
+ "id": "MeglajBakrac_2026",
+ "title": "Single-cell analysis of the peripheral immune landscape in Parkinson's disease: insights into dendritic cell and CD4+ T-cell transcriptomics",
+ "link": "https://doi.org/10.1038/s41531-026-01283-1",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/general/MeglajBakrac_2026_npjParkinsons_peripheral_immune_single-cell.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What was the main aim of the study?",
+   "a": "To explore peripheral immune mechanisms in Parkinson's disease (PD) by profiling dendritic cells (DCs) and CD4+ T-cells from blood with single-cell RNA sequencing, flow cytometry and pathway analysis.",
+   "kw": [
+    "scRNA-seq",
+    "dendritic cells",
+    "CD4+ T-cells"
+   ],
+   "info": "Cells came from the blood of 17 PD patients and 10 controls and were isolated by magnetic separation.",
+   "concl": "cDC2s and CD4+ effector memory T-cells (TEMs) emerge as key mediators of the immune response in PD and possible targets for immunomodulatory therapy."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What were the headline findings?",
+   "a": "Circulating DCs were reduced in PD patients, with no change in CD4+ T-cell levels. DEGs from CD4+ TEMs and cDC2s were enriched for immune pathways such as T-cell activation and antigen presentation.",
+   "kw": [
+    "cDC2",
+    "CD4+ TEM"
+   ],
+   "info": "Cell-type annotation also picked up rare DC3 cells.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What are the main features of PD?",
+   "a": "PD is the second most common neurodegenerative disorder, affecting more than six million people. It is defined by alpha-synuclein aggregates (Lewy bodies), loss of dopaminergic neurons in the substantia nigra pars compacta, and chronic neuroinflammation.",
+   "kw": [
+    "alpha-synuclein",
+    "Lewy bodies"
+   ],
+   "info": "Motor symptoms include bradykinesia, rigidity, tremor and postural instability. Non-motor symptoms (loss of smell, constipation, depression and others) often appear years before diagnosis. Onset before 50 years is classed as early-onset. Only 5-10% of cases are familial (monogenic); most are idiopathic.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How do peripheral immune cells end up involved in PD brain pathology?",
+   "a": "Prolonged inflammation in the brain makes the blood-brain barrier more permeable. This lets immune cells such as DCs and CD4+ T-cells enter the CNS, where they shape microglial phenotype and speed up dopaminergic neuron loss.",
+   "kw": [
+    "blood-brain barrier",
+    "neuroinflammation",
+    "microglia"
+   ],
+   "info": "Alpha-synuclein turns microglia pro-inflammatory and activates inflammasomes. Overexpressing alpha-synuclein in CNS myeloid cells raised MHC II expression and T-cell infiltration.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why are DCs described as a bridge between innate and adaptive immunity?",
+   "a": "DCs are innate antigen-presenting cells that present antigens to naive T-cells through MHC II molecules, which activates the adaptive immune response.",
+   "kw": [
+    "antigen-presenting cells",
+    "MHC II"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What had earlier single-cell studies found in PD blood?",
+   "a": "T-cells that recognise alpha-synuclein peptides, clonal expansion of cytotoxic CD8+ and CD4+ T-cells, NK cell changes linked to disease severity, and distinct profiles in alpha-synuclein-reactive T-cells.",
+   "kw": [
+    "alpha-synuclein-reactive T-cells"
+   ],
+   "info": "In Alzheimer's disease, similar studies found expanded effector T-cell subsets in blood and CSF, which points to shared neuroimmune mechanisms.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What gap does the paper address?",
+   "a": "The specific roles of CD4+ TEM and cDC2 subsets in PD pathology had not been studied much. The authors chose CD4+ T-cells and DCs because both coordinate immune activity and can influence brain-resident immune cells.",
+   "kw": [],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Single-cell sequencing dataset and cluster annotation",
+   "q": "How were the samples loaded for scRNA-seq?",
+   "a": "The first batch targeted 10,000 cells per sample but gave poor sequencing saturation, so the target was lowered to 5000 cells: 2500 CD4+ T-cells plus 2500 DCs per sample. Samples were sequenced four at a time.",
+   "kw": [
+    "sequencing saturation"
+   ],
+   "info": "The Results text says '5,00 cells', which looks like a typo for 5000 (the Methods say 5000). PD sample S13 gave only a CD4 fraction, so 5000 CD4+ cells were loaded for it. S28 and S30 are biological replicates from one patient taken a week apart. S29 was excluded for poor quality.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Single-cell sequencing dataset and cluster annotation",
+   "q": "How many cells were left after QC and integration, and how many clusters were found?",
+   "a": "45,345 cells: 24,660 from PD and 20,685 from controls. RPCA integration followed by SNN clustering gave 27 clusters.",
+   "kw": [
+    "RPCA",
+    "SNN clustering",
+    "tSNE"
+   ],
+   "info": "tSNE was used for visualisation. DC clusters had a higher UMI content per cell.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Identification of the main cell types",
+   "q": "Which major cell types were found, and which were merged into 'other'?",
+   "a": "Reference-based annotation first gave seven groups: CD4+ T, CD8+ T, DC, monocytes, NK, other T and other. Five final clusters were kept: CD4+ T, DC, monocytes, NK and 'other'.",
+   "kw": [
+    "reference-based annotation"
+   ],
+   "info": "Low-confidence CD4+ T clusters 6 and 7 (no CD3 complex expression) and the low-confidence CD8+ T cluster were moved into 'other'. Some 'other' cells expressed granulocyte-monocyte progenitor markers (ZNF385D, SOX4, CYTL1, GATA2).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Identification of the main cell types",
+   "q": "Why were monocytes, CD8+ T and NK cells present, and how were they handled?",
+   "a": "Magnetic separation was not perfectly accurate. Monocytes and CD8+ T-cells carried over into the CD4 fraction, and NK cells probably came through in the DC fraction. These non-target cells were excluded from comparisons and DE analysis.",
+   "kw": [
+    "magnetic separation",
+    "MACS"
+   ],
+   "info": "Sample S13 (CD4 fraction only) showed the carry-over. Marker genes: monocytes CD14, S100A9, CD68; NK NKG7, GNLY, NCAM1.",
+   "concl": "Enriched samples do not represent the whole blood immune phenotype."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Discovery of CD4+ T-cell subtypes",
+   "q": "Which CD4+ T-cell subtypes were identified, and with which markers?",
+   "a": "Four subtypes: naive (CCR7, SELL), central memory TCM (ITGB1), effector memory TEM (GZMK, GZMA, CCL5) and Treg (FOXP3, IL2RA, CTLA4).",
+   "kw": [
+    "TEM",
+    "TCM",
+    "Treg"
+   ],
+   "info": "All cells expressed CD3D, CD3E, CD3G and CD4. Most also expressed CAMK4 and BCL11B, which are not usual CD4+ T-cell markers. Subtypes came from level 2 reference annotation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Discovery of CD4+ T-cell subtypes",
+   "q": "What did pseudotime analysis show for CD4+ T-cells?",
+   "a": "Pseudotime followed the expected differentiation order: naive, then TCM, then TEM.",
+   "kw": [
+    "pseudotime",
+    "Monocle"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Discovery of CD4+ T-cell subtypes",
+   "q": "Did CD4+ subtype proportions differ between PD and controls in the scRNA-seq data?",
+   "a": "No. The Wilcoxon rank-sum test found no significant difference for any CD4+ subtype.",
+   "kw": [
+    "Wilcoxon rank-sum"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Detection of dendritic cell subtypes",
+   "q": "Which DC subtypes were found, and with which markers?",
+   "a": "cDC1 (CADM1, CLEC9A), cDC2 (CD1C, CLEC10A) and pDC (CLEC4C, IL3RA). ITGAX marked cDCs in general.",
+   "kw": [
+    "cDC1",
+    "cDC2",
+    "pDC"
+   ],
+   "info": "All three subtypes strongly expressed HLA-DR and HLA-DQ. CD86 was more common in cDCs. The text writes 'CDC1', which is probably a typo for CD1C (the figure shows CD1C).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Detection of dendritic cell subtypes",
+   "q": "How was the rare DC3 population detected?",
+   "a": "A small subset of cells inside the cDC2 cluster expressed CD163, a marker unique to DC3s, together with the monocyte marker CD14.",
+   "kw": [
+    "DC3",
+    "CD163",
+    "CD14"
+   ],
+   "info": "DC3s did not form their own cluster.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Detection of dendritic cell subtypes",
+   "q": "Why did trajectory analysis show no branching between DC subtypes?",
+   "a": "DC subtypes have separate developmental origins: cDCs come from the myeloid lineage and pDCs from a separate lymphoid progenitor.",
+   "kw": [
+    "trajectory"
+   ],
+   "info": "DC subtype proportions did not differ between PD and controls (Wilcoxon).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Flow cytometry",
+   "q": "What did flow cytometry show for DCs and CD4+ T-cells?",
+   "a": "Total DCs were significantly lower in PD (n = 12) than in controls (n = 9), p < 0.05, and so were mDCs. The drop in pDCs was not significant. CD4+ T-cells, Th1 and Th17 did not differ.",
+   "kw": [
+    "flow cytometry",
+    "mDC"
+   ],
+   "info": "The cohort was slightly different from the scRNA-seq cohort because some samples were unavailable.",
+   "concl": "Fewer circulating DCs, especially mDCs, in PD."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Differential gene expression",
+   "q": "How many DEGs were found per subtype?",
+   "a": "CD4 naive 328, TCM 1604, TEM 457, Treg 210, cDC1 18, cDC2 230 and pDC 447. Most were upregulated in PD, for example 450 of 457 in TEMs and 190 of 230 in cDC2s.",
+   "kw": [
+    "FindMarkers",
+    "DEG"
+   ],
+   "info": "All DEGs, up and down, were used in the enrichment analysis.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Differential gene expression",
+   "q": "Which databases were used for enrichment analysis, and which was kept?",
+   "a": "GO biological processes, KEGG and Reactome were all tested. Only GO was kept because KEGG and Reactome terms were less informative.",
+   "kw": [
+    "GO",
+    "gProfiler2"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Differential gene expression",
+   "q": "How many GO terms were enriched per CD4+ subtype, and why focus on TEMs?",
+   "a": "Naive 3, TCM 83, TEM 180 and Treg 46. TCM and Treg terms were mostly metabolic, biosynthetic and translation-related, while TEM terms were the most immune-related, for example lymphocyte activation and differentiation.",
+   "kw": [
+    "CD4+ TEM"
+   ],
+   "info": "TEMs were also enriched for RNA metabolism and ribosomal subunit terms, possibly because of ribosomal protein genes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Differential gene expression",
+   "q": "How many GO terms were enriched per DC subtype?",
+   "a": "cDC1 11 (some for antigen presentation), cDC2 129 (antigen processing and presentation, lymphocyte activation, cytokine production) and pDC only 1 ('gene expression (transcription)').",
+   "kw": [
+    "cDC2",
+    "antigen presentation"
+   ],
+   "info": "The top 30 GO terms by p-value were ranked by recall for TEMs and cDC2s.",
+   "concl": "cDC2 is the DC subtype with immune-relevant DE."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Differential gene expression",
+   "q": "What genes dominate the volcano plots?",
+   "a": "The genes with the smallest p-values, capped at the top of the y-axis, are mostly mitochondrial and ribosomal protein genes, such as RPS9, RPS20 and MT-ATP8 in TEMs.",
+   "kw": [
+    "volcano plot"
+   ],
+   "info": "Immune genes labelled in cDC2s include HLA-A, STAT1, HLA-DQB2, FCGR2B, CIITA and IRF1. AREG and MTRNR2L8 were downregulated.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - PPI network analysis",
+   "q": "What did the protein-protein interaction network analysis show?",
+   "a": "TEM clusters were linked to translation and alpha/beta T-cell proliferation. cDC2 clusters were linked to antigen processing and presentation and to T-cell activation. The two networks overlapped only in T-cell activation pathways.",
+   "kw": [
+    "STRING",
+    "ClueGO",
+    "PPI"
+   ],
+   "info": "The TEM network also contained interferon-gamma signalling and p53 signal transduction clusters.",
+   "concl": "The overlap suggests shared immune coordination between cDC2s and TEMs."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Cell-cell communication",
+   "q": "What did CellChat show about CD4-DC signalling in PD?",
+   "a": "The overall communication network was preserved, but PD showed stronger interactions in the MHC-II, MIF, CD99 and ICAM pathways, with thicker and more numerous edges.",
+   "kw": [
+    "CellChat",
+    "MHC-II",
+    "MIF"
+   ],
+   "info": "",
+   "concl": "Enhanced two-way crosstalk between T-cells and DCs in PD, consistent with heightened immune activation."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Data validation",
+   "q": "Why was sample S29 excluded?",
+   "a": "Its fraction of reads in cells was below 0.6 (more than 0.7 is recommended), its estimated cell number was high, and it had the lowest mean reads and genes per cell. It also had low annotation confidence scores.",
+   "kw": [
+    "quality control"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Data validation",
+   "q": "What internal checks did they run?",
+   "a": "Per-donor tSNE overlays showed an even spread of cells that was not tied to condition or sex. Biological replicates S28 and S30 had few DEGs between them. Cell type was the strongest source of variation, with no clear separation by PD status.",
+   "kw": [
+    "biological replicate"
+   ],
+   "info": "PD cells showed a slight rightward shift along the first tSNE dimension in both CD4+ T-cells and DCs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Data validation",
+   "q": "What did the pseudobulk analysis show?",
+   "a": "No genes reached significance, probably because aggregating per donor cost statistical power. However, pseudobulk fold changes correlated strongly with single-cell fold changes (Pearson r > 0.8 for all subtypes).",
+   "kw": [
+    "pseudobulk",
+    "DESeq2"
+   ],
+   "info": "This weakens confidence in donor-level significance of the single-cell DEGs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Data validation",
+   "q": "How was external validation done?",
+   "a": "Expression of the top genes was compared with BLUEPRINT bulk RNA-seq (CD4+ alpha-beta T-cells from venous blood; cDCs from cord blood) and with a PBMC single-cell reference. Correlations were high for both cell types.",
+   "kw": [
+    "BLUEPRINT"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "How do the authors interpret CAMK4 and BCL11B expression?",
+   "a": "Most CD4+ T-cells expressed them, and both have been linked to PD before, but the authors found no correlation with PD here. They suggest this may be due to the small sample size or method constraints.",
+   "kw": [
+    "CAMK4",
+    "BCL11B"
+   ],
+   "info": "BCL11B is needed for T-cell development. CAMK4 regulates gene expression during T-cell activation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "How does the DC reduction compare with earlier work?",
+   "a": "It agrees with Ciaramella et al., who proposed mDC levels as a PD biomarker and linked lower DC levels to motor severity, possibly because DCs migrate to the brain. A recent small single-cell study found no DC depletion, so the trend needs a larger cohort.",
+   "kw": [
+    "biomarker"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Do the CD4+ results agree with the literature?",
+   "a": "No. Earlier studies reported fewer circulating CD4+ T-cells and a Th1/Th17 shift (or fewer Th2 and Treg) in PD, which was not seen here. The authors attribute this to differences in cohorts, methods, or the higher resolution of scRNA-seq.",
+   "kw": [
+    "Th1",
+    "Th17"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why enrich DCs before sequencing?",
+   "a": "DCs make up only 1-2% of PBMCs, so enriching them makes it possible to detect rare subtypes such as presumed DC3s that bulk PBMC analysis would miss.",
+   "kw": [
+    "DC3"
+   ],
+   "info": "DC3s share features of monocytes and cDC2s (they co-express CD14 and CD1c).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Which top DEGs did the authors highlight?",
+   "a": "In TEMs, BCL6, ICOS and SOCS3 were upregulated. In cDC2s, LCK, CD3D and CD247 were upregulated, while PTGS2 and SOCS3 were downregulated.",
+   "kw": [
+    "BCL6",
+    "SOCS3",
+    "LCK"
+   ],
+   "info": "SOCS3 goes up in TEMs and down in cDC2s, which suggests a cell-type-specific role. PTGS2 contradicts a mouse study that linked its blood upregulation to neuroinflammation. T-cell genes (LCK, CD3D, CD247) appearing in cDC2s may be worth checking for contamination or doublets; the paper does not discuss this.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "How do the cDC2 and TEM PPI networks differ?",
+   "a": "The cDC2 network was highly interconnected, which the authors read as robust immune orchestration. The TEM network was more fragmented, suggesting less specialisation. They shared only T-cell activation.",
+   "kw": [],
+   "info": "",
+   "concl": "cDC2s and TEMs play distinct but complementary roles, with T-cell activation as the common process."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What limitations do the authors acknowledge?",
+   "a": "Enrichment does not capture the full blood immune profile. Magnetic separation impurity cost some data (FACS would give purer populations). Reference markers lacked specificity for CD4+ subtypes. The cohort was small, and detailed medication data were missing.",
+   "kw": [
+    "limitations",
+    "FACS"
+   ],
+   "info": "Suggested improvements: also analyse total PBMCs, and add markers such as TBX21, GATA3, RORC, IFNG, IL4 and IL17A. All patients received comparable anti-Parkinsonian treatment and were screened for recent infection, vaccination and biological therapy.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Participants and sample collection",
+   "q": "Who were the participants?",
+   "a": "17 PD patients and 10 healthy controls from University Hospital Centre Zagreb. PD was diagnosed by UK Brain Bank criteria, except that family history was not an exclusion criterion. No participant had cognitive symptoms or dementia.",
+   "kw": [
+    "UK Brain Bank criteria"
+   ],
+   "info": "Median age was 65.5 in PD and 60 in controls. Female share was 59% in PD and 40% in controls. PD onset: 4 early-onset, 11 late-onset, 2 unknown. The Methods give an age range of 48 to 85, but Table 1 lists PD up to 86.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Cell isolation",
+   "q": "How were PBMCs, CD4+ T-cells and DCs isolated?",
+   "a": "PBMCs were isolated within 2-3 h on Ficoll-Paque PLUS (400 x g, 30 min, brake off). CD4+ T-cells were positively selected with CD4 MicroBeads. DCs were then negatively selected from the CD4-depleted cells with the Pan-DC Enrichment kit (Miltenyi).",
+   "kw": [
+    "Ficoll",
+    "MACS",
+    "Pan-DC Enrichment"
+   ],
+   "info": "Both fractions were adjusted to 500 cells/ul and mixed in equal parts. Extra PBMCs were frozen in 90% FBS and 10% DMSO for flow cytometry.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Flow cytometry",
+   "q": "How were DC and Th subsets defined by flow cytometry?",
+   "a": "DCs were Lin- HLA-DR+, with mDCs CD11c+CD123- and pDCs CD11c-CD123+. Th1 cells were CD183+ (CXCR3) CD194- (CCR4), and Th17 cells were CD194+ CD183-, confirmed by CD196 (CCR6).",
+   "kw": [
+    "gating",
+    "CXCR3",
+    "CCR6"
+   ],
+   "info": "Run on a Cytoflex S and analysed in FlowJo v10.10. Statistics in R 4.4.1: Shapiro-Wilk for normality, then t-test or Wilcoxon, with p < 0.05.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Single-cell RNA sequencing",
+   "q": "Which scRNA-seq chemistry and sequencing setup were used?",
+   "a": "10x Genomics Chromium Next GEM Single Cell 5' v2 (dual index) on a Chromium X. Libraries were sequenced on an Illumina NextSeq 550 (High Output, 150 cycles) at about 20,000 reads per cell, four samples per run.",
+   "kw": [
+    "10x Genomics",
+    "5' GEX",
+    "NextSeq 550"
+   ],
+   "info": "cDNA was amplified with 14 PCR cycles. Libraries were loaded at 1.5 pM.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Data processing",
+   "q": "Which processing pipeline and QC filters were used?",
+   "a": "Cell Ranger v7.2 against GRCh38 (2020-A), then Seurat v5.0 in R 4.2. Cells were removed if they had more than 5% mitochondrial reads, fewer than 200 genes or more than 3 MAD from the sample median, or more than 20,000 UMIs.",
+   "kw": [
+    "Cell Ranger",
+    "Seurat",
+    "DoubletFinder"
+   ],
+   "info": "LogNormalize, vst with the top 2000 variable features, PCA and tSNE. Doublets removed with DoubletFinder v2.0.4 (pK tuned by the authors' protocol). Integration by RPCA, then sNN clustering. Run in a Singularity container.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Cell type annotation and trajectory",
+   "q": "How were cell types annotated and trajectories built?",
+   "a": "Reference PBMC labels were projected onto the data with anchors, at two levels (broad types and subtypes), and combined with sNN clusters. Trajectories were built with Monocle v2.3 using the top 500 variable genes, on 5000 randomly sampled CD4+ cells and on all DCs.",
+   "kw": [
+    "Monocle",
+    "label transfer"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Differential expression and networks",
+   "q": "What were the DE and enrichment settings?",
+   "a": "Seurat FindMarkers with the Wilcoxon test, Bonferroni-adjusted p < 0.05 and absolute log2FC 0.5. Enrichment used gProfiler2 v0.2 (hypergeometric test, all annotated human genes as background, g:SCS correction).",
+   "kw": [
+    "FindMarkers",
+    "Bonferroni",
+    "gProfiler2"
+   ],
+   "info": "DE was cell-level, treating cells as replicates, which is why the pseudobulk check matters. STRING used a combined score above 0.4 and was viewed in Cytoscape 3.10.3. ClueGO v2.5.10 settings: GO levels 3-8, at least 3 genes and 4% per term, Bonferroni, kappa 0.4. CellChat v2.1 was used for communication.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Data validation",
+   "q": "How were pseudobulk and external validation done?",
+   "a": "Counts were summed per donor and subtype and analysed with DESeq2. For external validation, the top 500 expressed genes were compared with BLUEPRINT (6 CD4 samples, 3 cDC samples, mean TPM) and the PBMC reference using Spearman correlation.",
+   "kw": [
+    "DESeq2",
+    "Spearman"
+   ],
+   "info": "Data are to be released on GitHub (PKatarina/PD_SingleCell).",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Results - Data validation",
+   "text": "None of the cell-level DEGs held up in donor-level pseudobulk. How robust are the cDC2/TEM enrichment conclusions with n = 17 vs 10?"
+  },
+  {
+   "type": "note",
+   "section": "Discussion",
+   "text": "T-cell genes (LCK, CD3D, CD247) upregulated in cDC2s: real biology, or contamination/doublets from imperfect magnetic separation?"
+  },
+  {
+   "type": "note",
+   "section": "Discussion",
+   "text": "Is DC depletion in PD blood real (flow cytometry here, Ciaramella) or not (Moquin-Beaudry single-cell)? Do DCs migrate to the brain?"
+  }
+ ]
+}

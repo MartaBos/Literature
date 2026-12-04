@@ -1,0 +1,505 @@
+{
+ "id": "Wang_2025",
+ "title": "GeneAgent: self-verification language agent for gene-set analysis using domain databases",
+ "link": "https://doi.org/10.1038/s41592-025-02748-6",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/general/Wang_2025_NatMethods_GeneAgent.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is GeneAgent?",
+   "a": "An LLM-based AI agent built on GPT-4 for gene-set analysis. It reduces hallucinations by querying biological databases on its own to check its output.",
+   "kw": [
+    "GeneAgent",
+    "LLM agent",
+    "hallucination"
+   ],
+   "info": "It was evaluated on 1,106 gene sets from different sources and on seven new gene sets from mouse B2905 melanoma cell lines.",
+   "concl": "GeneAgent was consistently more accurate than GPT-4 by a significant margin, and experts judged its descriptions more relevant and comprehensive."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is a hallucination in an LLM?",
+   "a": "A factually incorrect statement that sounds plausible, made up by the LLM.",
+   "kw": [
+    "hallucination"
+   ],
+   "info": "In gene-set analysis, this means an LLM may assign a biological function to a set of genes that is not supported by curated knowledge.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is gene-set analysis for?",
+   "a": "To find the biological processes or molecular functions that a group of genes likely carries out together, such as differentially expressed genes or proteins from mRNA expression or proteomics experiments.",
+   "kw": [
+    "gene-set analysis",
+    "Gene Ontology"
+   ],
+   "info": "Many computational methods use Gene Ontology (GO) annotations to work out the underlying mechanisms.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How does classical GSEA work, and what is its weakness?",
+   "a": "It measures over- or underrepresentation of biological functions in a gene set by comparing it against predefined categories in curated databases such as GO and MSigDB, using rank-based metrics. Gene sets that are strongly enriched in existing databases are often already well studied.",
+   "kw": [
+    "GSEA",
+    "MSigDB"
+   ],
+   "info": "More and more studies focus on gene sets that only marginally overlap with known functions.",
+   "concl": "There is room for methods that can describe gene sets that GSEA does not capture well."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which earlier LLM approaches to gene sets do they build on?",
+   "a": "GeneGPT (teaches LLMs to use web tools for genomics questions), AutoGen (multi-agent conversation), Hu et al. (evaluated five LLMs with prompts that name gene-set functions) and SPINDOCTOR (summarizes biological process names from various resources).",
+   "kw": [
+    "GeneGPT",
+    "SPINDOCTOR",
+    "Hu et al."
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What gap does the paper address?",
+   "a": "Earlier studies rarely examined hallucinations. Fabricated or inaccurate results make it hard to build a reliable framework for naming the biological processes of gene sets.",
+   "kw": [
+    "hallucination"
+   ],
+   "info": "",
+   "concl": "GeneAgent's answer is to verify LLM output against expert-curated databases instead of trusting the model itself."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which gene sets were used for evaluation, and why does their release date matter?",
+   "a": "Gene sets from GO (literature curation), NeST (proteomics, a system of human cancer protein complexes) and MSigDB (molecular functions). All were released after 2023, while the GPT-4 version used has training data only up to September 2021.",
+   "kw": [
+    "GO",
+    "NeST",
+    "MSigDB"
+   ],
+   "info": "GO: 1,000 sets, 3 to 456 genes. NeST: 50 sets, 5 to 323 genes. MSigDB: 56 sets, 4 to 200 genes. In total 1,106 sets, 3 to 456 genes, average 50.67 genes, average ground-truth name length 4.50 words.",
+   "concl": "The later release dates are meant to limit leakage from GPT-4's training data."
+  },
+  {
+   "type": "qa",
+   "section": "Results - GeneAgent workflow",
+   "q": "What are the stages of the GeneAgent pipeline?",
+   "a": "Generation, self-verification, modification and summarization. Self-verification is repeated through the modification step.",
+   "kw": [
+    "self-verification",
+    "pipeline"
+   ],
+   "info": "Step 1 generates a raw process name and analytical narratives using Hu et al.'s prompts. Step 2 verifies claims about the process name. Step 3 keeps or modifies the name and narratives. Step 4 verifies claims from the modified narratives. Step 5 summarizes everything based on all verification reports.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - GeneAgent workflow",
+   "q": "What does the selfVeri-Agent do?",
+   "a": "It extracts claims from the raw output, uses the gene symbols in each claim to query Web APIs of curated databases, and writes a verification report. The report labels each claim as supported, partially supported or refuted.",
+   "kw": [
+    "selfVeri-Agent",
+    "verification report"
+   ],
+   "info": "The process name is verified twice: first on its own, then again during verification of the modified narratives. Example: a claim that ERBB2, ERBB4, FGFR2, FGFR4, HRAS and KRAS are involved in 'RTK signaling' could not be confirmed, because the top enrichment terms were 'MAPK signaling pathway' and similar.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - GeneAgent workflow",
+   "q": "What do 'claim', 'curated function' and 'gene synopsis' mean in this paper?",
+   "a": "A claim is an affirmative sentence about the LLM's raw output. A curated function is a gene function manually curated in a database. A gene synopsis is a gene description taken from databases or from verification reports.",
+   "kw": [
+    "claim",
+    "gene synopsis"
+   ],
+   "info": "From Box 1. Ground truth is the gold-standard functional name of the gene set. Raw output is the preliminary LLM content that still needs verification.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - GeneAgent workflow",
+   "q": "How many databases does GeneAgent use, and how is data leakage prevented?",
+   "a": "18 biomedical databases accessed through four Web APIs. A masking strategy ensures that no database is used to verify its own gene sets.",
+   "kw": [
+    "masking",
+    "data leakage"
+   ],
+   "info": "GeneAgent also outperformed a GPT-4 chain-of-thought approach (Supplementary Fig. 1).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - GeneAgent outperforms the standard GPT-4 in benchmarks",
+   "q": "What was the baseline comparison?",
+   "a": "'GPT-4 (Hu et al.)': the same GPT-4 used in GeneAgent, with Hu et al.'s prompt but without self-verification.",
+   "kw": [
+    "baseline",
+    "GPT-4"
+   ],
+   "info": "The baseline therefore isolates the effect of the self-verification framework.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - GeneAgent outperforms the standard GPT-4 in benchmarks",
+   "q": "How did GeneAgent score on ROUGE?",
+   "a": "It matched ground-truth token sequences better than GPT-4 on all three datasets. On MSigDB, ROUGE-L rose from 0.239 ± 0.038 to 0.310 ± 0.047 and ROUGE-2 from 0.074 ± 0.030 to 0.155 ± 0.044.",
+   "kw": [
+    "ROUGE"
+   ],
+   "info": "ROUGE-1 matched ROUGE-L on MSigDB. Standard deviations come from nine-fold cross-validation with batch-size sampling (200 for GO, 20 for NeST and MSigDB).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - GeneAgent outperforms the standard GPT-4 in benchmarks",
+   "q": "How semantically similar were the generated names to the ground truth?",
+   "a": "GeneAgent averaged 0.705 ± 0.174 (GO), 0.761 ± 0.140 (NeST) and 0.736 ± 0.184 (MSigDB). GPT-4 averaged 0.689 ± 0.157, 0.708 ± 0.145 and 0.722 ± 0.157.",
+   "kw": [
+    "MedCPT",
+    "semantic similarity"
+   ],
+   "info": "Similarity was computed with the MedCPT biomedical text encoder. One-tailed t-test across the 1,106 gene sets: P = 3.1 × 10^-5.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - GeneAgent outperforms the standard GPT-4 in benchmarks",
+   "q": "How many highly similar names did each method produce?",
+   "a": "GeneAgent: 170 with similarity above 0.9, 614 above 0.7 and 15 at exactly 1.0. GPT-4: 104, 545 and 3.",
+   "kw": [
+    "similarity threshold"
+   ],
+   "info": "At 0.8 or above: GeneAgent 383, GPT-4 313 (Extended Data Fig. 1a).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - GeneAgent outperforms the standard GPT-4 in benchmarks",
+   "q": "What does a similarity score between 0.7 and 0.9 usually mean?",
+   "a": "The generated name is usually a broader concept, closer to an ancestor term of the ground truth. In the GO dataset, 75.4% of the gene sets in this range (303 of 402) were more similar to an ancestor of the ground truth than to the ground truth itself.",
+   "kw": [
+    "hierarchical similarity",
+    "GO ancestors"
+   ],
+   "info": "Above 0.9 means only minor differences, such as an added word like 'Metabolism'. Example: for NeST:8 the ground truth is 'Immune system', GeneAgent's name is 'Lymphocyte activation' (0.746), and its similarity to the ancestor 'Leukocyte activation' is 0.929.",
+   "concl": "Moderate scores often reflect naming at a higher level of the hierarchy rather than a wrong name."
+  },
+  {
+   "type": "qa",
+   "section": "Results - GeneAgent generates process names closer to ground truth",
+   "q": "What is the background semantic similarity distribution method?",
+   "a": "A method from Hu et al. that ranks the similarity between the generated name and its ground truth against a background of candidate terms. A high percentile means the generated name is closer to the ground truth than most candidates.",
+   "kw": [
+    "percentile ranking",
+    "background distribution"
+   ],
+   "info": "The background has 12,320 terms: 12,214 GO biological process terms plus the 50 NeST and 56 MSigDB terms. Example ground truth 'regulation of cardiac muscle hypertrophy in response to stress': GeneAgent's 'regulation of cellular response to stress' ranked at the 98.9th percentile (similarity 0.695), GPT-4's 'calcium signaling pathway regulation' at the 60.2nd (0.500).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - GeneAgent generates process names closer to ground truth",
+   "q": "How many names reached the top 90th percentile?",
+   "a": "GeneAgent: 76.9% (850 of 1,106), made up of 758 GO, 46 NeST and 46 MSigDB sets. GPT-4: 74.5% (742, 42 and 40).",
+   "kw": [
+    "percentile"
+   ],
+   "info": "At the 98th percentile: GeneAgent over 675 versus GPT-4 598 (per dataset, GO 602 vs 541, NeST 37 vs 27, MSigDB 36 vs 30). At the 100th percentile: 82 versus 43.",
+   "concl": "GeneAgent's advantage grows at the highest percentiles."
+  },
+  {
+   "type": "qa",
+   "section": "Results - GeneAgent generates an informative gene function summary",
+   "q": "How did they test whether verification reports are a good gene synopsis?",
+   "a": "Following SPINDOCTOR, GPT-4 summarized enrichment terms for 56 MSigDB gene sets using different synopses. The terms were then matched exactly against significant g:Profiler enrichment terms (P ≤ 0.05) as ground truth.",
+   "kw": [
+    "SPINDOCTOR",
+    "g:Profiler",
+    "exact match"
+   ],
+   "info": "Compared synopses: none, ontological, narrative (from SPINDOCTOR) and GeneAgent's verification reports. A term counts as accurate only if all its words exactly match one significant term.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - GeneAgent generates an informative gene function summary",
+   "q": "Which synopsis gave the most accurate enrichment terms?",
+   "a": "GeneAgent's verification reports: 80.7% (296 of 367) of terms matched significant enrichment terms. Ontological synopsis gave 68.8% (282 of 410), narrative synopsis 52.5% and no synopsis 56.0% (195 of 348).",
+   "kw": [
+    "verification report"
+   ],
+   "info": "Following SPINDOCTOR, unmatched terms are treated as possible hallucinations. GeneAgent had only 19.3% unmatched. The 52.5% for the narrative synopsis appears only in Fig. 2d, not in the text.",
+   "concl": "Verification reports are the most informative gene synopsis and reduce hallucinated terms."
+  },
+  {
+   "type": "qa",
+   "section": "Results - GeneAgent mitigates hallucinations by self-verification",
+   "q": "What happened to the 15,903 claims GeneAgent generated?",
+   "a": "15,848 (99.6%) were verified: 84% supported, 1% partially supported, 8% refuted and 7% unknown (no explicit decision). The remaining 0.4% could not be verified because they contained no gene names to query the APIs.",
+   "kw": [
+    "claims",
+    "verification outcome"
+   ],
+   "info": "The 16% of claims that were not supported came from 794 gene sets, and 703 of these (88.5%) were then modified.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - GeneAgent mitigates hallucinations by self-verification",
+   "q": "Which APIs and databases were used most during verification?",
+   "a": "Process names were mostly verified with Enrichr and g:Profiler. The analytical narratives relied mostly on E-utils and AgentAPI. GeneAgent made 19,273 database calls to verify 15,848 claims.",
+   "kw": [
+    "Enrichr",
+    "E-utils",
+    "AgentAPI"
+   ],
+   "info": "Use counts: NCBI Gene 7,304, BioPlanet 3,116, Reactome 2,938, MSigDB Hallmark 2,048, Complex 1,437, STRING 718, g:Profiler GSEA (8 databases) 594, PubMed 515, Gene-disease 280, KEGG 208, CTD 115. Most claims used one database (11,289); 1,131 used none.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - GeneAgent mitigates hallucinations by self-verification",
+   "q": "How accurate were the selfVeri-Agent's decisions?",
+   "a": "In a manual review of 132 claims from 10 randomly chosen NeST gene sets, 92% (122) of GeneAgent's decisions were correct.",
+   "kw": [
+    "human evaluation",
+    "accuracy"
+   ],
+   "info": "GeneAgent's decisions were 88 support, 15 partial support, 28 refute and 1 unknown. Human labels were 5.3% partially correct and 2.3% incorrect. Inter-annotator agreement was 93.9% (124 of 132), 95% Wilson CI 88.5% to 96.9%.",
+   "concl": "The self-verification step is reliable."
+  },
+  {
+   "type": "qa",
+   "section": "Results - GeneAgent offers insightful explanations for novel gene sets",
+   "q": "What were the new gene sets in the case study?",
+   "a": "Seven gene sets (19 to 49 genes) from a study of subclonal evolution of gene expression in mouse B2905 melanoma cell lines. They came from three subclone clades defined by immunotherapy response: HA-R, HA-S and LA-S.",
+   "kw": [
+    "B2905 melanoma",
+    "mouse",
+    "HA-R/HA-S/LA-S"
+   ],
+   "info": "HA-R = high aggression, resistant. HA-S = high aggression, sensitive. LA-S = low aggression, sensitive. Ground truths were KEGG pathways such as Ribosome, Coronavirus disease 2019, Rap1 signaling pathway, Bacterial invasion of epithelial cells, and Pathways of neurodegeneration.",
+   "concl": "This case study also shows that GeneAgent works for non-human (mouse) genes."
+  },
+  {
+   "type": "qa",
+   "section": "Results - GeneAgent offers insightful explanations for novel gene sets",
+   "q": "Which case-study gene sets did GeneAgent name perfectly?",
+   "a": "mmu04015 (HA-S), named 'Rap1 signaling pathway' (27 of 27 genes covered), and mmu05100 (HA-S), named 'Bacterial invasion of epithelial cells' (19 of 19). Both matched the expert ground truth exactly.",
+   "kw": [
+    "Rap1 signaling"
+   ],
+   "info": "For these sets GPT-4 gave 'MAPK/ERK pathway regulation' and 'Caveolae-mediated endocytosis and actin remodeling'.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - GeneAgent offers insightful explanations for novel gene sets",
+   "q": "What new insight did GeneAgent give for mmu05022 (LA-S)?",
+   "a": "It assigned genes to subunits of mitochondrial respiratory chain complexes I, IV and V and named the set 'Neurodegeneration and respiratory chain complex'. GPT-4 used the higher-level 'oxidative phosphorylation' and left out Ndufa10.",
+   "kw": [
+    "Ndufa10",
+    "Atxn1l",
+    "Gpx7"
+   ],
+   "info": "GPT-4 also did not place Atxn1l under neurodegeneration and gave no function for Gpx7. GeneAgent covered 23 of 24 genes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - GeneAgent offers insightful explanations for novel gene sets",
+   "q": "How did the experts judge the outputs?",
+   "a": "Two blinded experts compared outputs on relevance, readability, consistency and comprehensiveness. Both methods did well on readability and consistency, but GeneAgent did better on relevance and comprehensiveness.",
+   "kw": [
+    "expert review"
+   ],
+   "info": "GeneAgent was the final choice for 5 of the 7 sets and GPT-4 for 1 (mmu05100). Neither was satisfactory for mmu03010 (HA-S).",
+   "concl": "The authors attribute GeneAgent's advantage to its access to domain databases during verification."
+  },
+  {
+   "type": "qa",
+   "section": "Results - GeneAgent offers insightful explanations for novel gene sets",
+   "q": "Where did both methods fail?",
+   "a": "On mmu03010 (HA-S). GeneAgent gave the too-narrow name 'cytosolic ribosomes', which leaves out mitochondrial ribosomal genes such as Mrpl10 and Mrps21. GPT-4 gave the hallucinated name 'synthesis'.",
+   "kw": [
+    "Mrpl10",
+    "Mrps21",
+    "failure case"
+   ],
+   "info": "GeneAgent's name covered only 13 of 49 genes in this set.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "How is GeneAgent's self-verification different from other LLM self-verification?",
+   "a": "Other approaches have the same LLM check its own output, which can cause overconfidence and make the model less likely to question its first findings. GeneAgent checks against manually curated external databases instead.",
+   "kw": [
+    "self-verification",
+    "overconfidence"
+   ],
+   "info": "",
+   "concl": "Verifying against external curated knowledge reduces both overconfidence and hallucinations."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What did the ablation experiment show?",
+   "a": "On NeST, the full GeneAgent scored best (ROUGE-L 0.284, similarity 0.761). Verifying only the process name gave 0.244 and 0.731. Verifying only the analytical narratives gave 0.176 and 0.688.",
+   "kw": [
+    "ablation"
+   ],
+   "info": "ROUGE-1: 0.293 / 0.253 / 0.189. ROUGE-2: 0.099 / 0.093 / 0.04 (full / name only / narratives only).",
+   "concl": "Both verification passes contribute, and the process-name verification matters most."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "How does GeneAgent compare with conventional GSEA?",
+   "a": "Taking the most significant g:Profiler term as the GSEA name, GeneAgent's names had higher similarity and ROUGE scores on NeST and MSigDB. One-tailed t-test on the 106 gene sets: P = 4.5 × 10^-5.",
+   "kw": [
+    "GSEA",
+    "g:Profiler"
+   ],
+   "info": "GeneAgent also gives explanations of gene functions, which makes its results more transparent.",
+   "concl": "The authors present GeneAgent as combining the strengths of LLMs and GSEA."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why do the expert-curated databases matter?",
+   "a": "Besides the 8 GSEA databases, GeneAgent uses 4 pathway databases and 6 gene-function databases. The extra databases help check individual genes and their shared functions, which is important for finding hidden functions shared by several genes.",
+   "kw": [
+    "domain databases"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What were the main causes of errors?",
+   "a": "Two causes: (1) correct process names were wrongly rejected because the domain databases are limited in scope, and (2) dissimilar names were wrongly endorsed because the selfVeri-Agent queried an unmatched database.",
+   "kw": [
+    "error analysis"
+   ],
+   "info": "Suggested fixes are adding more relevant domain databases or engineering a better prompt for the modification step.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What limitations do the authors state?",
+   "a": "Only GPT-4 was tested as the backbone model, GeneAgent can still produce names very different from the ground truth, and ROUGE alone is not enough to evaluate gene-set analysis.",
+   "kw": [
+    "limitations"
+   ],
+   "info": "They justify the choice of GPT-4 with Hu et al.'s finding that GPT-4 beat GPT-3.5, Gemini-Pro, Mixtral-Instruct and Llama 2. They see ROUGE as a supplement to semantic similarity.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Model setting and data collection",
+   "q": "Which model and settings were used?",
+   "a": "GPT-4 version 20230613 through the Azure OpenAI API (training data up to September 2021), with temperature set to 0 for stable, reproducible output.",
+   "kw": [
+    "GPT-4",
+    "temperature 0"
+   ],
+   "info": "Each LLM output was generated once. The evaluation used Python 3.11.0, PyTorch 1.13.0, NumPy 1.26.3, Pandas 2.1.4 and Seaborn 0.13.2. 191 extra gene sets from PubMed articles (November 2021 to December 2023; 3 to 408 genes) were used to compare LLMs (Supplementary Table 1).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Model setting and data collection",
+   "q": "How was each ground-truth gene set defined?",
+   "a": "By combining the genes directly annotated to the term with the genes of all its ontological descendants.",
+   "kw": [
+    "gene set definition"
+   ],
+   "info": "MSigDB sets that differed only in 'UP' and 'DN', and sets with unclear ground-truth names, were excluded (reporting summary). GO sets were 1,000 terms randomly sampled from GO-BP (2023-11-15 release) by Hu et al.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Domain-specific databases configured in the selfVeri-Agent",
+   "q": "What are the four Web APIs and their databases?",
+   "a": "g:Profiler (8 databases: GO, KEGG, Reactome, WikiPathways, Transfac, miRTarBase, CORUM, HPO; top 5 terms via g:GOSt). Enrichr (KEGG_2021_Human, Reactome_2022, BioPlanet_2019, MSigDB_Hallmark_2020; top 5 pathways). E-utils (NCBI Gene and PubMed). AgentAPI (custom; gene-disease, gene-domain, PPI and gene-complex; top 10 IDs).",
+   "kw": [
+    "g:Profiler",
+    "Enrichr",
+    "E-utils"
+   ],
+   "info": "Versions from the reporting summary: g:Profiler e112_eg59_p19_25aa4782, Enrichr 20230608, E-utils 20181024.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Domain-specific databases configured in the selfVeri-Agent",
+   "q": "How exactly did the masking work?",
+   "a": "The g:Profiler API was removed when evaluating GO gene sets, because it could recover their ground truth directly from GO. The MSigDB_Hallmark_2020 database in Enrichr was masked when evaluating MSigDB gene sets.",
+   "kw": [
+    "masking"
+   ],
+   "info": "No masking is described for NeST.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Calculation of semantic similarity",
+   "q": "How were semantic and hierarchical similarity calculated?",
+   "a": "The generated name and the ground truth were embedded with MedCPT (version 2023-10-25), and the cosine similarity of the embeddings was used. For hierarchical similarity, ground-truth ancestors up to three hops away were taken from GoBasic.obo (2023-11-15), which gave 1,951,615 term pairs across five relation types.",
+   "kw": [
+    "MedCPT",
+    "cosine similarity",
+    "GO hierarchy"
+   ],
+   "info": "MedCPT is built on PubMedBERT and further trained on 255 million query-article pairs from PubMed search logs. The authors report it encodes biomedical text better than SapBERT and BioBERT. The relation types were is a, part of, regulates, negatively regulates and positively regulates. Hierarchical similarity was computed only for GO gene sets.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Melanoma gene sets in the preclinical study",
+   "q": "Where did the melanoma gene sets come from?",
+   "a": "24 single-cell-derived clonal sublines of B2905 melanoma (from the UV-induced M4 model in HGF-transgenic C57BL/6 mice) had whole-exome sequencing and Smart-seq2 scRNA-seq. EvoGeneX was run on a mutation-based tumor progression tree to find adaptively up- or downregulated genes per clade, and these were then put through KEGG enrichment.",
+   "kw": [
+    "EvoGeneX",
+    "Smart-seq2",
+    "KEGG"
+   ],
+   "info": "The clades HA-R, HA-S and LA-S were defined by in vivo growth and response to therapy. The authors did not access any original clinical data.",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Results - GeneAgent mitigates hallucinations by self-verification",
+   "text": "1,131 verified claims had a decision with no database accessed, and 7% got 'unknown'. How much do these weaken the claim that every decision is backed by database evidence?"
+  },
+  {
+   "type": "note",
+   "section": "Discussion",
+   "text": "GeneAgent depends on curated databases built mostly on human and model-organism annotations. How well would it work for gene sets from non-model fish such as Astyanax mexicanus, where annotation and orthology mapping are thinner?"
+  },
+  {
+   "type": "note",
+   "section": "Results - GeneAgent offers insightful explanations for novel gene sets",
+   "text": "The case-study ground truths are KEGG enrichment terms, and Enrichr includes KEGG. No masking is described for this case, so check whether that inflates the perfect matches (for example Rap1 signaling)."
+  }
+ ]
+}

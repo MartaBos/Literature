@@ -1,0 +1,600 @@
+{
+ "id": "Huang_2022",
+ "title": "snoRNAs: functions and mechanisms in biological processes, and roles in tumor pathophysiology",
+ "link": "https://doi.org/10.1038/s41420-022-01056-8",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/general/Huang_2022_CellDeathDiscov_snoRNAs.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What kind of paper is this?",
+   "a": "A review article in Cell Death Discovery (2022) summarising the reported functions of small nucleolar RNAs (snoRNAs) and the possible mechanisms by which they act in tumorigenesis and cancer development.",
+   "kw": [
+    "snoRNA",
+    "review"
+   ],
+   "info": "No new experiments; there is no methods section, the paper is organised as mechanisms first and then cancer types.",
+   "concl": "Aim is to guide future snoRNA-based clinical diagnosis and treatment of cancer."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What are snoRNAs in one sentence?",
+   "a": "A type of non-coding RNA widely present in the nucleoli of eukaryotic cells that plays an important role in rRNA modification.",
+   "kw": [
+    "non-coding RNA",
+    "nucleolus"
+   ],
+   "info": "New evidence shows they also participate in tRNA and mRNA modification.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "Why are snoRNAs interesting for cancer?",
+   "a": "Numerous snoRNAs, both tumor-promoting and tumor-suppressing, are dysregulated in tumors and also show associations with clinical prognosis.",
+   "kw": [
+    "prognosis"
+   ],
+   "info": "",
+   "concl": "snoRNA levels are perturbed in malignant tissues, suggesting biomarker and therapeutic target potential."
+  },
+  {
+   "type": "qa",
+   "section": "Facts and open questions",
+   "q": "Which three open questions does the review state it wants to answer?",
+   "a": "How are snoRNAs produced and what are their functions; how do snoRNAs take part in biological processes; and how do snoRNAs take part in tumorigenesis and cancer development.",
+   "kw": [],
+   "info": "Listed in the journal's 'Open Questions' box on page 1.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How long are snoRNAs and where are they encoded?",
+   "a": "They are 60 to 300 nt long and are mainly encoded by intronic regions of both protein-coding and non-protein-coding genes.",
+   "kw": [
+    "intron"
+   ],
+   "info": "The host genes are transcribed by RNA polymerase II; snoRNAs are released during RNA processing of the primary transcript (Fig. 1).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What are the three main classes of snoRNA?",
+   "a": "H/ACA box snoRNAs, C/D box snoRNAs, and small Cajal body RNAs (scaRNAs).",
+   "kw": [
+    "C/D box",
+    "H/ACA box",
+    "scaRNA"
+   ],
+   "info": "scaRNAs are defined by localisation to Cajal bodies; they also follow the C/D - H/ACA classification, and some contain both C/D and H/ACA structures.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which modification does each of the two main classes guide?",
+   "a": "C/D box snoRNAs guide 2'-O-methylation of rRNA and H/ACA box snoRNAs guide pseudouridylation of rRNA.",
+   "kw": [
+    "2'-O-methylation",
+    "pseudouridylation"
+   ],
+   "info": "",
+   "concl": "This is the classical division of labour between the two snoRNA families."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is a snoRNP?",
+   "a": "A functional small nucleolar ribonucleoprotein, formed when a snoRNA binds its set of core proteins.",
+   "kw": [
+    "snoRNP"
+   ],
+   "info": "C/D box snoRNAs bind Nop1p, Nop56p, Nop58p and Snu13p; H/ACA box snoRNAs bind Cbf5p, Gar1p, Nhp2p and Nop10p.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is the structure of a C/D box snoRNA?",
+   "a": "Usually 70 to 120 nt, with a C box (RUGAUGA) at the 5' end and a D box (CUGA) at the 3' end that base-pair to fold into a kink-turn structure.",
+   "kw": [
+    "kink-turn",
+    "C box",
+    "D box"
+   ],
+   "info": "The kink-turn is recognised by Snu13p, which then recruits Nop1p (fibrillarin, FBL), Nop58p and Nop56p for 2'-O-methylation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is the structure of an H/ACA box snoRNA?",
+   "a": "Usually 60 to 75 nt, with two hairpins and conserved H box and ACA box sequences located downstream of the first and second hairpin, respectively.",
+   "kw": [
+    "pseudouridylation pocket"
+   ],
+   "info": "Each hairpin contains a pseudouridylation pocket where uridine residues on the substrate RNA are isomerised. Cbf5p is the catalytic protein.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is an orphan snoRNA?",
+   "a": "A snoRNA with no apparent complementarity to rRNA at known modified positions, implying functions beyond 2'-O-methylation and pseudouridylation of rRNA.",
+   "kw": [
+    "orphan snoRNA"
+   ],
+   "info": "Example: HBII-52/SNORD115 has no complementarity to canonical modified positions but binds exon Vb of the 5-HT2C receptor and regulates its alternative splicing.",
+   "concl": "The existence of orphan snoRNAs is the main argument for non-canonical snoRNA functions."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What non-canonical role was reported for the orphan snoRNA SNORA73?",
+   "a": "It inhibits PARP1 auto-PARylation and so affects cancer genome stability, by forming a small nucleolar ribonucleoprotein with PARP1 and DKC1/NHP2.",
+   "kw": [
+    "SNORA73",
+    "PARP1"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Mechanisms - overview",
+   "q": "Which mechanisms of snoRNA action does the review cover?",
+   "a": "2'-O-methylation and pseudouridylation of rRNA (the common actions), plus guiding N4-acetylcytidine (ac4C) modification, regulating alternative splicing, and performing miRNA-like functions.",
+   "kw": [
+    "ac4C",
+    "alternative splicing",
+    "miRNA-like"
+   ],
+   "info": "Summarised in Fig. 3.",
+   "concl": "Five mechanisms in total: two canonical and three non-canonical."
+  },
+  {
+   "type": "qa",
+   "section": "Mechanisms - 2'-O-methylation",
+   "q": "How does a C/D box snoRNA choose its target site?",
+   "a": "One or two antisense elements of 10 to 21 nt, located upstream of the D box and/or the D' box, are complementary to the target rRNA and base-pair with it.",
+   "kw": [
+    "antisense element",
+    "D' box"
+   ],
+   "info": "Most C/D box snoRNAs contain the extra C' and D' boxes in addition to the C and D boxes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Mechanisms - 2'-O-methylation",
+   "q": "What does Nop1p (fibrillarin) actually do chemically?",
+   "a": "It transfers a methyl group from SAM (S-adenosyl-methionine) to the 2'-hydroxyl group of the ribose of the target RNA.",
+   "kw": [
+    "Nop1p",
+    "fibrillarin",
+    "SAM"
+   ],
+   "info": "In 2000 it was found that Nop1p resembles methyltransferases in sequence and structural motifs; methyltransferase activity in HeLa extracts was first detected by Langberg et al. in 1981.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Mechanisms - 2'-O-methylation",
+   "q": "Why does 2'-O-methylation matter for the RNA?",
+   "a": "Adding the methyl group changes the spatial structure of the target RNA and increases its hydrophobicity, protecting the molecule from nucleolytic attack.",
+   "kw": [],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Mechanisms - pseudouridylation",
+   "q": "What is pseudouridylation and why is it important?",
+   "a": "It is the most prevalent RNA modification, found in all species of cellular RNA; it maintains RNA stability, modulates ribosome synthesis and plays a role in transforming nonsense codons into sense codons.",
+   "kw": [
+    "pseudouridine"
+   ],
+   "info": "Pseudouridine was first found as a new nucleoside by Cohn in 1951.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Mechanisms - pseudouridylation",
+   "q": "What are the two modes of pseudouridylation?",
+   "a": "RNA-independent, carried out by the enzyme pseudouridine synthase alone, and RNA-dependent, which requires H/ACA box snoRNPs.",
+   "kw": [],
+   "info": "The snoRNA guide increases target specificity; the reaction happens in the pseudouridylation pocket. Cbf5p can also act as an independent pseudouridine synthase on tRNA substrates.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Mechanisms - ac4C",
+   "q": "What is ac4C and which enzymes make it?",
+   "a": "N4-acetylcytidine is a highly conserved RNA modification found on rRNAs, tRNAs and mRNAs; it is catalysed by the acetyltransferase NAT10 in humans and Kre33 in yeast.",
+   "kw": [
+    "ac4C",
+    "NAT10",
+    "Kre33"
+   ],
+   "info": "NAT10 is an ATP-dependent RNA acetyltransferase needed for cytokinesis and nucleologenesis, and also reported to regulate DNA damage responses and telomerase function. ac4C was first found in ribosomes of rats, chickens and budding yeast by Thomas et al. in 1978.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Mechanisms - ac4C",
+   "q": "Where are the acetylated cytidines in 18S rRNA and why do they matter?",
+   "a": "Eukaryotic 18S rRNA contains two acetylated cytidines, one in helix 34 and one in helix 45; the first is crucial for translation fidelity, the second is part of the ribosome decoding site.",
+   "kw": [
+    "18S rRNA"
+   ],
+   "info": "NAT10 catalyses ac4C formation on rRNA with the help of snoRNAs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Mechanisms - ac4C",
+   "q": "What is the evidence that snoRNAs guide 18S rRNA acetylation?",
+   "a": "In yeast, low levels of the orphan snoRNA snR45 were linked by RP-HPLC to decreased 18S rRNA acetylation; in human HCT116 cells, depleting the C/D box snoRNA U13 for 72 h halved the acetylation level of purified 18S rRNA.",
+   "kw": [
+    "U13",
+    "snR45",
+    "HCT116"
+   ],
+   "info": "Kre33 binds rRNAs, tRNAs and the two orphan snoRNAs snR4 and snR45. U13 is complementary to the 3' end of 18S rRNA through two extended base-pair regions, and residue 1842 between them corresponds to the acetylated residue C1773 in yeast.",
+   "concl": "snoRNAs play a role in 18S rRNA acetylation."
+  },
+  {
+   "type": "qa",
+   "section": "Mechanisms - alternative splicing",
+   "q": "What is alternative splicing, as defined here?",
+   "a": "A process in which different combinations of splice sites are selected from a pre-mRNA to produce variably spliced mRNAs, enriching the proteomic and transcriptomic output of the coding genome.",
+   "kw": [
+    "alternative splicing",
+    "spliceosome"
+   ],
+   "info": "The resulting subtypes differ in coding capacity, stability and translational efficiency, and also affect intracellular localisation, protein stability, enzymatic activity and posttranslational modification.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Mechanisms - alternative splicing",
+   "q": "What did the SNORD27 work show?",
+   "a": "SNORD27 is present in nuclear components lacking FBL, a genome-wide search found complementarity between SNORD27 and alternatively spliced exons of E2F7, and low SNORD27 levels were associated with reduced alternative exon skipping.",
+   "kw": [
+    "SNORD27",
+    "E2F7"
+   ],
+   "info": "Falaleeva et al.; supports a dual function of C/D box snoRNAs in rRNA modification and pre-mRNA splicing.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Mechanisms - alternative splicing",
+   "q": "Which snoRNA regulates splicing of the serotonin receptor?",
+   "a": "The orphan snoRNA SNORD115 (HBII-52) regulates alternative splicing of serotonin receptor 2c (Htr2c) mRNA by binding exon Vb.",
+   "kw": [
+    "SNORD115",
+    "Htr2c"
+   ],
+   "info": "Reported by Kishore and Stamm and by Cavaille et al.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Mechanisms - miRNA-like functions",
+   "q": "What is the evidence that snoRNAs can act like miRNAs?",
+   "a": "Ender et al. (2008) showed by northern blotting that small RNAs derived from the snoRNA ACA45 have miRNA-like function and target CDC2L6; Ono et al. showed that the C/D box snoRNA HBII-180C has an M-box region through which it inhibits mRNA and protein expression of target genes.",
+   "kw": [
+    "ACA45",
+    "HBII-180C",
+    "CDC2L6"
+   ],
+   "info": "miRNAs normally repress translation by binding specific sequences in the 3' untranslated region.",
+   "concl": "Some snoRNAs are processed into small RNAs with miRNA-like activity."
+  },
+  {
+   "type": "qa",
+   "section": "snoRNAs in cancer - lung cancer",
+   "q": "Why is NSCLC a priority?",
+   "a": "Non-small-cell lung carcinoma accounts for more than 75% of all lung cancer cases, patients are often diagnosed at an advanced stage, and the prognosis remains dismal.",
+   "kw": [
+    "NSCLC"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "snoRNAs in cancer - lung cancer",
+   "q": "What did Cui et al. find about NOP10 in lung cancer?",
+   "a": "NOP10, a component of H/ACA box snoRNPs, is elevated in NSCLC and related to poor outcomes; knocking out SNORA7A, SNORA7B and SNORA65 or inhibiting NOP10 reduces pseudouridylation and decreases proliferation, invasion and migration of lung cancer cells.",
+   "kw": [
+    "NOP10",
+    "SNORA7A"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "snoRNAs in cancer - lung cancer",
+   "q": "What is the role of SNORA80E in lung cancer?",
+   "a": "Low SNORA80E increases apoptosis and cleavage of caspase-3 and PARP1, while high levels are associated with reduced p53; SNORA80E inhibits apoptosis through a p53-dependent pathway.",
+   "kw": [
+    "SNORA80E",
+    "p53"
+   ],
+   "info": "Reported by Mourksi et al.; Table 1 also lists it as supporting stemness.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "snoRNAs in cancer - lung cancer",
+   "q": "How does SNORD78 knockdown affect lung cancer cells?",
+   "a": "Low SNORD78 inhibits proliferation, with an increased proportion of G0/G1 cells, upregulation of the G0/G1 arrest markers P21 and P16, and an increased proportion of Bax/Bcl-2-positive cells promoting apoptosis.",
+   "kw": [
+    "SNORD78",
+    "P21",
+    "P16"
+   ],
+   "info": "Zheng et al.",
+   "concl": "Low SNORD78 promotes apoptosis and induces cell cycle arrest, inhibiting proliferation."
+  },
+  {
+   "type": "qa",
+   "section": "snoRNAs in cancer - lung cancer",
+   "q": "Through which pathway does SNORA71A act in lung cancer?",
+   "a": "It influences cell cycle, migration, invasion and EMT via phosphorylation of MEK and ERK1/2 in the MAPK signaling pathway.",
+   "kw": [
+    "SNORA71A",
+    "MAPK",
+    "EMT"
+   ],
+   "info": "Table 1 adds other lung-cancer snoRNAs: SNORA47 (PI3K/Akt/EMT), snoRNA U3 and U8 (p53, pre-rRNA processing) and SNORA42 (p53).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "snoRNAs in cancer - colorectal cancer",
+   "q": "How important is CRC in the review's framing?",
+   "a": "CRC is a common cancer and the fourth-largest contributor to cancer mortality, and prognosis remains poor despite surgery, chemotherapy, radiotherapy and targeted therapy.",
+   "kw": [
+    "CRC"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "snoRNAs in cancer - colorectal cancer",
+   "q": "What do SNORD1C and SNORA21 do in CRC?",
+   "a": "SNORD1C promotes CRC by regulating beta-catenin and TCF7 expression, with high levels linked to reduced five-year survival; SNORA21 promotes proliferation through Hippo and Wnt signaling and high levels relate to distant metastasis.",
+   "kw": [
+    "SNORD1C",
+    "SNORA21",
+    "Wnt"
+   ],
+   "info": "Table 1 also credits SNORD1C with maintaining stemness and 5-FU resistance.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "snoRNAs in cancer - colorectal cancer",
+   "q": "How does SNORD126 act in CRC?",
+   "a": "SNORD126 upregulates FGFR2 and activates the PI3K-AKT pathway; its overexpression promotes phosphorylation of GSK-3beta and p70S6K and drives CRC development.",
+   "kw": [
+    "SNORD126",
+    "FGFR2",
+    "PI3K-AKT"
+   ],
+   "info": "Downstream proteins of the pathway listed: CREB, P27, MDM2, IKK, mTOR, p70S6K and GSK-3beta.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "snoRNAs in cancer - colorectal cancer",
+   "q": "What is the ZFAS1 link in CRC?",
+   "a": "SNORD12C/78 regulates the target genes EIF4A3 and LAMC2 in a ZFAS1-dependent manner through NOP58-mediated 2'-O-methylation, promoting CRC development.",
+   "kw": [
+    "ZFAS1",
+    "NOP58",
+    "EIF4A3"
+   ],
+   "info": "ZFAS1 is a long non-coding RNA that recruits NOP58.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "snoRNAs in cancer - gastric cancer",
+   "q": "Which snoRNAs are highlighted in gastric cancer?",
+   "a": "SNORD105B promotes tumorigenesis by binding ALDOA and upregulating C-myc, and overexpression of SNORA21 is associated with increased lymph node metastasis and distant metastasis.",
+   "kw": [
+    "SNORD105B",
+    "ALDOA",
+    "C-myc"
+   ],
+   "info": "Gastric cancer is described as the second-largest contributor to cancer-associated deaths worldwide.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "snoRNAs in cancer - breast cancer",
+   "q": "What is the role of FBL in breast cancer?",
+   "a": "FBL, the core protein of C/D box snoRNPs, is elevated in BC and is important for snoRNA accumulation and for Myc levels; Myc in turn induces FBL, low FBL increases p53 activity while FBL overexpression reduces the p53 response.",
+   "kw": [
+    "FBL",
+    "Myc",
+    "p53"
+   ],
+   "info": "Su et al.; suggests snoRNAs contribute to BC development by modulating the p53 response.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "snoRNAs in cancer - breast cancer",
+   "q": "Why is snoRNA U50 considered a tumor suppressor in breast cancer?",
+   "a": "U50 mediates methylation of C2848 in 28S rRNA, inhibits cell colony formation, and is frequently downregulated in breast cancer.",
+   "kw": [
+    "U50",
+    "28S rRNA"
+   ],
+   "info": "One of the few snoRNAs listed as downregulated in Table 1.",
+   "concl": "U50 may exert tumor-suppressive effects in BC."
+  },
+  {
+   "type": "qa",
+   "section": "snoRNAs in cancer - breast cancer",
+   "q": "How do SNORD50A/B act on p53?",
+   "a": "They promote formation of a complex between the E3 ubiquitin ligase TRIM21 and its substrate GMPS, promoting GMPS ubiquitination; deleting SNORD50A/B in p53 wild-type cells releases GMPS, which enters the nucleus, recruits USP7 and complexes with p53, reducing p53 ubiquitination and stabilising p53.",
+   "kw": [
+    "SNORD50A/B",
+    "TRIM21",
+    "GMPS"
+   ],
+   "info": "Table 1 notes the opposite effect in p53-mutant breast cancer cells, where SNORD50A/B inhibit malignant phenotypes.",
+   "concl": "The effect of SNORD50A/B depends on p53 status."
+  },
+  {
+   "type": "qa",
+   "section": "snoRNAs in cancer - breast cancer",
+   "q": "What do SNORA73A/B and SNORA74A do in breast cancer?",
+   "a": "They bind PARP-1 to activate its catalytic activity and mediate ADP-ribosylation of DDX21, promoting cell proliferation.",
+   "kw": [
+    "SNORA73",
+    "DDX21",
+    "PARP-1"
+   ],
+   "info": "Kim et al.; also SNORA71A promotes G3BP1-ROCK2 binding and increases ROCK2 expression, promoting EMT (Hu et al.).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "snoRNAs in cancer - hepatocellular carcinoma",
+   "q": "Why is HCC hard to treat?",
+   "a": "Early screening markers are unavailable, so most patients are diagnosed at an advanced stage, and the lack of effective treatment leads to high mortality.",
+   "kw": [
+    "HCC"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "snoRNAs in cancer - hepatocellular carcinoma",
+   "q": "What is the SNORD126 mechanism in HCC?",
+   "a": "The orphan snoRNA SNORD126 binds hnRNPK to upregulate FGFR2 and activate the PI3K-AKT pathway; FGFR2 downregulation suppresses growth of Huh-7 cells with high SNORD126.",
+   "kw": [
+    "SNORD126",
+    "hnRNPK",
+    "Huh-7"
+   ],
+   "info": "The same snoRNA-FGFR2-PI3K-AKT axis appears in CRC.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "snoRNAs in cancer - hepatocellular carcinoma",
+   "q": "Which other snoRNAs promote HCC and how?",
+   "a": "snoU2_19 induces beta-catenin shuttling between cytoplasm and nucleus in Wnt/beta-catenin signaling; SNORD52 binds and stabilises CDK1 protein; SNORD17 reduces p53 activation by anchoring nucleophosmin 1 and MYB-binding protein 1a in the nucleolus; SNORD105 increases cell viability and motility; SNORA42 inhibits p53 signaling.",
+   "kw": [
+    "SNORD52",
+    "SNORD17",
+    "CDK1"
+   ],
+   "info": "Table 1 adds ACA11 (PI3K/AKT), SNORA18L5 (p53), SNORA47, SNORD76 (Wnt/beta-catenin).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "snoRNAs in cancer - hepatocellular carcinoma",
+   "q": "Which snoRNAs suppress HCC?",
+   "a": "SNORD113-1 suppresses tumorigenesis by regulating the TGF-beta and MAPK-ERK pathways, and SNORA23 inhibits proliferation, migration and invasion by impairing 2'-O-ribose methylation of 28S rRNA.",
+   "kw": [
+    "SNORD113-1",
+    "SNORA23",
+    "TGF-beta"
+   ],
+   "info": "SNORA23 is listed as downregulated in Table 1.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "snoRNAs in cancer - ovarian cancer",
+   "q": "Which pathway do the ovarian cancer snoRNAs converge on?",
+   "a": "The Notch1/c-Myc pathway: SNORA72 influences cell stemness and SNORD89 affects proliferation, invasion, migration and self-renewal ability.",
+   "kw": [
+    "SNORA72",
+    "SNORD89",
+    "Notch1"
+   ],
+   "info": "Ovarian cancer has the highest mortality of all gynaecological tumors and the five-year survival rate remains below 30%.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "snoRNAs in cancer - leukemia",
+   "q": "What is known about snoRNAs in leukemia?",
+   "a": "SNORD112, SNORD113 and SNORD114 are ectopically expressed at the DLK1-DIO3 locus in acute promyelocytic leukemia, and SNORD114-1 variants cause G0/G1 cell cycle arrest and inhibit cell growth.",
+   "kw": [
+    "DLK1-DIO3",
+    "SNORD114-1"
+   ],
+   "info": "Table 1 links SNORD114-1 to the Rb/p16 pathway and the G0/G1 to S transition.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "snoRNAs in cancer - leukemia",
+   "q": "What does SNORD42A do in AML?",
+   "a": "Knockout of SNORD42A reduces 2'-O-methylation of U116, decreasing ribosome activity and protein translation; SNORD42A deficiency inhibits proliferation and colony-forming ability in malignant cells.",
+   "kw": [
+    "SNORD42A",
+    "AML",
+    "U116"
+   ],
+   "info": "Pauli et al.; site-specific methylation of 18S rRNA by SNORD42A is required for AML cell proliferation.",
+   "concl": "A direct example of a single rRNA methylation site being required for cancer cell growth."
+  },
+  {
+   "type": "qa",
+   "section": "Conclusion",
+   "q": "How do snoRNAs act in tumors according to the authors' summary?",
+   "a": "They mainly bind proteins, mRNAs and rRNAs directly or take part in protein regulatory pathways, thereby regulating modification and stability of proteins and RNAs, protein expression and subcellular localisation, and the activity of proteins and protein complexes.",
+   "kw": [],
+   "info": "",
+   "concl": "This protein-binding mode, rather than classical rRNA modification, dominates the published cancer mechanisms."
+  },
+  {
+   "type": "qa",
+   "section": "Conclusion",
+   "q": "What gap do the authors point out at the end?",
+   "a": "Although 2'-O-methylation, pseudouridylation, ac4C, AS regulation and miRNA-like effects all matter for cancer, there are few reports that snoRNAs actually participate in tumor regulation through these specific routes, so whether and how they do remains to be investigated.",
+   "kw": [],
+   "info": "They also state that the specific roles of snoRNAs in tumors have not been fully elucidated.",
+   "concl": "Closing this gap would strengthen use of snoRNAs as biomarkers and therapeutic targets."
+  },
+  {
+   "type": "note",
+   "section": "Mechanisms - alternative splicing",
+   "text": "The review asserts the AS and miRNA-like roles from only a handful of examples (SNORD27/E2F7, SNORD115/Htr2c, ACA45, HBII-180C) and gives no genome-wide evidence; worth checking the primary papers before treating this as general."
+  },
+  {
+   "type": "note",
+   "section": "snoRNAs in cancer",
+   "text": "Almost every snoRNA in Table 1 is listed as upregulated, with 'unknown' mechanism in many rows. Possible publication bias, and the direction of causation (snoRNA driving the tumor vs. following increased ribosome biogenesis) is not addressed."
+  },
+  {
+   "type": "note",
+   "section": "Introduction",
+   "text": "Could snoRNA complement be compared between surface and cave Astyanax, or between zebrafish tissues? The review only covers human and yeast; nothing here on conservation of snoRNA repertoires in teleosts."
+  }
+ ]
+}

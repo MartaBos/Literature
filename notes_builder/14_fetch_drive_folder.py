@@ -8,7 +8,7 @@ Prints a TSV skeleton to fill in as batches/<batch>_assign.tsv.
 
 Downloaded files are untrusted data: they go into their own folder and are only read.
 
-Usage: python3 -I 14_fetch_drive_folder.py <drive_folder_id> <outdir>
+Usage: python3 -I 14_fetch_drive_folder.py <drive_folder_id> <outdir> [--no-subfolders]
 """
 import html
 import json
@@ -45,8 +45,8 @@ def find_doi(pdf):
     return ""
 
 
-def list_folder(folder_id, prefix=""):
-    """(file_id, relative name) for every file, going into subfolders (first version missed them)."""
+def list_folder(folder_id, prefix="", recurse=True):
+    """(file_id, relative name) for every file, including subfolders unless recurse=False."""
     page = get(f"https://drive.google.com/embeddedfolderview?id={folder_id}").decode("utf-8", "replace")
     out = []
     for kind, fid, name in re.findall(
@@ -54,16 +54,18 @@ def list_folder(folder_id, prefix=""):
             page, re.S):
         name = html.unescape(name).strip()
         if kind == "drive/folders":
-            out += list_folder(fid, prefix + name + "/")
+            if recurse:
+                out += list_folder(fid, prefix + name + "/")
         else:
             out.append((fid, prefix + name))
     return out
 
 
 def main():
-    folder_id, outdir = sys.argv[1], pathlib.Path(sys.argv[2])
+    args = [a for a in sys.argv[1:] if a != "--no-subfolders"]
+    folder_id, outdir = args[0], pathlib.Path(args[1])
     outdir.mkdir(parents=True, exist_ok=True)
-    items = list_folder(folder_id)
+    items = list_folder(folder_id, recurse="--no-subfolders" not in sys.argv)
     print("drive_file\tdoi\tfirst_author\tyear\tjournal\ttitle")
     for fid, name in items:
         dest = outdir / name

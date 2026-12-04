@@ -1,0 +1,514 @@
+{
+ "id": "Chen_2024",
+ "title": "Stratifying TAD boundaries pinpoints focal genomic regions of regulation, damage, and repair",
+ "link": "https://doi.org/10.1093/bib/bbae306",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/regulatiory_genomics/Chen_2024_BriefBioinform_TAD_boundary_stratification.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What question does this paper address?",
+   "a": "It asks what is special about TAD boundaries that are shared by several nested TADs (high-level boundaries), in gene regulation and in DNA damage and repair.",
+   "kw": [
+    "TAD boundary",
+    "hierarchical TADs"
+   ],
+   "info": "They combined high-resolution Hi-C, chromatin accessibility (DNase-seq) and DNA double-strand break (DSB) data from several human cell lines.",
+   "concl": "High-level boundaries are regulatory hubs: they hold essential genes and complex TF binding site clusters, and they are also enriched for DSBs."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What do they suggest about the link between transcription and genome stability at shared boundaries?",
+   "a": "Shared boundaries are active transcriptional hubs and also hotspots for DSBs. This suggests an interplay between transcriptional regulation, damage and DNA repair.",
+   "kw": [
+    "DSB",
+    "genomic stability"
+   ],
+   "info": "They propose that these boundaries help keep the genome intact and resilient against perturbations, and that this matters for genomic disease and possible therapies.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What are TADs and TAD boundaries?",
+   "a": "TADs are local contact domains that appear along the diagonal of Hi-C contact maps. TAD boundaries act as insulators that restrict genomic interactions.",
+   "kw": [
+    "TAD",
+    "Hi-C",
+    "insulation"
+   ],
+   "info": "Early TAD callers such as the Directionality Index and the Insulation Score split the genome into bins and call boundaries from these indices. Newer methods also find sub-TADs and nested TADs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is OnTAD and why did they use it?",
+   "a": "OnTAD finds candidate boundaries with an adaptive local minimum search over a range of window sizes and then builds hierarchical (nested) TADs.",
+   "kw": [
+    "OnTAD"
+   ],
+   "info": "TAD and sub-TAD calls are still inconsistent between methods, but boundary calls agree more across methods. That is one reason the paper focuses on boundaries.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What was already known about different kinds of TAD boundaries?",
+   "a": "Boundaries are enriched for actively expressed genes and active epigenetic states, and disrupting them can cause ectopic interactions, gene dysregulation, cancer and neurodevelopmental disorders. Boundaries with strong insulation correlate with CTCF binding and super-enhancers, and boundaries that are stable across cell types are enriched for heritability and evolutionary constraint.",
+   "kw": [
+    "CTCF",
+    "super-enhancers",
+    "boundary stability"
+   ],
+   "info": "A multi-species study suggested that ultra-conserved boundaries avoid rearrangements linked to synteny breaks. 3D genome structure is also connected to DNA damage repair, and boundary regions are prone to breaks.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How do they define a high-level boundary?",
+   "a": "A boundary's level is the maximum number of TADs that use it on either its left or its right side. High-level boundaries are shared by many nested TADs.",
+   "kw": [
+    "boundary level"
+   ],
+   "info": "The stratification follows An et al. (the OnTAD paper).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - stratification of TAD boundaries and gene characteristics",
+   "q": "Which samples did they use?",
+   "a": "Hi-C data from seven human cell lines. Five are normal (GM12878, HMEC, HUVEC, IMR90, NHEK) and two are tumour lines (K562, HCT116).",
+   "kw": [
+    "Hi-C",
+    "cell lines"
+   ],
+   "info": "The Hi-C data come from Rao et al. and Johnstone et al. (GSE63525 and GSE133928).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - stratification of TAD boundaries and gene characteristics",
+   "q": "How were boundary levels assigned?",
+   "a": "OnTAD was run on 10 kb Hi-C matrices to get nested TADs. Boundaries were then classed as level 1 to 4, and all boundaries shared by four or more TADs went into level 4.",
+   "kw": [
+    "OnTAD",
+    "10 kb resolution"
+   ],
+   "info": "Fig. 1B shows roughly 10,000 to 15,000 boundaries per cell line, and level 1 and level 2 make up most of them. Many later analyses pool levels 3 and 4 as level 3+.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - stratification of TAD boundaries and gene characteristics",
+   "q": "Do boundary levels depend on Hi-C resolution?",
+   "a": "High-level boundaries found at 10 kb were mostly preserved at 5 kb but much less at 50 kb. HCT116 was the exception and still kept about 50% at 50 kb.",
+   "kw": [
+    "resolution"
+   ],
+   "info": "They tested resolutions from 5 to 50 kb. The authors attribute the poor overlap at 50 kb to the small number of level 3+ boundaries called at that resolution.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - stratification of TAD boundaries and gene characteristics",
+   "q": "Where do high-level boundaries sit relative to A/B compartments?",
+   "a": "Boundaries tend to lie in active A compartments, and the share in A compartments goes up as boundary level goes up.",
+   "kw": [
+    "A/B compartments"
+   ],
+   "info": "Shown for GM12878, HCT116, IMR90 and K562 in Fig. 1C. Compartments were called with the HiTC R package.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - stratification of TAD boundaries and gene characteristics",
+   "q": "How do expression and essentiality of genes change with boundary level?",
+   "a": "Expression is higher at boundaries and rises further with boundary level. Essentiality, measured by CRISPR score, also increases with level.",
+   "kw": [
+    "CRISPR score",
+    "gene essentiality"
+   ],
+   "info": "CRISPR scores come from Wang et al., and a lower score means a more essential gene. Genes were assigned a boundary level by whether their promoter overlaps the boundary (+/- 1 kb from the TSS in Results; Methods says +/- 2 kb, see note).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - stratification of TAD boundaries and gene characteristics",
+   "q": "What about gene length and gene age at higher-level boundaries?",
+   "a": "Genes at higher-level boundaries are shorter and older, meaning they arose earlier and are more conserved.",
+   "kw": [
+    "gene length",
+    "gene age"
+   ],
+   "info": "Gene age is the phyletic origin, set by the most distant species group that has a homolog. In every cell line, mean age fell from about 2.2 for non-boundary genes (level 0) to about 1.6 for level 3+ (ANOVA p < 2.2e-16).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - stratification of TAD boundaries and gene characteristics",
+   "q": "Is the gene-length trend the same when comparing boundary versus non-boundary genes?",
+   "a": "No. Boundary genes as a whole are longer and have more transcript variants than non-boundary genes, but within boundaries, higher-level genes are shorter.",
+   "kw": [
+    "transcript variants"
+   ],
+   "info": "The authors use this to argue that stratifying boundaries shows differences that a plain boundary versus non-boundary comparison misses.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - stratification of TAD boundaries and gene characteristics",
+   "q": "How did they check that the OnTAD boundaries are reliable?",
+   "a": "They compared them with five other TAD callers: Insulation score, ArrowHead, TopDom, deDoc and HiTAD. Most boundaries were found by several methods, and higher-level boundaries had even more agreement.",
+   "kw": [
+    "ArrowHead",
+    "TopDom",
+    "HiTAD"
+   ],
+   "info": "Boundaries with level >= 3 that were also found by at least 3 methods showed stronger CTCF enrichment, higher expression and higher essentiality than boundaries found by at least 3 methods alone.",
+   "concl": "Genes at boundaries shared by more TADs are more highly expressed, more essential, shorter and more conserved."
+  },
+  {
+   "type": "qa",
+   "section": "Results - high-level boundaries and complex regulation",
+   "q": "Which functional gene classes sit at high-level boundaries?",
+   "a": "Essential genes, old genes (age 1) and housekeeping genes all sit, on average, at higher-level boundaries than the other genes in each comparison.",
+   "kw": [
+    "essential genes",
+    "housekeeping genes"
+   ],
+   "info": "Essential genes come from the authors' earlier CS0 to CS9 classification, where CS0 is the essential set. Housekeeping genes (n = 2176) come from Hounkpe et al.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - high-level boundaries and complex regulation",
+   "q": "What are TFCRs?",
+   "a": "TFCRs are TFBS-clustered regions: genomic clusters of transcription factor binding sites found with Gaussian kernel density estimation in DNase-seq open chromatin.",
+   "kw": [
+    "TFCR",
+    "TFBS"
+   ],
+   "info": "TF binding sites cluster in genomes, which may reflect cooperative regulation. TFCRs in each set were split by complexity into 10 equal-sized groups, TC0 (lowest) to TC9 (highest).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - high-level boundaries and complex regulation",
+   "q": "How do TFCRs relate to boundary level?",
+   "a": "TFCR complexity goes up with boundary level, and higher-level boundaries have a larger share of TFCRs in promoters. High-complexity TFCRs are enriched at higher-level boundaries.",
+   "kw": [
+    "TFCR complexity",
+    "promoters"
+   ],
+   "info": "The number of TFCRs in promoters also rises with TFBS complexity.",
+   "concl": "Higher-level boundaries carry more elaborate regulatory machinery."
+  },
+  {
+   "type": "qa",
+   "section": "Results - high-level boundaries and complex regulation",
+   "q": "Are high-level boundaries conserved across cell lines?",
+   "a": "Yes. Higher-level boundaries have higher conservation scores, so they are present in more of the seven cell lines. Boundaries with a TC9 TFCR also have higher conservation scores than boundaries without one.",
+   "kw": [
+    "conservation score"
+   ],
+   "info": "Here conservation means a boundary appears in the boundary sets of several cell lines, not sequence conservation across species.",
+   "concl": "High-level boundaries drive complex, active transcriptional regulation and are stable across cell types."
+  },
+  {
+   "type": "qa",
+   "section": "Results - DSBs at high-level boundaries",
+   "q": "Which DSB data did they use?",
+   "a": "Public DSB sequencing data: END-seq for HCT116, and BLESS and DSBCapture for NHEK.",
+   "kw": [
+    "END-seq",
+    "BLESS",
+    "DSBCapture"
+   ],
+   "info": "GEO accessions GSE129529 and GSE78172.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - DSBs at high-level boundaries",
+   "q": "Are DSBs enriched at TAD boundaries?",
+   "a": "Yes. Boundaries overlap DSB peaks more often than random genomic bins (level 0), and the fraction rises moderately with boundary level.",
+   "kw": [
+    "DSB enrichment"
+   ],
+   "info": "Level 0 is a random set of bins equal in number to the boundaries. In HCT116, about 20% of random bins overlap DSBs, compared with about 45% of level 3+ boundaries (read from Fig. 3A). In the NHEK BLESS data all fractions are much lower.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - DSBs at high-level boundaries",
+   "q": "Does agreement among TAD callers change the DSB result?",
+   "a": "Boundaries with level >= 3 that were also found by at least 3 methods had the highest DSB enrichment, above level >= 3 alone and methods >= 3 alone.",
+   "kw": [
+    "Fisher's exact test"
+   ],
+   "info": "This holds in HCT116 END-seq, NHEK BLESS and NHEK DSBCapture. Some comparisons are significant only at P < 0.05 or P < 0.01.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - DSBs at high-level boundaries",
+   "q": "Do TFCRs at boundaries affect DSB enrichment?",
+   "a": "Yes. Boundaries with TFCRs, especially TC9 TFCRs, overlap DSB peaks much more than boundaries without TFCRs.",
+   "kw": [
+    "TC9",
+    "TFCR"
+   ],
+   "info": "In NHEK DSBCapture, about 90% of TC9 boundaries overlap DSBs, compared with under 10% of boundaries without TFCRs (read from Fig. 3C). This fits the idea that regions with active regulation are more prone to damage.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - DSBs at high-level boundaries",
+   "q": "Why did they use DSB motifs, and what did they find?",
+   "a": "DSB peaks are sparse across the genome, so they found de novo DSB motifs with MEME and counted motif matches in boundary sequences. High-level boundaries with TC9 had the most DSB motif matches, followed by level 3 boundaries and then levels 1 and 2.",
+   "kw": [
+    "MEME suite",
+    "DSB motif"
+   ],
+   "info": "They used the top 3 motifs. The result held across datasets, and the main figure shows HCT116.",
+   "concl": "High-level boundaries with high-complexity TFCRs are the most fragile."
+  },
+  {
+   "type": "qa",
+   "section": "Results - genome-wide DSB enrichment",
+   "q": "How did they test the DSB pattern genome-wide, beyond boundaries?",
+   "a": "They split the genome into 10 kb bins and grouped each bin by its level (how many TADs use it as a boundary) and by DNase-seq signal (category 0 for no signal, then 3 increasing categories). Then they compared DSB density between these groups.",
+   "kw": [
+    "DNase-seq",
+    "genome-wide bins"
+   ],
+   "info": "HCT116 has 309,579 bins genome-wide and 20,898 bins that contain genes. DSB density is the number of DSB peaks overlapping a bin.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - genome-wide DSB enrichment",
+   "q": "What did the genome-wide bin analysis show?",
+   "a": "DSB density rose with both bin level and accessibility. Bins with the highest level and highest DNase signal had the most damage, and the difference was larger when only gene-containing bins were compared.",
+   "kw": [
+    "DSB density"
+   ],
+   "info": "The result held in NHEK with other DSB-mapping methods. Higher-level boundaries also overlap DHSs significantly.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - genome-wide DSB enrichment",
+   "q": "How do expression and DSB counts relate to bin level?",
+   "a": "Bins with the highest accessibility and highest level had the highest gene expression and the most active genes (FPKM > 5). In all three DSB datasets, bins with more DSBs had a higher mean level, higher DNase signal and higher local gene expression.",
+   "kw": [
+    "FPKM",
+    "accessibility"
+   ],
+   "info": "The number of DSB peaks varies a lot between DSB-mapping methods, even in the same cell line. ANOVA p < 2.2e-16 for level versus DSB number.",
+   "concl": "Genome breakage is not random. It is concentrated where boundary sharing and regulatory activity are high."
+  },
+  {
+   "type": "qa",
+   "section": "Results - hub-boundaries and DNA repair genes",
+   "q": "What did GO analysis show for genes at high-level boundaries?",
+   "a": "Genes at level 2+ boundaries in all seven cell lines (n = 187) were enriched for chromatin organisation, chromatin remodelling and chromosome segregation, and also for DNA repair terms and histone acetylation.",
+   "kw": [
+    "GO enrichment",
+    "DAVID",
+    "histone acetylation"
+   ],
+   "info": "Repair terms included regulation of DNA repair, regulation of double-strand break repair, and positive regulation of DSB repair via homologous recombination. Extending boundaries by one bin on each side gave 827 genes, which were still repair-associated but slightly less strongly.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - hub-boundaries and DNA repair genes",
+   "q": "Which known repair genes sit at high-level boundaries in all cell lines?",
+   "a": "TOPBP1 and BRCA2.",
+   "kw": [
+    "TOPBP1",
+    "BRCA2"
+   ],
+   "info": "TOPBP1 helps maintain genome stability and DDR signalling. BRCA2 works in DNA repair and genome integrity.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - hub-boundaries and DNA repair genes",
+   "q": "How do the 187 high-level genes compare with all protein-coding genes?",
+   "a": "They are expressed more highly than all protein-coding genes (n = 20,242), and a larger fraction of them are essential, about 0.31 versus about 0.09.",
+   "kw": [
+    "essential genes"
+   ],
+   "info": "The essential gene fractions are read from Fig. 5C (Fisher's exact test, P < 0.0001).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - hub-boundaries and DNA repair genes",
+   "q": "Are known DNA repair genes enriched at boundaries?",
+   "a": "Yes. The 476 repair-related genes from Hussmann et al. overlap boundaries more often than all protein-coding genes do (about 0.58 versus 0.42 in Fig. 5D). In all seven cell lines they also sit at higher-level boundaries on average.",
+   "kw": [
+    "repair genes"
+   ],
+   "info": "A gene counts as overlapping when its promoter (+/- 1 kb from the TSS) overlaps a boundary.",
+   "concl": "Higher-level boundaries are more prone to breaks but also enriched for repair genes, which the authors call a balance of vulnerability and repair capacity."
+  },
+  {
+   "type": "qa",
+   "section": "Results - hub-boundaries and DNA repair genes",
+   "q": "Which TF motifs are enriched at level 3+ boundaries with TC9?",
+   "a": "They found 277 motifs in at least one cell line, including many DNA repair-related factors. The TEAD family (TEAD2, TEAD4) and GFI1 were enriched in all seven cell lines.",
+   "kw": [
+    "TEAD",
+    "GFI1",
+    "Tomtom"
+   ],
+   "info": "TEAD co-localises with DNA damage-induced nuclear foci, and GFI1 mediates post-translational modification of repair proteins. Other labelled motifs include P53, P73, HMGA1, SMAD2/3/4 and SMCA5. The result held when motif width was changed.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - hub-boundaries and DNA repair genes",
+   "q": "What is a 'hub-boundary'?",
+   "a": "A boundary used by many TADs that hosts complex regulation, by analogy with the 'transcription factory'. In this paper the term also implies a key role in DNA repair.",
+   "kw": [
+    "hub-boundary",
+    "transcription factory"
+   ],
+   "info": "The authors note that their definition is stricter than the one in An et al.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - sharing the danger, and sharing the fix",
+   "q": "What example did they use to illustrate a hub-boundary?",
+   "a": "ACTL6A, which sits in chr3:178.0-180.0 Mb in HCT116. It lies at a boundary shared by several TADs, with high expression, high accessibility and high-complexity TFCRs.",
+   "kw": [
+    "ACTL6A"
+   ],
+   "info": "ACTL6A promotes repair of cisplatin-induced DNA damage in tumour therapy. The browser tracks were made with pyGenomeTracks.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - sharing the danger, and sharing the fix",
+   "q": "What model do they propose?",
+   "a": "High-level boundaries are fragile sites that get DSBs. Because they are highly accessible, they may share a central regulatory hub where TFs and functional proteins gather to drive transcription of repair genes, which counters the damage.",
+   "kw": [
+    "regulatory hub",
+    "fragile sites"
+   ],
+   "info": "The model is shown in Fig. 6B and comes from computational correlations only.",
+   "concl": "'Sharing the danger, and sharing the fix': boundaries that are prone to breaks are also equipped for repair."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What paradox do the authors highlight?",
+   "a": "Regions that are critical for transcriptional regulation are also hotspots for genome instability, which suggests an evolutionary trade-off between dynamic gene regulation and genome integrity.",
+   "kw": [
+    "trade-off"
+   ],
+   "info": "They interpret the presence of repair genes and repair-related motifs at these boundaries as a preemptive adaptation to their fragility.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What limitations do the authors mention?",
+   "a": "There is no experimental validation, only a few cell types were studied, and all data are bulk rather than single-cell.",
+   "kw": [
+    "limitations"
+   ],
+   "info": "They suggest more tissue types and single-cell analyses to capture cell-to-cell variation in chromatin organisation and repair.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Hi-C processing and TAD calling",
+   "q": "How was Hi-C processed and how was OnTAD run?",
+   "a": "Reads were processed with HiC-Pro v3.1.0, binned at 10 kb and ICE-normalised. OnTAD was run on dense matrices with -penalty 0.1 -minsz 3 -maxsz 200.",
+   "kw": [
+    "HiC-Pro",
+    "ICE",
+    "OnTAD"
+   ],
+   "info": "Sparse matrices were converted to dense with sparseToDense. Genome build is hg19, and gene annotation is GENCODE V15. RNA-seq and DNase-seq data came from ENCODE.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Hi-C processing and TAD calling",
+   "q": "How did they match boundaries across TAD callers?",
+   "a": "They calculated the fraction of OnTAD boundaries that overlap boundaries from each reference method. Each boundary was extended by one 10 kb bin on each side, so it spans 30 kb.",
+   "kw": [
+    "boundary overlap"
+   ],
+   "info": "The groups compared were level >= 3, methods >= 3, and level >= 3 with methods >= 3.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - TFCR identification",
+   "q": "How were TFCRs identified?",
+   "a": "FIMO scanned DNase-seq open chromatin with CIS-BP motifs (p < 1e-5). Gaussian kernel density with a 300 bp bandwidth was then computed around each TFBS, and each density peak was called a TFCR.",
+   "kw": [
+    "FIMO",
+    "CIS-BP",
+    "ChIPseeker"
+   ],
+   "info": "Complexity depends on the number and proximity of contributing TFBSs (those contributing at least 0.1 to the peak), with motifs merged by TF family. The window is the maximum distance to a contributing TF plus 150 bp. TFCR positions were annotated with ChIPseeker.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - motif and DSB analysis",
+   "q": "Which motif tools and parameters did they use?",
+   "a": "MEME found 3 de novo motifs from DSB peak BED files, and FIMO matched them in boundary sequences. For level 3+ boundaries with TC9, they ran MEME (-mod zoops -nmotifs 5 -minw 6 -maxw 30 -revcomp -markov_order 0) and compared motifs to HOCOMOCO v11 with Tomtom (Pearson distance, min overlap 5).",
+   "kw": [
+    "MEME",
+    "Tomtom",
+    "HOCOMOCO"
+   ],
+   "info": "DSB signal profiles were binned in 5 kb windows within +/- 50 kb of boundary centres and plotted with deepTools2.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - gene sets and enrichment",
+   "q": "How were active genes and gene sets defined?",
+   "a": "Active genes have FPKM > 5 in ENCODE RNA-seq. Essential genes come from Chen et al., housekeeping genes (n = 2176) from Hounkpe et al., and GO enrichment was done with DAVID.",
+   "kw": [
+    "DAVID",
+    "FPKM"
+   ],
+   "info": "Methods defines promoters as +/- 2 kb around the TSS, while Results and figure legends say +/- 1 kb. It is unclear which one was used.",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Methods - Hi-C processing and TAD calling",
+   "text": "The level definition in Methods is worded confusingly ('no more than four TADs on each side' for level 4+), unlike the clear 'maximum number of TADs on either side' in Results. The promoter window is also inconsistent (+/- 1 kb in Results, +/- 2 kb in Methods)."
+  },
+  {
+   "type": "note",
+   "section": "Discussion",
+   "text": "Everything here is correlation. Do high-level boundaries really recruit repair factors after a break, or does accessibility and transcription alone explain both the DSB enrichment and the presence of repair genes? Could boundary stratification be tested in cavefish or zebrafish Hi-C to see whether hub-boundaries are conserved across vertebrates?"
+  },
+  {
+   "type": "note",
+   "section": "Results - DSBs at high-level boundaries",
+   "text": "DSB data cover only two cell lines (HCT116 and NHEK), and the methods differ a lot in peak numbers. Worth checking the supplementary figures to see how well the DSB results hold up."
+  }
+ ]
+}

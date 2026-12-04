@@ -28,13 +28,14 @@
     },
     "signaling": {
       "label": "Signaling pathways", "category": "TGF-β / Nodal",
-      "subcategories": {"TGF-β / Nodal": "emb", "Wnt": "oth"}
+      "subcategories": {"TGF-β / Nodal": "emb", "Wnt": "oth", "FGF": "gen"}
     },
     "regulatiory_genomics": {
       "label": "Regulatory genomics", "category": "Transcription initiation & promoters",
       "subcategories": {"Transcription initiation & promoters": "mex", "Enhancers & enhancer–gene maps": "emb",
                         "Deep learning & sequence models": "oth", "TF binding & DNA structure": "gen",
-                        "Regulatory variants & atlases": "dam", "Regulatory evolution": "ali"}
+                        "Regulatory variants & atlases": "dam", "Regulatory evolution": "ali",
+                        "3D genome organisation": "gen"}
     }
   },
 

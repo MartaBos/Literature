@@ -1,0 +1,500 @@
+{
+ "id": "An_2019",
+ "title": "OnTAD: hierarchical domain structure reveals the divergence of activity among TADs and boundaries",
+ "link": "https://doi.org/10.1186/s13059-019-1893-y",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/regulatiory_genomics/An_2019_GenomeBiol_OnTAD_hierarchical_TADs.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is OnTAD?",
+   "a": "An optimized nested TAD caller that identifies hierarchical TADs (TADs with subTADs nested inside) from Hi-C data.",
+   "kw": [
+    "OnTAD",
+    "TAD hierarchy",
+    "Hi-C"
+   ],
+   "info": "Available at https://github.com/anlin00007/OnTAD under the MIT license. The versions used in the paper are archived on Zenodo (10.5281/zenodo.3370539).",
+   "concl": "The TAD hierarchy gives new insight into gene regulation, boundary usage, the loop extrusion model and compartmental domains."
+  },
+  {
+   "type": "qa",
+   "section": "Background",
+   "q": "What are TADs?",
+   "a": "Topologically associating domains: local genomic regions where chromatin interactions are significantly more frequent than with adjacent regions.",
+   "kw": [
+    "TAD",
+    "CTCF",
+    "cohesin"
+   ],
+   "info": "CTCF and cohesin are often enriched at TAD boundaries. Many TAD positions are similar across cell types and even conserved between species, so TADs are seen as a basic architectural unit within which many regulatory interactions happen.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Background",
+   "q": "How did the earlier, non-hierarchical TAD callers find boundaries?",
+   "a": "Dixon et al. used a directionality index based on the switch from upstream to downstream interaction bias. TopDom and Insulation Score treat boundary finding as a search for local minima of the average interaction frequency around each locus.",
+   "kw": [
+    "directionality index",
+    "TopDom",
+    "Insulation Score"
+   ],
+   "info": "These methods treat TADs as a single layer of structure.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Background",
+   "q": "Which existing tools call nested TADs, and how do they work?",
+   "a": "TADtree builds a TAD tree from the relationship between contact enrichment and TAD size. rGMAP uses a Gaussian mixture model. Arrowhead finds TAD corners at multiple sizes. 3DNet maximizes network modularity. IC-Finder uses hierarchical clustering.",
+   "kw": [
+    "TADtree",
+    "rGMAP",
+    "Arrowhead"
+   ],
+   "info": "High-resolution studies showed that TADs contain internal substructures, with subTADs nested within larger TADs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Background",
+   "q": "What gap does the paper address?",
+   "a": "Existing callers locate TADs and subTADs but do not describe the hierarchical organization within TADs, so the function of the hierarchy is unknown. Many are also slow on high-resolution data and have no principled way to choose parameters.",
+   "kw": [
+    "metaTAD"
+   ],
+   "info": "Earlier low-resolution work showed that above 1 Mb, TADs form a domains-within-domains hierarchy (metaTADs) whose levels correlate with epigenomic and expression features. The open question is whether levels within TADs also have distinct functional roles.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - The OnTAD algorithm",
+   "q": "What are the two steps of OnTAD?",
+   "a": "First it finds candidate TAD boundaries with an adaptive local minimum search using sliding windows of many sizes. Then it assembles TADs by connecting pairs of candidate boundaries with a recursive dynamic programming algorithm based on a scoring function.",
+   "kw": [
+    "dynamic programming",
+    "candidate boundaries"
+   ],
+   "info": "The input is a Hi-C contact matrix. The output is a plain text file plus a bedgraph file for genome browsers, with TADs shown as horizontal bars coloured by level.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - The OnTAD algorithm",
+   "q": "How are candidate boundaries detected?",
+   "a": "A W by W diamond-shaped window slides along the diagonal of the Hi-C matrix and the average contact frequency in the window is computed. Positions where this average reaches a significant local minimum (1.96 standard deviations below the local maximum) become candidate boundaries.",
+   "kw": [
+    "sliding window",
+    "local minimum"
+   ],
+   "info": "This is repeated for W = 1 to K, and the union of boundaries across all window sizes is kept. K depends on resolution and the maximum TAD size: for 10-kb data and a 2-Mb maximum, K = 2000/10 = 200.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - The OnTAD algorithm",
+   "q": "When does OnTAD call a TAD between two boundaries?",
+   "a": "Only when the mean contact frequency inside the candidate TAD exceeds that of the surrounding area outside it by a user-defined margin lambda.",
+   "kw": [
+    "lambda"
+   ],
+   "info": "The dynamic programming recursively finds the optimal partition, yielding the largest rightmost subTAD within each TAD. The score function de-convolutes contact signals across the levels of the hierarchy.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Comparison with existing TAD calling methods",
+   "q": "Which methods and data were used for benchmarking?",
+   "a": "Two non-hierarchical callers (DomainCaller, TopDom) and three hierarchical callers (rGMAP, Arrowhead, TADtree), run on GM12878 Hi-C data from Rao et al. at 10-kb resolution with normalized data.",
+   "kw": [
+    "GM12878",
+    "benchmark"
+   ],
+   "info": "Each method used the settings recommended in its manual. Versions and parameters are in Additional file 2. OnTAD gave similar results on raw data.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Comparison with existing TAD calling methods",
+   "q": "How did they test boundary accuracy, and how did OnTAD do?",
+   "a": "They measured average CTCF, RAD21 and SMC3 ChIP-seq signal at called boundaries and within plus or minus 100 kb. All methods showed CTCF enrichment (fold change > 1.63), but OnTAD's was highest, 1.22x above the second-best method (t test p = 1.91e-28).",
+   "kw": [
+    "CTCF",
+    "RAD21",
+    "SMC3"
+   ],
+   "info": "RAD21 and SMC3 were 1.14x and 1.04x higher than the second-best method (p = 9.34e-16 and 1.91e-12). The Fig. 2 legend gives the window as plus or minus 10 bins, which is the same as 100 kb at 10-kb resolution.",
+   "concl": "OnTAD boundaries are the most enriched for architectural proteins."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Comparison with existing TAD calling methods",
+   "q": "What is TAD-adjR2?",
+   "a": "A metric the authors developed, based on adjusted R2, for the proportion of Hi-C signal variance explained by the TAD calls. It is calculated separately within each genomic distance stratum.",
+   "kw": [
+    "TAD-adjR2"
+   ],
+   "info": "Stratifying by distance is needed because contact frequency decays with genomic distance.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Comparison with existing TAD calling methods",
+   "q": "How well did each method explain Hi-C variance?",
+   "a": "Average TAD-adjR2 was OnTAD 0.33, Arrowhead 0.26, DomainCaller 0.26, rGMAP 0.23, TopDom 0.08 and TADtree 0.06. OnTAD was highest across almost all distances from 0 to 1.5 Mb.",
+   "kw": [
+    "TAD-adjR2"
+   ],
+   "info": "",
+   "concl": "OnTAD separates TAD and non-TAD regions better than the other methods."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Comparison with existing TAD calling methods",
+   "q": "How was reproducibility tested?",
+   "a": "Boundary agreement was measured with the Jaccard index and TAD agreement with the adjusted Rand index. They compared biological replicates, resolutions (5 vs 10 kb, 10 vs 25 kb) and sequencing depths down-sampled to 1/4, 1/8, 1/16 and 1/32. OnTAD was always the best or second-best method.",
+   "kw": [
+    "Jaccard index",
+    "adjusted Rand index"
+   ],
+   "info": "Only the hierarchical callers were compared. TADtree was left out of the resolution comparison because of memory problems at 5 kb. It also failed on chr1 to chr3 at 10 kb, so those chromosomes were excluded for every caller. In the figure, Arrowhead beat OnTAD between replicates and for 5 vs 10 kb.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Comparison with existing TAD calling methods",
+   "q": "How fast is OnTAD?",
+   "a": "It took 655 s for the whole genome at 10-kb resolution: 2.6x faster than TopDom, 3x faster than Arrowhead, 24x faster than DomainCaller, 28x faster than rGMAP and 263x faster than TADtree.",
+   "kw": [
+    "run time"
+   ],
+   "info": "All methods ran on the same cluster (Xeon E5-2680 CPU, 72 GB RAM).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Level of TAD hierarchy and epigenomic states",
+   "q": "How much of the genome do OnTAD TADs cover, and what share is hierarchical?",
+   "a": "In GM12878, 75.7% of the genome was covered by TADs. The rest are TAD-free gaps. Of all TADs, 92.2% contained or belonged to hierarchical structures (hierarchical or nested TADs), and the rest were singletons.",
+   "kw": [
+    "singletons",
+    "nested TADs",
+    "gaps"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Level of TAD hierarchy and epigenomic states",
+   "q": "Do hierarchical TAD boundaries have more CTCF than singleton boundaries?",
+   "a": "Yes. Mean CTCF signal was 3.51 at hierarchical TAD boundaries and 2.25 at singleton boundaries (p = 1.52e-18). The mean number of CTCF peaks per boundary was 0.451 vs 0.181 (p = 4.52e-30).",
+   "kw": [
+    "CTCF"
+   ],
+   "info": "The higher signal comes from more CTCF peaks per boundary.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Level of TAD hierarchy and epigenomic states",
+   "q": "How were TAD levels defined?",
+   "a": "Level 1 is the outermost TAD, level 2 is a subTAD nested under one level-1 TAD, and so on up to level 5, which covers subTADs nested under four or more layers. Singletons are also counted as level 1.",
+   "kw": [
+    "TAD level"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Level of TAD hierarchy and epigenomic states",
+   "q": "How do active epigenetic states relate to TAD level?",
+   "a": "Using the 36 IDEAS epigenetic states, the share of active states (e.g. Tss, Enh, PromCtcf) rises with TAD level. Singletons are much less active than hierarchical TADs and look similar to gap regions.",
+   "kw": [
+    "IDEAS",
+    "epigenetic states"
+   ],
+   "info": "The same pattern was seen in K562 and HUVEC. Enrichment is relative to the whole-genome average.",
+   "concl": "Hierarchical TADs are more active than singletons, and inner subTADs are more active than outer TADs."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Level of TAD hierarchy and epigenomic states",
+   "q": "How does gene expression change with TAD level?",
+   "a": "Expressed genes (FPKM > 5, ENCODE RNA-seq) became denser per 10-kb bin as TAD level increased, in both GM12878 and K562 (ANOVA p < 2.2e-16 in each).",
+   "kw": [
+    "gene expression",
+    "FPKM"
+   ],
+   "info": "A gene covered by several TADs was assigned to the innermost one.",
+   "concl": "Genes are more often active in inner TADs than in outer TADs."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Shared TAD boundaries",
+   "q": "Are TAD boundaries more active than TAD interiors?",
+   "a": "Yes. At every TAD level, boundaries had more expressed genes and stronger enrichment of active states than the inside of TADs (all t test p < 0.001).",
+   "kw": [
+    "TAD boundary"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Shared TAD boundaries",
+   "q": "How were boundary levels defined?",
+   "a": "By the maximum number of TADs using a boundary on either of its sides. Level 1 means at most one TAD per side, and level 5 means five or more on one side. For example, a boundary with 2 TADs on the left and 3 on the right is level 3.",
+   "kw": [
+    "boundary sharing"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Shared TAD boundaries",
+   "q": "How does boundary sharing relate to activity?",
+   "a": "Enrichment of active states correlated with the number of TADs sharing a boundary (Tss Pearson r = 0.89, TssCtcf r = 0.92). Gene expression also rose with boundary level (ANOVA p = 1.97e-05) and was much higher at boundaries shared by five or more TADs.",
+   "kw": [
+    "Tss",
+    "TssCtcf"
+   ],
+   "info": "Expression was measured for genes whose TSS overlaps a boundary.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Shared TAD boundaries",
+   "q": "What is a hub-boundary?",
+   "a": "A boundary shared by five or more TADs. The boundary and the other ends of all those TADs must be close in 3D space, which resembles a chromatin hub.",
+   "kw": [
+    "hub-boundary",
+    "chromatin hub"
+   ],
+   "info": "The authors propose that hub-boundaries are more active in gene regulation than less-shared boundaries.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - The asymmetric loop extrusion model",
+   "q": "What asymmetry did they see in boundary usage?",
+   "a": "Usage differed significantly between the left and right boundaries of the same outer TAD, and between the number of TADs a boundary forms on its left vs its right side (Z test p < 2.2e-16 for both).",
+   "kw": [
+    "asymmetry"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - The asymmetric loop extrusion model",
+   "q": "How does asymmetric loop extrusion explain the nested TADs?",
+   "a": "If loop extruders load at one anchor boundary and reel DNA in from the other side, extrusion that stops at different sites makes several TADs sharing the anchor on one side but with different boundaries on the other. This gives the asymmetric boundary usage they observed.",
+   "kw": [
+    "loop extrusion",
+    "anchor site"
+   ],
+   "info": "This is based on a yeast condensin study. An alternative or extra explanation: in Drosophila S2 cells, promoters prefer enhancers downstream of the transcription unit, and shared boundaries are highly enriched for promoters.",
+   "concl": "The hierarchy is consistent with the asymmetric loop extrusion model, but this is a hypothesis that needs experiments."
+  },
+  {
+   "type": "qa",
+   "section": "Results - The asymmetric loop extrusion model",
+   "q": "Which TFs are enriched at hub-boundaries?",
+   "a": "Of 161 ENCODE TF ChIP-seq datasets, some TFs had more than 2-fold enrichment at level-5 vs level-1 boundaries: 8 in GM12878 and 37 in K562 (e.g. HDAC6, EZH2, SIX5, GTF2F1, ZBTB33).",
+   "kw": [
+    "transcription factors",
+    "PANTHER",
+    "STRING"
+   ],
+   "info": "These TFs were enriched for the GO term chromosome organization (PANTHER FDR = 1.33e-06) and were highly connected in STRING (p < 1.0e-16), so they might form a complex.",
+   "concl": "These TFs may help form anchor sites for asymmetric extrusion in humans, where the anchor proteins are largely unknown."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Distinct epigenetic features of inner TADs",
+   "q": "Can subTADs within the same TAD differ epigenetically?",
+   "a": "Yes. In mouse G1E-ER4 at chr19 11.3 to 12.2 Mb, two adjacent subTADs (11.8 to 11.9 and 11.9 to 12.0 Mb) in the same outer TAD differ: the left one has H3K27me3 and low expression, and the right one has H3K27ac, H3K4me3, H3K36me3 and high expression.",
+   "kw": [
+    "G1E-ER4",
+    "H3K27me3",
+    "H3K27ac"
+   ],
+   "info": "87.1% of TADs in G1E-ER4 were in active compartments. The outer TAD is given as 11.6 to 12.0 Mb in one place and 11.8 to 12.0 Mb in another, which is an inconsistency in the paper.",
+   "concl": "SubTADs, not whole TADs, may be the functionally homogeneous units."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Distinct epigenetic features of inner TADs",
+   "q": "Is the boundary between those two subTADs bound by CTCF?",
+   "a": "No. The outer TAD has clear CTCF signal at its boundaries, but the shared subTAD boundary has none, and the two subTADs lie in different A/B compartments.",
+   "kw": [
+    "compartmental domains",
+    "A/B compartments"
+   ],
+   "info": "This fits compartmental domains, which are thought to form through A/B compartmentalization without CTCF.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What are the main conclusions?",
+   "a": "OnTAD beats existing callers in accuracy and speed. Hierarchical TADs are more active than singletons, and hub-boundaries are enriched for active states and expressed genes, which echoes metaTAD findings.",
+   "kw": [],
+   "info": "The asymmetry in boundary usage supports asymmetric loop extrusion and promoter orientation preference. The authors say this needs further experimental testing.",
+   "concl": "TAD hierarchy is linked to gene regulation."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Do nested TADs exist in single cells or only in population averages?",
+   "a": "This is unresolved. Single-allele interaction studies and Oligopaint imaging of chr21 in A549 cells suggest TADs and subTADs exist in single cells, but some structures may come from population averaging.",
+   "kw": [
+    "single-cell Hi-C"
+   ],
+   "info": "Current single-cell Hi-C only supports about 100-kb resolution, while OnTAD subTADs are typically about 50 kb.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What mechanisms might form the hierarchy?",
+   "a": "Most outer TAD boundaries are bound by CTCF, but some subTADs are not, which suggests a mix: loop extrusion for outer TADs and compartmental domains for inner ones. Because OnTAD does not use CTCF information, it captures domains regardless of how they formed.",
+   "kw": [
+    "loop extrusion",
+    "compartmental domains"
+   ],
+   "info": "Suggested future work: compare hierarchy levels across cell types and link the changes to differential gene regulation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Data preprocessing",
+   "q": "What input does OnTAD use, and how is it preprocessed?",
+   "a": "A symmetric Hi-C matrix, either raw or normalized (e.g. ICE or KR). Before calling, the mean count at each genomic distance is subtracted to remove the distance dependence.",
+   "kw": [
+    "ICE",
+    "KR normalization"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Candidate boundaries",
+   "q": "Which parameters control boundary detection?",
+   "a": "It uses the TopDom statistic computed for window sizes from a minimum of 3 bins up to a maximum of 200 bins for 10-kb data. Local minima are searched within plus or minus Lsize, with Lsize = 5, and must be at least 1.96 S below the local maximum, where S is the standard deviation of the statistic across the matrix.",
+   "kw": [
+    "TopDom statistic",
+    "Lsize"
+   ],
+   "info": "The 1.96 cutoff is the 95% level of a normal distribution. The Results say W runs from 1, while the Methods give a 3-bin minimum. The Methods also mention selecting a parameter z that is never defined, which looks like a typo.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Recursive TAD calling",
+   "q": "What key assumption does the dynamic programming make?",
+   "a": "That any two TADs are either disjoint (possibly sharing one boundary) or fully nested. This lets the optimum be found in polynomial time.",
+   "kw": [
+    "hierarchical assumption"
+   ],
+   "info": "They checked the assumption in GM12878 using four 5x5 quadrants around each TAD corner, and it held for most TADs. Violations can be handled by removing called TAD signal and rerunning OnTAD.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Recursive TAD calling",
+   "q": "How does the recursion work?",
+   "a": "For a matrix X[a,b], it finds the bin i that splits it into X[a,i] and X[i,b], where X[i,b] is the largest rightmost TAD, then recurses on both parts until no TAD remains. On the way back it removes inner TAD signal and tests whether the parent is itself a TAD.",
+   "kw": [
+    "recursion",
+    "de-convolution"
+   ],
+   "info": "Every TAD is the largest rightmost TAD of some parent, so all TADs get visited.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Scoring function",
+   "q": "How is a TAD scored?",
+   "a": "The score is the mean of the block after excluding inner subTADs, minus the larger of the means of the two flanking off-diagonal blocks of the same size, minus lambda. Only TADs with a positive score are output.",
+   "kw": [
+    "scoring function",
+    "lambda"
+   ],
+   "info": "The total score h is g (the best score of TADs inside the block) plus this delta for the block itself.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Parameter selection",
+   "q": "How was lambda chosen?",
+   "a": "By FDR. Hi-C entries are permuted within each genomic distance to make a null matrix, and OnTAD runs on real and permuted matrices over a range of lambda values. Local fdr is estimated within 625 strata of TAD size by score, and lambda = 0.1 gave FDR close to 0.05.",
+   "kw": [
+    "FDR",
+    "permutation"
+   ],
+   "info": "Lambda = 0.1 also controlled FDR at 0.05 on mouse G1E-ER4 at 10 kb, so it is the default. Local fdr = min(Vi/Ri, 1), and the overall FDR is the mean of these over all TADs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Parameter selection",
+   "q": "How was Lsize chosen, and is the result sensitive to it?",
+   "a": "Values from 3 to 10 (window intervals of 7 to 21 bins) were tested, and Lsize = 5 (11-bin interval) gave FDR close to 0.05. Results with Lsize 6 to 10 were similar (median adjusted Rand index > 0.75).",
+   "kw": [
+    "Lsize"
+   ],
+   "info": "Too large an Lsize misses boundaries. Too small adds false positives and computation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Computational complexity",
+   "q": "What is the algorithm's complexity?",
+   "a": "O(l^3) in the worst case for an l by l matrix. Limiting candidates to m TopDom minima gives O(m^3), and a maximum TAD size d gives O(md^2).",
+   "kw": [
+    "complexity"
+   ],
+   "info": "TADs are also only allowed between candidate boundaries at most five neighbours apart.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Data and annotation",
+   "q": "Which datasets were used?",
+   "a": "Human Hi-C from Rao et al. (GSE63525: GM12878, HUVEC, K562; KR-normalized at 5, 10 and 25 kb) and mouse G1E-ER4 plus two Brd2 knockouts (GSE95476, raw 10 kb). Also ENCODE RNA-seq and CTCF/RAD21/SMC3 ChIP-seq, Roadmap histone marks, and IDEAS 36-state segmentation of 6 ENCODE cell types.",
+   "kw": [
+    "IDEAS",
+    "ENCODE",
+    "Roadmap"
+   ],
+   "info": "IDEAS state enrichment was computed over 200-bp windows relative to genome-wide state frequency, with a pseudocount of 1. Compartments came from CscoreTool (10 kb, default settings) oriented with ATAC-seq. GO analysis used PANTHER. The Brd2 knockout data are listed but not discussed in the main text.",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Discussion",
+   "text": "Are nested TADs real single-cell folding or a product of averaging bulk Hi-C? This needs higher-resolution single-cell data (subTADs are about 50 kb)."
+  },
+  {
+   "type": "note",
+   "section": "Results - The asymmetric loop extrusion model",
+   "text": "Do the hub-boundary-enriched TFs (e.g. HDAC6, EZH2, SIX5, ZBTB33) really act as loop extrusion anchors? This is untested. It could be worth running OnTAD on cavefish vs surface fish Hi-C to compare hierarchy levels."
+  },
+  {
+   "type": "note",
+   "section": "Methods - Data and annotation",
+   "text": "The Brd2 knockout G1E-ER4 Hi-C data are listed under data availability but not used in the main text. Check the supplement."
+  }
+ ]
+}

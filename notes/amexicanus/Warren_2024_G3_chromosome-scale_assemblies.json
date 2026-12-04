@@ -1,0 +1,503 @@
+{
+ "id": "Warren_2024",
+ "title": "Astyanax mexicanus surface and cavefish chromosome-scale assemblies for trait variation discovery",
+ "link": "https://doi.org/10.1093/g3journal/jkae103",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/amexicanus/Warren_2024_G3_chromosome-scale_assemblies.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What does this paper present?",
+   "a": "Three chromosome-scale genome assemblies of Astyanax mexicanus: one surface population (Rio Choy) and two cave populations (Molino and Tinaja). They allow the first whole-genome comparisons between cave populations that evolved independently.",
+   "kw": [
+    "chromosome assembly",
+    "cavefish"
+   ],
+   "info": "The paper is a G3 Genome Report, so it is mainly a resource paper.",
+   "concl": "These more complete genomes give better trait resolution for comparative, functional, developmental and genetic studies of trait differences within one species."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What makes A. mexicanus a model for rapid phenotypic evolution?",
+   "a": "The species is common in the surface waters of northeastern Mexico, and it colonized caves several times. Each time, cave populations independently evolved troglomorphic phenotypes.",
+   "kw": [
+    "troglomorphic",
+    "repeated evolution"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What are the main findings at a glance?",
+   "a": "Gene order is highly conserved among the cave forms but shows many rearrangements relative to other teleosts. Some gene orthogroups are unique to A. mexicanus. Compared with the surface genome, the cave forms carry a lot of structural sequence diversity: insertions, deletions, and expanded or contracted repeats.",
+   "kw": [
+    "synteny",
+    "orthogroups",
+    "structural variation"
+   ],
+   "info": "The authors say the protein-coding and noncoding gene metrics surpass all long-read assembled teleost genomes they know of, including zebrafish.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which disease-related traits have been studied using cavefish?",
+   "a": "Obesity, sleep disorders, diabetes and heart regeneration. Studying them by comparing surface fish with cave forms has made A. mexicanus an important evolutionary model.",
+   "kw": [
+    "disease model"
+   ],
+   "info": "The surface-to-cave transition is relatively recent, about 150,000 years, and the phenotypic differences between forms are clear.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What was wrong with the earlier A. mexicanus genome resources?",
+   "a": "The earlier long-read surface fish assembly (Warren et al. 2021) had many fragmented genes because it used high-error long reads. The Pachon cave assembly (Imarazene et al. 2021) is highly contiguous, but it covers only one cave population.",
+   "kw": [
+    "gene fragmentation",
+    "Pachon"
+   ],
+   "info": "The 2021 surface assembly was still useful. It improved candidate gene identification under QTL, found fixed or variable deletions in each cave form, and guided gene editing. The Pachon assembly led to the discovery of a novel sex chromosome origin.",
+   "concl": "Because the populations differ so much phenotypically, comparative genomics between surface and cave morphs needs reference genomes from several populations."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why is it hard to assemble some aquatic genomes, such as zebrafish?",
+   "a": "Genomes with difficult structural features, such as the highly repetitive zebrafish genome, are still challenging. Many recent aquatic genomes used error-prone long reads that were then corrected with short reads.",
+   "kw": [
+    "repeats",
+    "long reads"
+   ],
+   "info": "Newer long-read hybrid methods improve de novo assembly. Even so, the newer assemblies have improved knowledge of underrepresented sequences such as sex chromosomes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - sequencing and assembly",
+   "q": "Which fish and tissue were used for DNA?",
+   "a": "Female fish of surface, Molino and Tinaja origin, reared at the Stowers Institute aquatic facility. High-molecular-weight DNA was isolated from muscle tissue with a salting-out method from a 10X Genomics protocol.",
+   "kw": [
+    "HMW DNA"
+   ],
+   "info": "The work was done under IACUC protocol 2021-129.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - sequencing and assembly",
+   "q": "Which sequencing technology was used, and at what coverage?",
+   "a": "PacBio HiFi reads from the Sequel II, generated as single-molecule real-time (SMRT) sequencing in HiFi base-calling mode. HiFi coverage was 27 to 46x, based on a genome size estimate of 1.4 Gb, and the average read length was 21 kb.",
+   "kw": [
+    "PacBio HiFi",
+    "SMRT",
+    "Sequel II"
+   ],
+   "info": "Results give the coverage more precisely as 27.4 to 46.2x.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - sequencing and assembly",
+   "q": "How were the contigs assembled?",
+   "a": "With hifiasm v0.13-r308 using default options.",
+   "kw": [
+    "hifiasm"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - sequencing and assembly",
+   "q": "What are haplotigs, and how were they removed?",
+   "a": "Haplotigs are assembled sequences that are essentially a copy of the other haplotype. They were removed to avoid redundancy. Long reads were aligned to the contigs with minimap v2.20 (-ax map-pb), and then purge_haplotigs v1.1.1 was run.",
+   "kw": [
+    "haplotigs",
+    "purge_haplotigs",
+    "minimap2"
+   ],
+   "info": "Molino and Tinaja had detectable haplotig signal but surface did not. Coverage cutoffs were (100, 197, 250) for Molino and (30, 193, 250) for Tinaja. Note: the map-pb preset is used even though the reads are HiFi.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - sequencing and assembly",
+   "q": "How were the contigs scaffolded into chromosomes?",
+   "a": "A Hi-C library (Proximo Hi-C kit, Phase Genomics) was made from a sibling of each reference fish. Hi-C reads were aligned with bwa mem v0.7.17, and the contigs were scaffolded with SALSA v2.2 and Juicebox v1.11.08 in a custom pipeline.",
+   "kw": [
+    "Hi-C",
+    "SALSA",
+    "Juicebox"
+   ],
+   "info": "Scaffolds were curated using synteny and manual examination of Hi-C heatmaps. Agptools set the chromosome assignments to match the nomenclature of the 2021 surface assembly, with chromosomes numbered by synteny.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - sequencing and assembly",
+   "q": "How was gene completeness of the assemblies assessed?",
+   "a": "With BUSCO v4.1.2 using the Actinopterygii_odb10 lineage set.",
+   "kw": [
+    "BUSCO"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - whole-genome interspecies and intraspecies analysis",
+   "q": "How did they compare gene organisation with other teleosts?",
+   "a": "They built syntenic orthology between the surface fish chromosomes (AstMex3) and zebrafish (GRCz11), medaka (ASM223467v1) and platyfish (X_maculatus-5.0) using the GENESPACE R package.",
+   "kw": [
+    "GENESPACE",
+    "syntenic orthology"
+   ],
+   "info": "Gene bed files were made from each species' GFF with GENESPACE's parse annotation function. The same workflow was repeated for each cave morph against surface.",
+   "concl": "The cave-versus-surface comparisons were used to look for possible assembly errors or natural structural variation."
+  },
+  {
+   "type": "qa",
+   "section": "Methods - gene annotation",
+   "q": "How were the genomes annotated?",
+   "a": "All new assemblies, plus the earlier Pachon assembly, were annotated with the standardized Ensembl workflow. Only the new surface genome was also annotated with the NCBI pipeline.",
+   "kw": [
+    "Ensembl",
+    "NCBI annotation"
+   ],
+   "info": "Public RNA-seq data from many surface and cavefish tissues were used to improve the protein-coding and noncoding gene models. Annotation summaries were made with AGAT v1.0.0.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - gene annotation",
+   "q": "How did they compare gene content between the four annotations?",
+   "a": "By comparing lists of gene symbols with standard parsing tools. Matching symbols were assumed to be homologous, and duplicates were ignored.",
+   "kw": [
+    "gene symbols"
+   ],
+   "info": "This is a simple approach, so differences may partly reflect how symbols were assigned rather than true gene presence or absence.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - gene orthology",
+   "q": "How was gene orthology analysed?",
+   "a": "With OrthoFinder v2.5.4 on 15 species, using only the primary (longest) transcript per gene. MAFFT was used for alignment and FastTree for gene trees, with a secondary run using IQ-TREE for comparison.",
+   "kw": [
+    "OrthoFinder",
+    "MAFFT",
+    "FastTree"
+   ],
+   "info": "The authors collected A. mexicanus genes without gene symbols in each orthogroup so their symbols could be inferred from the other orthogroup members.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - gene orthology",
+   "q": "Which species were included in the orthology analysis, and why?",
+   "a": "Four teleosts (A. mexicanus, zebrafish, medaka, platyfish) plus spotted gar, eastern brown snake, common wall lizard, chicken, human, chimpanzee, mouse, rat, opossum and Xenopus tropicalis, with Ciona intestinalis as the outgroup. All have Ensembl annotations, and together they give even sampling across amniotes and anamniotes.",
+   "kw": [
+    "spotted gar",
+    "outgroup"
+   ],
+   "info": "Spotted gar branched off before the teleost whole-genome duplication. This makes it a bridge for ortholog predictions between teleosts and other vertebrates.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - SV analysis",
+   "q": "How were structural variants (SVs) detected?",
+   "a": "Assemblytics 1.2.1 was used to find insertions, deletions, and repeat or tandem expansions and contractions in each cave assembly relative to the surface genome. Alignments were made at the contig level with nucmer from MUMmer 4.x to minimize false positives.",
+   "kw": [
+    "Assemblytics",
+    "nucmer",
+    "MUMmer"
+   ],
+   "info": "Default parameters were used: 10,000 bp unique anchoring size, with variants grouped into 50 to 500 bp and 500 to 10,000 bp size classes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - chromosome-scale assembly",
+   "q": "What are the basic statistics of the new assemblies?",
+   "a": "Ungapped assembly lengths were 1.36 to 1.41 Gb, with 123 to 292 contigs and contig N50 of 12 to 47 Mb. Hi-C scaffolding with about 200 million 150 bp reads per assembly gave 25 chromosomes for surface and for each cave morph.",
+   "kw": [
+    "contig N50",
+    "Hi-C"
+   ],
+   "info": "Table 1 values. AstMex3_surface: 1,373 Mb, 123 contigs, N50 47 Mb, 51 Mb unplaced. AstMex3_Molino: 1,361 Mb, 252 contigs, N50 12 Mb, 101 Mb unplaced. AstMex3_Tinaja: 1,410 Mb, 292 contigs, N50 26 Mb, 78 Mb unplaced. Pachon AMEX_1.1 (earlier assembly): 1,378 Mb, 529 contigs, N50 14.8 Mb.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - chromosome-scale assembly",
+   "q": "How does the new surface assembly compare with earlier genomes?",
+   "a": "With a 47 Mb contig N50, it surpassed all the cave assemblies and, as far as the authors know, all long-read teleost assemblies in NCBI, including zebrafish fDanRer4.1. Compared with A. mexicanus-2.0, the new assemblies add 90 Mb of new sequence on average and have 25-fold fewer gaps.",
+   "kw": [
+    "AstMex3",
+    "contiguity"
+   ],
+   "info": "A. mexicanus-2.0 had 3,030 contigs, a contig N50 of 1.7 Mb and 394 Mb unplaced. Across the new assemblies, only 3.7 to 7.4% of sequence could not be assigned to chromosomes.",
+   "concl": "AstMex3_surface was used as the backbone for chromosome structure, and the cave assemblies were checked against it."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - chromosome-scale assembly",
+   "q": "How repetitive is the surface genome?",
+   "a": "Interspersed repeats make up 45.8% of the surface genome, only slightly less than the 48.4% in zebrafish. Both genomes are about 1.4 Gb.",
+   "kw": [
+    "interspersed repeats"
+   ],
+   "info": "The assembly is highly contiguous despite this high repeat content.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - chromosome-scale assembly",
+   "q": "Were any assembly problems still left?",
+   "a": "A few order and orientation errors were found and corrected. However, three chromosomes are completely inverted in orientation in all cave forms relative to surface, and these need further investigation for possible curation.",
+   "kw": [
+    "orientation",
+    "curation"
+   ],
+   "info": "The paper does not say whether these are assembly artifacts or real inversions.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - structural differences",
+   "q": "Is chromosome gene order conserved between surface and cave morphs?",
+   "a": "Yes. Pairwise comparisons of Pachon, Tinaja and Molino with surface found no major discrepancies in chromosome order.",
+   "kw": [
+    "synteny",
+    "gene order"
+   ],
+   "info": "This holds even though cave morphs may have diverged from their surface ancestor up to 190,000 generations ago.",
+   "concl": "Gene order is highly conserved among A. mexicanus populations."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - structural differences",
+   "q": "How syntenic are A. mexicanus chromosomes with zebrafish, platyfish and medaka?",
+   "a": "56% of A. mexicanus chromosomes show complex rearrangements relative to all three species. For example, chr1, the largest at 134 Mb, aligns to four zebrafish chromosomes (5, 16, 20 and 24).",
+   "kw": [
+    "chromosomal rearrangements",
+    "zebrafish"
+   ],
+   "info": "Some chromosomes are nearly syntenic in gene order, for example A. mexicanus chr14 and zebrafish chr17. A separate pairwise alignment of surface fish against GRCz11 supports this variable synteny.",
+   "concl": "This confirms the complex trajectory of teleost genome evolution."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - gene annotation",
+   "q": "What were the BUSCO results?",
+   "a": "On average, 96.8% of BUSCOs were complete and unfragmented, 2.4% were missing and 1.3% were duplicated.",
+   "kw": [
+    "BUSCO"
+   ],
+   "info": "These averages add up to more than 100%, so the duplicated BUSCOs are probably included in the complete category. The paper does not say this explicitly.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - gene annotation",
+   "q": "How many protein-coding genes were predicted?",
+   "a": "On average 26,974 per genome across the four genomes, using Ensembl. The NCBI annotation of the surface genome gave a similar protein-coding gene count.",
+   "kw": [
+    "protein-coding genes",
+    "Ensembl"
+   ],
+   "info": "The four genomes are surface, Molino, Tinaja and Pachon.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - gene annotation",
+   "q": "How did pseudogene annotation differ?",
+   "a": "For the surface genome, NCBI predicted 1,376 pseudogenes and Ensembl predicted 183. Ensembl predicted slightly more pseudogenes in the cave morphs than in surface, except for Pachon.",
+   "kw": [
+    "pseudogenes"
+   ],
+   "info": "The authors note that annotating nonfunctional genes correctly is a persistent problem. It matters especially in cave genomes because gene loss may be important for troglomorphic adaptation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - gene annotation",
+   "q": "How much did noncoding gene annotation improve?",
+   "a": "Predicted noncoding genes increased 36-fold compared with the earlier assembly, mostly because of better assembly contiguity and accuracy.",
+   "kw": [
+    "noncoding genes"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - gene annotation",
+   "q": "Which assembly do the authors recommend as the standard reference?",
+   "a": "AstMex3_surface. Molino, Tinaja and surface have similar numbers of mRNAs, exons and CDSs and similar total CDS length, but the higher contiguity of the surface genome improved gene annotation in most comparisons.",
+   "kw": [
+    "AstMex3_surface",
+    "reference genome"
+   ],
+   "info": "",
+   "concl": "Use AstMex3_surface as the standard reference for future A. mexicanus computational work."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - gene annotation",
+   "q": "How different is gene symbol content between surface and cave annotations?",
+   "a": "The surface genome had 1,041, 978 and 1,054 gene symbols not found in Pachon, Molino and Tinaja, respectively. Each cave population had more than 800 gene symbols not found in surface.",
+   "kw": [
+    "gene symbols"
+   ],
+   "info": "These numbers come from simple symbol matching, so annotation differences may contribute.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - gene orthology",
+   "q": "What were the overall OrthoFinder results?",
+   "a": "95% of all genes were assigned to 20,612 orthogroups. 5,285 orthogroups (over 25%) contained all species, and 1,097 of these (20.8%) were single-copy.",
+   "kw": [
+    "OrthoFinder",
+    "orthogroups",
+    "single-copy orthologs"
+   ],
+   "info": "Half of the assigned genes were in orthogroups with 19 or more genes. Another 2,988 orthogroups (14.4%) had every vertebrate but no Ciona gene. Every vertebrate had more than 96% of genes assigned, A. mexicanus 96.3% and Ciona 66.8%.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - gene orthology",
+   "q": "Does A. mexicanus share more orthologs with humans than zebrafish does?",
+   "a": "Yes. A. mexicanus has 6,341 one-to-one orthologs with human, compared with 5,118 for zebrafish. 16,582 human genes (70.5%) have an A. mexicanus ortholog, compared with 16,221 (68.9%) for zebrafish.",
+   "kw": [
+    "one-to-one orthologs",
+    "human"
+   ],
+   "info": "378 orthogroups are shared by A. mexicanus and human but have no zebrafish gene. Overall, 11,444 orthogroups contain both A. mexicanus and human genes, compared with 11,272 for zebrafish and human. The human to A. mexicanus ortholog symbols are given in Supplementary Table 9.",
+   "concl": "A. mexicanus is a useful fish model that complements zebrafish for human comparative studies."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - gene orthology",
+   "q": "How does zebrafish differ from A. mexicanus in ortholog multiplicity?",
+   "a": "Zebrafish has more many-to-one and many-to-many orthologs with human, and more species-specific orthogroups: 245 compared with 157 in A. mexicanus.",
+   "kw": [
+    "species-specific orthogroups"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - gene orthology",
+   "q": "How many gene duplications were inferred in teleosts?",
+   "a": "2,451 duplications at the base of teleosts. On the tip branches there were 2,647 in platyfish, 2,825 in medaka, 4,812 in A. mexicanus and 8,509 in zebrafish.",
+   "kw": [
+    "gene duplication",
+    "teleost WGD"
+   ],
+   "info": "The authors think the teleost whole-genome duplication, annotation bias, phylogenetic sampling and other evolutionary forces all contribute. Explaining gene gains and losses was outside the scope of the study.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - gene orthology",
+   "q": "Which orthogroups are unusually large in A. mexicanus?",
+   "a": "Five orthogroups (OG0000022, OG0000023, OG0000045, OG0000050 and OG0000086) each have more than 100 A. mexicanus genes. The two largest, OG0000022 (215 genes) and OG0000023 (205 genes), are dominated by zinc finger proteins.",
+   "kw": [
+    "zinc finger proteins",
+    "gene family expansion"
+   ],
+   "info": "The authors suggest these genes experienced unique evolutionary pressures, but say independent tests of gene family expansion and contraction are needed first.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - structural variation",
+   "q": "Why look at SVs with these assemblies?",
+   "a": "Earlier work focused on chromosomal gene order and protein-coding changes. SVs between cave and surface fish had only been estimated with short reads mapped to a less contiguous reference.",
+   "kw": [
+    "structural variation"
+   ],
+   "info": "This study looked at moderately sized SVs of 50 to 10,000 bp.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - structural variation",
+   "q": "How much sequence is affected by insertions and deletions in the cave morphs compared with surface?",
+   "a": "On average 19.4 Mb (1.42% of the genome). The total bases affected were similar across cave morphs.",
+   "kw": [
+    "insertions",
+    "deletions",
+    "Assemblytics"
+   ],
+   "info": "Total insertions: Tinaja 12.9 Mb, Pachon 12.8 Mb, Molino 10.8 Mb. Total deletions: Tinaja 7.54 Mb, Pachon 7.10 Mb, Molino 7.08 Mb. In the 500 to 10,000 bp range, Pachon had the most inserted sequence (9.9 Mb), followed by Tinaja (9.7 Mb).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - structural variation",
+   "q": "How much of the genome is affected by repeat expansions and contractions?",
+   "a": "More than by insertions and deletions: on average 3.05% of the genome for repeat expansions and 2.91% for contractions.",
+   "kw": [
+    "repeat expansion",
+    "repeat contraction"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - structural variation",
+   "q": "What caveats do the authors give for the SV results?",
+   "a": "Differences between cave morphs vary by SV category and by morph. This could be caused by assembly completeness and accuracy, the mixed-haplotype structure of the assemblies, or the different origins of each cave morph reference.",
+   "kw": [
+    "mixed haplotype"
+   ],
+   "info": "Each assembly is a single individual and is not haplotype-resolved, so these SVs are not population-level estimates.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Study conclusions",
+   "q": "What is the authors' main conclusion?",
+   "a": "The surface-to-cave transitions make A. mexicanus a unique model for natural polygenic trait adaptation. More complete genomes of surface and independently evolved cave morphs will greatly improve the ability to resolve signatures of genetic adaptation.",
+   "kw": [
+    "polygenic adaptation",
+    "pangenome"
+   ],
+   "info": "Data are in BioProjects PRJNA807270, PRJNA819394 and PRJNA819399, with assemblies GCA_023375975.1, GCA_023375835.1 and GCA_023375845.1. OrthoFinder results are on figshare (doi 10.25387/g3.25020806).",
+   "concl": "These references will drive pangenome-based reevaluation of SNVs and SVs that segregate in cavefish populations."
+  },
+  {
+   "type": "note",
+   "section": "Results and discussion - chromosome-scale assembly",
+   "text": "Are the three chromosomes inverted in all cave forms relative to surface real inversions or scaffolding artifacts in the surface assembly? Check Supplementary Fig. 1 and any later curation."
+  },
+  {
+   "type": "note",
+   "section": "Results and discussion - gene orthology",
+   "text": "Is the expansion of zinc finger orthogroups (OG0000022, OG0000023) in A. mexicanus real, and does it relate to cave adaptation? It needs dedicated gene family expansion tests."
+  },
+  {
+   "type": "note",
+   "section": "Results and discussion - gene annotation",
+   "text": "Pseudogene annotation differs a lot between pipelines (NCBI 1,376 vs Ensembl 183). How reliable are cave-specific pseudogenization calls?"
+  }
+ ]
+}

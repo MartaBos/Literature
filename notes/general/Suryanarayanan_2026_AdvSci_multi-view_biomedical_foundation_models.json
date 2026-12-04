@@ -1,0 +1,636 @@
+{
+ "id": "Suryanarayanan_2026",
+ "title": "Multi-View Biomedical Foundation Models for Molecule-Target and Property Prediction",
+ "link": "https://doi.org/10.1002/advs.202517840",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/general/Suryanarayanan_2026_AdvSci_multi-view_biomedical_foundation_models.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What problem with molecular foundation models does this paper address?",
+   "a": "Foundation model development has typically focused on a single molecular representation (view), which may have strengths or weaknesses depending on the task. Quality molecular representations are key for accurate downstream prediction.",
+   "kw": [
+    "foundation model",
+    "molecular representation"
+   ],
+   "info": "",
+   "concl": "A multi-view model should perform robustly across many task types rather than excelling on only some."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is MMELON?",
+   "a": "Multi-view Molecular Embedding with Late Fusion: an approach that integrates pre-trained graph, image and text foundation models and can be readily extended to additional views and models.",
+   "kw": [
+    "MMELON",
+    "late fusion"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "On how many tasks was the multi-view model validated, and which kinds?",
+   "a": "Over 120 tasks, including molecular solubility, ADME properties, and activity against G protein-coupled receptors (GPCRs).",
+   "kw": [
+    "ADME",
+    "GPCR"
+   ],
+   "info": "The GPCR model array was then used for a virtual screen for ligands binding Alzheimer's disease related GPCRs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why are sequence-only molecular representations thought to be insufficient?",
+   "a": "Sequence (string) representations capture human-generated knowledge well, but geometry and composition give rise to chemical and biological properties, and sequences alone are unlikely to represent molecular geometry well.",
+   "kw": [
+    "SMILES",
+    "geometry"
+   ],
+   "info": "Graph representations naturally capture molecular symmetries and structural properties.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why use graph transformers instead of standard GNNs?",
+   "a": "Typical graph neural network architectures lack the capacity to scale to large parameter counts and learn from very large datasets, while graph transformers can represent graphs in a high-capacity network and are better foundation-model candidates.",
+   "kw": [
+    "graph transformer",
+    "GNN"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is ImageMol in this context?",
+   "a": "ImageMol is an exemplar of the image-based molecular representation paired with a CNN architecture, showing strong performance across many downstream tasks.",
+   "kw": [
+    "ImageMol",
+    "CNN"
+   ],
+   "info": "It is pre-trained on 10M compounds selected from PubChem.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How do earlier multi-view molecular models fall short?",
+   "a": "They use relatively small encoders with purely supervised objectives on limited datasets (e.g., DLF-MFF, PremuNet), or pretrain only two views in a single jointly trained backbone (CGIP, MoleSG), and usually evaluate on only 6-14 MoleculeNet or ADMET endpoints.",
+   "kw": [
+    "CGIP",
+    "PremuNet"
+   ],
+   "info": "CGIP is the only prior approach using a large corpus (about 10M molecules). Several require 3D conformers, which are expensive and may add dataset-dependent artifacts.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is the architectural advantage claimed for late fusion with learned gating?",
+   "a": "Independently pretrained encoders can be swapped plug-and-play without retraining the whole stack, it avoids brittle cross-modal co-training and modality interference, and the gating weights give interpretable per-view contributions.",
+   "kw": [
+    "late fusion",
+    "gating"
+   ],
+   "info": "",
+   "concl": "Decoupling single-view pretraining from multi-view fusion is the paper's main conceptual contribution."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why Alzheimer's disease and GPCRs as the application?",
+   "a": "AD is anticipated to affect over 150 million people by 2050, current drugs are limited (two antibody drugs target early-stage AD), and there is a lack of druggable targets beyond amyloid-beta and APOE; GPCRs are frequently targeted in drug discovery.",
+   "kw": [
+    "Alzheimer's disease",
+    "GPCR"
+   ],
+   "info": "33 AD-related GPCRs were identified in this work.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - pre-trained models and data",
+   "q": "Which three single-view models are combined?",
+   "a": "Image (ImageMol, CNN based), Text (MolFormer architecture, SMILES transformer) and Graph (TokenGT graph transformer).",
+   "kw": [
+    "TokenGT",
+    "MolFormer"
+   ],
+   "info": "ImageMol weights were taken from the public checkpoint and fine-tuned with the authors' own code.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - pre-trained models and data",
+   "q": "What are the three pre-training tasks for the Graph model?",
+   "a": "Node feature masking, edge prediction, and Betti number prediction.",
+   "kw": [
+    "Betti numbers"
+   ],
+   "info": "Betti numbers are topological features characterising loops and connected components in the molecular graph; the authors state this is the first use of Betti numbers for pre-training molecular foundation models.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - pre-trained models and data",
+   "q": "What data were Graph and Text pre-trained on?",
+   "a": "200M molecules curated from PubChem and ZINC22, with 120M randomly sampled from ZINC22; each was pre-trained for 3 epochs.",
+   "kw": [
+    "PubChem",
+    "ZINC22"
+   ],
+   "info": "A minor population of large flexible PubChem molecules was filtered out using drug-likeness criteria.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - pre-trained models and data",
+   "q": "Why do the authors think combining these views helps?",
+   "a": "Analysis of the single-view embedding spaces showed complementarity, measured as low-to-moderate correlation between views, specifically between Image and Graph/Text.",
+   "kw": [
+    "complementarity"
+   ],
+   "info": "They tested four late-fusion architectures and chose the one performing best overall over 8 fine-tuning tasks.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - benchmark fine-tuning",
+   "q": "Which benchmark collections were used?",
+   "a": "A selection of MoleculeNet tasks, cytochrome P-450 (CYP) isoform inhibition tasks, and the recently released ComputationalADME dataset (e.g., liver microsomal stability, plasma protein binding).",
+   "kw": [
+    "MoleculeNet",
+    "ComputationalADME"
+   ],
+   "info": "The authors note MoleculeNet performance is neither decisive nor reflective of all drug discovery use cases, but is the most widely used comparison point.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - benchmark fine-tuning",
+   "q": "Which baselines was the multi-view model compared against?",
+   "a": "Two ChemBERTa text-based foundation models (ChemBERTa-77M-MLM and ChemBERTa-77M-MTR) and a graph convolutional network (GCN) implemented with PyTorch Geometric.",
+   "kw": [
+    "ChemBERTa",
+    "GCN"
+   ],
+   "info": "MLM is pre-trained by token masking, MTR on a panel of molecular property prediction tasks.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - benchmark fine-tuning",
+   "q": "How did the multi-view model compare to the baselines?",
+   "a": "It clearly surpassed the GCN and generally outperformed the ChemBERTa models, particularly on regression tasks FREESOLV, LIPOPHILICITY, RLM and HLM.",
+   "kw": [],
+   "info": "ChemBERTa models were closer in performance to multi-view than the GCN was.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - benchmark fine-tuning",
+   "q": "What does 'robust' mean in this paper's ablation results?",
+   "a": "The multi-view model matches the performance of the top-performing single-view model across the broad spectrum of downstream tasks and does not produce a poor result on any tested dataset.",
+   "kw": [
+    "ablation",
+    "robustness"
+   ],
+   "info": "This is the key claim: no single view wins everywhere, but the fused model never loses badly.",
+   "concl": "Robustness across tasks, rather than a win on any single benchmark, is the stated benefit of multi-view fusion."
+  },
+  {
+   "type": "qa",
+   "section": "Results - benchmark fine-tuning",
+   "q": "Which single view performed best overall?",
+   "a": "The Graph model outperformed Image and Text on the benchmark tests, and was also the largest contributor to the fine-tuned multi-view model.",
+   "kw": [
+    "Graph view"
+   ],
+   "info": "Graph performed marginally worse than other single views in only a handful of examples (e.g., BBBP, QM7).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - benchmark fine-tuning",
+   "q": "How well did the model do on CYP inhibition?",
+   "a": "ROC-AUC ranged from 0.90 to 0.82 across five CYP isoforms, comparable with state-of-the-art; CYP2C9 reached ROC-AUC 0.90.",
+   "kw": [
+    "CYP2C9",
+    "ROC-AUC"
+   ],
+   "info": "CYP2C9 is one of the most important contributors to drug metabolism.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - benchmark fine-tuning",
+   "q": "How were the CYP2C9 predictions supported structurally?",
+   "a": "Docking of top bioactive molecules gave binding modes aligning with the reported CYP2C9-losartan structure (PDB 8VX0), and salient moieties highlighted by the graph and image views lay close to the catalytic site.",
+   "kw": [
+    "docking",
+    "8VX0"
+   ],
+   "info": "Suggests the multi-view model can highlight important binding features.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - benchmark fine-tuning",
+   "q": "What was the drug-target interaction test?",
+   "a": "They combined the multi-view small-molecule embedding with the ESM protein embedding and fine-tuned on the Davis dataset of 72 kinase inhibitors against 442 kinases; performance exceeded a state-of-the-art GNN implementation.",
+   "kw": [
+    "ESM",
+    "Davis dataset"
+   ],
+   "info": "The authors note it is an open question what the protein embedding actually contributes to such tasks, since ligand embeddings are known to drive performance.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - GPCR activity models",
+   "q": "How was the GPCR activity dataset built?",
+   "a": "Experimental pKI values for 106 GPCR targets were curated from ChEMBL and GLASS; GPCRs with fewer than 100 bioactivity measurements were not considered and datasets with fewer than 50 data points were removed.",
+   "kw": [
+    "ChEMBL",
+    "GLASS",
+    "pKI"
+   ],
+   "info": "Molecules with molecular weight above 600 Da were excluded, matching the screening set properties. Each assay/target is a separate regression task, split with the balanced scaffold protocol.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - GPCR activity models",
+   "q": "How accurate were the GPCR models on held-out data?",
+   "a": "Overall Pearson correlation 0.78 and average RMSE 0.79 on 11454 held-out GPCR-compound pairs.",
+   "kw": [],
+   "info": "Per target, over 80% of fine-tuned models had RMSE below 1 and nearly 70% had correlations above 0.6; correlation and RMSE were negatively correlated as expected.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - virtual screening",
+   "q": "How were AD-related GPCRs identified?",
+   "a": "By genetics-informed causal proteins from Mendelian randomization on AD GWAS, plus multi-omics (transcriptomics and proteomics) differential expression in human brain; strong multi-omics support meant differential expression in at least five compiled datasets.",
+   "kw": [
+    "Mendelian randomization",
+    "GWAS"
+   ],
+   "info": "33 AD-related GPCRs were obtained; their model performance was within range of the larger set (Pearson 0.67, average RMSE 0.88).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - virtual screening",
+   "q": "What compound sets were screened?",
+   "a": "515 gut metabolites and 2504 FDA-approved drugs from DrugBank (version 2021.1).",
+   "kw": [
+    "DrugBank",
+    "gut metabolites"
+   ],
+   "info": "The aim was to find potentially safe AD therapies.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - virtual screening",
+   "q": "What is the evidence linking FPR1 to AD?",
+   "a": "FPR1 is a genetics-informed GPCR: high FPR1 level is causally associated with increased AD risk (Beta = -0.1, FDR = 0.001) from Mendelian randomization using Mayo, Meta and Metabrain cortex datasets.",
+   "kw": [
+    "FPR1"
+   ],
+   "info": "Negative effective size means elevated GPCR expression decreases AD likelihood; only FDR < 0.05 data were shown.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - virtual screening",
+   "q": "Which molecules were predicted to bind FPR1?",
+   "a": "The gut metabolite acetyl-glutamine (multi-view score 6.8) and the antioxidant glutathione (GSH, score 6.53).",
+   "kw": [
+    "acetyl-glutamine",
+    "glutathione"
+   ],
+   "info": "Acetyl-glutamine docked to an allosteric site distinct from the classical site; GSH formed strong hydrogen bonds in the classic binding site.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - virtual screening",
+   "q": "What biological context supports acetyl-glutamine and GSH?",
+   "a": "Acetyl-glutamine is high in Ruminococcus gnavus (log2FoldChange 1.19), a strain whose mono-colonisation improved spatial working memory in mice and which is decreased with amyloid-beta overexpression; GSH is depleted in hippocampal regions of MCI and AD patients.",
+   "kw": [
+    "Ruminococcus gnavus"
+   ],
+   "info": "This context is taken from prior literature, not generated in this study.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - virtual screening",
+   "q": "What is the evidence for ADA2A and which binders were found?",
+   "a": "ADA2A has strong multi-omics evidence of significantly lower expression in AD (differentially expressed in 1 human and 4 mouse transcriptomics datasets); predicted binders were fructose 1,6-biphosphate (score 7.37) and isosorbide dinitrate (score 8.21).",
+   "kw": [
+    "ADA2A",
+    "fructose 1,6-biphosphate"
+   ],
+   "info": "Fructose 1,6-biphosphate is a glycolysis intermediate downregulated in APP/PS1 mice and high in the genus Mitsuokella (log2FoldChange 13.42), which is decreased in amyloid-beta positive patients.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - virtual screening",
+   "q": "How did view contributions differ between FPR1 and ADA2A models?",
+   "a": "For FPR1 the top contributors were image (alpha = 0.51) and graph (alpha = 0.39); for ADA2A image dominated (alpha = 0.76) with graph supplementary (alpha = 0.22).",
+   "kw": [
+    "aggregator weights"
+   ],
+   "info": "Graph preserved functional atoms such as phosphorus in the phosphate groups and nitrogen in nitro groups, which make key interactions.",
+   "concl": "The learned gating weights make per-task view importance directly readable."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What is the authors' headline claim about breadth?",
+   "a": "Fine-tuning on over 120 datasets spanning binding activity, drug metabolism and ADME properties is, to their knowledge, the largest number of datasets on which molecular foundation models have been applied in the literature.",
+   "kw": [],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What limitation do they note about comparing with other models?",
+   "a": "Rigorous quantitative comparison with other models, including other multi-view models, requires fine-tuning on the same data splits and available code, so future work should build platforms that enable such comparisons.",
+   "kw": [],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What are the main stated limitations and next steps?",
+   "a": "All integrated views derive from 1D string or 2D (graph, image) representations; 3D conformers and binding-context representations could be added, and the predicted binders still need wet-lab validation.",
+   "kw": [
+    "3D conformers"
+   ],
+   "info": "They also mention extending the approach to molecule generation, lead optimization, proteins and other macromolecules.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - pre-training data",
+   "q": "What drug-likeness filters were used on PubChem?",
+   "a": "Molecular weight at most 600 Da, at most 5 hydrogen bond donors, at most 10 hydrogen bond acceptors, and at most 10 rotatable bonds, after extracting the largest fragment and removing duplicates.",
+   "kw": [
+    "drug-likeness"
+   ],
+   "info": "This gave an 80M-molecule drug-like PubChem subset; 120M more came from ZINC22 (which holds 37 billion molecules, focused on fewer than 30 heavy atoms).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - input representation",
+   "q": "How is the molecular graph featurised?",
+   "a": "As an undirected graph with atoms as nodes (atomic number, chirality, degree, formal charge, hybridization) and bonds as edges (bond type, direction, stereochemistry, conjugation, ring membership), embedded into 512 D vectors from 128-dimensional per-feature embeddings.",
+   "kw": [
+    "graph featurization"
+   ],
+   "info": "The graph Laplacian eigenvalues and eigenvectors provide spectral positional encoding.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - input representation",
+   "q": "How are the image and text inputs prepared?",
+   "a": "Molecular images are drawn with RDKit, augmented by random cropping and flipping during training, centre-cropped to 224 x 224 pixels for validation and test, and normalised; SMILES strings are tokenized with a regex-based tokenizer and embedded into 768 D vectors.",
+   "kw": [
+    "RDKit",
+    "SMILES"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - architectures",
+   "q": "How large are the models?",
+   "a": "Graph 26M parameters, Image 11M, Text 44M, and the full Multi-View model including the aggregator 84M parameters.",
+   "kw": [
+    "model size"
+   ],
+   "info": "The Text model accounts for about 52% of the multi-view weights and is similar in size to MolFormer.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - architectures",
+   "q": "What backbones do the Image and Text models use?",
+   "a": "Image uses the ImageMol architecture with a ResNet-18 convolutional backbone; Text uses the MolFormer transformer stack with rotary positional embeddings and linear attention.",
+   "kw": [
+    "ResNet-18",
+    "rotary embeddings"
+   ],
+   "info": "Graph uses TokenGT with Laplacian eigenvector positional encoding rather than orthogonal random features.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - pre-training tasks",
+   "q": "What are the pre-training objectives for Text and Image?",
+   "a": "Text uses masked language modelling with 15% of SMILES tokens masked and cross-entropy loss; Image uses ImageMol's five pretext tasks (multi-granularity clustering classification, rationality discrimination, jigsaw puzzle prediction, mask-based contrastive learning, image reconstruction).",
+   "kw": [
+    "MLM",
+    "pretext tasks"
+   ],
+   "info": "Clustering pseudolabels are computed from Morgan fingerprints.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - pre-training tasks",
+   "q": "What are the Graph model's masking and edge corruption rates?",
+   "a": "85% of token features (atoms and bonds) are masked for masked feature prediction, and 15% of randomly selected edges have source/edge indices changed for corrupted edge prediction.",
+   "kw": [
+    "masked feature prediction"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - pre-training tasks",
+   "q": "What do the Betti numbers encode?",
+   "a": "Beta0 is the number of connected components and beta1 the number of independent cycles; for each node the model predicts these for the subgraph around that node.",
+   "kw": [
+    "simplicial homology",
+    "beta0",
+    "beta1"
+   ],
+   "info": "This gives both local and global structural information at atom-level representations.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - late fusion",
+   "q": "How does the aggregator combine views?",
+   "a": "An attention-based weighted sum: coefficients alpha_m are softmax outputs of a batch-averaged operation on L2-normalised view embeddings, and an MLP is applied to the weighted sum to produce the multi-view embedding.",
+   "kw": [
+    "aggregator",
+    "softmax"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - late fusion",
+   "q": "What is aggregator pre-training and what did it give?",
+   "a": "A secondary pre-training with an embedding reconstruction task on 10M molecules sampled from the main pre-training set; it yielded alpha values of 0.6 (Image), 0.3 (Graph) and 0.1 (Text).",
+   "kw": [
+    "embedding reconstruction"
+   ],
+   "info": "These values reflect how hard each view is to reconstruct from the combined embedding, not view quality; Image is hardest because it is least correlated with Graph and Text. The aggregator is free to evolve during fine-tuning.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - late fusion",
+   "q": "Which alternative fusion strategies were tested?",
+   "a": "Projected gating, unprojected gating (both using weighted concatenation), and projected gating with feature addition (weighted sum); the chosen multi-view architecture was the top performer overall.",
+   "kw": [
+    "gating network"
+   ],
+   "info": "Compared on a subset of MoleculeNet tasks.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - fine-tuning",
+   "q": "Which data splits were used and why?",
+   "a": "Size-ordered scaffold splits for MoleculeNet and balanced scaffold splits for CYP and GPCR tasks (0.8/0.1/0.1), while ComputationalADME used a random split (0.7/0.1/0.2) because scaffold clustering there yields many singletons.",
+   "kw": [
+    "scaffold split",
+    "Murcko scaffold"
+   ],
+   "info": "Scaffold splits are generally harder and more appropriate than random splits.",
+   "concl": "Split choice strongly affects reported performance, so comparisons must use identical splits."
+  },
+  {
+   "type": "qa",
+   "section": "Methods - fine-tuning",
+   "q": "How was hyperparameter optimization done?",
+   "a": "First with Ray-Tune on a MoleculeNet subset to fix AdamW and regularization settings, then learning rate varied per task in the range 1e-5 to 1e-3; the multi-view model could use up to four learning rates for its sub-networks.",
+   "kw": [
+    "Ray-Tune",
+    "AdamW"
+   ],
+   "info": "The highest average validation performer across five seeds was chosen to report held-out test results.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - fine-tuning",
+   "q": "How were the ChemBERTa comparisons made fair, and what was omitted?",
+   "a": "ChemBERTa models were fine-tuned with the open-source script on the exact same data splits, up to 100 epochs with early stopping patience of ten; MUV, TOX21 and TOXCAST were omitted because the script was not readily compatible with multitask datasets.",
+   "kw": [
+    "ChemBERTa"
+   ],
+   "info": "Learning rate, seed and batch size were tuned; other settings left as-is.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - genetics and docking",
+   "q": "What data underlie the genetics and multi-omics analysis?",
+   "a": "408 GPCRs tested with four human cortex cis-eQTL datasets and three AD GWAS summary statistics datasets for Mendelian randomization, plus 88 bulk and single-cell RNA-seq transcriptome or proteome datasets from AlzGPS.",
+   "kw": [
+    "cis-eQTL",
+    "AlzGPS"
+   ],
+   "info": "DEG threshold: adjusted p-value < 0.05 and absolute log2 fold change at least 0.25. The MR results were retrieved from a previous study by the same group.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - genetics and docking",
+   "q": "How was the docking done?",
+   "a": "AutoDock Vina version 1.1.2, with CYP2C9 from PDB 8VX0 (heme kept) and FPR1 and ADA2A structures from the AlphaFold2 database; the top ten binding modes were inspected and the best pose analysed in PyMOL version 3.0.3.",
+   "kw": [
+    "AutoDock Vina",
+    "AlphaFold2",
+    "PyMOL"
+   ],
+   "info": "Top ten drugs or metabolites per target were inspected.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - statistics",
+   "q": "How are benchmark metrics reported?",
+   "a": "As the mean with the 95% confidence interval of the standard error of the mean over five independent trials started from different random seeds; chi-squared p-value tests were used for selected analyses.",
+   "kw": [],
+   "info": "Analysis used Python with NumPy and scikit-learn. Classification is scored by ROC-AUC, regression by RMSE or MAE, with regression metrics rescaled as m' = 1 - (m - m0)/s for plotting.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Appendix - embedding analysis",
+   "q": "How do the three pre-trained embeddings relate to each other?",
+   "a": "On 10000 sampled molecules, Image is the most distinct view while Text and Graph are highly correlated with each other (c = 0.7), meaning they describe molecular similarity comparably.",
+   "kw": [
+    "Euclidean distance"
+   ],
+   "info": "Correlations were computed between Euclidean distances of embeddings.",
+   "concl": "Graph and Image are the more complementary pair."
+  },
+  {
+   "type": "qa",
+   "section": "Appendix - embedding analysis",
+   "q": "How were the embeddings sanity-checked against chemistry knowledge?",
+   "a": "By correlating embedding Euclidean distances with Tanimoto distances of four fingerprints (Morgan, atom pair, MACCS, topological torsion); correlation was moderate, highest for Text, then Graph and Image.",
+   "kw": [
+    "Morgan fingerprint",
+    "Tanimoto"
+   ],
+   "info": "Image correlates most with MACCS, expected since MACCS-like features enter an ImageMol pre-training task. The authors stress strong fingerprint agreement is not necessarily desirable.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Appendix - view contributions",
+   "q": "Why is the Text view a minor contributor after fine-tuning?",
+   "a": "Except for QM7, Text contributes little and shows the weakest relation to multi-view predictions, possibly because it is similar to Graph while Graph is the stronger single view.",
+   "kw": [
+    "Text view"
+   ],
+   "info": "The authors state this observation requires further study.",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Discussion",
+   "text": "Worth checking whether adding a 3D conformer or binding-context view actually improves on the 1D/2D views, since the authors only propose it as future work."
+  },
+  {
+   "type": "note",
+   "section": "Results - virtual screening",
+   "text": "All binder predictions are computational only (model score plus docking); no wet-lab binding or functional assay was performed, so the acetyl-glutamine, GSH, fructose 1,6-biphosphate and isosorbide dinitrate hits remain hypotheses."
+  },
+  {
+   "type": "note",
+   "section": "Appendix - view contributions",
+   "text": "Open question raised by the paper: why does the Text view add so little after fine-tuning when its embeddings correlate best with expert fingerprints?"
+  }
+ ]
+}

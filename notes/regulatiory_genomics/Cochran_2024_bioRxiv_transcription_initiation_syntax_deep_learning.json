@@ -1,0 +1,603 @@
+{
+ "id": "Cochran_2024",
+ "title": "Dissecting the cis-regulatory syntax of transcription initiation with deep learning",
+ "link": "https://doi.org/10.1101/2024.05.28.596138",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/regulatiory_genomics/Cochran_2024_bioRxiv_transcription_initiation_syntax_deep_learning.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What gap does this paper address?",
+   "a": "Mammalian Pol II transcription is well studied, but the DNA sequence determinants of transcription initiation are still poorly understood at about a third of human promoters and at most enhancers.",
+   "kw": [
+    "transcription initiation",
+    "Pol II"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is ProCapNet?",
+   "a": "ProCapNet is a neural network that uses local DNA sequence to predict base-resolution transcription initiation profiles from PRO-cap experiments. The authors then interpret the model to recover the cis-regulatory code of initiation.",
+   "kw": [
+    "ProCapNet",
+    "PRO-cap"
+   ],
+   "info": "The model learns motifs that affect initiation rate and TSS positioning differently. It finds cryptic initiators inside other TF motifs, shows a shared logic for promoters and enhancers, and points to a highly epistatic syntax.",
+   "concl": "ProCapNet learns a cis-regulatory code of initiation that is largely cell-type-agnostic. Cell-type-specific chromatin state is still needed to predict cell-type-specific initiation accurately."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What machinery carries out transcription initiation?",
+   "a": "RNA Polymerase II and the general transcription factors (GTFs). Together they form the pre-initiation complex (PIC), which reads promoter sequence to recruit and activate Pol II at the transcription start site.",
+   "kw": [
+    "PIC",
+    "GTF"
+   ],
+   "info": "The PIC acts through interactions with promoter sequence elements, stabilising interactions with other PIC proteins, and DNA unwinding at the TSS.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which core promoter elements were already known?",
+   "a": "The TATA box, the initiator element (Inr), the B recognition element (BRE) and the motif ten element (MTE). A few other TF motifs are also known to matter for initiation: NFY (CCAAT box), SP1, ETS family members and YY1.",
+   "kw": [
+    "TATA box",
+    "Inr",
+    "BRE"
+   ],
+   "info": "Some spacing constraints are known, such as the TATA box sitting about 30 bp upstream of the Inr. The role of higher-order motif arrangements (syntax) is poorly understood.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why are the existing experimental and enrichment approaches not enough?",
+   "a": "Saturation mutagenesis is hard to scale genome-wide and mostly measures first-order effects. MPRAs take promoters out of their chromatin and enhancer context. Motif enrichment studies are usually not cell-context aware, and they cannot tell whether a motif affects the rate of PIC recruitment, TSS positioning, or both.",
+   "kw": [
+    "MPRA",
+    "saturation mutagenesis"
+   ],
+   "info": "Neither experimental approach usually measures nascent transcription specifically.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why not just model steady-state RNA data such as RNA-seq, CAGE or RAMPAGE?",
+   "a": "Steady-state RNA levels depend on much more than initiation. Transcription rate is mainly limited by promoter-proximal pausing, and splicing, polyadenylation and decay change RNA products and lifespans. Nascent assays such as GRO-seq, PRO-seq/PRO-cap, CoPRO and NET-seq measure transcription more directly.",
+   "kw": [
+    "nascent transcription",
+    "pausing"
+   ],
+   "info": "Large multi-task models trained on steady-state data predict well but have given limited insight into the cis-regulatory code of initiation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What were the limitations of the earlier Puffin model (Dudnyk et al.)?",
+   "a": "Puffin models profiles averaged over many cell types, so it loses cell-context specificity. It is limited to promoters, and it only models profile shape, not initiation rate or promoter strength.",
+   "kw": [
+    "Puffin"
+   ],
+   "info": "Puffin is an additive, transparent network built from motifs curated from a larger long-context model. The authors call this an ad-hoc dual-model distillation approach.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - ProCapNet model design",
+   "q": "What does the ProCapNet architecture look like?",
+   "a": "It is a convolutional network adapted from BPNet. It takes 2,114 bp of sequence and has two outputs: a base-resolution probability profile over a 1,000 bp window on both strands (profile task), and the log total count of PRO-cap reads in that window (counts task).",
+   "kw": [
+    "BPNet",
+    "dilated convolution"
+   ],
+   "info": "Hyperparameters: 8 dilated convolutional layers (9 in total) with residual connections, 512 filters per layer, size-21 filters in the first layer, a size-75 deconvolutional layer, and a counts-task weight (lambda) of 100. The longer input removes the need for zero-padding at the edges.",
+   "concl": "Separating total activity (rate) from profile shape (TSS positioning) lets the authors interpret sequence contributions to each one separately."
+  },
+  {
+   "type": "qa",
+   "section": "Methods - ProCapNet model design",
+   "q": "How does ProCapNet differ from BPNet?",
+   "a": "There is no control track. The input is longer (2,114 bp vs 1 kb). The counts head predicts one log count summed over both strands. The profile softmax runs across both strands together, so the model can learn strand asymmetry.",
+   "kw": [
+    "BPNet",
+    "strand specificity"
+   ],
+   "info": "Loss functions are the same as BPNet (MSE for counts, multinomial for profile), but each is calculated once per sequence. Training is mappability-masked: bases that are not uniquely mappable by Umap 36-mer tracks get a loss weight of zero. Final predictions average the forward and reverse-complement sequences.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - PRO-cap datasets",
+   "q": "Which data were used, and how were the reads processed?",
+   "a": "They used uniformly processed ENCODE PRO-cap peaks and UMI-filtered alignments: K562 (ENCSR261KBX) for the main model, plus A673, Caco-2, Calu3, HUVEC and MCF10A. Only the 5' base of the second read, which marks the TSS, was kept for each read.",
+   "kw": [
+    "PRO-cap",
+    "ENCODE",
+    "K562"
+   ],
+   "info": "Unidirectional and bidirectional peak calls were merged into one set. Replicates were merged, but strands were kept separate. Genome: GRCh38 with GENCODE v41.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - ProCapNet model training",
+   "q": "How was ProCapNet trained?",
+   "a": "They used 7-fold cross-validation split by chromosome. Training examples were all K562 PRO-cap peaks plus background DNase-hypersensitive sites at least 500 bp from any PRO-cap peak, at a 7:1 ratio in batches of 32.",
+   "kw": [
+    "cross-validation",
+    "DNase-seq"
+   ],
+   "info": "Augmentation: random reverse-complementing (probability 0.5) and random shifts of up to plus or minus 200 bp. Early stopping with patience 10. Implemented in PyTorch 1.12.1 with the Adam optimizer (learning rate 0.0005). Seven folds rather than five give a larger training set per fold. Downstream analyses average the 7 fold models.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - ProCapNet accurately predicts initiation",
+   "q": "Why use accessible but non-transcribed DNase peaks as background?",
+   "a": "Over 90% of PRO-cap peaks overlap or lie within 500 bp of DNase-seq peaks. Using accessible regions without initiation as background pushes the model to learn an initiation code that is separate from chromatin accessibility.",
+   "kw": [
+    "background regions",
+    "accessibility"
+   ],
+   "info": "Later the authors note this choice may be one reason the models miss key cell-type-specific accessibility drivers such as GATA1 and TAL1.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - ProCapNet accurately predicts initiation",
+   "q": "How well does ProCapNet predict total initiation (counts)?",
+   "a": "On held-out peaks, measured and predicted log coverage correlated at r = 0.72 plus or minus 0.025, against an upper bound of r = 0.84 between replicates. Over peaks plus background the correlation was r = 0.72 plus or minus 0.015, and peaks were separated from background with an average precision of 0.79 plus or minus 0.014.",
+   "kw": [
+    "Pearson r",
+    "counts task"
+   ],
+   "info": "Example: at the POLA1 promoter and a nearby enhancer, measured vs predicted profiles had Pearson r = 0.87 and 0.95. The gap to replicate concordance is expected, because the model only sees local sequence and cannot account for distal elements or trans factors.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - ProCapNet accurately predicts initiation",
+   "q": "How well does it predict profile shape?",
+   "a": "Mean Jensen-Shannon distance between predicted and measured profiles was 0.69 plus or minus 0.004. That beats a baseline average profile (JSD 0.91) but is worse than pseudo-replicates of the same experiment (JSD 0.51). Lower JSD means more similar.",
+   "kw": [
+    "Jensen-Shannon distance"
+   ],
+   "info": "JSD was computed with scipy (base 2). Because low-coverage peaks get worse JSD, the authors also used a normalized JSD: min-max scaling for each peak between a pseudo-replicate upper bound and a flat (uniform) prediction lower bound.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - ProCapNet accurately predicts initiation",
+   "q": "Does performance differ between promoters and enhancers?",
+   "a": "Profile prediction at distal enhancers was on par with promoters. Coverage prediction was r = 0.48 at promoters with a proximal enhancer, r = 0.42 at promoters without one, and r = 0.57 at distal enhancers.",
+   "kw": [
+    "cCRE",
+    "enhancers"
+   ],
+   "info": "Peaks were classified with ENCODE K562 cCRE annotations (ENCSR301FDP), using a 500 bp window around the peak center. Performance was similar across most other strata (housekeeping, TATA, lncRNA, gene region, etc.), except for a slight drop at low-mappability sites.",
+   "concl": "Promoter coverage prediction is better when a proximal enhancer falls inside the input window. Long-range interactions may influence initiation at distal enhancers less than at promoters."
+  },
+  {
+   "type": "qa",
+   "section": "Results - ProCapNet accurately predicts initiation",
+   "q": "What are the Orientation Index and the Normalized Shape Index?",
+   "a": "The Orientation Index (OI) measures strand asymmetry: the maximum read count on either strand divided by the total on both strands. The Normalized Shape Index (NSI) measures dispersion: the Shannon entropy of read positions divided by the log-log of read counts. Higher NSI means more dispersed initiation.",
+   "kw": [
+    "Orientation Index",
+    "Normalized Shape Index"
+   ],
+   "info": "Both are computed in a 1,000 bp window around each peak. NSI is modified from Hoskins et al. 2011. Initiation can spread over a window up to 140 bp wide on one strand.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - ProCapNet accurately predicts initiation",
+   "q": "Where does the model perform worst?",
+   "a": "Profile performance was steady across OI and NSI, except for a small group of highly unidirectional peaks. Of the 1,748 of 30,534 peaks with normalized JSD above 0.9 (bottom 6%), nearly half were completely unidirectional (OI = 1).",
+   "kw": [
+    "outliers",
+    "re-capping"
+   ],
+   "info": "Compared with other peaks, these outliers had about 10-fold fewer reads, were half as likely to overlap a TSS, were twice as likely to be in intergenic regions or gene bodies (especially exons and UTRs), and rarely overlapped CREs.",
+   "concl": "Some of these sites may be artefacts, for example RNAs that were internally re-capped."
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Contribution scoring and motif discovery",
+   "q": "How were the motifs learned by the model extracted?",
+   "a": "DeepSHAP (PyTorch Captum v0.5.0) gave per-base contribution scores against 25 dinucleotide-shuffled references, separately for the profile and counts heads. TF-MODISCO (tfmodiscolite v2.0.0) then clustered high-scoring subsequences into non-redundant motifs.",
+   "kw": [
+    "DeepSHAP",
+    "TF-MODISCO",
+    "TOMTOM"
+   ],
+   "info": "TF-MODISCO parameters: max_seqlets_per_metacluster = 1000000, sliding_window_size = 20, flank_size = 5, target_seqlet_fdr = 0.05, n_leiden_runs = 50. Motifs were matched to JASPAR vertebrate motifs with TOMTOM (MEME suite) and then curated by hand.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Motif lexicon",
+   "q": "What is the difference between a PWM and a CWM?",
+   "a": "A position-weight matrix (PWM) summarises the base frequencies at each position of a motif. A contribution-weight matrix (CWM) summarises the average contribution score of each base at each position across all the predictive subsequences behind the motif.",
+   "kw": [
+    "PWM",
+    "CWM"
+   ],
+   "info": "The CWM weight shows how strongly the motif contributes overall.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Motif lexicon",
+   "q": "Which motifs did ProCapNet learn?",
+   "a": "Two forms of the TATA box (TATA and TATATA), two forms of the Inr (CA-Inr, CANT, and TA-Inr, TANT), and the TCT sequence. TF motifs: NFY, ETS, SP1/BRE, ZBTB33, YY1, AP1, ATF1, NRF1, CTCF and THAP11.",
+   "kw": [
+    "motif lexicon",
+    "Inr",
+    "TCT"
+   ],
+   "info": "Ranked by CWM weight on the profile task, the classical core promoter motifs (TATA box and Inrs) influence TSS positioning most, followed by NFY and TCT, then the other TF motifs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Motif lexicon",
+   "q": "Were there unusual motifs that do not match known TFs?",
+   "a": "Yes. 19 esoteric motifs had long PFMs (15 bp or more) with high specificity, and at least 60% of the sequences behind each one overlapped annotated transposable elements, mostly ERV1 and ERVL-MaLR (LTR), Alu (SINE) and L1 (LINE).",
+   "kw": [
+    "transposable elements",
+    "ERV1"
+   ],
+   "info": "Their CWMs highlight shorter high-contribution segments, which suggests initiation features embedded in the repeats.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Motif lexicon",
+   "q": "Did ProCapNet find the downstream promoter element (DPR)?",
+   "a": "Only partly. GC-rich repetitive patterns appeared downstream of initiation summits where the DPR is located, some resembling CGG repeats, but no single motif emerged as a clear DPR marker.",
+   "kw": [
+    "DPR"
+   ],
+   "info": "The authors suggest the DPR may be non-specific or hard to capture as one PWM. Because it lies in transcribed sequence, it may matter more for pausing, stability or splicing than for initiation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Motif instance calling",
+   "q": "How were individual motif instances (hits) called?",
+   "a": "Positions within plus or minus 1,057 bp of each peak center were scanned with each CWM, both on the sequence and on the DeepSHAP scores. Hits needed both a high sequence-match score and a high contribution-match score, with thresholds set by hand for each motif.",
+   "kw": [
+    "motif hits"
+   ],
+   "info": "Overlapping hits were resolved by keeping the one with the largest contribution-match score times motif length. Downstream analyses used profile-task CWMs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Motif lexicon",
+   "q": "Why are contribution scores important for calling motif instances?",
+   "a": "Most sequence matches are not used by the model. For all motifs but one, over half of sequence matches were filtered out by low contribution scores, and for 9 of 15 motifs at least 75% were filtered out.",
+   "kw": [
+    "false positives"
+   ],
+   "info": "This matters most for short motifs: only about 1% of CA-Inr (8,304,122 to 56,605) and TA-Inr sequence matches were kept, and less than 1% of TCT matches.",
+   "concl": "Contribution scores remove spurious hits, especially for short motifs like the Inr."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Motif lexicon",
+   "q": "What fraction of PRO-cap peaks could be explained by predictive motifs?",
+   "a": "99.7% of all PRO-cap peaks (30,433/30,534) and 99.96% of promoter-overlapping peaks (16,953/16,960) contained predictive motif instances, a large improvement over earlier promoter annotations.",
+   "kw": [
+    "annotation"
+   ],
+   "info": "28% of the 101 peaks without motifs had all reads on one strand, so they may be re-capping artefacts. Peaks contained on average six motif instances and three unique motifs. 96% had ten or fewer instances, and 99% had fewer than seven unique motifs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Motif lexicon",
+   "q": "Which motifs were the most and least common?",
+   "a": "The most prevalent were SP1/BRE, ETS, CA-Inr, NFY and NRF1. These motifs and THAP11 were also the most likely to occur several times in a peak. TCT was by far the rarest, found mainly at ribosomal protein gene promoters.",
+   "kw": [
+    "TCT",
+    "ribosomal protein genes"
+   ],
+   "info": "TCT was also found at promoters of non-RP genes such as EEF1A1 and H3C14-15, and at enhancers.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Motif lexicon",
+   "q": "Where do initiation events sit relative to each motif?",
+   "a": "Nearly all initiation near an Inr or TCT happens directly at that sequence. The TATA box sits about 30 bp upstream of initiation. YY1 has a strand-biased window about 30 bp wide just downstream of the motif, with initiation upstream of it. Most other motifs show broad downstream initiation and reverse-complement symmetry.",
+   "kw": [
+    "TSS positioning",
+    "YY1",
+    "TATA box"
+   ],
+   "info": "The same patterns held for unidirectional and bidirectional peaks, and the Inr, TATA box and YY1 were strongly biased to align with the strand of the signal summit. Inr, TCT and TATA instances more often influenced positioning, while ETS, ZBTB33, ATF1 and NRF1 instances more often influenced initiation rate.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Cryptic initiators",
+   "q": "What are the cryptic initiators found inside other TF motifs?",
+   "a": "TF-MODISCO submotifs of ETS, YY1, NRF1, AP1 and ATF1 had high contribution at bases that match the CA-Inr consensus CANT, for example AGTG inside the ETS motif CCGGAAGTG. At these submotifs, measured PRO-cap signal was concentrated directly over the motif, like at canonical Inrs.",
+   "kw": [
+    "cryptic initiator",
+    "ETS",
+    "NRF1"
+   ],
+   "info": "The orientation of the Inr-like subsequence matched the strand of initiation. ETS and YY1 submotifs initiated on opposite strands, AP1 and ATF1 on one strand only. NRF1 is reverse-complement symmetric but has two distinct submotifs.",
+   "concl": "Some TF motifs play a dual role depending on context: most instances regulate broad initiation, but some act as precise initiators."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Promoters and enhancers share initiation logic",
+   "q": "Can the model's internal representation tell promoters from enhancers?",
+   "a": "Yes. On a PCA of model embeddings (output of the global average pooling layer), the first two principal components explained 88% of the variance and cleanly separated promoters from distal enhancers, even though the model was never trained to do this.",
+   "kw": [
+    "PCA",
+    "embeddings"
+   ],
+   "info": "PCA was run with scikit-learn v1.1.2 on all K562 PRO-cap peaks.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Promoters and enhancers share initiation logic",
+   "q": "How do motif contents differ between promoters and enhancers?",
+   "a": "Enhancers had fewer initiation-associated motifs and less motif diversity. Promoters were significantly enriched (p < 1e-19) for SP1/BRE, ETS, NFY, NRF1, ATF1, THAP11, YY1, ZBTB33 and the TANT Inr, while enhancers were enriched for AP1 and TATA box motifs.",
+   "kw": [
+    "motif density",
+    "AP1"
+   ],
+   "info": "Logistic regression on motif density or presence separated promoter and enhancer peaks with 82% accuracy. Promoter instances also matched the CWMs more closely (higher affinity), especially ZBTB33, NRF1, ETS, SP1/BRE and YY1.",
+   "concl": "Lower initiation at enhancers comes from lower motif diversity, density and affinity, while both classes use the same motif lexicon."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Promoters and enhancers share initiation logic",
+   "q": "Does a model trained only on promoters generalise to enhancers?",
+   "a": "Yes. Profile and coverage predictions from the promoter-only model and the original model correlated at r = 0.88 and 0.92, close to the agreement between replicate models (0.9 and 0.98). Profile contribution scores were also similar (r = 0.84 vs an upper bound of 0.92).",
+   "kw": [
+    "Promoter-ProCapNet"
+   ],
+   "info": "Counts contribution scores agreed less (r = 0.69). The promoter-only model's coverage predictions at enhancers were slightly miscalibrated, probably because it had to extrapolate below the higher signal range it saw at promoters.",
+   "concl": "Promoters and enhancers are regulated by a shared, generalisable cis-regulatory code. Stronger promoter initiation comes from higher motif density, diversity and affinity."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Epistatic motif syntax",
+   "q": "Do motifs act additively on initiation?",
+   "a": "No. Coverage saturated at about 10 motif instances and 6 unique motifs. A linear model using counts of each motif explained R2 = 0.25 of the variance, compared with 0.57 for ProCapNet. Models using only presence or absence (R2 = 0.23) or total motif count (R2 = 0.12) did worse.",
+   "kw": [
+    "epistasis",
+    "non-additive"
+   ],
+   "info": "",
+   "concl": "ProCapNet learns regulatory logic that is more complex than a simple additive model of motif counts, and motif identity matters."
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Motif ablation",
+   "q": "How were in-silico motif ablations done?",
+   "a": "At MYC, motifs were replaced by hand with sequence that matches no learned motif. Genome-wide, every motif instance in every peak was replaced with random nucleotides 25 times. The random bases were sampled from the base frequencies in the motif plus 50 bp of flank, and predictions were compared with the original sequence.",
+   "kw": [
+    "in-silico mutagenesis",
+    "motif ablation"
+   ],
+   "info": "Counts effect: median fold-change over the repeated ablations. Profile effect: median prediction over ablations, then median over all instances, centred on the motif and corrected for orientation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Epistatic motif syntax",
+   "q": "What did the MYC promoter case study show?",
+   "a": "MYC has two strong sense TSSs on the same strand, each about 30 bp downstream of a TATA box next to an upstream SP1/BRE motif. Ablating the downstream TA-Inr or TATA box removed 98% and 95% of initiation at that TSS. Ablating the upstream TATA box removed 97% at the upstream TSS. Ablating SP1/BRE cut activity by only 30%.",
+   "kw": [
+    "MYC",
+    "TATA box",
+    "SP1/BRE"
+   ],
+   "info": "Replacing the downstream Inr with a TCT caused only a 17% drop (within plus or minus 2 bp of the TSS), suggesting some interchangeability. Changing G to A in the weak cryptic antisense CA-Inr more than doubled its predicted activity.",
+   "concl": "The TATA box and Inr cooperate strongly and are essential, while SP1/BRE plays a more auxiliary role."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Epistatic motif syntax",
+   "q": "How do TSSs at MYC compete with each other?",
+   "a": "Ablating the downstream TA-Inr or TATA box increased predicted activity at the upstream TSS by 44% and 47%, but ablating the upstream TATA box did not change the downstream TSS. Repairing the cryptic antisense Inr reduced the upstream TSS by 30% and left the downstream TSS unchanged.",
+   "kw": [
+    "TSS competition",
+    "redistribution"
+   ],
+   "info": "",
+   "concl": "Nearby TSSs compete asymmetrically. The downstream TSS dominates, probably because of its strong canonical Inr, TATA box and SP1/BRE."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Epistatic motif syntax",
+   "q": "Genome-wide, which motifs most affect initiation rate when ablated?",
+   "a": "ATF1, ETS and THAP11 ablation gave the largest median drop in total initiation (about 15%), so they act as strong activators. Inr, TATA box and TCT ablation had a negligible median effect on total counts, which fits their main role in positioning: initiation is redistributed rather than lost.",
+   "kw": [
+    "ATF1",
+    "ETS",
+    "THAP11"
+   ],
+   "info": "Effect sizes had long deleterious tails, especially for ETS, ZBTB33 and NRF1, so individual instances can be essential at some peaks. AP1 ranks lower by observed activity than by ablation effect, because AP1 is 3-fold more common in enhancers, which have lower activity overall.",
+   "concl": "Counterfactual ablation is needed to separate a motif's role from confounding context."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Epistatic motif syntax",
+   "q": "How does motif ablation change TSS positioning?",
+   "a": "Ablating Inr, TATA or TCT removed TSSs precisely at their sites, and YY1 ablation removed initiation in a 50 bp window upstream on one strand. Other motifs had broader effects within about plus or minus 150 bp. NFY ablation lowered TSS density 50-150 bp downstream and raised it 0-50 bp upstream.",
+   "kw": [
+    "NFY",
+    "CTCF",
+    "nucleosome positioning"
+   ],
+   "info": "Weaker upstream redistribution was also seen for CTCF, SP1/BRE, NRF1, ATF1 and ZBTB33. The authors link this to earlier work implicating these factors in nucleosome positioning. The correlation between effects on rate and on shape varied by motif (absolute Spearman r 0.05 to 0.42).",
+   "concl": "Initiation rate and TSS positioning are governed by non-additive logic with both cooperative and competitive epistasis."
+  },
+  {
+   "type": "qa",
+   "section": "Results - RAMPAGE-Net",
+   "q": "Can a model trained on steady-state RAMPAGE data recover initiation signal?",
+   "a": "Yes. RAMPAGE-Net itself predicted RAMPAGE poorly (r = 0.45, normalized JSD = 0.70). However, its coverage predictions correlated with ProCapNet's at r = 0.96, and with measured PRO-cap at r = 0.69, which is higher than the correlation between measured PRO-cap and RAMPAGE (r = 0.67).",
+   "kw": [
+    "RAMPAGE-Net",
+    "RAMPAGE",
+    "CAGE"
+   ],
+   "info": "RAMPAGE-Net used the same architecture and cross-validation, trained on K562 RAMPAGE (ENCSR000AER) peaks plus DNase background. For comparison, ProCapNet on PRO-cap reached r = 0.71 and normalized JSD = 0.45.",
+   "concl": "Because the sequence context is limited to the region around the TSS, RAMPAGE-Net in effect distills the initiation component of steady-state RNA."
+  },
+  {
+   "type": "qa",
+   "section": "Results - RAMPAGE-Net",
+   "q": "Why do PRO-cap and RAMPAGE disagree on exact TSS positions?",
+   "a": "PRO-cap TSSs mostly align with the Inr sequences CANT and TANT, with A as the start nucleotide. RAMPAGE TSSs favour a non-canonical G start. The authors attribute this to protocols: PRO-cap removes the 5' cap before adapter ligation, while RAMPAGE keeps the G-cap and adds extra Gs during template switching.",
+   "kw": [
+    "HNRNPH1",
+    "template switching"
+   ],
+   "info": "At the HNRNPH1 promoter, the PRO-cap TSS sits on a conserved reverse-complement CA-Inr with high PhyloP scores. The RAMPAGE TSS is offset and sits on a CAG motif without conservation support. Profile contribution scores of the two models agreed less than counts scores.",
+   "concl": "Sequence models give more convincing support for PRO-cap TSSs than for RAMPAGE TSSs."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Cell-type generalisation",
+   "q": "How does ProCapNet perform in other cell lines?",
+   "a": "Models trained on A673, Caco-2, Calu3, MCF10A and HUVEC performed on par with K562. MCF10A had the highest and HUVEC the lowest coverage correlation, matching the largest and smallest numbers of peaks.",
+   "kw": [
+    "cell lines"
+   ],
+   "info": "Measured TSS profiles correlated better with the same cell line's model than with other cell lines' models 80% of the time. So ProCapNet does learn cell-type-specific TSS positioning, for example the K562-specific upstream TSS at MYC.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Cell-type generalisation",
+   "q": "Are the predicted initiation activities cell-type-specific?",
+   "a": "Mostly not. Predicted coverage across cell-line pairs correlated at r = 0.8 to 0.97, much higher than measured coverage (r = 0.5 to 0.71). The models tend to predict activity at regions that are inactive in their own cell line but active in others.",
+   "kw": [
+    "cell-type-invariant"
+   ],
+   "info": "All K562 motifs were found in the other cell lines, except TCT (found in 4 of 6) and the TATA box (its two subtypes were merged in half of the lines). A few cell-type-specific motifs appeared, such as EWS-FLI only in A673 (Ewing sarcoma) and HNF4 and FOX only in Caco-2.",
+   "concl": "Models trained in different cell lines learn a mostly shared cis-regulatory code with a few cell-type-specific motifs."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Chromatin state and cell-type specificity",
+   "q": "Does adding chromatin state improve prediction of initiation?",
+   "a": "In K562 PRO-cap peaks, ProCapNet alone gave adjusted R2 = 0.57, all chromatin markers gave 0.71, and both together gave 0.73. Over the union of peaks from all cell lines, ProCapNet alone gave 0.45 versus 0.86 with all chromatin markers.",
+   "kw": [
+    "H3K4me3",
+    "H3K27ac",
+    "DNase-seq"
+   ],
+   "info": "Linear OLS models (statsmodels v0.13.2) used the mean log fold-change of each mark over control in a 1 kb window, with all second-order interaction terms. Strongest single markers: H3K4me3, H3K9ac and DNase-seq. Most complementary to ProCapNet: H3K27ac and H3K9ac, then DNase-seq, H3K4me3 and H3K4me2.",
+   "concl": "Local chromatin state is critical for cell-type-specific initiation activity and complements the cell-type-invariant sequence code."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Chromatin state and cell-type specificity",
+   "q": "Can chromatin data in a target cell line fix predictions from a model trained in another cell line?",
+   "a": "Yes, partly. Cross-cell-type ProCapNet predictions fit target PRO-cap less well, but adding target-cell chromatin marks helped. H3K4me3, H3K27ac and DNase-seq gave the largest gains, and all markers together gave an average adjusted R2 above 0.8.",
+   "kw": [
+    "cross-cell-type"
+   ],
+   "info": "Tested in K562, A673, Caco-2 and HUVEC, the cell lines with shared chromatin datasets. H3K27me3, H3K9me3 and H3K36me3 added little.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What are the main conclusions about promoters and enhancers?",
+   "a": "At least two initiation motifs were found in nearly every active K562 promoter, and in 98% of PRO-cap peaks overall. Differences between promoters and enhancers come from motif density, diversity and affinity rather than distinct lexicons.",
+   "kw": [
+    "enhancer-promoter continuum"
+   ],
+   "info": "",
+   "concl": "Local sequence context encodes a substantial part of the cis-regulatory logic of initiation at all human promoters, which supports the idea that enhancers and promoters form a functional continuum."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "How do the findings connect to the earlier Core et al. 2014 model?",
+   "a": "Core et al. described central-binding TFs that activate regions and TSS-proximal factors, including GTFs, that bind near initiation sites. ProCapNet's motifs split the same way: core promoter motifs and YY1 act at the TSS, while the remaining TF motifs act as broader activators.",
+   "kw": [
+    "divergent transcription"
+   ],
+   "info": "ProCapNet also attributes divergent PRO-cap peaks to opposite-facing sets of core promoter motifs, which supports earlier proposals.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "How does ProCapNet compare with Puffin?",
+   "a": "When retrained on Puffin's cell-type-aggregated data, ProCapNet slightly outperformed it (average JSD 0.58 vs 0.61). Trained on K562, ProCapNet clearly outperformed Puffin on K562 PRO-cap, and so did a ProCapNet trained on A673.",
+   "kw": [
+    "Puffin",
+    "additive model"
+   ],
+   "info": "Puffin's additive design cannot capture motif epistasis. It missed active Inrs at MYC, ignored a CTCF motif at GPR160, and wrongly predicted initiation near downstream GC-rich SP1-like sequences. All Puffin motifs were found independently by ProCapNet, except U1 snRNP, a post-initiation RNA processing regulator.",
+   "concl": "Aggregating data across cell types can produce misleading predictions, and transparent constrained models do not necessarily give deeper biological insight."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What limitations do the authors acknowledge?",
+   "a": "ProCapNet only models local sequence, so it misses distal regulatory elements and cell-type-specific chromatin drivers. It also does not account for promoter-proximal pausing, which can make PRO-cap underestimate initiation capacity when pausing is the limiting step.",
+   "kw": [
+    "limitations",
+    "pausing"
+   ],
+   "info": "Proposed extensions: long-context models that stay interpretable, jointly modelling accessibility, histone marks and initiation, and adding pause rates at individual loci. The new hypotheses need experimental validation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What applications do the authors suggest?",
+   "a": "Improving the base-pair precision of TSS annotations, screening non-coding variants that affect initiation in rare and common disease, studying how the initiation code evolves across species, and designing synthetic promoters, reporter libraries and gene therapy payloads.",
+   "kw": [
+    "variant interpretation",
+    "synthetic promoters"
+   ],
+   "info": "Models, predictions, contribution scores and motifs are available on the ENCODE portal (K562: ENCSR740IPL), and the code is at github.com/kundajelab/ProCapNet.",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Results - Cryptic initiators",
+   "text": "Do the TFs that normally bind NRF1, ETS, YY1, AP1 and ATF1 motifs also bind the instances that act as cryptic Inrs, and do they help recruit or stay engaged with the PIC there? The authors leave this open."
+  },
+  {
+   "type": "note",
+   "section": "Results - Motif lexicon",
+   "text": "What role do the 19 transposable-element-derived motifs (ERV1, ERVL-MaLR, Alu, L1) play in initiation? Worth checking for cavefish and zebrafish TE-derived promoters."
+  },
+  {
+   "type": "note",
+   "section": "Discussion",
+   "text": "Is the GC-rich DPR region downstream of the TSS more important for pausing, RNA stability or splicing than for initiation? A model trained on nascent initiation may not be the right tool to answer this."
+  }
+ ]
+}

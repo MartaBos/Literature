@@ -1,0 +1,526 @@
+{
+ "id": "Subramanian_2005",
+ "title": "Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles",
+ "link": "https://doi.org/10.1073/pnas.0506580102",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/general/Subramanian_2005_PNAS_GSEA.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is GSEA and where does its power come from?",
+   "a": "Gene Set Enrichment Analysis (GSEA) is a method for interpreting gene expression data. Its power comes from looking at gene sets, meaning groups of genes that share a biological function, chromosomal location or regulation, instead of single genes.",
+   "kw": [
+    "GSEA",
+    "gene sets"
+   ],
+   "info": "They demonstrate it on several cancer-related data sets, including leukemia and lung cancer.",
+   "concl": "Analysing gene sets instead of single genes gives more biological insight from expression data."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What did GSEA show for the two lung cancer survival studies?",
+   "a": "Single-gene analysis found little similarity between two independent studies of patient survival in lung cancer, but GSEA found many biological pathways in common.",
+   "kw": [
+    "lung cancer",
+    "reproducibility"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What resources come with the paper?",
+   "a": "A freely available software package (GSEA-P) and an initial database of 1,325 biologically defined gene sets (MSigDB).",
+   "kw": [
+    "GSEA-P",
+    "MSigDB"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is the main challenge in genome-wide expression analysis according to the authors?",
+   "a": "Getting expression profiles is no longer the problem. The challenge is interpreting them to understand biological mechanisms.",
+   "kw": [
+    "microarray"
+   ],
+   "info": "In a typical experiment, genes from samples in two classes (for example drug-sensitive vs. resistant tumors) are ordered into a ranked list L by differential expression. The task is to extract meaning from L.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What are the limitations of focusing on the top and bottom genes of the ranked list?",
+   "a": "(i) After multiple-testing correction, no single gene may be significant because the effects are modest compared with microarray noise. (ii) You may instead get a long list of significant genes with no unifying theme. (iii) Effects on whole pathways can be missed. (iv) Lists from different groups studying the same system often overlap very little.",
+   "kw": [
+    "single-gene analysis",
+    "multiple testing"
+   ],
+   "info": "Their example: a 20% increase in all genes of a metabolic pathway may change pathway flux more than a 20-fold increase in a single gene.",
+   "concl": "Gene-level analysis misses coordinated, subtle changes across a pathway."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is the goal of GSEA?",
+   "a": "To determine whether the members of an a priori defined gene set S tend to occur toward the top (or bottom) of the ranked list L. If they do, the gene set is correlated with the phenotypic class distinction.",
+   "kw": [
+    "gene set",
+    "ranked list"
+   ],
+   "info": "Gene sets are defined from prior biological knowledge, for example published biochemical pathways or coexpression in earlier experiments.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Where was a preliminary version of GSEA first used?",
+   "a": "On muscle biopsies from diabetics vs. healthy controls. It showed that oxidative phosphorylation genes have reduced expression in diabetics, even though the average decrease per gene was only 20%.",
+   "kw": [
+    "oxidative phosphorylation",
+    "diabetes"
+   ],
+   "info": "This result was independently validated by other microarray studies and by in vivo functional studies.",
+   "concl": "This success motivated developing GSEA into a robust, generalized method."
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Overview of GSEA",
+   "q": "What input does GSEA work on?",
+   "a": "Genome-wide expression profiles from samples in two classes (1 or 2). Genes are ranked by the correlation between their expression and the class distinction, using any suitable metric.",
+   "kw": [
+    "ranking metric"
+   ],
+   "info": "Gene sets can be genes of a metabolic pathway, genes in the same cytogenetic band, or genes sharing a GO category.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Overview of GSEA",
+   "q": "How is the enrichment score (ES) calculated?",
+   "a": "By walking down the ranked list L and increasing a running-sum statistic when a gene in S is encountered and decreasing it for genes not in S. The ES is the maximum deviation from zero of this random walk.",
+   "kw": [
+    "enrichment score",
+    "Kolmogorov-Smirnov"
+   ],
+   "info": "The size of the increment depends on the gene's correlation with the phenotype. The statistic is a weighted Kolmogorov-Smirnov-like statistic.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Overview of GSEA",
+   "q": "How is the significance of the ES estimated?",
+   "a": "With an empirical, phenotype-based permutation test. The phenotype labels are permuted and the ES is recomputed to build a null distribution, and the nominal P value of the observed ES is taken from that distribution.",
+   "kw": [
+    "permutation test",
+    "nominal P value"
+   ],
+   "info": "",
+   "concl": "Permuting class labels preserves gene-gene correlations, so the significance estimate is more biologically reasonable than permuting genes."
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Overview of GSEA",
+   "q": "How does GSEA correct for testing many gene sets?",
+   "a": "Each ES is normalized for gene set size to give a normalized enrichment score (NES). Then the false discovery rate (FDR) is calculated for each NES by comparing the tails of the observed and null NES distributions.",
+   "kw": [
+    "NES",
+    "FDR"
+   ],
+   "info": "The FDR is the estimated probability that a set with a given NES is a false positive.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Overview of GSEA",
+   "q": "What was wrong with the equal-weight running sum used in the original method?",
+   "a": "It gave high scores to gene sets clustered near the middle of the ranked list, which are not biologically relevant to the phenotype. The new method weights each step by the gene's correlation with the phenotype.",
+   "kw": [
+    "weighted running sum"
+   ],
+   "info": "Table 1 example (male vs. female cell lines): the nkt pathway set (S3), which sits nonrandomly in the middle of the list, had P = 0.023 with the original method and P = 0.54 with the new one. The chrX inactive set (S1) went from 0.007 to <0.001, and the vitcb pathway (S2) from 0.51 to 0.38.",
+   "concl": "Weighting steps by correlation removes spurious hits from sets concentrated mid-list."
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Overview of GSEA",
+   "q": "Why are positive and negative scoring gene sets assessed separately?",
+   "a": "Weighted steps can make the distribution of observed ES asymmetric when many more genes are correlated with one phenotype than the other. So significance is estimated separately for positively and negatively scoring sets.",
+   "kw": [
+    "asymmetric ES"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Overview of GSEA",
+   "q": "Why did they switch from FWER to FDR?",
+   "a": "FWER tries to make sure that not even one false-positive gene set is reported. This was so conservative that many applications gave no significant results. Because GSEA is mainly for generating hypotheses, they use FDR instead.",
+   "kw": [
+    "FWER",
+    "FDR"
+   ],
+   "info": "The new method keeps the original diabetes result: oxidative phosphorylation is significantly enriched in normal samples (P = 0.008, FDR = 0.04).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Leading-edge subset",
+   "q": "What is the leading-edge subset?",
+   "a": "The genes in set S that appear in the ranked list at or before the point where the running sum reaches its maximum deviation from zero. It is the core of the gene set that accounts for the enrichment signal.",
+   "kw": [
+    "leading-edge subset"
+   ],
+   "info": "Not all members of a gene set typically take part in a biological process. This is especially useful for manually curated sets, which may combine several interacting processes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Leading-edge subset",
+   "q": "What can you learn by comparing leading-edge subsets between gene sets?",
+   "a": "High-scoring gene sets can be grouped by the leading-edge genes they share. This shows which sets reflect the same biological process and which reflect distinct processes.",
+   "kw": [
+    "leading-edge clustering"
+   ],
+   "info": "In the diabetes study, two high-scoring sets (a curated pathway and a computationally derived cluster) shared a large subset of genes that was later confirmed as a key regulon altered in diabetes. GSEA-P includes tools to examine and cluster leading-edge subsets.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Variations of the GSEA method",
+   "q": "What can you do when there are too few samples to permute class labels?",
+   "a": "Estimate the P value by permuting genes, which randomly assigns genes to sets of the same size. This ignores gene-gene correlations, so it overestimates significance and may give false positives, but it can still be useful for generating hypotheses.",
+   "kw": [
+    "gene permutation"
+   ],
+   "info": "GSEA-P supports this option.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Variations of the GSEA method",
+   "q": "Can genes be ranked by something other than a two-class comparison?",
+   "a": "Yes. For example, genes can be ranked by how well their expression correlates with a target pattern, such as the profile of a particular gene. Approximate P values then come from gene permutation.",
+   "kw": [
+    "cyclin D1"
+   ],
+   "info": "Lamb et al. used a GSEA-like procedure to show enrichment of cyclin D1 targets in a list ranked by correlation with the cyclin D1 profile across a compendium of tumor types.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Initial catalog of human gene sets",
+   "q": "What does MSigDB 1.0 contain?",
+   "a": "1,325 gene sets in four collections: C1 cytogenetic (319), C2 functional (522), C3 regulatory-motif (57) and C4 neighborhood (427).",
+   "kw": [
+    "MSigDB",
+    "C1-C4"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Initial catalog of human gene sets",
+   "q": "What is in the cytogenetic (C1) and functional (C2) collections?",
+   "a": "C1 has 24 sets, one per human chromosome, plus 295 cytogenetic band sets, useful for detecting deletions, amplifications, dosage compensation, epigenetic silencing and other regional effects. C2 has 472 pathway sets from eight public manually curated databases plus 50 sets of genes coregulated after genetic or chemical perturbations.",
+   "kw": [
+    "cytogenetic sets",
+    "functional sets"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Initial catalog of human gene sets",
+   "q": "What are the regulatory-motif (C3) and neighborhood (C4) sets?",
+   "a": "C3 is based on 57 commonly conserved regulatory motifs in human promoter regions, which lets you link expression changes to a putative cis-regulatory element. C4 sets are expression neighborhoods centered on cancer-related genes.",
+   "kw": [
+    "cis-regulatory motifs",
+    "expression neighborhoods"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - GSEA-P software",
+   "q": "In what forms was GSEA-P made available?",
+   "a": "As a platform-independent desktop application with a GUI, as R and Java programs, as a module in the GenePattern microarray analysis package, and as a planned future web-based GSEA server.",
+   "kw": [
+    "GSEA-P",
+    "GenePattern"
+   ],
+   "info": "Resources were freely available from the Broad Institute on request.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results",
+   "q": "How did they test whether GSEA gives meaningful results?",
+   "a": "They applied it to six examples with substantial existing background knowledge, using gene sets from C1 and/or C2. Gene sets with FDR <= 0.25 were reported as significant.",
+   "kw": [
+    "FDR 0.25"
+   ],
+   "info": "The paper says six examples, but the main text describes four data sets (lymphoblastoid cells, p53 in NCI-60, leukemias, lung cancer). It is unclear how they count to six. Possibly the separate lung cancer studies are counted individually.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Male vs. female lymphoblastoid cells",
+   "q": "What samples were used as a simple test case?",
+   "a": "mRNA expression profiles from lymphoblastoid cell lines from 15 males and 17 females (unpublished data).",
+   "kw": [
+    "lymphoblastoid cells"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Male vs. female lymphoblastoid cells",
+   "q": "What did the cytogenetic (C1) analysis find for male vs. female?",
+   "a": "For male > female, GSEA found chromosome Y and the two Y bands with at least 15 genes (Yp11 and Yq11), all with FDR < 0.001. X chromosome bands were not expected for female > male, because most X-linked genes are dosage compensated.",
+   "kw": [
+    "chrY",
+    "dosage compensation"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Male vs. female lymphoblastoid cells",
+   "q": "What did the functional (C2) analysis find for male vs. female?",
+   "a": "Genes escaping X inactivation were enriched in females (FDR < 0.001). Testis-expressed genes were enriched in males (FDR 0.012) and female reproductive tissue genes in females (FDR 0.045).",
+   "kw": [
+    "X inactivation"
+   ],
+   "info": "The reproductive tissue result is notable because the cells are lymphoblastoid. It stays significant when the sets are restricted to autosomal genes, so it is not only due to X or Y genes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - p53 status in cancer cell lines",
+   "q": "Which data set was used for p53 status?",
+   "a": "The NCI-60 cancer cell lines. p53 mutational status was reported for 50 of them: 17 normal and 33 mutant.",
+   "kw": [
+    "p53",
+    "NCI-60"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - p53 status in cancer cell lines",
+   "q": "Which gene sets were enriched in p53 wild-type lines?",
+   "a": "Five sets, all related to p53 function: hypoxia and p53 in the cardiovascular system, stress induction of HSP regulation and the p53 signaling pathway (all FDR < 0.001), p53 up-regulated genes (0.013), and radiation sensitivity genes (0.078).",
+   "kw": [
+    "p53 targets",
+    "heat shock"
+   ],
+   "info": "The p53 up-regulated set comes from experimental induction of a temperature-sensitive p53 allele in a lung cancer cell line.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - p53 status in cancer cell lines",
+   "q": "What was enriched in p53 mutant lines, and what did the leading edge show?",
+   "a": "The Ras signaling pathway (FDR 0.171). The Ngf and Igf1 pathways fell just short of significance. Their leading-edge subsets (16, 11 and 13 genes) all contained four MAPK genes: MAP2K1, RAF1, ELK1 and PIK3CA.",
+   "kw": [
+    "MAPK",
+    "leading-edge subset",
+    "Ras"
+   ],
+   "info": "A full MAPK pathway set was ninth on the list.",
+   "concl": "Up-regulation of this MAPK subpathway is a key difference between p53 mutant and wild-type tumors."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Acute leukemias",
+   "q": "Which leukemia data were analysed and with which gene sets?",
+   "a": "Expression profiles from 24 ALL and 24 AML patients, analysed with the cytogenetic sets (C1). The expectation was that enriched bands reflect regions often altered in one leukemia type.",
+   "kw": [
+    "ALL",
+    "AML"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Acute leukemias",
+   "q": "Which bands were enriched in ALL vs. AML, and how do they make sense?",
+   "a": "Five bands: 6q21 (FDR 0.011), 5q31 (0.046), 13q14 (0.057), 17q23 (0.071) and 14q32 (0.082). 5q31 is the critical deleted region in AML, 17q23 has known rearrangements in myeloid malignancies, 13q14 (RB locus) is often deleted in AML but rarely in ALL, and 6q21 is a fragile site often deleted in hematologic malignancies.",
+   "kw": [
+    "cytogenetic aberrations",
+    "5q31"
+   ],
+   "info": "These could reflect amplification in ALL or deletion in AML. The reciprocal AML > ALL analysis gave no significant bands, likely because deletions are relatively rare in ALL.",
+   "concl": "GSEA with cytogenetic sets can detect chromosomal aberrations typical of a cancer subtype."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Acute leukemias",
+   "q": "Why was 14q32 enriched in ALL?",
+   "a": "It contains the Ig heavy chain locus, with more than 100 genes expressed almost only in the lymphoid lineage. So it reflects tissue-specific expression, not a chromosomal abnormality.",
+   "kw": [
+    "Ig heavy chain"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Comparing two studies of lung cancer",
+   "q": "Which lung cancer data sets were compared?",
+   "a": "Lung adenocarcinoma expression profiles with clinical outcome (good vs. poor) from Boston (n = 62) and Michigan (n = 86), plus a Stanford study with 24 adenocarcinomas.",
+   "kw": [
+    "lung adenocarcinoma",
+    "outcome"
+   ],
+   "info": "In neither the Boston nor the Michigan study were any genes strongly associated with outcome at 5% significance after multiple-testing correction.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Comparing two studies of lung cancer",
+   "q": "How much did single-gene results overlap between the studies?",
+   "a": "Only 12 genes were shared between the top 100 poor-outcome genes of Boston and Michigan, which is barely significant (permutation P = 0.012). With the Stanford study added, all three shared only one gene.",
+   "kw": [
+    "gene list overlap"
+   ],
+   "info": "No clear biological theme emerged from the overlapping genes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Comparing two studies of lung cancer",
+   "q": "Did GSEA find a common signal between Boston and Michigan?",
+   "a": "Yes. The top-100 Boston poor-outcome set was strongly enriched in the Michigan ranked list (NES = 1.90, P < 0.001), and the Michigan set was enriched in the Boston data (NES = 2.13, P < 0.001).",
+   "kw": [
+    "NES"
+   ],
+   "info": "",
+   "concl": "GSEA detects similarities between independent data sets that single-gene overlap misses."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Comparing two studies of lung cancer",
+   "q": "How many C2 gene sets were linked to poor outcome, and how many were shared?",
+   "a": "8 in Boston and 11 in Michigan (FDR <= 0.25). About half were shared, and in total 5 of 8 Boston sets were identical or related to 6 of 11 Michigan sets: telomerase up-regulated genes, tRNA synthesis, insulin and p53-related sets.",
+   "kw": [
+    "telomerase",
+    "tRNA synthetases"
+   ],
+   "info": "The Stanford data had no significant genes or gene sets, most likely because of fewer samples and many missing values.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Comparing two studies of lung cancer",
+   "q": "What themes came out of the top 20 gene sets of each of the three studies?",
+   "a": "Of the 60 sets, 23 were linked to rapid cell proliferation and hypoxia responses (Ras activation, cell cycle, angiogenesis, glycolysis, carbohydrate metabolism). Another 17 were linked to amino acid and nucleotide metabolism, immune modulation and mTor signaling.",
+   "kw": [
+    "hypoxia",
+    "mTor",
+    "HIF1A"
+   ],
+   "info": "Leading-edge genes include HIF1A, VEGF, CRK, PXN, EIF2B1, EIF2B2, EIF2S2, FADD, NFKB1, RELA, GADD45A, and the Ras/MAPK genes HRAS, RAF1 and MAP2K1. Up-regulated genes include a set that is down-regulated by both amino acid deprivation and rapamycin.",
+   "concl": "40 of the 60 top sets give a consistent picture of poor-outcome biology. The authors speculate that rapamycin might affect this part of the poor-outcome signal."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What are the main advantages of GSEA over single-gene methods?",
+   "a": "(1) It makes interpretation easier by pointing to pathways and processes, which are more reproducible and interpretable than single top genes. (2) When gene set members are strongly cross-correlated, it boosts the signal-to-noise ratio and detects modest changes in individual genes. (3) Leading-edge analysis helps define the relevant gene subsets.",
+   "kw": [
+    "signal-to-noise"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "How does GSEA differ from overlap-based (hypergeometric) enrichment tools?",
+   "a": "GSEA uses all genes in the experiment, not only those above an arbitrary fold-change or significance cutoff. It also assesses significance by permuting class labels, which preserves gene-gene correlations and gives a more accurate null model.",
+   "kw": [
+    "hypergeometric test",
+    "over-representation analysis"
+   ],
+   "info": "The overlap approach could not detect the oxidative phosphorylation result in diabetes (P = 0.08, FDR = 0.50).",
+   "concl": "Cutoff-free ranking plus label permutation is what sets GSEA apart."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Which other data types and uses do the authors suggest?",
+   "a": "Serum proteomics, genotyping and metabolite profiles. GSEA could also be used to refine manually curated pathways by finding leading-edge sets that are shared across different data sets.",
+   "kw": [],
+   "info": "They say the real power of GSEA lies in its flexibility: gene sets can be built from pathways, chromosomal location, cis motifs, drug responses or earlier expression data.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Appendix - Mathematical description",
+   "q": "What are the inputs to GSEA?",
+   "a": "An expression data set D with N genes and k samples, a ranking procedure (metric plus phenotype or profile C) that produces list L, an exponent p that controls the step weight, and an independently derived gene set S with NH genes.",
+   "kw": [],
+   "info": "Only one probe per gene is used to avoid overestimating enrichment. Only gene sets with at least 15 members were used (78% of MSigDB).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Appendix - Mathematical description",
+   "q": "How are Phit and Pmiss defined, and what does the exponent p do?",
+   "a": "Phit is the fraction of genes in S up to position i, each weighted by |r|^p and normalized by the sum of |r|^p over S. Pmiss is the fraction of genes not in S up to position i, each counted as 1/(N - NH). ES is the maximum deviation from zero of Phit - Pmiss.",
+   "kw": [
+    "Phit",
+    "Pmiss",
+    "weight p"
+   ],
+   "info": "With p = 0, ES reduces to the standard Kolmogorov-Smirnov statistic. With p = 1, genes are weighted by their correlation with C, normalized by the sum over S. All examples in the paper used p = 1.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Appendix - Mathematical description",
+   "q": "How exactly are the nominal P value, NES and FDR computed?",
+   "a": "Phenotype labels are permuted 1,000 times to build ES_NULL, and the nominal P value uses the positive or negative part of that distribution, matching the sign of the observed ES. NES is ES divided by the mean of the permuted ES for that set, done separately for positive and negative scores.",
+   "kw": [
+    "1000 permutations",
+    "FDR q value"
+   ],
+   "info": "FDR q for NES* >= 0: the percentage of all permuted (S, pi) with NES >= 0 whose NES >= NES*, divided by the percentage of observed S with NES >= 0 whose NES >= NES*. The negative side is handled the same way.",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Methods - Variations of the GSEA method",
+   "text": "With small sample sizes (common in cavefish or zebrafish RNA-seq), GSEA falls back to gene permutation, which ignores gene-gene correlation and overestimates significance. How reliable is preranked GSEA on such data?"
+  },
+  {
+   "type": "note",
+   "section": "Results",
+   "text": "Why use the lenient FDR <= 0.25 cutoff? It fits hypothesis generation, but it is worth keeping in mind when reading GSEA results in other papers."
+  },
+  {
+   "type": "note",
+   "section": "Methods - Initial catalog of human gene sets",
+   "text": "MSigDB is human-only. How should these sets be mapped to fish genes (orthology, teleost genome duplication) when using GSEA for Astyanax or zebrafish?"
+  }
+ ]
+}

@@ -1,0 +1,551 @@
+{
+ "id": "Young_2020",
+ "title": "A technical review and guide to RNA fluorescence in situ hybridization",
+ "link": "https://doi.org/10.7717/peerj.8806",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/general/Young_2020_PeerJ_RNA_FISH_guide.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is RNA-FISH used for?",
+   "a": "To visualize target mRNA transcripts in cultured cells, tissue sections or whole-mount preparations.",
+   "kw": [
+    "RNA-FISH"
+   ],
+   "info": "The review covers tissue preparation, hybridization, post-hybridization washes, probe types, controls and recent multiplexing and signal amplification methods.",
+   "concl": "Meant as a guide for researchers setting up FISH in organisms that have no documented or optimized protocol."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What principle does FISH rely on?",
+   "a": "Nucleic acid thermodynamics: two complementary strands anneal under the right conditions to form a duplex, called a hybrid (RNA:RNA, DNA:DNA or DNA:RNA).",
+   "kw": [
+    "hybridization",
+    "in situ hybridization"
+   ],
+   "info": "Using DNA or RNA probes to bind DNA or RNA targets inside a biological sample is broadly called in situ hybridization (ISH).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why did ISH move away from radioactive probes?",
+   "a": "Radioactive probes were costly, needed long exposure times and were hazardous to health. Fluorophore-based probes could be detected directly by fluorescence microscopy, and methods using them became known as FISH.",
+   "kw": [
+    "radioactive ISH",
+    "FISH"
+   ],
+   "info": "FISH on DNA is used to map genes on chromosomes, diagnose diseases and identify microorganisms. FISH on RNA (RNA-FISH) shows gene expression in situ.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is smFISH?",
+   "a": "Single-molecule FISH: RNA-FISH that visualizes individual mRNA molecules and allows semi-automated counting of transcripts.",
+   "kw": [
+    "smFISH"
+   ],
+   "info": "Advances in computing and imaging made it possible.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What gap does this review address?",
+   "a": "There are many divergent published protocols, and they rarely say which steps are essential and which are 'traditional' steps carried over from older versions. A newcomer adapting a protocol to a new sample type therefore cannot tell which steps matter.",
+   "kw": [
+    "protocol development"
+   ],
+   "info": "Much of the content also applies to chromogenic (colorimetric) ISH, except for probe generation and detection.",
+   "concl": "The review explains the functional role of each common reagent so that users can design protocols for new sample types."
+  },
+  {
+   "type": "qa",
+   "section": "Survey methodology",
+   "q": "How did they choose the literature for the review?",
+   "a": "They searched PubMed and Google Scholar for 'FISH', 'fluorescent', 'fluorescence' and 'ISH', followed up the references in each article, and kept papers whose methods were described in enough detail.",
+   "kw": [
+    "literature survey"
+   ],
+   "info": "Papers from after 2009 were preferred so the methods are modern, but influential early papers were included. They also looked for papers that explain how each reagent works.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Historical development of RNA-FISH",
+   "q": "Who did the first ISH and how?",
+   "a": "Gall and Pardue (1969) and Pardue and Gall (1969), in two companion papers. They used RNA probes and DNA probes, respectively, to label DNA in Xenopus oocytes, and detected the signal by autoradiography.",
+   "kw": [
+    "Gall and Pardue",
+    "autoradiography"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Historical development of RNA-FISH",
+   "q": "What was the first fluorescence in situ detection of DNA?",
+   "a": "Rudkin and Stollar (1977) labeled Drosophila polytene chromosomes with hapten-labeled RNA probes, which they detected with rhodamine-labeled antibodies (indirect immunofluorescence).",
+   "kw": [
+    "indirect immunofluorescence",
+    "hapten"
+   ],
+   "info": "Bauman et al. (1980) later did direct fluorescence detection without antibodies. They coupled rhodamine to the RNA probe and labeled mitochondrial DNA in Crithidia luciliae.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Historical development of RNA-FISH",
+   "q": "Who did the first true RNA-FISH?",
+   "a": "Singer and Ward (1982). They visualized actin mRNA in cultured chicken skeletal muscle using biotin-labeled DNA probes, detected with primary antibodies and then rhodamine-conjugated anti-biotin secondary antibodies.",
+   "kw": [
+    "Singer and Ward",
+    "biotin"
+   ],
+   "info": "Biotinylated dUTP was incorporated by nick-translation. Secondary antibody labeling gave stronger fluorescence than the direct method of Bauman et al.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Historical development of RNA-FISH",
+   "q": "Why could early RNA-FISH only quantify expression relatively?",
+   "a": "The probes carried either one fluorophore per probe or were amplified by immunofluorescence. Neither gave a strong enough signal with a fixed number of fluorophores per transcript, which absolute quantification needs.",
+   "kw": [
+    "quantification"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Historical development of RNA-FISH",
+   "q": "How did smFISH develop from Femino 1998 to Raj 2008?",
+   "a": "Femino et al. (1998) used several probes, each carrying several Cy3 molecules, but the closely spaced fluorophores self-quenched, which made counting variable. Raj et al. (2006, 2008) instead used many 20-mer oligonucleotides spanning the transcript, each with a single Alexa 594 at the 3' end, so the number of fluorophores per transcript was predictable.",
+   "kw": [
+    "self-quenching",
+    "singly labeled probes",
+    "Alexa 594"
+   ],
+   "info": "Raj et al. (2008) reached similar sensitivity to Femino et al., but separated signal from background more clearly and had simpler probe synthesis.",
+   "concl": "Many short, singly labeled probes made semi-automated counting of transcripts by image analysis possible."
+  },
+  {
+   "type": "qa",
+   "section": "Historical development of RNA-FISH",
+   "q": "What has smFISH been combined with?",
+   "a": "With probes carrying different fluorophores, to measure several genes in single cells, and with immunofluorescence and flow cytometry, to measure mRNA and protein at the same time.",
+   "kw": [
+    "multiplexing",
+    "flow cytometry"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Technical aspects of FISH",
+   "q": "What are the core steps common to most FISH protocols?",
+   "a": "Tissue preparation (pre-hybridization), hybridization, and washing (post-hybridization).",
+   "kw": [
+    "FISH workflow"
+   ],
+   "info": "Reagents are mostly similar for cytological, histological and whole-mount preparations. Probe design is critical (GC content, secondary structure, length, specificity, quantity and quality) but is not covered in depth.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Technical aspects of FISH",
+   "q": "Why are synthetic oligonucleotide and short PCR-derived probes gaining popularity?",
+   "a": "They give the user much control over the probe properties that affect hybridization, and they avoid cloning the target gene, which slows down the FISH process.",
+   "kw": [
+    "synthetic probes",
+    "PCR-derived probes"
+   ],
+   "info": "The comparison is with in vitro transcribed probes that span most of a transcript.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Tissue preparation and permeabilization",
+   "q": "What balance matters in tissue preparation?",
+   "a": "The balance between fixation and permeabilization. It sets both how well the probe penetrates and how well the sample's morphology is preserved.",
+   "kw": [
+    "fixation",
+    "permeabilization"
+   ],
+   "info": "Relaxing the sample before fixation can be critical, especially for whole mounts, because contracted tissue can hide the signal. Relaxants are species-specific and outside the review's scope.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Tissue preparation and permeabilization",
+   "q": "What is the most common fixative and how does it work?",
+   "a": "4% formaldehyde or paraformaldehyde (PFA) in PBS. Formaldehyde is a crosslinking fixative that forms covalent links between macromolecules, creating a mesh that holds cell components in place and limits enzymatic degradation.",
+   "kw": [
+    "PFA",
+    "formaldehyde",
+    "crosslinking"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Tissue preparation and permeabilization",
+   "q": "Why make PFA fresh, and what is the alternative?",
+   "a": "Prepared 4% PFA forms polymers over time that precipitate and reduce its effectiveness. Commercial formalin (37% formaldehyde with 10% methanol as a stabilizer) diluted 1:10 is a common substitute that does not need fresh preparation.",
+   "kw": [
+    "formalin",
+    "PFA"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Tissue preparation and permeabilization",
+   "q": "How long are zebrafish embryos and other samples fixed?",
+   "a": "Zebrafish embryos (and Platynereis): 4% PFA for 2 h at room temperature or overnight at 4 °C. Drosophila embryos: 20 to 30 min. Planarians: 20 min in 4% formaldehyde. Cells and bacteria: 10 to 90 min.",
+   "kw": [
+    "zebrafish",
+    "fixation time"
+   ],
+   "info": "Larger and denser samples need longer fixation. Brachiopod embryos: 4 h in 4% formaldehyde. Mouse brains: up to 6 h at room temperature or overnight at 4 °C, and no more than 24 h. Nematostella and an acoel worm: 3.7% formaldehyde plus 0.3% glutaraldehyde, but glutaraldehyde increases autofluorescence. Per-species details are in Table S1.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Tissue preparation and permeabilization",
+   "q": "How do alcohol fixatives differ from formaldehyde?",
+   "a": "Ethanol and methanol are coagulant fixatives. They replace free water, dehydrate cells, and destabilize hydrophobic and hydrogen bonds. Ice-cold (-20 °C) alcohol can fix cultured cells in about 10 min.",
+   "kw": [
+    "methanol",
+    "ethanol",
+    "coagulant fixative"
+   ],
+   "info": "Methanol disrupts native protein structure, so it is not recommended when combining FISH with immunohistochemistry. Methanol strips membrane lipids and so improves permeability. For this reason formalin, which contains methanol, may permeabilize better than PFA.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Tissue preparation and permeabilization",
+   "q": "What temperature should fixation be done at?",
+   "a": "Fixing at 4 °C has been shown to preserve RNA. Heat speeds up formaldehyde fixation, but it releases hazardous fumes and can denature proteins.",
+   "kw": [
+    "fixation temperature"
+   ],
+   "info": "Ice-cold alcohol fixatives lower the risk of over-permeabilization and leakage of the target molecules.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Tissue preparation and permeabilization",
+   "q": "Which detergents are used for permeabilization?",
+   "a": "Usually 0.1% detergent, commonly Tween-20, but SDS or Triton X-100 also work. CHAPS is used when FISH is combined with immunofluorescence because it protects native protein structure.",
+   "kw": [
+    "Tween-20",
+    "Triton X-100",
+    "CHAPS"
+   ],
+   "info": "Whole mounts need stronger treatment, for example 4% Triton X-100.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Tissue preparation and permeabilization",
+   "q": "What does proteinase K do, and how is it used on zebrafish embryos?",
+   "a": "It permeabilizes fixed tissue and frees target RNA from bound proteins such as RNA-binding proteins. Zebrafish embryos are treated with 10 µg/mL proteinase K in PBST for 2 to 20 min, depending on age.",
+   "kw": [
+    "proteinase K",
+    "zebrafish"
+   ],
+   "info": "Fixation time and protease strength are inversely related: more heavily fixed tissue needs stronger digestion. Too little digestion blocks probe entry, and too much destroys morphology and raises background. The authors recommend consistently assayed enzyme batches (NEB P8107S).",
+   "concl": "Proteinase K needs careful optimization for each sample."
+  },
+  {
+   "type": "qa",
+   "section": "Tissue preparation and permeabilization",
+   "q": "What are the alternatives to proteinase K?",
+   "a": "Pepsin (1 mg/mL in 0.01 N HCl for 30 s to 10 min) for cultured cells and sections, 1 M HCl at 37 °C for bacteria, detergent in the fixative, acetone for fragile embryos, and 0.25% collagenase for tough integument.",
+   "kw": [
+    "pepsin",
+    "acetone",
+    "collagenase"
+   ],
+   "info": "Zebrafish embryos stored in methanol can be treated with 2% H2O2 for 20 min at room temperature. This improves permeability, quenches endogenous peroxidase and bleaches the tissue, which helps in HRP-based assays. Acetone also preserves antigenicity.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Hybridization",
+   "q": "What does a typical hybridization buffer contain?",
+   "a": "SSC buffer with formamide, vanadyl-ribonucleoside complex (VRC), dextran sulfate, BSA, competitor tRNA or DNA, and the probe.",
+   "kw": [
+    "hybridization buffer",
+    "SSC"
+   ],
+   "info": "Alternative components are Denhardt's solution, EDTA and Tween-20.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Hybridization",
+   "q": "Why is formamide added?",
+   "a": "It lowers the free energy of strand binding, so hybridization can run at lower temperatures without losing specificity, which preserves tissue structure better. It lowers DNA melting temperature linearly, by 2.4 to 2.9 °C per mole.",
+   "kw": [
+    "formamide",
+    "melting temperature"
+   ],
+   "info": "Usually 10 to 50% of the buffer volume. It is toxic. Urea-based alternatives exist but are not yet widely used.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Hybridization",
+   "q": "What is VRC for, and why can it not be combined with EDTA?",
+   "a": "VRC is an RNase inhibitor, typically used at 10 mM as a precaution. EDTA chelates the cations VRC needs, so the two are mutually exclusive.",
+   "kw": [
+    "VRC",
+    "RNase inhibitor",
+    "EDTA"
+   ],
+   "info": "An RNase inhibitor is not strictly required. It should be considered if RNase contamination is suspected.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Hybridization",
+   "q": "How does dextran sulfate help hybridization?",
+   "a": "It absorbs water and so reduces free water, which pushes probe and target together (molecular crowding) and speeds up hybridization. It can also improve fluorescent signal.",
+   "kw": [
+    "dextran sulfate",
+    "molecular crowding"
+   ],
+   "info": "Usually 50 to 100 mg/mL. Heparin, of which dextran sulfate is a synthetic analog, can also be used and is reported to reduce background.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Hybridization",
+   "q": "What do BSA and competitor nucleic acids do?",
+   "a": "Both saturate nonspecific binding sites so the probe does not stick to them, which reduces background. Competitor tRNA can also protect the target mRNA by blocking contaminating RNases.",
+   "kw": [
+    "BSA",
+    "blocking",
+    "competitor tRNA"
+   ],
+   "info": "BSA is used at 1 to 10 mg/mL and matters especially for antibody detection. The competitor is sheared salmon sperm DNA or tRNA from E. coli or yeast; its concentration must be found empirically. Denhardt's solution (BSA, Ficoll 400, polyvinylpyrrolidone) can replace BSA.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Hybridization",
+   "q": "What controls hybridization stringency?",
+   "a": "Salt concentration (lower salt means higher stringency) and temperature (higher temperature means higher stringency). Usually salt is kept constant at 750 mM NaCl and 87.5 mM sodium citrate, pH about 7.0 to 8.5, and only the temperature is adjusted.",
+   "kw": [
+    "stringency"
+   ],
+   "info": "Highly stringent conditions allow only highly stable hybrids. Less stringent conditions may allow nonspecific hybrids.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Hybridization",
+   "q": "What hybridization temperature and duration should be used?",
+   "a": "Short oligonucleotide probes (20 to 50 nt) usually hybridize at about 37 °C, and riboprobes of 1,000 nt or more at over 55 °C. Hybridization of 12 to 24 h is usually enough, and the step generally cannot be over-incubated.",
+   "kw": [
+    "hybridization temperature"
+   ],
+   "info": "An optional denaturation at 75 °C for 10 min can come first. Temperature should be optimized for each probe. Turbo FISH hybridizes cultured cells in 5 min, but it is not a sensible starting point, especially for whole mounts.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Post-hybridization treatments",
+   "q": "How are post-hybridization washes done?",
+   "a": "With increasingly stringent washes in SSC containing formamide and detergent, lowering the salt step by step while keeping the temperature at the hybridization temperature. The goal is to leave only specific, stable hybrids.",
+   "kw": [
+    "post-hybridization washes"
+   ],
+   "info": "Ending the washes at higher salt or lower temperature removes fewer nonspecific hybrids but may keep more specific signal.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Post-hybridization treatments",
+   "q": "How can autofluorescence and background be reduced?",
+   "a": "0.1% Sudan Black B in 70% ethanol reduces autofluorescence in brain sections and cultured cells. Acetylation with 0.3% acetic anhydride in triethanolamine for 5 to 10 min blocks positive charges that would bind the negatively charged probe.",
+   "kw": [
+    "Sudan Black B",
+    "acetylation"
+   ],
+   "info": "Acetylation targets positively charged proteins and amine groups exposed during enzymatic permeabilization.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Post-hybridization treatments",
+   "q": "What tissue clearing options are there?",
+   "a": "Clearing stops lateral light scattering. Solvent-based clearing (2:1 benzyl benzoate to benzyl alcohol, after an ethanol series) requires dehydration and can shrink tissue. Hyperhydration methods such as formamide-based ClearT and urea-based CUBIC remove most lipids.",
+   "kw": [
+    "tissue clearing",
+    "CUBIC",
+    "ClearT"
+   ],
+   "info": "In a more advanced method, anchor probes fix the hybrids in a polymer matrix and non-RNA material is digested. It suits highly multiplexed FISH.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Probe selection and optimization for FISH",
+   "q": "What are riboprobes and why are they still common?",
+   "a": "Single-stranded RNA probes of 500 to 1,500 bases, made by in vitro transcription from a cloned target with flanking RNA polymerase promoters. They are cheap and easy to make in a standard lab.",
+   "kw": [
+    "riboprobe",
+    "in vitro transcription",
+    "digoxigenin"
+   ],
+   "info": "They are usually detected indirectly: hapten-labeled nucleotides such as digoxigenin are incorporated during transcription and detected with fluorophore-bound antibodies.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Probe selection and optimization for FISH",
+   "q": "Why can an RNase treatment reduce background with riboprobes but not DNA probes?",
+   "a": "RNA:RNA hybrids are not affected by RNases, but DNA:RNA hybrids are degraded. RNase treatment after hybridization therefore only suits riboprobes.",
+   "kw": [
+    "RNase treatment"
+   ],
+   "info": "RNase contamination before hybridization is harmful, because single-stranded riboprobes are sensitive to RNases at that stage.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Probe selection and optimization for FISH",
+   "q": "What are the pros and cons of oligonucleotide probes?",
+   "a": "They are cocktails of short synthetic single-stranded DNA probes spanning the target, directly labeled at the 5' end, the 3' end or both (Cy3, Cy5, Alexa fluor, Quasar). They penetrate tissue better and have the highest specificity, but they are harder to make or costly to buy.",
+   "kw": [
+    "oligonucleotide probes"
+   ],
+   "info": "As each probe binds, the transcript relaxes, which helps further probes hybridize. Oligos tolerate mismatches less than longer probes do.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Controls for an ISH experiment",
+   "q": "What positive controls do they suggest?",
+   "a": "A probe against a widely expressed gene with a predictable pattern, such as actin or tubulin; markers of known tissues or cell types; or highly expressed genes chosen from transcriptome data.",
+   "kw": [
+    "positive control"
+   ],
+   "info": "If a positive control gives no signal, an in vitro dot blot (a dilution series of the probe spotted on a membrane and detected with the same reagents) can rule out reagent problems.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Controls for an ISH experiment",
+   "q": "What negative controls do they suggest?",
+   "a": "Samples pre-treated with RNase (no signal expected) or DNase (to detect DNA binding), and a sense probe run in parallel with the antisense probe.",
+   "kw": [
+    "negative control",
+    "sense probe"
+   ],
+   "info": "A caveat: some genes are transcribed from both strands, so a sense probe can give real signal.",
+   "concl": "Signal from the antisense probe only, with all other controls passing, suggests the probe is specific."
+  },
+  {
+   "type": "qa",
+   "section": "Recent advances in FISH protocol development",
+   "q": "How does tyramide signal amplification work?",
+   "a": "Hapten-labeled probes are detected by anti-hapten antibodies conjugated to horseradish peroxidase, which deposits fluorochrome-labeled tyramides at the site of the hybrid.",
+   "kw": [
+    "TSA",
+    "tyramide",
+    "HRP"
+   ],
+   "info": "Introduced by Raap et al. (1995) and still widely used in invertebrate and vertebrate embryos, including zebrafish.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Recent advances in FISH protocol development",
+   "q": "What is in situ HCR?",
+   "a": "Hybridization chain reaction: RNA or DNA probes carry initiator overhangs that trigger fluorophore-tagged DNA hairpins to open and assemble into chains near the probe, which greatly amplifies the signal.",
+   "kw": [
+    "HCR"
+   ],
+   "info": "It is non-enzymatic, has a shorter protocol (36 h) and does not show the signal diffusion seen with enzyme-based amplification.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Recent advances in FISH protocol development",
+   "q": "How do MERFISH and seqFISH+ achieve high multiplexing?",
+   "a": "MERFISH uses many oligo probes per target, each with 5' and 3' readout overhangs that are detected by fluorophore-tagged secondary probes (combinatorial barcodes). seqFISH+ images singly labeled probes, removes them with DNase I, and rehybridizes with identical probes carrying a different fluorophore (sequential barcodes).",
+   "kw": [
+    "MERFISH",
+    "seqFISH+",
+    "barcoding"
+   ],
+   "info": "Software decodes the patterns. 10,000 genes can be measured in a single cell (seqFISH+), or up to 40,000 cells within an 18 h measurement (MERFISH).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Recent advances in FISH protocol development",
+   "q": "How are smFISH images analyzed?",
+   "a": "Single mRNAs can be detected with an epifluorescence microscope and CCD camera, though confocal z-stacks are typical. In cultured cells the z-stack can usually be flattened to 2D, and each spot is fitted with a 2D Gaussian mask to measure its intensity.",
+   "kw": [
+    "image analysis",
+    "2D Gaussian fitting"
+   ],
+   "info": "Flattening works because most genes have low enough abundance that two mRNAs rarely share the same x-y position at different z. MERFISH and seqFISH+ need dedicated pipelines and substantial computing power.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Recent advances in FISH protocol development",
+   "q": "What limitation remains for whole-mount FISH?",
+   "a": "Whole-mount techniques have not caught up with what is possible in cultured cells. Better imaging of single transcripts in highly multiplexed whole mounts is needed.",
+   "kw": [
+    "whole mount"
+   ],
+   "info": "The authors expect signal enhancement methods such as branched DNA ISH and HCR to be key for sensitive deep-tissue FISH.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Conclusions",
+   "q": "What starting protocol do the authors recommend?",
+   "a": "Fix in 4% PFA or 3.7% formalin and permeabilize with 10 µg/mL proteinase K. Hybridize in a buffer containing at least formamide (generally 50%), dextran sulfate and competitor DNA. Wash in SSC with formamide and Tween-20 at the hybridization temperature while lowering the salt concentration step by step.",
+   "kw": [
+    "starting protocol"
+   ],
+   "info": "Other buffer components and hybridization time depend on the probe.",
+   "concl": "FISH combined with genomics, transcriptomics and gene editing makes unconventional model organisms more informative, but setting up ISH in a new system takes a lot of time."
+  },
+  {
+   "type": "note",
+   "section": "Tissue preparation and permeabilization",
+   "text": "Check Table S1 (per-species reagents and timings) for fish protocols that could be adapted to Astyanax mexicanus embryos, using the zebrafish fixation and proteinase K times as a starting point."
+  },
+  {
+   "type": "note",
+   "section": "Controls for an ISH experiment",
+   "text": "Because of antisense transcription, the sense-probe control can show real signal. How should a sense signal be interpreted for genes with known antisense transcripts?"
+  },
+  {
+   "type": "note",
+   "section": "Recent advances in FISH protocol development",
+   "text": "Compare HCR and tyramide amplification for whole-mount zebrafish or cavefish embryos: protocol length, signal diffusion and how well each multiplexes."
+  }
+ ]
+}
