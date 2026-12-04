@@ -1,0 +1,776 @@
+{
+ "id": "MolinaLopez_2023",
+ "title": "An Overview of the Health Effects of Bisphenol A from a One Health Perspective",
+ "link": "https://doi.org/10.3390/ani13152439",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/general/MolinaLopez_2023_Animals_BPA_One_Health.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is BPA and why is it called an emerging pollutant?",
+   "a": "Bisphenol A is a chemical compound and endocrine disruptor that appears ubiquitously, contaminating the environment and food. It is a constituent of polycarbonate plastics and epoxy resins found in a multitude of consumer products.",
+   "kw": [
+    "BPA",
+    "endocrine disruptor"
+   ],
+   "info": "",
+   "concl": "Humans and animals are constantly and inadvertently exposed to it."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What kind of paper is this?",
+   "a": "A review of relevant research on the effects of BPA on health, covering studies at different doses, in different animal models, and in human monitoring studies.",
+   "kw": [
+    "review"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "Which health effects of BPA are highlighted?",
+   "a": "Interference with fertility in both females and males, alterations in offspring, increased hormone-dependent pathologies, and diseases such as obesity, hypertension, diabetes and neurodevelopmental disorders.",
+   "kw": [],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "Why is the nonmonotonic behavior of BPA important?",
+   "a": "Because it triggers effects at exposure levels considered safe, which makes it essential to establish genuinely safe exposure levels.",
+   "kw": [
+    "nonmonotonic"
+   ],
+   "info": "",
+   "concl": "Research on BPA should be framed from a One Health perspective."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What are the two main uses of BPA?",
+   "a": "Manufacture of polycarbonate plastic and of epoxy resins, which together account for about 95% of BPA production.",
+   "kw": [
+    "polycarbonate",
+    "epoxy resin"
+   ],
+   "info": "About 70% goes to polycarbonate and about 25% to epoxy resins; the remaining 5% is in phenolic and unsaturated polyester resins, can coatings, PVC additives, thermal paper, car tires and flame retardants.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What EU restrictions on BPA does the paper list?",
+   "a": "A 2011 ban on BPA in polycarbonate infant feeding bottles, stricter food-contact limits from February 2018, a ban since September 2018 in bottles and food containers for children under 3, and restricted use in thermal paper from January 2020.",
+   "kw": [
+    "EU regulation"
+   ],
+   "info": "Use in food-contact materials is authorized under Regulation (EU) no. 10/2011. The 2018 limits derived from the temporary TDI set by EFSA in 2015.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is the BPA limit for toys in the EU?",
+   "a": "Since 26 November 2018 there is a limit of 0.04 mg/L on the amount of BPA that can migrate from toys for children up to three years, adopted under Directive 2017/898.",
+   "kw": [],
+   "info": "Young children are considered a population group at great risk.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What atmospheric BPA levels have been measured?",
+   "a": "A five-continent study detected pg/m3 levels in coastal areas, with the highest on the east coast of Asia; large agglomerations in Asia, New Zealand and the USA had 170-880 pg/m3, and mean concentrations of 4.55 ng/m3 were found in urban India.",
+   "kw": [
+    "atmospheric BPA"
+   ],
+   "info": "Atmospheric emission occurs mainly through industrial activity.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What BPA concentrations are reported in water?",
+   "a": "Up to 98.4 ng/L in 14 Portuguese rivers; 0.01 to 44.65 g/dm3 in 16 large Taiwanese rivers with 0.37-491.54 g/kg in sediments; and in Poland 6-427 ng/L in surface water up to 629 ng/L in stream water.",
+   "kw": [
+    "aquatic pollution"
+   ],
+   "info": "The Taiwan units as printed (g/dm3, g/kg) look inconsistent with the other figures; the paper gives them without further explanation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Is there a safe alternative to BPA?",
+   "a": "No. Despite many studies searching for alternatives and for safe exposure levels, there is currently no safe option for this compound.",
+   "kw": [],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why should effects beyond reproduction be studied?",
+   "a": "Because some exposure levels produce no harmful effect on the reproductive system but do produce effects at other levels, such as the immune system, so effects would be underestimated if only reproduction were examined.",
+   "kw": [],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What did EFSA conclude in its 2023 report?",
+   "a": "That people of all age groups with medium and high exposure to BPA would exceed the new TDI, which is a reason for health concern.",
+   "kw": [
+    "EFSA",
+    "TDI"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is the One Health rationale given here?",
+   "a": "Studying BPA in different biomodels and monitoring exposure in animal species can help understand the likely impact on humans and evaluate the incidence of inadvertent exposure for biodiversity conservation.",
+   "kw": [
+    "One Health"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How were the reviewed studies selected?",
+   "a": "The authors took studies published in the last 10 years, using a wide range of doses in different animal models and human monitoring studies, from Scopus, PubMed, WoS and Science Direct.",
+   "kw": [],
+   "info": "They also consulted EFSA reports, the Official Journal of the European Union and official legislation websites. No formal systematic-review protocol or inclusion criteria are described.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - overview of effects",
+   "q": "Which seven groups of BPA effects does the review organize?",
+   "a": "Effects on reproduction, on development, transgenerational and multigenerational effects, metabolic effects, immunological effects, thyroid function effects, and oxidative stress and inflammation.",
+   "kw": [],
+   "info": "Summarized in Figure 1 as BPA multisystem toxicity.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - reproductive system",
+   "q": "What hormonal changes has BPA been proposed to cause in humans?",
+   "a": "It has been proposed to increase serum estradiol (E2), progesterone, LH and testosterone and to decrease cortisol, although other studies instead report reduced testosterone and increased E2.",
+   "kw": [
+    "E2",
+    "LH"
+   ],
+   "info": "The two reported patterns conflict; the review presents both without resolving them.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - reproductive system",
+   "q": "What does cytochrome P450 aromatase do?",
+   "a": "It is a key enzyme in estrogen synthesis, converting androstenedione to estrone (E1) and testosterone to 17-beta-estradiol (E2), the major estrogens in mammals.",
+   "kw": [
+    "aromatase",
+    "CYP19"
+   ],
+   "info": "Aromatase is active in invertebrate brain and gonadal tissue and, in mammals, also in placenta, adipose tissue and fetal liver. In healthy human breast tissue its expression is regulated via the PKA phosphorylation pathway.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - reproductive system",
+   "q": "How is COX-2 linked to aromatase?",
+   "a": "COX-2 is the rate-limiting enzyme producing prostaglandin E2 (PGE2), which regulates aromatase activity; COX-2 inhibition downregulates aromatase and decreases tumor Leydig cell proliferation.",
+   "kw": [
+    "COX-2",
+    "PGE2"
+   ],
+   "info": "This suggests COX-2 plays an important role in aromatase synthesis and steroidogenesis.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - reproductive system",
+   "q": "What reproductive effects are seen in male animals?",
+   "a": "Increased prostate weight, decreased epididymis weight, reduced spermatozoa production, and decreased serum LH and testosterone.",
+   "kw": [],
+   "info": "In females, neonatal or perinatal exposure causes histological changes in the reproductive tract, altered heat cyclicity, decreased reproductive capacity and altered adult hormone levels.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - ovary",
+   "q": "What happens in the ovary after prenatal or postnatal BPA exposure?",
+   "a": "Decreased ovarian weight, follicle number and primordial follicle recruitment, and an increased corpus luteum number, even at low doses.",
+   "kw": [
+    "primordial follicles"
+   ],
+   "info": "In mice and lambs the loss of primordial follicles has been related to accelerated follicular recruitment and atresia.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - ovary",
+   "q": "What does a very high BPA dose do to the rat ovary?",
+   "a": "Exposure to 300 mg/kg in rats increased cystic follicles and decreased corpora lutea and antral follicles.",
+   "kw": [],
+   "info": "BPA also reduces primary and secondary follicle numbers and increases DNA damage biomarkers, suggesting ovarian toxicity.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - ovary",
+   "q": "Can ovarian effects of BPA be transgenerational?",
+   "a": "Yes. A study of BPA exposure in the ovaries of F1 generation mice found ovarian effects still present in the F3 generation.",
+   "kw": [
+    "F3"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - ovary",
+   "q": "How is BPA linked to polycystic ovarian syndrome?",
+   "a": "Higher serum BPA correlates with PCOS; BPA mimics 17-beta-estradiol and can interrupt steroid feedback at the hypothalamic-pituitary level and steroid action at the ovary, suppressing pituitary-ovarian axis function.",
+   "kw": [
+    "PCOS"
+   ],
+   "info": "This includes hypersecretion of circulating LH and increased FSH, giving altered LH:FSH ratios. PCOS is characterized by hyperandrogenism, ovulatory dysfunction and polycystic ovary morphology plus hyperinsulinemia, obesity and insulin resistance.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - ovary",
+   "q": "What is a critical exposure window?",
+   "a": "A developmental period during which BPA exposure affects ovarian steroidogenesis with irreversible consequences; neonatally exposed female Sprague-Dawley rats showed a PCOS-like syndrome in adulthood.",
+   "kw": [
+    "critical exposure window"
+   ],
+   "info": "Shown by Fernandez et al.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - ovary",
+   "q": "What did in vitro oocyte maturation experiments show?",
+   "a": "Mouse oocytes cultured with BPA at 2, 20, 50 or 100 micrograms/mL for 18 h showed inhibited maturation and cell-cycle delay at 50 and 100 micrograms/mL.",
+   "kw": [
+    "oocyte maturation"
+   ],
+   "info": "BPA also disrupts the prophase I to MII transition, mainly through altered microtubule organization.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - uterus",
+   "q": "What uterine effects were seen at environmentally relevant BPA doses?",
+   "a": "60 micrograms/kg/day in mice had an uterotrophic effect with increased proliferation of the uterine glandular epithelium, the site of origin of endometrial hyperplasia and cancer.",
+   "kw": [
+    "uterotrophic"
+   ],
+   "info": "Backed up by rodent exposure at 0.004 and 40 mg/kg/day. In CD-1 mice, 60-600 micrograms/kg/day increased glandular density, periglandular collagen accumulation and abnormal endometrial epithelium and stroma function.",
+   "concl": "BPA could have an inducing role in endometrial cancer."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - placenta",
+   "q": "Which obstetric complications are linked to BPA?",
+   "a": "Preeclampsia, decreased fetal growth, miscarriage and preterm birth, apparently through interruption of placental metabolic activities.",
+   "kw": [
+    "placenta"
+   ],
+   "info": "Depending on concentration, BPA can trigger apoptotic or antiapoptotic signals in trophoblasts.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - placenta",
+   "q": "How does BPA affect the placental epigenome?",
+   "a": "It causes loss of imprinting and decreased DNA methylation; in the placental IGF2/H19 domain this led to disrupted nutrient allocation and impaired fetal growth.",
+   "kw": [
+    "IGF2/H19",
+    "imprinting"
+   ],
+   "info": "The same study found miR-146a alterations after BPA exposure in placentas of the same age without fetal malformations.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - fetus",
+   "q": "What is the evidence linking BPA and birth weight?",
+   "a": "Multiple studies show a negative correlation between BPA in amniotic fluid and urine and birth weight, although some studies found no association with maternal serum or urine BPA in early gestation.",
+   "kw": [
+    "birth weight"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - fetus",
+   "q": "What did the Wuhan mother-child study find?",
+   "a": "In 452 mother-child pairs (2012-2014), mothers of low-birth-weight infants had significantly higher urinary BPA (4.70 micrograms/L) than controls (2.25 micrograms/L), with a significant dose-response curve.",
+   "kw": [],
+   "info": "The association was more pronounced for female than male infants.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - fetus",
+   "q": "What did placental BPA measurements show?",
+   "a": "In 200 placenta samples measured by GC-MS, there was a significant negative correlation between birth weight percentile and placental BPA; low-birth-weight and small-for-gestational-age infants had significantly higher placental BPA.",
+   "kw": [
+    "GC-MS"
+   ],
+   "info": "Additional mother and infant data came from medical records.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - fetus",
+   "q": "What animal evidence links early BPA exposure to postnatal growth?",
+   "a": "In C57BL/6 mice exposed during gestation and lactation, F1 males at the lowest dose (10 micrograms/kg/day) showed accelerated weight gain after weaning with no difference in food intake.",
+   "kw": [],
+   "info": "The effect was sex-dependent: no significant differences in body weight, body fat, or bone mineral content and density in females.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - fetus",
+   "q": "Is BPA associated with premature labor?",
+   "a": "Data are few; higher maternal plasma BPA was associated with risk of shorter gestation or premature rupture of membranes, and maternal urinary BPA correlated inversely with gestation length, with a stronger weak correlation for newborn girls.",
+   "kw": [
+    "preterm birth"
+   ],
+   "info": "In contrast, some animal work found lengthened gestation at high BPA concentrations, but this could not be directly attributed to BPA.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - fetus",
+   "q": "What did the study of 151 pregnant women show about fetal malformations?",
+   "a": "Free BPA was higher in the blood of women carrying fetuses with chromosomal malformations and malformations of the central and peripheral nervous system than in controls.",
+   "kw": [
+    "free BPA"
+   ],
+   "info": "Suggests greater susceptibility among poor metabolizers, since the free fraction is the active one able to reach its sites of action.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - fetus",
+   "q": "What skeletal malformations followed paternal BPA exposure in mice?",
+   "a": "Male mice exposed for 8 weeks to 5, 10 and 20 mg/kg bw BPA produced F1 offspring with a dose-dependent increase in abnormal skeletons, including concave parietal bones and extra ribs.",
+   "kw": [],
+   "info": "In humans, high placental BPA was linked to increased risk of genital malformations and high parental exposure to decreased anogenital distance (AGD); cryptorchidism and hypospadias could not be significantly correlated with BPA.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - male reproduction",
+   "q": "How does BPA damage the testis?",
+   "a": "Exposure from the fetal period to sexual maturation altered the cytoarchitecture of the seminiferous epithelium in male rats, with oxidative stress and massive ROS production disrupting Sertoli-germ cell communication and post-meiotic stages.",
+   "kw": [
+    "ROS",
+    "Sertoli cells"
+   ],
+   "info": "BPA also increases the number of germ cells entering meiosis, causing abnormal proliferation; ROS and DNA damage in post-meiotic spermatids explain poor-quality sperm with possible transgenerational effects.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - male reproduction",
+   "q": "What happens in Leydig cells?",
+   "a": "BPA alters the hormonal microenvironment of the testis and upregulates key steroidogenic enzymes with increased estrogen production; in rats given 0.5 micrograms/kg/day for 5 days the testosterone/estradiol ratio was dramatically reduced.",
+   "kw": [
+    "Leydig cells"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - male reproduction",
+   "q": "What human semen evidence is cited?",
+   "a": "A cross-sectional study of 774 men aged 18-55 in Sandu, China linked BPA levels to sperm linearity, oscillation, amplitude of lateral head displacement, mean angular displacement and sperm concentration.",
+   "kw": [
+    "semen quality"
+   ],
+   "info": "Infertile men had higher urine and plasma BPA in many studies; BPA modulates human sperm motility in vitro via mitochondrial potential in a pathway involving free Ca2+ as second messenger. Exposed men also reported reduced libido and more erection and ejaculation difficulties.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - development and neurobehavior",
+   "q": "How does BPA affect puberty timing?",
+   "a": "BPA levels were associated with idiopathic central precocious puberty in school-age girls in one study, while another found higher BPA could delay puberty in girls and bring it forward in boys, a sex-dependent effect.",
+   "kw": [
+    "puberty"
+   ],
+   "info": "Maternal BPA and umbilical cord blood levels have a sex-specific effect shortening AGD; girls exposed to higher BPA in the first trimester had shorter AGD. In knockout mice given 100 mg/L/day by gavage, AGD was shortened and testicular weight and testosterone reduced.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - development and neurobehavior",
+   "q": "What behavioral problems in children are associated with BPA?",
+   "a": "Increased maternal exposure was a potential risk factor for unusual conduct in preschool children, especially boys, and prenatal (but not postnatal) BPA exposure was significantly associated with depression and anxiety.",
+   "kw": [],
+   "info": "BPA has also been suggested to associate with hyperactivity disorder, antisocial behavior, sleep problems and language development.",
+   "concl": "Gestation is the critical exposure window for brain development effects."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - development and neurobehavior",
+   "q": "What did the multigenerational mouse study of hippocampus find?",
+   "a": "Maternal exposure to only 0.5 micrograms/kg/day affected learning and memory in male F1 mice but not F2, decreased hippocampal neuron numbers in F1 and F2, and caused brain cell DNA damage only in F1.",
+   "kw": [
+    "hippocampus"
+   ],
+   "info": "Maternal exposure also decreased the glutamic acid/GABA (Glu/GABA) ratio in F1 offspring.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - development and neurobehavior",
+   "q": "Do neurobehavioral effects persist into old age?",
+   "a": "Yes. Intrauterine BPA exposure in CD-1 mice caused permanent brain gene expression changes, with reduced motor activity, learning and long-term memory and increased anxiety assessed at 18 months of age.",
+   "kw": [],
+   "info": "The authors conclude BPA exposure could worsen aging effects. Exposure of adult C57BL/6J mice from 8 weeks of age to 0.05, 0.5, 5 and 50 mg/kg for 22 weeks also impaired memory and learning in males, with increased neuroinflammation and a damaged blood-brain barrier.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - development and neurobehavior",
+   "q": "What was found in zebrafish exposed to BPA?",
+   "a": "Acute 96 h exposure of adult zebrafish (Danio rerio) to environmentally relevant concentrations (220, 1180, 1500 ng/L) showed that 1500 ng/L reduced total distance travelled and increased stopping time in the novel tank test.",
+   "kw": [
+    "zebrafish",
+    "novel tank"
+   ],
+   "info": "Interpreted as anxiety-like behavior and neurotoxic effects at environmentally relevant concentrations.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - development and neurobehavior",
+   "q": "What did the goldfish Mauthner neuron study show?",
+   "a": "One month of exposure of goldfish (Carassius auratus) to 1 and 10 micrograms/L BPA strongly affected visual and acoustic processing in the Mauthner neuron, the cell triggering predator-escape behavior; acute 1 h exposure did not.",
+   "kw": [
+    "Mauthner neuron",
+    "Carassius auratus"
+   ],
+   "info": "Shows an impact on essential communication functions in the adult vertebrate brain.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - transgenerational effects",
+   "q": "What is the difference between multigenerational and transgenerational effects?",
+   "a": "Multigenerational effects involve direct exposure of the generation in which the disease develops, whereas transgenerational effects are transmitted between generations without direct exposure.",
+   "kw": [
+    "transgenerational",
+    "multigenerational"
+   ],
+   "info": "The inheritance mechanisms include epigenetic misregulation in germ cells: DNA methylation, histone post-translational modifications and noncoding RNAs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - transgenerational effects",
+   "q": "What did the three-generation social recognition study find?",
+   "a": "After exposing mothers to 20 micrograms/day during mating and gestation, juvenile mice in subsequent generations showed more active exploratory behavior than controls, with no sex differences in the behavioral tests.",
+   "kw": [],
+   "info": "",
+   "concl": "BPA exposure during pregnancy has lasting transgenerational effects on social recognition and activity in mice."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - transgenerational effects",
+   "q": "What did the FVB mouse multigenerational ovary study show?",
+   "a": "In utero exposure at 0.5, 20 and 50 micrograms/kg/day orally decreased cytochrome P450 aromatase and estradiol mRNA in F1, decreased testosterone and altered steroidogenic factor mRNA in F2, and reduced fertility indices in F2 and F3.",
+   "kw": [
+    "aromatase",
+    "steroidogenesis"
+   ],
+   "info": "Some of the most pronounced effects were in mice whose parents received the lowest dose.",
+   "concl": "This supports a nonmonotonic dose-response for BPA."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - transgenerational effects",
+   "q": "What is a nonmonotonic dose-response curve (NMDRC)?",
+   "a": "A curve whose slope changes sign within the tested dose range, unlike a monotonic response where the slope keeps the same sign; NMDRCs can be U-shaped, inverted U-shaped, or change sign at several points.",
+   "kw": [
+    "NMDRC"
+   ],
+   "info": "Producing nonmonotonic dose-response curves is a characteristic of endocrine disruptors, specifically BPA (Figure 3).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - transgenerational effects",
+   "q": "What transgenerational effects on male reproduction were found in CD-1 mice?",
+   "a": "Oral exposure at 0.5 and 50 micrograms/kg/day decreased sperm count and motility and interrupted germ cell development progression in F3 males, with deregulated serum 17-beta-estradiol and testosterone and altered steroidogenic enzyme expression in adult F3 testes.",
+   "kw": [
+    "F3",
+    "sperm"
+   ],
+   "info": "Attributed to altered epigenetic modification in neonatal and adult testes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - transgenerational effects",
+   "q": "What did paternal BPA exposure at higher doses do across generations?",
+   "a": "Male CD-1 mice exposed to 4 and 50 mg/kg/day for 6 weeks and crossed with untreated females showed disrupted spermatogenesis and decreased total sperm count in F0-F2; 50 mg/kg/day decreased sperm motility in F0-F2 via ROS overproduction.",
+   "kw": [
+    "DNA methylation"
+   ],
+   "info": "Fertility was compromised in F0-F2 at both doses, but in F3 only in the high-dose group.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - transgenerational effects",
+   "q": "What happened to the pancreatic islets of offspring of exposed mice?",
+   "a": "In C57BL/6J mice exposed to 10 micrograms/kg/day (LowerB) or 10 mg/kg/day (UpperB), male F1 and F2 offspring at the low dose had reduced beta-cell mass and smaller islets with increased glucose-stimulated insulin secretion; females were comparable to controls.",
+   "kw": [
+    "beta-cell mass"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - metabolic effects",
+   "q": "Which metabolic changes follow BPA exposure?",
+   "a": "Weight gain, changes in blood glucose, insulin resistance, dyslipidemia and altered lipid metabolism, with epidemiological associations to obesity and type 2 diabetes and animal evidence of glucose intolerance and altered glucose homeostasis.",
+   "kw": [
+    "insulin resistance",
+    "type 2 diabetes"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - metabolic effects",
+   "q": "What did the authors' own multigenerational mouse study report?",
+   "a": "Mice exposed to 0.5, 2, 4, 50 and 100 micrograms/kg/day showed altered biochemical parameters across the exposed generations, modifying glucose, albumin and total protein levels.",
+   "kw": [
+    "biomarkers"
+   ],
+   "info": "The hyperglycemic effect is attributed to altered pancreatic glucose metabolism, and the protein and albumin changes to liver alteration affecting protein synthesis.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - metabolic effects",
+   "q": "Why is leptin discussed?",
+   "a": "Leptin, a peptide hormone from white adipose tissue, is the main peripheral biomarker of metabolic status and links energy homeostasis to reproduction; it also stimulates oxidative stress, inflammation, thrombosis, arterial stiffness, angiogenesis and atherogenesis.",
+   "kw": [
+    "leptin"
+   ],
+   "info": "Leptin levels are positively associated with coronary atherosclerosis severity, stroke, carotid intima-media thickness, chronic kidney disease, insulin resistance and type 2 diabetes complications.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - metabolic effects",
+   "q": "How does BPA affect food intake centrally?",
+   "a": "It modulates the activity of metabolic sensors in the arcuate hypothalamic nucleus (ARC), interfering with the interaction between GnRH and the neural networks involved in metabolic control of reproduction.",
+   "kw": [
+    "ARC",
+    "GnRH"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - metabolic effects",
+   "q": "What animal studies support an obesogenic and metabolic effect?",
+   "a": "Oral BPA in mice produced glucose intolerance and insulin resistance; BPA at 5-5000 micrograms/kg/day promoted adiposity in 5-week-old mice on a low-calorie diet in a nonmonotonic manner.",
+   "kw": [
+    "obesogen"
+   ],
+   "info": "Prenatal exposure at 5 mg/kg/day by oral gavage caused transcriptomic and methylomic alterations in liver, adipose tissue and hypothalamus of male offspring, with inter-tissue lipid metabolism changes and tissue-specific changes in glucose metabolism, histone proteins and extracellular matrix.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - metabolic effects",
+   "q": "Is BPA linked to cardiovascular disease?",
+   "a": "Yes. High urinary BPA correlates with higher blood pressure, and urine or serum BPA levels are positively associated with coronary artery stenosis, carotid atherosclerosis and peripheral artery disease.",
+   "kw": [
+    "atherosclerosis"
+   ],
+   "info": "The authors suggest BPA exposure might be an emerging risk factor for atherosclerosis.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - metabolic effects",
+   "q": "How does BPA affect bone?",
+   "a": "It interrupts calcium phosphate metabolism, reducing bone mineral density, and interferes with bone modeling and remodeling by altering hormonal regulation and epigenetically altering target genes, causing osteoporotic lesions.",
+   "kw": [
+    "ERalpha",
+    "ERRgamma"
+   ],
+   "info": "BPA acts estrogen-like via ERalpha, ERbeta and ERRgamma but, unlike estrogens, inhibits osteogenic gene expression, so the ER agonist effect could inhibit osteogenesis and increase bone loss.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - immune and oxidative stress",
+   "q": "What immune changes does BPA cause?",
+   "a": "Developmental exposure altered immune cell populations and innate and adaptive immune function, including decreased regulatory T cells and upregulated proinflammatory and anti-inflammatory cytokines and chemokines.",
+   "kw": [
+    "Treg",
+    "Th17"
+   ],
+   "info": "BPA also modulated immune function and the gut microbiome in a way associated with higher incidence of type 1 diabetes; in females exposure changed proinflammatory factors, while in males it raised anti-inflammatory factors and decreased the proinflammatory gut microbiome.",
+   "concl": "The immune system has been identified as the system most sensitive to BPA exposure."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - immune and oxidative stress",
+   "q": "What is the new EFSA TDI for BPA?",
+   "a": "0.2 ng/kg/day, set in April 2023, replacing the previous temporary level of 4 micrograms/kg/day, i.e. a TDI roughly 20,000 times lower.",
+   "kw": [
+    "TDI",
+    "EFSA"
+   ],
+   "info": "The revision was based largely on effects on T helper 17 (Th17) lymphocytes in mice, cells involved in autoimmunity and lung inflammation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - immune and oxidative stress",
+   "q": "How does BPA disturb redox homeostasis?",
+   "a": "It increases oxidative mediators and reduces antioxidant enzymes, leading to mitochondrial dysfunction, disrupted cell signaling and apoptosis, and it promotes free-radical generation and lipid peroxidation (LPO).",
+   "kw": [
+    "oxidative stress",
+    "LPO"
+   ],
+   "info": "Mechanisms include inhibiting antioxidant enzyme activity and downregulating antioxidant gene expression.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - immune and oxidative stress",
+   "q": "Which organ-specific oxidative stress findings are cited?",
+   "a": "BPA increased ROS and antioxidant gene expression in liver causing hepatotoxicity; caused testicular oxidative stress reducing H2O2 mainly via catalase stimulation; raised MDA and IL-18 and lowered SOD in rat lung; and increased GSH, catalase, mitochondrial ROS and LPO in rat kidney.",
+   "kw": [
+    "catalase",
+    "SOD",
+    "MDA"
+   ],
+   "info": "BPA has also been proposed as an environmental risk factor for autism through oxidative stress and mitochondrial dysfunction.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - thyroid",
+   "q": "How does BPA interfere with thyroid function?",
+   "a": "It can inhibit thyroid hormone synthesis by disturbing regulation at the pituitary and hypothalamic levels and, less likely, interfere with hormone transport and metabolism; the main mechanism is thought to be antagonism of the T3 nuclear receptor (TR).",
+   "kw": [
+    "TR",
+    "thyroid"
+   ],
+   "info": "Thyroid hormone is essential for development, growth, metabolism and especially neurodevelopment.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - thyroid",
+   "q": "What thyroid hormone changes were measured in rats?",
+   "a": "40 mg/kg orally for 15 days increased T4 in adult rats, while neonatal exposure to 2.5-6.2 mg/kg subcutaneously for 10 days decreased T4 and increased TSH in adulthood.",
+   "kw": [
+    "T4",
+    "TSH"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - thyroid",
+   "q": "What are the effects of maternal BPA on offspring thyroid hormones?",
+   "a": "Oral exposure at 10 and 50 micrograms/kg/day during pregnancy and lactation decreased T3 and T4 in offspring at PND15, and another study saw a transient T4 increase at PND7 followed by a decrease at PND21 in male offspring.",
+   "kw": [],
+   "info": "Other investigators found that perinatal exposure to 0.0025-40 mg/kg orally or subcutaneously did not alter offspring TSH and T4, so results are inconsistent.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - thyroid",
+   "q": "What do human thyroid studies show?",
+   "a": "One study of umbilical cord blood BPA, TSH and free T4 found no significant effect on neonatal thyroid hormones, while a Chinese epidemiological study found higher urinary BPA associated with thyroid nodule risk only in women with positive thyroid autoantibodies.",
+   "kw": [
+    "thyroid nodules"
+   ],
+   "info": "The thyroid nodule association was dose-dependent.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Conclusions",
+   "q": "What is the authors' overall conclusion about BPA risk?",
+   "a": "BPA is a ubiquitous environmental and food contaminant with nonmonotonic behavior, so risk evaluation is complex and harmful effects may appear at low doses; the health effects on exposed organisms cannot be underestimated.",
+   "kw": [],
+   "info": "",
+   "concl": "Identifying safe exposure limits is a real challenge, because what is innocuous for one system may not be for another and exposed organisms may suffer subclinical disease."
+  },
+  {
+   "type": "qa",
+   "section": "Conclusions",
+   "q": "What gap do the authors highlight for wildlife?",
+   "a": "It is not known how the long-term effects of BPA will evolve in free-living animals, since research on its impact on biodiversity conservation has focused on laboratory animal toxicity or human population monitoring.",
+   "kw": [
+    "biodiversity"
+   ],
+   "info": "",
+   "concl": "Monitoring of exposed species and a One Health framing of future studies are essential."
+  },
+  {
+   "type": "qa",
+   "section": "Conclusions",
+   "q": "What actions do the authors call for?",
+   "a": "New lines of research evaluating effects at environmental, animal and human levels, measures to prevent environmental and food contamination, restriction of BPA use, maintained exposure surveillance by regulatory agencies, and the search for a safe alternative.",
+   "kw": [],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Results and discussion - transgenerational effects",
+   "text": "The review repeatedly says the strongest effects occur at the lowest doses (nonmonotonic), but never explains the mechanism behind the sign change. Worth going back to the primary low-dose studies to see how they handle statistics across dose groups."
+  },
+  {
+   "type": "note",
+   "section": "Results and discussion - development and neurobehavior",
+   "text": "The fish work cited (zebrafish novel tank at 220-1500 ng/L; goldfish Mauthner neuron at 1-10 micrograms/L) is relevant for designing exposure experiments in teleosts at environmentally realistic concentrations."
+  },
+  {
+   "type": "note",
+   "section": "Results and discussion - immune and oxidative stress",
+   "text": "The 2023 EFSA TDI of 0.2 ng/kg/day is about 20,000 times lower than the earlier 4 micrograms/kg/day and rests mainly on Th17 effects in mice. Worth reading the EFSA CEP Panel 2023 opinion directly."
+  }
+ ]
+}

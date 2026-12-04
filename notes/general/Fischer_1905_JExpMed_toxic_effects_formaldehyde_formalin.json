@@ -1,0 +1,606 @@
+{
+ "id": "Fischer_1905",
+ "title": "The Toxic Effects of Formaldehyde and Formalin",
+ "link": "https://doi.org/10.1084/jem.6.4-6.487",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/general/Fischer_1905_JExpMed_toxic_effects_formaldehyde_formalin.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What gap in knowledge does this paper address?",
+   "a": "The germicidal effects of formaldehyde and formalin had been much discussed, but the action of these substances on the animal body had been practically neglected; the existing literature was supported by insufficient experimental evidence and overhasty conclusions.",
+   "kw": [
+    "formaldehyde",
+    "formalin"
+   ],
+   "info": "The work was done in the Pathological Laboratory of Rush Medical College, Chicago, at the suggestion of Dr. Hektoen.",
+   "concl": "The paper is a systematic histological survey of formaldehyde and formalin toxicity in animals."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How do the author's terms formaldehyde and formalin differ?",
+   "a": "Formaldehyde means the gas formic aldehyde, CH2O; formalin means a 40 percent solution of formaldehyde in water.",
+   "kw": [
+    "CH2O"
+   ],
+   "info": "Percentages of solutions in the paper refer to the amount of formalin, so a 10 percent formalin solution contains 4 percent formaldehyde. OCR renders CH2O as CH~O.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which animals and routes of exposure were used overall?",
+   "a": "Guinea pigs, rats, rabbits, kittens and cats, and dogs were exposed by inhalation of formaldehyde gas or by introduction of formalin into the stomach, peritoneum, lung, subcutaneous tissue, muscle and eye.",
+   "kw": [],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction - methods",
+   "q": "How were tissues prepared and stained?",
+   "a": "Immediately after death the tissues were fixed in Zenker's fluid (alcohol in a few cases) and stained with eosin and haematoxylin, supplemented when needed by Sudan III for fat, Weigert's fibrin stain, and polychrome methylene blue.",
+   "kw": [
+    "Zenker's fluid",
+    "Sudan III",
+    "Weigert fibrin stain"
+   ],
+   "info": "Where no stain is named, the description refers to the eosin-haematoxylin picture. Nissl's method was used for brain and spinal cord.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction - methods",
+   "q": "What important caveat does the author raise about studying a fixative?",
+   "a": "Formalin is itself a fixing agent, so a cell killed by contact with the chemical may show no histological evidence of death.",
+   "kw": [
+    "fixation artefact"
+   ],
+   "info": "This is an interpretive limitation that applies to every tissue examined in the study.",
+   "concl": "Absence of visible damage does not prove the cells are alive."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction - methods",
+   "q": "How are exposure levels and doses reported in general?",
+   "a": "Inhalation used grams of paraformaldehyde volatilized in a small closed room for one and a half to six hours, while formalin was given as solutions from 1-2000 up to undiluted, in volumes of a few cubic centimetres; the stated lethal intraperitoneal dose in guinea pigs is about 2 cc of 1-1000 formalin per 100 grm body weight.",
+   "kw": [
+    "lethal dose"
+   ],
+   "info": "This is a summary; per-animal doses are given in the paper for each numbered experiment.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "I. Changes in the lungs after inhalation of formaldehyde",
+   "q": "What did the lungs look like microscopically after short formaldehyde inhalation?",
+   "a": "After one and a half hours of exposure there was marked congestion, many alveoli filled with a homogeneous red-staining exudate, slight desquamation of alveolar lining cells, and numerous polymorphonuclear leucocytes with prominent eosinophiles.",
+   "kw": [
+    "eosinophiles",
+    "alveolar exudate"
+   ],
+   "info": "Mononuclear leucocytes were present but few. The bronchi contained serum with leucocytes and desquamated bronchial epithelium; the trachea was unchanged at this stage.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "I. Changes in the lungs after inhalation of formaldehyde",
+   "q": "How did the lung picture change with longer exposure?",
+   "a": "After three and a half hours there were localized, often peribronchial or perivascular areas of pneumonia with mainly mononuclear leucocytes; after six hours the pneumonia was similar but diffuse and involved large areas of lung.",
+   "kw": [
+    "pneumonia"
+   ],
+   "info": "The shift from polymorphonuclear to mononuclear predominance is the most striking difference between the shorter and longer exposures.",
+   "concl": "Inhaled formaldehyde produces a progressive inflammatory pneumonia."
+  },
+  {
+   "type": "qa",
+   "section": "I. Changes in the lungs after inhalation of formaldehyde",
+   "q": "When did tracheitis appear?",
+   "a": "A beginning tracheitis was found in the animals exposed for three and a half hours and was more marked after six hours, with congested submucosal vessels and mainly eosinophilic leucocytic infiltration.",
+   "kw": [
+    "tracheitis"
+   ],
+   "info": "Leucocytes were found between the tracheal epithelial cells, which showed slight degenerative change and were often desquamated.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "I. Changes in the lungs after inhalation of formaldehyde",
+   "q": "Was the pneumonia caused by bacterial infection?",
+   "a": "No. Cultures from nose, mouth, throat and lungs were sterile except for micrococcus tetragenus in the mouth of three animals and a single colony from the lung of one guinea pig.",
+   "kw": [
+    "micrococcus tetragenus"
+   ],
+   "info": "The author concludes in the summary that the pneumonia is due to the inhaled gas itself and not to secondary infection.",
+   "concl": "Pneumonia after formaldehyde inhalation is a direct chemical effect."
+  },
+  {
+   "type": "qa",
+   "section": "I. Changes in the lungs after inhalation of formaldehyde",
+   "q": "What was found in the larger animals (dog and cat) exposed to formaldehyde?",
+   "a": "Both showed diffuse pneumonia with general vascular congestion, alveoli filled with homogeneous red exudate (over half the alveoli in the cat), bronchi filled with leucocytes, broken-down bronchial epithelium and detritus, and a more severe bronchitis in the dog.",
+   "kw": [
+    "bronchitis"
+   ],
+   "info": "In the dog the vessels contained enormous numbers of eosinophiles and other polynuclear leucocytes with rare mononuclears; in the cat mononuclear forms predominated. The lungs were oedematous, less crepitant and floated low in water.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "I. Changes in the lungs after inhalation of formaldehyde",
+   "q": "How do these findings compare with earlier literature?",
+   "a": "They directly oppose Aronson, Pfuhl, Rosenberg, Fairbanks, Grawitz, Babes, de Schweinitz, Kobert and Moeller, who all concluded that formaldehyde produces no effect on the animal body.",
+   "kw": [],
+   "info": "Those authors exposed mice, rabbits, guinea pigs or a calf and found the animals well with no tissue changes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "I. Changes in the lungs after inhalation of formaldehyde",
+   "q": "Which earlier reports support the author's findings?",
+   "a": "Klipstein found rhinitis, laryngitis, tracheitis and catarrhal bronchitis in rabbits (though he called the lungs normal), and Harrington reported that cats and dogs accidentally confined in rooms undergoing disinfection rarely survive.",
+   "kw": [],
+   "info": "Francis of the St. Louis health department found rats put into rooms under disinfection were nearly all killed within one and a half hours; the death of the investigator Staub was attributed to formaldehyde inhalation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "II. Injection of formalin into the stomach",
+   "q": "What was the overall outcome of putting formalin into the stomach?",
+   "a": "Outcomes ranged from immediate death within minutes to survival for weeks, and the severity of symptoms was not proportionate to the strength or amount of formalin injected.",
+   "kw": [
+    "gastritis"
+   ],
+   "info": "Eleven animals (rabbits, kittens, a terrier) were used.",
+   "concl": "Formalin belongs to the rare group of poisons capable of causing sudden death when swallowed."
+  },
+  {
+   "type": "qa",
+   "section": "II. Injection of formalin into the stomach",
+   "q": "What was found in animals that died immediately?",
+   "a": "Macroscopically only a reddening of the stomach and duodenal mucous membrane, and histologically only an intense vascular congestion.",
+   "kw": [
+    "vascular congestion"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "II. Injection of formalin into the stomach",
+   "q": "What were the gastric mucosal changes in animals that survived a few days?",
+   "a": "The mucous membrane became grayish and soft and could be scraped off, with deeply haematoxylin-stained, swollen or contracted gland cells, loss and distortion of nuclei, widespread desquamation and tubules distended with necrotic matter; large areas of mucosal loss formed ulcers.",
+   "kw": [
+    "mucosal necrosis",
+    "ulcer"
+   ],
+   "info": "The submucosa was loosened with widely separated connective tissue fibrillae and congested vessels, but serosa and muscularis were unchanged in the milder cases.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "II. Injection of formalin into the stomach",
+   "q": "What happened in the kitten that died one hour after injection?",
+   "a": "There was marked vascular congestion of mouth, pharynx, oesophagus, stomach and duodenum, and an acute oedema with exudation into the submucosa that formed an immense bleb making up about half the thickness of the stomach wall, with no leucocytosis.",
+   "kw": [
+    "oedema",
+    "bleb"
+   ],
+   "info": "The glandular elements and oesophageal epithelial cells showed no change at this early time point.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "II. Injection of formalin into the stomach",
+   "q": "What was the most severe gastric lesion observed?",
+   "a": "In the rabbit that lived six days, there was necrosis of all tunics of the stomach with an enormous fibrinous exudate in the submucosa, at places three times as thick as the normal wall, plus large haemorrhages into mucosa and exudate.",
+   "kw": [
+    "fibrinous exudate",
+    "haemorrhage"
+   ],
+   "info": "The muscularis showed everything from slight inflammation to total necrosis, affected first on the mucosal side and progressing toward the serosa.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "II. Injection of formalin into the stomach",
+   "q": "Did the damage stay in the stomach?",
+   "a": "No. The changes, gradually diminishing in severity, extended through the duodenum into the small intestine for about a foot, and in one kitten duodenal inflammation probably caused atresia of the bile duct with a gall-bladder enormously distended with bile.",
+   "kw": [
+    "duodenum",
+    "bile duct"
+   ],
+   "info": "The summary states the duodenum and upper jejunum may be involved.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "II. Injection of formalin into the stomach",
+   "q": "Did dose, body weight or stomach contents predict outcome?",
+   "a": "No. Identical rabbits given the same dose had opposite outcomes, a dog weighing nearly fifty times a rabbit could not withstand a proportionately smaller dose, and animals with full and empty stomachs both died immediately.",
+   "kw": [],
+   "info": "Vomiting also did not reliably protect: a dog that vomited almost immediately after 17 cc of 5 percent formalin survived only forty hours.",
+   "concl": "The author states he failed to obtain a dose-dependent series of lesions."
+  },
+  {
+   "type": "qa",
+   "section": "III. Intraperitoneal injection of formalin",
+   "q": "What kind of peritonitis does intraperitoneal formalin produce?",
+   "a": "A fibrino-haemorrhagic peritonitis, with marked vascular congestion, exudation and fibrin on omentum and mesentery, obtained even with very dilute (1-1000) solutions.",
+   "kw": [
+    "peritonitis",
+    "fibrin"
+   ],
+   "info": "Twelve guinea pigs, two rabbits and five dogs were used. Fibrin was always soft and oedematous; in one dog the pancreas was embedded in a fibrinous capsule and in another there were fibrinous adhesions between all pelvic viscera.",
+   "concl": "A definite tissue reaction occurs even at 1-1000 formalin."
+  },
+  {
+   "type": "qa",
+   "section": "III. Intraperitoneal injection of formalin",
+   "q": "What did the ascitic fluid contain after undiluted formalin?",
+   "a": "Large volumes of turbid bloody fluid (for example 160 cc two days after 3.5 cc, and 140 cc after 2.5 cc) containing desquamated epithelium, red blood corpuscles, many leucocytes and granular detritus, with clots forming 70 to 90 percent of the bulk.",
+   "kw": [
+    "ascitic fluid"
+   ],
+   "info": "In a third dog 50 cc of intensely bloody fluid were found eight days after 4 cc of undiluted formalin.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "III. Intraperitoneal injection of formalin",
+   "q": "What are the earliest microscopic peritoneal changes at 1-1000 formalin?",
+   "a": "The peritoneal endothelial cells swell, show nuclear degeneration and loosen from the basement membrane, singly or as small desquamating plates; the muscularis is contracted with compressed nuclei and there is mainly polynuclear leucocytic infiltration of serosa, muscularis and submucosa.",
+   "kw": [
+    "endothelium",
+    "desquamation"
+   ],
+   "info": "Solutions of 1-250 produce similar lesions; with 1 percent formalin the same changes range from intense inflammation to total necrosis.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "III. Intraperitoneal injection of formalin",
+   "q": "What is the most striking intestinal finding after undiluted intraperitoneal formalin?",
+   "a": "Intense haemorrhage, in some sections occupying the entire thickness of the intestinal wall except the mucosa, with blood cells and granular blood pigment so abundant that the underlying tissue is unrecognizable.",
+   "kw": [
+    "haemorrhage",
+    "blood pigment"
+   ],
+   "info": "The peritoneal lining cells are lost, the subserosa is hyaline with fragmented nuclei, and the outer muscular tunic loses its nuclei; the mucosa suffers only slightly because the chemical acts from the serosal side.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "III. Intraperitoneal injection of formalin",
+   "q": "How do pancreas and peritoneal fat react?",
+   "a": "The peri-pancreatic and interlobular connective tissue showed intense fibrinous inflammation with necrosis of neighbouring parenchyma, and peritoneal fat cells were filled with purplish hyaline material or underwent necrosis with intense leucocytic infiltration.",
+   "kw": [
+    "pancreatitis",
+    "fat necrosis"
+   ],
+   "info": "The author notes similarity to the pancreatitis with fat necrosis produced by Flexner by injecting 2 percent formalin into pancreatic ducts of dogs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "IV. Injection of formalin into the lung",
+   "q": "What happened when formalin was injected directly into the lung?",
+   "a": "Pneumonia developed on the injected side, mild with 1-1000 (slight leucocytic infiltration, capillary congestion, circumscribed infiltrates around vessels and bronchi) and severe with stronger solutions.",
+   "kw": [
+    "pneumonia"
+   ],
+   "info": "Guinea pigs given 1 to 2 cc of 1-1000 remained apparently well; the injected lung did not collapse fully and felt slightly granular on section.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "IV. Injection of formalin into the lung",
+   "q": "What did the severe intrapulmonary lesions look like?",
+   "a": "A necrotic focus made of red blood corpuscles, blood pigment and necrotic lung tissue, surrounded by a zone of intense mainly polynuclear infiltration, with all alveoli filled by red-stained exudate mixed with leucocytes, fibrin strands and desquamated alveolar epithelium.",
+   "kw": [
+    "necrosis",
+    "bronchitis"
+   ],
+   "info": "Total loss of bronchial epithelium was a common feature of the bronchitis; with undiluted formalin extravasation of blood was greater and actual breaks in vessel walls were seen.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "IV. Injection of formalin into the lung",
+   "q": "What was found in the cat that died immediately after intrapulmonary undiluted formalin?",
+   "a": "The only discoverable change was a most intense capillary congestion, with alveoli essentially empty apart from an occasional red blood corpuscle.",
+   "kw": [],
+   "info": "This shows that death can occur before any inflammatory reaction has time to develop.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "V. Subcutaneous injection of formalin",
+   "q": "What is the characteristic lesion after subcutaneous formalin?",
+   "a": "An intense exudation into the subcutaneous tissue, forming a yellowish jelly-like mass under the skin that is most abundant eighteen hours after injection and may then be 3 or 4 cm thick.",
+   "kw": [
+    "exudation"
+   ],
+   "info": "Formalin from 0.1 to 10 percent was injected in guinea pigs and rabbits; absorption usually occurs in a few days but is delayed with undiluted formalin. The overlying epithelium showed no change.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "V. Subcutaneous injection of formalin",
+   "q": "How does the cellular picture of the subcutaneous exudate evolve?",
+   "a": "Polynuclear cells, especially eosinophiles, predominate soon after injection, and active proliferation of connective tissue appears on the second or third day, becoming excessive after strong solutions once it starts.",
+   "kw": [
+    "connective tissue proliferation"
+   ],
+   "info": "A delicately fibrillar fibrin is scattered through the exudate and the blood-vessels are enormously congested.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "VI. The effect of formalin upon the muscles",
+   "q": "What does formalin do to skeletal muscle?",
+   "a": "It produces a myositis: dense leucocyte aggregations between fibres, red-stained exudate with fibrin in intermuscular septa, and fibres that are swollen or shrunken, hyaline, with total loss of nuclei and striation and segmentation of fibres.",
+   "kw": [
+    "myositis"
+   ],
+   "info": "Infiltration is mainly polynuclear at 24 hours and mononuclear later; connective tissue proliferation becomes excessive over two or three weeks. Strong solutions made the muscle brown, hard and dry, cutting like dried bread.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "VI. The effect of formalin upon the muscles",
+   "q": "Does formalin have to be injected into muscle to damage it?",
+   "a": "No. Identical changes occur in the eyelid musculature when formalin is dropped into the eye, in the abdominal wall after intraperitoneal injection, and in skeletal muscle after subcutaneous injection.",
+   "kw": [],
+   "info": "Smooth muscle reacts similarly: in the intestinal wall the cells contract, stain red with eosin or purple with haematoxylin, and commonly lose their nuclei.",
+   "concl": "The damage depends on contact with the chemical, not the route."
+  },
+  {
+   "type": "qa",
+   "section": "VII. The effect of formalin and formaldehyde upon the eye",
+   "q": "What eye effects follow formaldehyde gas exposure?",
+   "a": "Lacrymation and congestion of the conjunctival vessels in all exposed animals; the intensity depends more on gas concentration than on exposure length, and symptoms usually subside within twenty-four hours with only vascular congestion on histology.",
+   "kw": [
+    "lacrymation"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "VII. The effect of formalin and formaldehyde upon the eye",
+   "q": "What does formalin injected into the anterior chamber do?",
+   "a": "Up to 1-500 only transient cloudiness and pupillary contraction occur, but a drop or two of 5 percent fills the anterior chamber after 24 hours with densely matted fibrin and polymorphonuclear leucocytes, most numerous in the iridocorneal angle.",
+   "kw": [
+    "fibrin",
+    "anterior chamber"
+   ],
+   "info": "The lining cells of the anterior chamber are swollen and often desquamated.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "VII. The effect of formalin and formaldehyde upon the eye",
+   "q": "What happens when undiluted formalin is dropped into the eye?",
+   "a": "A single drop can injure the eye permanently: lacrymation, blepharospasm, a pupil contracted to pin-hole size that will not dilate with atropine, intense eyelid oedema and a dry opaque cornea.",
+   "kw": [
+    "iritis"
+   ],
+   "info": "Conjunctiva and cornea become infiltrated with leucocytes, the cornea is oedematous with proliferating corpuscles, and there is intense polynuclear infiltration about the canal of Schlemm. Curiously, a few drops of 10 percent formalin caused only congestion in three animals.",
+   "concl": "Dropping formalin into the conjunctival sac causes iritis that may destroy the eye."
+  },
+  {
+   "type": "qa",
+   "section": "VIII. Changes in the liver",
+   "q": "What are the general liver changes after formalin?",
+   "a": "Cloudy swelling of varying intensity with vacuolation of the protoplasm and destruction of nuclei, and ultimately total destruction of cells.",
+   "kw": [
+    "cloudy swelling",
+    "vacuolation"
+   ],
+   "info": "These occur no matter how formalin enters the body, so they are attributed to absorption of the chemical.",
+   "concl": "Formalin is absorbed from any site and produces parenchymatous organ lesions."
+  },
+  {
+   "type": "qa",
+   "section": "VIII. Changes in the liver",
+   "q": "Which routes gave the most severe liver damage?",
+   "a": "Injection of formalin into the lungs or stomach, and inhalation of formaldehyde vapours; liver cells were enormously swollen, some three or four times normal size, with lost columnar arrangement and vacuolated granular protoplasm.",
+   "kw": [],
+   "info": "Subcutaneous injection produced only slight cloudy swelling even with strong solutions; intraperitoneal dilute solutions gave mild changes with normal nuclei.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "VIII. Changes in the liver",
+   "q": "Was the vacuolation fatty degeneration?",
+   "a": "The appearance suggests fatty degeneration, but the author argues against it because the vacuoles have irregular contours.",
+   "kw": [
+    "fatty degeneration"
+   ],
+   "info": "He also found figures simulating karyokinesis whose nature he could not determine, possibly broken-down nuclei or polymorphonuclear leucocytes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "VIII. Changes in the liver",
+   "q": "Was there focal necrosis in the liver, and can the liver recover?",
+   "a": "Four animals that inhaled formaldehyde had focal necroses ranging from six or twelve destroyed liver cells to areas half a liver lobule in size; regeneration is indicated because no changes were found in animals surviving two or three weeks after dilute intraperitoneal formalin.",
+   "kw": [
+    "focal necrosis",
+    "regeneration"
+   ],
+   "info": "No increase in liver leucocytes was ever found sooner than forty hours after injection. The findings agree with Hensen, who injected formalin into cat gall-bladders.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "IX. Changes in the kidneys",
+   "q": "Are kidney changes constant, and how early do they appear?",
+   "a": "Yes, changes are constantly present after formalin injection, and definite changes appear within six to eight hours after 3 to 6 cc of 1-1000 formalin into the peritoneal cavity of guinea pigs.",
+   "kw": [],
+   "info": "Macroscopically the kidneys are firm, swollen, dark red and bloody.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "IX. Changes in the kidneys",
+   "q": "What are the microscopic renal lesions?",
+   "a": "Glomeruli lose distinct structure with polymorphous or crenated nuclei, and the tubular cells are swollen, granular and eosin-red, swelling enough to occlude the lumina, with pale or lost nuclei; in places the epithelium is lost entirely, leaving empty connective tissue tubules.",
+   "kw": [
+    "uriniferous tubules",
+    "glomeruli"
+   ],
+   "info": "Some tubules are filled by homogeneous bluish mucus-like or hyaline material. The same tubular changes follow administration by stomach, lung or peritoneum.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "IX. Changes in the kidneys",
+   "q": "What did the kidneys show after formaldehyde inhalation?",
+   "a": "Intense vacuolation of the uriniferous tubule cells, complete destruction of some glomeruli, and in three animals small areas of focal necrosis covering the cross-section of two or three tubules.",
+   "kw": [
+    "focal necrosis"
+   ],
+   "info": "Mononuclear and polynuclear leucocytes were mixed with the granular debris and broken-down nuclei.",
+   "concl": "Inhaled gas, not just injected solution, damages the kidney."
+  },
+  {
+   "type": "qa",
+   "section": "X. Changes in the lungs after absorption of formalin",
+   "q": "What happens to the lungs when formalin is given at a distant site?",
+   "a": "Pneumonia and bronchitis, with or without haemorrhage, are found in the lungs of all animals after formalin injection, and these changes do not vary in severity with the strength or amount of the injected chemical.",
+   "kw": [
+    "pneumonia",
+    "bronchitis"
+   ],
+   "info": "Bronchi contain desquamated bronchial and alveolar epithelium with polynuclear leucocytes; alveoli contain finely granular or hyaline oedema fluid, and alveolar epithelial cells are swollen, granular, with pale misshapen nuclei.",
+   "concl": "The lung is a target of absorbed formalin, probably via excretion or circulation."
+  },
+  {
+   "type": "qa",
+   "section": "XI. Changes in other organs",
+   "q": "Which organs showed no definite changes?",
+   "a": "The spleen showed only an apparent increase in polynuclear leucocytes with abundant blood pigment, and no definite changes were found in the heart or the suprarenals.",
+   "kw": [
+    "spleen"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "XI. Changes in other organs",
+   "q": "What was found in the bladder and nervous system?",
+   "a": "Two dogs showed distinct bladder eosinophilia with necrosis and desquamation of bladder epithelium, and in four animals the ganglion cells of spinal cord and brain showed chromatolysis, migration of Nissl bodies and eccentric nuclei.",
+   "kw": [
+    "chromatolysis",
+    "Nissl bodies"
+   ],
+   "info": "The author explicitly says he cannot say to what extent the bladder changes were pathological.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "XII. Chronic formalin poisoning",
+   "q": "How was chronic poisoning studied and tolerated?",
+   "a": "Four animals received repeated intraperitoneal injections of dilute formalin over 38 to 106 days, with gradually increasing concentration; animals lost weight after a series of injections and regained it when injections stopped, and one guinea pig died after the ninth injection of increasing strength.",
+   "kw": [
+    "chronic poisoning"
+   ],
+   "info": "In one rabbit, over 61 days the dose was raised from 16 cc of 1-500 to 40 cc of 1-150 formalin, and the animal still gained weight overall.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "XII. Chronic formalin poisoning",
+   "q": "What were the chronic histological findings in the abdomen?",
+   "a": "Fibrino-haemorrhagic peritonitis with organization of the exudate, enormous connective tissue proliferation (the mesentery almost entirely embryonal connective tissue), thickened serosa and omentum, and a striking eosinophile infiltration with aggregations of lymphocytes around small vessels.",
+   "kw": [
+    "eosinophilia",
+    "organization"
+   ],
+   "info": "The capsules of kidneys, spleen and pancreas were thickened and infiltrated, which the author attributes to direct contact with formalin.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "XII. Chronic formalin poisoning",
+   "q": "Why could the chronically treated animals tolerate increasingly strong doses?",
+   "a": "The author proposes that the proliferation of connective tissue and thickening of the serosa produced by earlier injections allowed the animals to bear large quantities of stronger solutions without apparent suffering.",
+   "kw": [
+    "tolerance"
+   ],
+   "info": "This is the author's interpretation, offered as probable rather than demonstrated.",
+   "concl": "A physical barrier of new connective tissue, not metabolic adaptation, is the proposed mechanism of tolerance."
+  },
+  {
+   "type": "qa",
+   "section": "XII. Chronic formalin poisoning",
+   "q": "What did the parenchymatous organs show after chronic poisoning?",
+   "a": "Severe cloudy swelling of the liver with marked fatty degeneration in the dog and focal necrosis in the guinea pig, diffuse cloudy swelling of the kidneys with fatty degeneration and focal necrosis, and the usual slight bronchitis and pneumonia in the lungs.",
+   "kw": [
+    "fatty degeneration"
+   ],
+   "info": "In the dog, extensive areas where kidney substance had disappeared were infiltrated by mononuclear leucocytes and many plasma cells.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Summary",
+   "q": "In what order do leucocytes appear in formalin-injured tissue?",
+   "a": "Eosinophiles appear first, followed by the other polynuclear leucocytes, and last the large and small mononuclear leucocytes; the same sequence occurs in trachea, bronchi and lungs after formaldehyde inhalation.",
+   "kw": [
+    "eosinophiles",
+    "leucocyte sequence"
+   ],
+   "info": "",
+   "concl": "This sequence is presented as a general characteristic of the formalin inflammatory reaction."
+  },
+  {
+   "type": "qa",
+   "section": "Summary",
+   "q": "What mechanism does the author propose for the leucocyte response?",
+   "a": "Formalin is, directly or indirectly, chemiotactic for leucocytes; tissues that are not infiltrated are those so severely injured by the chemical that an inflammatory reaction is impossible.",
+   "kw": [
+    "chemiotaxis"
+   ],
+   "info": "This explains fields where muscle stains deep purple and contains no leucocytes at all. Borst had alternatively suggested a negative chemiotaxis of retained formalin.",
+   "concl": "Lack of inflammation marks maximal, not minimal, damage."
+  },
+  {
+   "type": "qa",
+   "section": "Summary",
+   "q": "What are the paper's main conclusions?",
+   "a": "Inhalation of even small amounts of formaldehyde causes bronchitis and pneumonia that is not due to secondary infection; formalin introduced by any route is absorbed and causes lesions in the parenchymatous organs, notably cloudy swelling and focal necrosis in liver and kidney, plus local gastritis, peritonitis, myositis, iritis or subcutaneous exudation at the site of contact.",
+   "kw": [
+    "cloudy swelling",
+    "focal necrosis"
+   ],
+   "info": "Sixteen numbered conclusions are listed in the Summary.",
+   "concl": "Formaldehyde and formalin are definitely toxic to the animal body, contrary to the then prevailing view."
+  },
+  {
+   "type": "note",
+   "section": "Introduction - methods",
+   "text": "The fixing action of formalin means dead cells may look intact; this confound is acknowledged but never controlled for, so the severity of damage may be systematically underestimated."
+  },
+  {
+   "type": "note",
+   "section": "II. Injection of formalin into the stomach",
+   "text": "Dose, body weight, stomach contents and vomiting all failed to predict survival after gastric formalin; the author offers no explanation for this variability. Worth thinking about what individual-level factor could produce it."
+  },
+  {
+   "type": "note",
+   "section": "XI. Changes in other organs",
+   "text": "Chromatolysis and Nissl body migration in brain and spinal cord ganglion cells are reported in only four animals and never followed up; a possible neurotoxic effect left unexplored."
+  }
+ ]
+}

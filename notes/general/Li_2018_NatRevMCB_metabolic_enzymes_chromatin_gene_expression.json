@@ -1,0 +1,558 @@
+{
+ "id": "Li_2018",
+ "title": "Regulation of chromatin and gene expression by metabolic enzymes and metabolites",
+ "link": "https://doi.org/10.1038/s41580-018-0029-7",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/general/Li_2018_NatRevMCB_metabolic_enzymes_chromatin_gene_expression.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What does this review argue about metabolism and gene expression?",
+   "a": "They are two fundamental processes that reciprocally regulate each other; metabolism feeds into gene expression through metabolic enzymes and metabolites that modulate chromatin either directly or via chromatin trans-acting proteins.",
+   "kw": [
+    "metabolism",
+    "chromatin"
+   ],
+   "info": "Trans-acting proteins named: histone-modifying enzymes, chromatin-remodelling complexes and transcription regulators. Review in Nat Rev Mol Cell Biol 19, September 2018; Li and Egervari contributed equally.",
+   "concl": "Deregulation of these metabolic activities is implicated in human disease, prominently cancer."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is the basic unit of chromatin?",
+   "a": "The nucleosome core particle: a histone octamer of two copies each of H2A, H2B, H3 and H4, wrapped by about 146 bp of DNA.",
+   "kw": [
+    "nucleosome"
+   ],
+   "info": "Both the protruding histone N-terminal tails and the globular cores carry covalent modifications.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How extensive is histone modification?",
+   "a": "More than 600 post-translational modification sites are engaged on eukaryotic histones, by modifications including acetylation, methylation, phosphorylation, sumoylation, ubiquitylation, several acylations, O-GlcNAcylation and ADP ribosylation.",
+   "kw": [
+    "histone PTM"
+   ],
+   "info": "Acylations listed include succinylation, glutarylation, propionylation, butyrylation, crotonylation, 2-hydroxyisobutyrylation, beta-hydroxybutyrylation and malonylation; also formylation, citrullination and hydroxylation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which four DNA modifications occur in mammals?",
+   "a": "5-methylcytosine (5mC) at CpG, and its successive oxidation products 5-hydroxymethylcytosine (5hmC), 5-formylcytosine (5fC) and 5-carboxylcytosine (5caC).",
+   "kw": [
+    "5mC",
+    "5hmC"
+   ],
+   "info": "These marks alter chromatin structure and accessibility, affecting gene expression, DNA replication and the DNA damage response; aberrant regulation is linked to cancer and developmental and neurological disorders.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is the specific focus the authors highlight?",
+   "a": "Recent evidence, including from their own groups, that metabolic enzymes can be recruited into the nucleus to generate key metabolites locally for chromatin modification.",
+   "kw": [
+    "nuclear metabolic enzymes"
+   ],
+   "info": "They cover both direct effects on chromatin and indirect effects through chromatin-remodelling and transcription proteins, in normal physiology and in cancer.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Metabolites in chromatin modification - methylation",
+   "q": "How does SAM control methylation?",
+   "a": "SAM is the universal methyl donor, made from methionine and ATP by methionine adenosyltransferases (MATs); the by-product SAH is a potent inhibitor of all methyltransferases, so the SAM:SAH ratio sets methyltransferase activity.",
+   "kw": [
+    "SAM",
+    "SAH",
+    "MAT"
+   ],
+   "info": "The ratio is governed by methionine, threonine and serine metabolism. Diets rich in SAM, folic acid and vitamin B induce DNA and histone methylation. Enzyme classes affected: DNMTs, KMTs, PRMTs.",
+   "concl": "One-carbon metabolism is directly coupled to chromatin methylation."
+  },
+  {
+   "type": "qa",
+   "section": "Metabolites in chromatin modification - methylation",
+   "q": "Why is phosphoethanolamine called a methyl sink?",
+   "a": "Converting phosphoethanolamine (PE) into phosphatidylcholine (PC) consumes SAM and releases SAH; if PE methylation is deficient, SAM rises and histone methylation increases.",
+   "kw": [
+    "PE",
+    "PC"
+   ],
+   "info": "The released SAH is further used for cysteine and glutathione synthesis against oxidative stress, linking membrane lipid production, glutathione metabolism and histone methylation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Metabolites in chromatin modification - methylation",
+   "q": "Which cofactors do histone and DNA demethylases require?",
+   "a": "LSD1 (KDM1A) and LSD2 (KDM1B) use an FAD-dependent amine oxidation; JMJC family demethylases and TET hydroxylases use a dioxygenation needing Fe2+, O2 and alpha-ketoglutarate.",
+   "kw": [
+    "LSD1",
+    "JMJC",
+    "TET"
+   ],
+   "info": "High alpha-KG from glucose and glutamine catabolism promotes removal of H3K27me3, H3K9me3 and H4K20me3 and TET-dependent DNA demethylation, contributing to pluripotency gene regulation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Metabolites in chromatin modification - methylation",
+   "q": "Which metabolites inhibit alpha-KG-dependent dioxygenases?",
+   "a": "Succinate, fumarate and 2-hydroxyglutarate (2-HG), which are structurally related to alpha-KG. 2-HG is an oncometabolite made in cells with gain-of-function IDH1 or IDH2 mutations.",
+   "kw": [
+    "2-HG",
+    "succinate",
+    "fumarate"
+   ],
+   "info": "Loss-of-function mutations in SDH and FH raise succinate and fumarate; the text assigns succinate to TET inhibition and fumarate to JMJC inhibition, while the figures show all three inhibiting both families.",
+   "concl": "This underlies the hypermethylation phenotype and aggressiveness of SDH-deficient and FH-deficient tumours."
+  },
+  {
+   "type": "qa",
+   "section": "Metabolites in chromatin modification - hydroxylation",
+   "q": "What makes JMJD6-mediated hydroxylation different from the usual demethylation reaction?",
+   "a": "Hydroxylation during JMJC demethylation is transient because hydroxymethyl groups are released as formaldehyde, whereas JMJD6 catalyses stable lysyl hydroxylation (as well as arginyl demethylation).",
+   "kw": [
+    "JMJD6",
+    "5-hydroxylysine"
+   ],
+   "info": "JMJD6 hydroxylates lysines of H3 and H4 tails in vitro; Jmjd6 knockout mice differ in monohydroxylation of H3, H4, H2A and H2B lysines; overexpression in HEK293 cells raises histone 5-hydroxylysine, and murine testis shows high JMJD6 with high 5-hydroxylysine.",
+   "concl": "Lysine 5-hydroxylation can block subsequent acetylation and methylation of the same residue."
+  },
+  {
+   "type": "qa",
+   "section": "Metabolites in chromatin modification - acetylation",
+   "q": "Which metabolites inhibit or activate histone deacetylases?",
+   "a": "Butyrate and beta-hydroxybutyrate directly inhibit class I and IIa HDACs; the nuclear deacetylases SIRT1 and SIRT2 require NAD+, so they are activated by high NAD+ and inhibited by nicotinamide.",
+   "kw": [
+    "HDAC",
+    "SIRT1",
+    "NAD+"
+   ],
+   "info": "Beta-hydroxybutyrate is described as a product of fatty acid hydrolysis; NAM is a precursor of NAD+.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Metabolites in chromatin modification - acetylation",
+   "q": "Which enzymes supply acetyl-CoA for HATs?",
+   "a": "ACSS from acetate, ACLY from citrate and the pyruvate dehydrogenase complex from pyruvate; fatty acid beta-oxidation and amino acid and ketone body metabolism also contribute.",
+   "kw": [
+    "acetyl-CoA",
+    "ACLY",
+    "PDC"
+   ],
+   "info": "In S. cerevisiae, glucose, galactose, ethanol, acetate and lactate strongly raise acetyl-CoA, promoting KAT2A-containing SAGA complex activity and histone acetylation needed for cell growth.",
+   "concl": "Acetyl-CoA abundance can set global histone acetylation levels."
+  },
+  {
+   "type": "qa",
+   "section": "Metabolites in chromatin modification - acylation",
+   "q": "How is histone crotonylation regulated?",
+   "a": "p300 acts as a crotonyltransferase and can drive transcription beyond the level achieved by its acetylation activity; crotonylation tracks cellular crotonyl-CoA, and the different acyl-CoAs compete for p300.",
+   "kw": [
+    "crotonylation",
+    "p300"
+   ],
+   "info": "Depleting ACLY or PDC lowers nucleocytosolic acetyl-CoA, decreasing H3K18 acetylation and increasing H3K18 crotonylation. Depleting ACSS2, which also makes crotonyl-CoA from crotonate, lowers promoter H3K18 crotonylation and gene expression.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Metabolites in chromatin modification - acylation",
+   "q": "Which enzymes drive propionylation and butyrylation of histones?",
+   "a": "p300 and CBP, using propionyl-CoA or butyryl-CoA; SIRT2 can remove H3K23 propionylation in the presence of NAD+ in vitro.",
+   "kw": [
+    "propionylation",
+    "butyrylation"
+   ],
+   "info": "Propionylation is regarded as a mark of active chromatin; H3K14bu and H4K5bu and H4K18bu are linked to active gene expression.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Metabolites in chromatin modification - acylation",
+   "q": "When does lysine beta-hydroxybutyrylation appear?",
+   "a": "It is driven by ketogenesis under low nutrient conditions and is dramatically induced in livers of mice after prolonged fasting or streptozotocin-induced diabetic ketoacidosis; H3K9-bhb accompanies increased expression of starvation pathway genes.",
+   "kw": [
+    "Kbhb",
+    "ketone bodies"
+   ],
+   "info": "Ketone bodies are made in the liver from fatty acids during starvation, prolonged exercise or carbohydrate restriction, and are strongly elevated in untreated diabetes. Kbhb sites occur at levels comparable to other acyl marks.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Metabolites in chromatin modification - acylation",
+   "q": "What is known about histone 2-hydroxyisobutyrylation?",
+   "a": "Mass spectrometry of human and mouse histones identified 63 Khib sites, with a genomic distribution distinct from acetylation and crotonylation during male germ cell differentiation; H4K8hib marks active transcription in meiotic and post-meiotic cells.",
+   "kw": [
+    "Khib",
+    "H4K8hib"
+   ],
+   "info": "Khib is a structural isomer of lysine beta-hydroxybutyrylation; metabolic regulation of hydroxyisobutyrate-CoA is largely unknown.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Metabolites in chromatin modification - O-GlcNAcylation",
+   "q": "What links O-GlcNAcylation to nutrient status?",
+   "a": "The donor UDP-GlcNAc is produced by the hexosamine biosynthetic pathway, which integrates glucose, amino acid, fatty acid and nucleotide metabolism; OGT adds and OGA removes the mark in a nutrient- and stress-responsive cycle.",
+   "kw": [
+    "OGT",
+    "OGA",
+    "UDP-GlcNAc"
+   ],
+   "info": "O-GlcNAc is attached to serine and threonine of cytoplasmic, nuclear and mitochondrial proteins; histone core O-GlcNAcylation is extensive and interplays with phosphorylation, methylation, acetylation and ubiquitylation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Metabolites in chromatin modification - O-GlcNAcylation",
+   "q": "Which chromatin regulators are themselves O-GlcNAcylated?",
+   "a": "TET1, TET2 and TET3, which also recruit OGT to chromatin where they jointly regulate 5mC to 5hmC conversion; and subunits of PRC1 and PRC2, with O-GlcNAcylation targeting PRC1 to specific gene sets.",
+   "kw": [
+    "TET",
+    "PRC1"
+   ],
+   "info": "PRC1 and PRC2 maintain repression of homeotic genes during embryonic development, proliferation and differentiation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Metabolites in chromatin modification - PARylation",
+   "q": "What is PARylation and why is it NAD+-dependent?",
+   "a": "PARP enzymes (PARP1, PARP2, PARP3) covalently attach poly(ADP) ribose derived from NAD+ to proteins, so PARP function depends on NAD+ synthesis, consumption and subcellular localisation.",
+   "kw": [
+    "PARP1",
+    "NAD+"
+   ],
+   "info": "NAD+ consumers include PARPs, sirtuins and CD38. High-fat diet, oxidative stress, DNA damage and ageing increase PARP activity, affecting chromatin reorganization, transcription, DNA repair, apoptosis and mitosis.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Metabolites in chromatin modification - PARylation",
+   "q": "What does PARylation do to nucleosome structure?",
+   "a": "H1 and H2B are the most PARylated histones in vivo. PARylating polynucleosomes with purified PARP1 mimics linker histone H1 depletion, causing decondensation and histone release that exposes DNA to DNA-acting machineries.",
+   "kw": [
+    "H1",
+    "HPF1"
+   ],
+   "info": "HPF1 promotes histone PARylation by restricting PARP1 automodification. Progestin-dependent CDK2 phosphorylation of the PARP1 catalytic domain raises activity and displaces H1 in breast cancer cells.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Metabolites in chromatin modification - PARylation",
+   "q": "Which transcription-related targets does PARP1 modify?",
+   "a": "CLOCK for circadian rhythm, and NELFA and NELFE, components of the complex controlling promoter-proximal Pol II pausing, enabling productive elongation. PARylation of KDM5B blocks its chromatin binding and demethylase activity, raising H3K4me3 and gene expression.",
+   "kw": [
+    "NELF",
+    "KDM5B"
+   ],
+   "info": "PARP1 also interacts with PPARgamma, ER and FOXO1 and modulates the remodellers ISWI and ALC1.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Metabolic enzymes in the nucleus",
+   "q": "Which metabolic enzymes are now known to act in the nucleus?",
+   "a": "Glycolytic PKM2, PFKFB4, FBP1 and GAPDH; TCA enzymes alpha-KGDH and fumarase; nucleotide enzymes IMPDH and GMPS; MATII (MAT2A); and the acetyl-CoA-producing ACSS2, ACLY and PDC.",
+   "kw": [
+    "moonlighting"
+   ],
+   "info": "In the nucleus they supply metabolites to chromatin modifiers, and can also act independently of metabolite production by directly modifying histones or transcription regulators.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Metabolic enzymes in the nucleus - PKM2",
+   "q": "Where do PKM1 and PKM2 come from, and how is PKM2 linked to tumours?",
+   "a": "Alternative splicing of PKM pre-mRNA by HNRNPA1, HNRNPA2 and PTB gives exon 10-containing PKM2 or exon 9-containing PKM1. PKM2 is induced by receptor tyrosine kinase activation and is increased in 16 cancer types, with a PKM1-to-PKM2 switch reported in glioblastoma.",
+   "kw": [
+    "PKM2",
+    "splicing"
+   ],
+   "info": "Pyruvate kinase catalyses the rate-limiting final step of glycolysis, transferring phosphate from phosphoenolpyruvate to ADP. One cited reference disputes the isoform switch during tumorigenesis.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Metabolic enzymes in the nucleus - PKM2",
+   "q": "What triggers PKM2 nuclear translocation?",
+   "a": "After EGFR or PDGFR activation (including by EGFRvIII), ERK1/2 phosphorylates PKM2 at S37; PIN1 then isomerises it from tetramer to monomer, exposing its NLS for importin alpha5.",
+   "kw": [
+    "ERK1/2",
+    "PIN1"
+   ],
+   "info": "Two phosphorylation-independent routes also exist: p300-mediated K433 acetylation prevents FBP1 binding and tetramer formation, and hypoxia-induced JMJD5 binds the intersubunit interface to block tetramerization.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Metabolic enzymes in the nucleus - PKM2",
+   "q": "How does nuclear PKM2 activate CCND1 and MYC?",
+   "a": "K433 of PKM2 binds beta-catenin phosphorylated at Y333 by SRC; the complex is recruited to the CCND1 and MYC promoters, where PKM2 phosphorylates histone H3 at T11, releasing HDAC3 and allowing H3K9 acetylation and transcription.",
+   "kw": [
+    "H3T11",
+    "beta-catenin",
+    "HDAC3"
+   ],
+   "info": "Cyclin D1 drives the G1/S transition and MYC raises glycolytic gene expression, producing the Warburg effect. One study found no PKM2 kinase activity on calf thymus histones, but yeast Pyk1 in the SESAME complex was shown to phosphorylate H3T11 and raise H3K4me3.",
+   "concl": "A metabolic enzyme can act directly as a histone code writer; nuclear PKM2 is implicated in brain tumorigenesis."
+  },
+  {
+   "type": "qa",
+   "section": "Metabolic enzymes in the nucleus - PKM2",
+   "q": "Which transcription factors does nuclear PKM2 act on besides beta-catenin?",
+   "a": "It phosphorylates STAT3 at Y705 to activate MEK5; when hydroxylated at P403 and P408 it binds HIF1alpha and enhances HIF1alpha and p300 recruitment to hypoxia response elements; it coactivates AhR and inhibits OCT4-dependent gene expression.",
+   "kw": [
+    "STAT3",
+    "HIF1alpha",
+    "OCT4"
+   ],
+   "info": "Inhibiting OCT4 targets induces differentiation of glioma spheroids. Cytosolic monomeric PKM2 also binds thyroid hormone, with unclear consequences for gene expression.",
+   "concl": "Targeting PKM2 nuclear translocation is proposed as a cancer therapy approach."
+  },
+  {
+   "type": "qa",
+   "section": "Metabolic enzymes in the nucleus - PFKFB4",
+   "q": "How does PFKFB4 regulate transcription?",
+   "a": "A kinome-wide RNAi screen showed PFKFB4 is required to activate the co-activator SRC3; PFKFB4 phosphorylates SRC3 at S857, increasing SRC3 binding to ATF4 at promoters of transketolase, AMPD1 and XDH and pushing glucose into the pentose phosphate pathway and purine synthesis.",
+   "kw": [
+    "PFKFB4",
+    "SRC3",
+    "ATF4"
+   ],
+   "info": "The SRC3-S857A mutant blunted breast tumour growth and lung metastasis in mice; PFKFB4 and phosphorylated SRC3 are elevated in ER-positive tumours and correlate with poor survival in basal subtype breast cancer. PFKFB4 normally interconverts fructose-6-phosphate and fructose-2,6-bisphosphate.",
+   "concl": "A second example, after PKM2, of a glycolytic enzyme acting as a protein kinase on the transcription machinery."
+  },
+  {
+   "type": "qa",
+   "section": "Metabolic enzymes in the nucleus - alpha-KGDH",
+   "q": "How is histone succinylation generated at promoters?",
+   "a": "In glioblastoma cells part of the alpha-KGDH complex (OGDH, DLST, DLD) enters the nucleus via the NLS in DLST, binds KAT2A at promoters and supplies succinyl-CoA locally; KAT2A then succinylates H3K79 at promoters of more than 7,000 genes.",
+   "kw": [
+    "KAT2A",
+    "succinylation",
+    "H3K79"
+   ],
+   "info": "Crystal structure: succinyl-CoA sits in a deep cleft with the succinyl moiety toward flexible loop 3, where Y645 hydrogen-bonds it and gives selectivity over acetyl-CoA. Blocking nuclear entry of alpha-KGDH or expressing KAT2A Y645A lowers gene expression, proliferation and glioma growth in mice.",
+   "concl": "High local succinyl-CoA plus high KAT2A affinity allows succinylation despite low nuclear succinyl-CoA."
+  },
+  {
+   "type": "qa",
+   "section": "Metabolic enzymes in the nucleus - fumarase",
+   "q": "What is the role of nuclear fumarase after irradiation?",
+   "a": "Fumarase translocates to the nucleus, is phosphorylated by DNA-PK and binds histone H2A.Z, accumulating at double-strand breaks; the locally made fumarate inhibits KDM2B, increasing H3K36me2 and DNA-PK accumulation for NHEJ repair and cell survival.",
+   "kw": [
+    "fumarase",
+    "DNA-PK",
+    "NHEJ"
+   ],
+   "info": "This is a feedforward loop, since DNA-PK both acts downstream of the methylation and phosphorylates fumarase. Fumarase deficiency promotes tumorigenesis partly through impaired repair and mutation accumulation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Metabolic enzymes in the nucleus - fumarase",
+   "q": "How does fumarate accumulation activate the antioxidant response?",
+   "a": "Biallelic FH inactivation accumulates fumarate, which succinylates KEAP1 and abolishes its ability to repress NRF2, activating the NRF2 antioxidant pathway.",
+   "kw": [
+    "KEAP1",
+    "NRF2",
+    "FH"
+   ],
+   "info": "Biallelic FH inactivation causes hereditary leiomyomatosis and renal cell carcinoma.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Metabolic enzymes in the nucleus - fumarase",
+   "q": "What switches chromatin-associated fumarase between two states?",
+   "a": "Under glucose deprivation AMPK phosphorylates fumarase at S75, so it binds ATF2 and its fumarate inhibits KDM2A, raising H3K36me2 and growth arrest gene expression. Under sufficient glucose, OGT O-GlcNAcylates the same S75 and ATF2 targets are suppressed.",
+   "kw": [
+    "AMPK",
+    "ATF2",
+    "O-GlcNAcylation"
+   ],
+   "info": "Fumarase O-GlcNAcylation is higher in pancreatic cancer cells than in normal pancreatic duct epithelial cells, and these cells largely resist the glucose deprivation-induced rise in fumarase phosphorylation. S75 phosphorylation is inversely correlated with OGT levels and with poor prognosis.",
+   "concl": "Links dysregulated OGT activity to a growth advantage under glucose deficiency."
+  },
+  {
+   "type": "qa",
+   "section": "Metabolic enzymes in the nucleus - FBP1",
+   "q": "What are the two tumour-suppressive functions of FBP1?",
+   "a": "Its catalytic activity inhibits glycolytic flux, limiting energy supply and growth; independently of catalysis, nuclear FBP1 binds HIF1alpha and HIF2alpha through its HIF-inhibitory domain, further suppressing glycolysis, the pentose phosphate pathway and proliferation.",
+   "kw": [
+    "FBP1",
+    "ccRCC",
+    "HIF"
+   ],
+   "info": "Pan-metabolomic profiling and metabolic gene set analysis showed FBP1 loss from the 9q22 locus occurred uniformly in 600 cases of clear cell renal cell carcinoma but not in normal kidney; low FBP1 correlated with advanced stage and poor prognosis. The nuclear function was shown in VHL-mutant cells (VHL mutated in over 90% of ccRCC).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Metabolic enzymes in the nucleus - GAPDH",
+   "q": "What is nuclear GAPDH doing at histone genes?",
+   "a": "GAPDH interacts with OCT1 and with NPAT, a cyclin E-CDK2 substrate, and is selectively recruited to the H2B promoter in S phase, where it is essential for S phase-specific HIST1H2B transcription in vivo and in vitro; NAD+ stimulates and NADH inhibits this activity.",
+   "kw": [
+    "GAPDH",
+    "HIST1H2B",
+    "OCT1"
+   ],
+   "info": "The authors note the exact role of GAPDH in transactivating this gene remains to be elucidated.",
+   "concl": "Suggests nuclear GAPDH couples histone gene expression to DNA replication."
+  },
+  {
+   "type": "qa",
+   "section": "Metabolic enzymes in the nucleus - IMPDH and GMPS",
+   "q": "What non-metabolic roles do IMPDH and GMPS have?",
+   "a": "In G2 or under replicative or oxidative stress, IMPDH enters the nucleus and acts as a transcription factor binding single-stranded CT-rich DNA independently of catalysis, repressing histone genes and E2f. GMPS forms a complex with USP7 that acts as a transcription co-repressor.",
+   "kw": [
+    "IMPDH",
+    "GMPS",
+    "USP7"
+   ],
+   "info": "IMPDH normally catalyses the rate-limiting NAD+-dependent oxidation of IMP to XMP, and GMPS aminates XMP to GMP. The GMPS-USP7 complex deubiquitylates p53 and histone H2B and silences homeotic genes via PRC1 and PRC2; in flies it binds the ecdysone receptor and represses ecdysone-inducible genes.",
+   "concl": "Two CBS-subdomain substitutions in IMPDH1 found in autosomal dominant retinitis pigmentosa impair nucleic acid binding but not enzyme activity."
+  },
+  {
+   "type": "qa",
+   "section": "Metabolic enzymes in the nucleus - MATII",
+   "q": "How does MATII act as a transcription co-repressor?",
+   "a": "MATIIalpha localises to the nucleus, interacts with Polycomb proteins, NuRD, SWI/SNF and PARP, and is recruited to the MAFK recognition element at HMOX1; its catalytic activity and partners (MATIIbeta, BAF53A, CHD4, PARP1) are required to repress HMOX1.",
+   "kw": [
+    "MATIIalpha",
+    "MAFK",
+    "HMOX1"
+   ],
+   "info": "MATI and MATIII come from MAT1A, MATII from MAT2A; MATIIalpha is the catalytic subunit, inhibited by the MATIIbeta regulatory subunit. On MATIIalpha depletion, H3K4me2 and H3K9me2 fall at HMOX1 and the gene is derepressed; exact repression mechanism is unknown. In yeast, MAT activity is part of the SESAME complex feeding SAM to the Set1 H3K4 methyltransferase complex.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Metabolic enzymes in the nucleus - ACSS2",
+   "q": "How does nuclear ACSS2 support lysosomal and autophagy genes?",
+   "a": "Metabolic stress makes AMPK phosphorylate ACSS2 at S659, exposing its NLS for importin alpha5. In the nucleus ACSS2 and TFEB bind mutually dependently at TFEB target promoters, where ACSS2 recycles HDAC-released acetate into acetyl-CoA for local H3 acetylation.",
+   "kw": [
+    "ACSS2",
+    "TFEB",
+    "autophagy"
+   ],
+   "info": "In S. cerevisiae the orthologue Acs2p is nuclear in rich media, and its loss causes global histone deacetylation and transcription inhibition, implying nuclear acetyl-CoA synthesis is rate limiting for histone acetylation. ACSS2 S659 phosphorylation correlates with aggressiveness in human astrocytoma and glioblastoma.",
+   "concl": "Local acetate recycling lets cells sustain targeted histone acetylation under nutrient stress."
+  },
+  {
+   "type": "qa",
+   "section": "Metabolic enzymes in the nucleus - ACSS2",
+   "q": "What is the role of ACSS2 in memory?",
+   "a": "In differentiating neurons and hippocampus, nuclear ACSS2 with CBP is recruited to promoters of memory-related neuronal genes to support histone acetylation and long-term memory consolidation; ACSS2 depletion in the dorsal hippocampus strongly reduced mouse performance in a novel object recognition task.",
+   "kw": [
+    "ACSS2",
+    "CBP",
+    "memory"
+   ],
+   "info": "The authors propose this pathway as a therapeutic target in age-dependent memory decline, Alzheimer disease and substance use disorders.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Metabolic enzymes in the nucleus - ACSS2",
+   "q": "How does ACSS2 act on transcription factors rather than histones?",
+   "a": "ACSS2 increases HIF2alpha acetylation, forming a HIF2alpha-CBP complex recruited to the erythropoietin (EPO) enhancer; acetate supplementation raises EPO expression and haematocrit in an ACSS2-dependent manner.",
+   "kw": [
+    "HIF2alpha",
+    "EPO",
+    "acetate"
+   ],
+   "info": "Acetate supplementation is suggested as a potential treatment for acute and chronic anaemia. ACSS2-HIF2alpha-CBP signalling is also required for tumour cell proliferation during hypoxia and low glucose.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Metabolic enzymes in the nucleus - ACLY",
+   "q": "What are the two nuclear roles of ACLY?",
+   "a": "Under abundant nutrients and oxygen its acetyl-CoA raises histone acetylation and selectively regulates glucose metabolism genes during growth factor response and adipocyte differentiation. After irradiation it accumulates in S and G2 nuclei, is phosphorylated at S455 by AKT downstream of ATM, and raises H4K16 acetylation flanking double-strand breaks.",
+   "kw": [
+    "ACLY",
+    "H4K16ac",
+    "homologous recombination"
+   ],
+   "info": "The H4K16 acetylation excludes 53BP1 and recruits BRCA1, promoting homologous recombination. ACLY lacks a canonical NLS and the mechanism of its nuclear localisation is still poorly understood.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Metabolic enzymes in the nucleus - PDC",
+   "q": "What does the pyruvate dehydrogenase complex do in the nucleus?",
+   "a": "PDC enters the nucleus after growth factor stimulation, oncogenic signalling or mitochondrial stress, apparently in complex with HSP70, and promotes H3K9 and H3K18 acetylation, retinoblastoma protein phosphorylation and expression of E2F, cyclin A and CDK2.",
+   "kw": [
+    "PDC",
+    "HSP70",
+    "H3K9ac"
+   ],
+   "info": "Nuclear PDC has also been detected at different stages of embryogenesis. In a complex with p300 and PKM2 it is recruited to enhancers of AhR target genes and acetylates H3K9.",
+   "concl": "Nuclear metabolic enzymes cooperate: PKM2 makes local pyruvate so PDC can make local acetyl-CoA for p300."
+  },
+  {
+   "type": "qa",
+   "section": "Metabolic enzymes in the nucleus - PDC",
+   "q": "What is the summary point about nuclear acetyl-CoA pools?",
+   "a": "Distinct nuclear pools of ACSS2, ACLY and PDC regulate not only global histone acetylation but also local acetylation and the expression of specific genes, tuning the cellular response to nutrients, extracellular cues and stress.",
+   "kw": [
+    "acetyl-CoA",
+    "local acetylation"
+   ],
+   "info": "This production is controlled by stimuli, post-translational modifications of the enzymes, and dynamic nuclear localisation and chromatin recruitment in complex with different transcription co-regulators.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Conclusions and perspective",
+   "q": "What two classes of mechanism does the review conclude with?",
+   "a": "Metabolic products such as acyl-CoAs, SAM, fumarate, succinate, 2-HG, NAD+, NAM and ketone bodies act as substrates or as regulators of DNA- and histone-modifying enzymes; and metabolic enzymes have non-metabolic functions, acting as protein kinases on histones and transcription machinery or forming complexes with transcription factors and histone writers, readers and erasers.",
+   "kw": [],
+   "info": "The authors expect more nucleus-functioning metabolic enzymes to be discovered.",
+   "concl": "Enzymatic activity and subcellular localisation of metabolic enzymes change immediately in response to nutrients, growth factors, cytokines and other stimuli."
+  },
+  {
+   "type": "qa",
+   "section": "Conclusions and perspective",
+   "q": "Why are nuclear functions of metabolic enzymes attractive drug targets?",
+   "a": "Because the aberrant metabolism-gene expression crosstalk drives tumour development, and structural work on the binding and modification of nuclear substrates could allow interventions that hit the nuclear activity without disturbing the enzymes' primary metabolic reactions.",
+   "kw": [
+    "therapeutic target"
+   ],
+   "info": "Examples summarised: RTK-driven nuclear PKM2, the alpha-KGDH-KAT2A succinyltransferase complex, local acetyl-CoA from ACSS2 and ACLY, and the several fumarase-related mechanisms.",
+   "concl": "Selective targeting of nuclear rather than cytosolic or mitochondrial activity is the proposed strategy."
+  },
+  {
+   "type": "note",
+   "section": "Metabolic enzymes in the nucleus - PKM2",
+   "text": "The protein kinase activity of PKM2 is contested: one study found none on calf thymus histones in PKM2-deficient fibroblast extracts, while the yeast Pyk1 and SESAME work supports it. Worth checking what the current evidence looks like before citing H3T11 phosphorylation."
+  },
+  {
+   "type": "note",
+   "section": "Metabolic enzymes in the nucleus",
+   "text": "Most nuclear enzyme examples here come from cancer cell lines (glioblastoma, ccRCC, breast, pancreatic). It would be interesting to see whether local metabolite generation at promoters also shapes developmental or environment-responsive gene regulation in fish, for example under hypoxia or starvation in cavefish."
+  },
+  {
+   "type": "note",
+   "section": "Metabolites in chromatin modification",
+   "text": "Reference 117 (Nagaraj et al., Cell 2017) on nuclear localisation of mitochondrial TCA enzymes during mammalian zygotic genome activation is only mentioned in passing, but could be directly relevant to early embryo chromatin work."
+  }
+ ]
+}

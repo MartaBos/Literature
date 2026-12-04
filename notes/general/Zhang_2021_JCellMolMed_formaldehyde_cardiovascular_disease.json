@@ -1,0 +1,705 @@
+{
+ "id": "Zhang_2021",
+ "title": "The cellular function and molecular mechanism of formaldehyde in cardiovascular disease and heart development",
+ "link": "https://doi.org/10.1111/jcmm.16602",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/general/Zhang_2021_JCellMolMed_formaldehyde_cardiovascular_disease.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is this paper?",
+   "a": "A review of the cellular functions and molecular mechanisms by which formaldehyde contributes to cardiovascular disease (CVD) and abnormal heart development.",
+   "kw": [
+    "formaldehyde",
+    "CVD",
+    "review"
+   ],
+   "info": "Published in J Cell Mol Med 2021, 25:5358-5371.",
+   "concl": "The cardiovascular system and the stages of heart development are both susceptible to formaldehyde toxicity."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "How is endogenous formaldehyde mainly produced according to the abstract?",
+   "a": "Mainly through the oxidative deamination of methylamine catalysed by semicarbazide-sensitive amine oxidase (SSAO); formaldehyde is ubiquitous in human body fluids, tissues and cells.",
+   "kw": [
+    "SSAO",
+    "methylamine"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "Which cell types are singled out as especially vulnerable?",
+   "a": "Vascular endothelial cells and smooth muscle cells, because they are rich in the formaldehyde-producing enzyme SSAO and are easily damaged by the resulting cytotoxicity.",
+   "kw": [
+    "endothelial cells",
+    "VSMCs"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "Which heart diseases are linked to formaldehyde exposure?",
+   "a": "Arrhythmia, myocardial infarction (MI), heart failure (HF) and atherosclerosis (AS).",
+   "kw": [
+    "arrhythmia",
+    "myocardial infarction",
+    "atherosclerosis"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is the species difference mentioned for embryos?",
+   "a": "The ability of mouse embryos to clear formaldehyde is far lower than that of rat embryos, so formaldehyde accumulates more readily in mouse embryos.",
+   "kw": [
+    "mouse embryo",
+    "rat embryo"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What are the normal concentrations of formaldehyde in the body?",
+   "a": "Formaldehyde in cells can reach 0.2-0.5 mM, and the content in the blood of healthy individuals is 0.05-0.1 mM.",
+   "kw": [],
+   "info": "Low physiological levels are maintained by physiological and metabolic clearance mechanisms even though formaldehyde comes from both endogenous and exogenous sources.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How is formaldehyde classified by IARC?",
+   "a": "The International Agency for Research on Cancer classifies formaldehyde as a known human carcinogen.",
+   "kw": [
+    "IARC",
+    "carcinogen"
+   ],
+   "info": "High-dose exposure risks poisoning; prolonged exposure risks cancer.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Besides cancer, which non-cardiac diseases is formaldehyde implicated in?",
+   "a": "Neurodegenerative conditions such as ageing and Alzheimer's disease, plus CVD including atherosclerosis, arrhythmia and stroke.",
+   "kw": [
+    "Alzheimer's disease"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why is exposure during the first trimester of pregnancy a particular concern?",
+   "a": "Exposure during the first trimester can harm the developing foetus, increasing the likelihood of foetal heart malformations and of defects leading to spontaneous abortion.",
+   "kw": [
+    "first trimester"
+   ],
+   "info": "The Danish National Birth Cohort (DNBC) linked congenital abnormalities in the general population to non-occupational exposure to paint and smoke in the first trimester.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What cumulative outcomes are attributed to formaldehyde exposure through pregnancy?",
+   "a": "Congenital abnormalities such as congenital heart disease, limb defects, gastrointestinal obstruction and cleft lip and/or palate, as well as foetal death and low birth weight.",
+   "kw": [
+    "congenital heart disease"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Sources of formaldehyde - endogenous",
+   "q": "Which mitochondrial enzymes generate formaldehyde?",
+   "a": "Serine hydroxymethyltransferase 1 and 2 act in the mitochondria as a common mechanism of formaldehyde generation.",
+   "kw": [
+    "SHMT1",
+    "SHMT2"
+   ],
+   "info": "Serine oxidation by myeloperoxidase-derived oxidants after cardiac ischaemia-reperfusion (I/R) injury is another potential source.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Sources of formaldehyde - endogenous",
+   "q": "How do demethylation reactions produce formaldehyde?",
+   "a": "Demethylation of DNA and histones catalysed by DNA methyltransferases (DNMTs) and lysine (K) demethylases (KDM) releases formaldehyde; FTO proteins also release it when demethylating 3-methylamine in single-stranded DNA.",
+   "kw": [
+    "DNMT",
+    "KDM",
+    "FTO"
+   ],
+   "info": "This is the link between formaldehyde and epigenetic turnover highlighted in Table 1.",
+   "concl": "Chromatin demethylation is itself an endogenous formaldehyde source."
+  },
+  {
+   "type": "qa",
+   "section": "Sources of formaldehyde - endogenous",
+   "q": "What is SSAO and where is it found?",
+   "a": "SSAO is a collective term for semicarbazide-sensitive amine oxidases containing Cu2+ with a post-translationally modified tyrosine; it exists in soluble form in circulating blood and in membrane-bound form mainly in vascular endothelial cells and smooth muscle cells.",
+   "kw": [
+    "SSAO",
+    "Cu2+"
+   ],
+   "info": "The paper describes creatine metabolism producing SSAO via oxidative deamination while generating H2O2 and ammonia (the wording here is confusing: elsewhere SSAO is the enzyme, not a product).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Sources of formaldehyde - endogenous",
+   "q": "What is VAP-1?",
+   "a": "Membrane-bound SSAO on the vascular endothelial cell surface is termed vascular adhesion protein-1 (VAP-1), a lymphocyte adhesion receptor whose cell surface expression increases during inflammatory reactions.",
+   "kw": [
+    "VAP-1"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Sources of formaldehyde - endogenous",
+   "q": "When is serum SSAO elevated?",
+   "a": "Serum SSAO is relatively stable in healthy adults but is elevated in pathological states such as congestive heart failure and type 1 and type 2 diabetes mellitus (T1DM, T2DM).",
+   "kw": [
+    "SSAO"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Sources of formaldehyde - endogenous",
+   "q": "How does one-carbon metabolism make formaldehyde?",
+   "a": "Folate-mediated one-carbon metabolism, tied to the participation of methionine in the homocysteine cycle, generates formaldehyde; N5-methyltetrahydrofolate supplies the methyl group for methionine synthesis and widespread methylation reactions.",
+   "kw": [
+    "one-carbon metabolism",
+    "homocysteine"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Sources of formaldehyde - exogenous",
+   "q": "What are the dietary sources of exogenous formaldehyde?",
+   "a": "Fruits, vegetables, meat and alcoholic beverages; the sweetener aspartame (FDA-approved in 1981) became a main dietary source, and pectin from fresh fruit and vegetables is demethylated by pectin methylsterolase, raising blood methanol and hence formaldehyde.",
+   "kw": [
+    "aspartame",
+    "pectin"
+   ],
+   "info": "Pectin resists gastrointestinal enzymes and is fermented by intestinal flora in the large intestine.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Sources of formaldehyde - exogenous",
+   "q": "What are the main airborne anthropogenic sources?",
+   "a": "Burning charcoal, motor vehicle exhaust, cigarette smoke, incineration plants, power plants and oil refineries, plus antiseptic liquids, plywood adhesives and construction materials.",
+   "kw": [],
+   "info": "Formaldehyde can enter via inhalation, ingestion or skin absorption.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde metabolism",
+   "q": "How is formaldehyde detoxified in cells?",
+   "a": "It combines with tetrahydrofolate (THF) to form 5,10-methyl THF entering the one-carbon cycle; in the cytoplasm ADH1 uses formaldehyde as a substrate, and ADH5 class III chi polypeptide (formaldehyde dehydrogenase, FDH) oxidizes S-hydroxymethyl glutathione to S-formyl glutathione.",
+   "kw": [
+    "ADH5",
+    "THF",
+    "FDH"
+   ],
+   "info": "S-formyl glutathione hydrolase then releases reduced glutathione and formic acid.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde metabolism",
+   "q": "How is formaldehyde finally excreted?",
+   "a": "It is usually converted into carbon dioxide via the 1C cycle and expelled from the lungs, or oxidized to formic acid and discharged in urine.",
+   "kw": [],
+   "info": "Metabolism is rapid in liver and other cells, but production is also rapid, so a metabolic steady state is maintained.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde and CVD - arrhythmia",
+   "q": "What causes arrhythmia and why are cardiomyocytes vulnerable?",
+   "a": "Arrhythmia arises from abnormal electrical signalling within or outside the sinus node (SN), causing slow conduction, block or abnormal pathways; cardiomyocytes, as excitable conducting and contracting cells, are extremely sensitive to formaldehyde toxicity.",
+   "kw": [
+    "sinus node"
+   ],
+   "info": "High formaldehyde concentrations in experimental models cause arrhythmia and negative inotropy.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde and CVD - arrhythmia",
+   "q": "How is formaldehyde used experimentally to induce sick sinus syndrome (SSS)?",
+   "a": "Applying formaldehyde directly to the sinus node with a cotton swab, or infiltrating it around the sinoatrial node by syringe, prolongs sinoatrial node conduction and recovery times.",
+   "kw": [
+    "SSS",
+    "sinoatrial node"
+   ],
+   "info": "With rapid atrial stimulation the atrial effective refractory period (ERP) is further reduced and the duration and induction speed of atrial fibrillation increase; heart rate drops, the wave disappears and sinus arrest can occur.",
+   "concl": "Formaldehyde applied to the SN is an established animal model of sinus node dysfunction."
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde and CVD - arrhythmia",
+   "q": "Which interventions reverse formaldehyde-induced sinus node damage?",
+   "a": "Racemic higenamine from aconite resolves formaldehyde-induced SSS and improves SN blood supply; racemic histamine repolarizes the K+ current by promoting Ca2+ and Na+ influx, shortening sinus node cycle length (SCL), SN recovery time and total sinoatrial conduction time (TSACT).",
+   "kw": [
+    "higenamine",
+    "TSACT"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde and CVD - arrhythmia",
+   "q": "What two cell- and gene-based approaches were reported for formaldehyde-induced SN dysfunction?",
+   "a": "A tissue-engineered cardiac pacemaker (TECP) of cardiac progenitor cells plus endothelial progenitor cells implanted into rat hearts worked via PI3K/Akt-VEGF/VEGFR vascularization; lentiviral siRNA knockdown of the potassium inwardly rectifying channel Kir3.1 in the sinoatrial node improved formaldehyde-induced sinus bradycardia and raised heart rate in mice.",
+   "kw": [
+    "TECP",
+    "Kir3.1",
+    "siRNA"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde and CVD - arrhythmia",
+   "q": "What happens if formaldehyde is injected into the atrioventricular node?",
+   "a": "It causes complete atrioventricular block and spontaneous ventricular arrhythmias; continued stimulation of the right or left stellate ganglion then produces ventricular tachycardia and even ventricular fibrillation in epicardium and endocardium.",
+   "kw": [
+    "atrioventricular block"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde and CVD - arrhythmia",
+   "q": "What is the nasopharyngeal reflex caused by inhaled formaldehyde vapour?",
+   "a": "Formaldehyde vapour stimulates trigeminal afferents in the nasal mucosa, giving vagally mediated bradycardia and sympathetically mediated vasoconstriction in coronary and internal carotid arteries, with suppressed P wave, prolonged QT and non-sustained polymorphic ventricular tachycardia.",
+   "kw": [
+    "nasopharyngeal reflex",
+    "QT interval"
+   ],
+   "info": "Methylscopolamine prevents the P-wave and RT interval changes; propranolol eliminates the ventricular arrhythmia, confirming sympathetic mediation. Overall the response involves vago-sympathetic co-activation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde and CVD - arrhythmia",
+   "q": "What did foetal sheep experiments show?",
+   "a": "Injecting formaldehyde into the HIS bundle produced complete heart block, bradycardia and a sharp drop in cardiac output; atrial pacing restored only 80% of the pre-induction cardiac output.",
+   "kw": [
+    "foetal sheep",
+    "heart block"
+   ],
+   "info": "Formaldehyde-induced foetal arrhythmias led to decompensation, HF and systolic disorders more readily than adult arrhythmias of similar origin.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde and CVD - myocardial infarction",
+   "q": "How does myeloperoxidase (MPO) link inflammation after MI to formaldehyde?",
+   "a": "MPO released by activated neutrophils in infarcted myocardium oxidizes common alpha-amino acids into cytotoxic aldehydes; glycine yields formaldehyde and threonine yields acrolein.",
+   "kw": [
+    "MPO",
+    "acrolein"
+   ],
+   "info": "MPO oxidation had no significant effect on infarct size but increased left ventricular dilation and worsened cardiac function.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde and CVD - myocardial infarction",
+   "q": "Can inhibiting SSAO protect the infarcted heart?",
+   "a": "Yes; highly selective inhibitors such as hydralazine (HYD) or 2-bromoethylamine (2-BEA) inhibit SSAO and endogenous formaldehyde production, reducing vascular hypoxia damage and infarct size.",
+   "kw": [
+    "hydralazine",
+    "2-BEA"
+   ],
+   "info": "SSAO/VAP1 on endothelial cells and leukocytes is also essential for leukocyte rolling and adhesion in the extravasation cascade.",
+   "concl": "Inhibiting SSAO and endogenous formaldehyde can reduce MI and protect heart function."
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde and CVD - myocardial infarction",
+   "q": "In what sense is formaldehyde a gender-specific aldehyde?",
+   "a": "Female hearts have more free formaldehyde at baseline than male hearts, and the S-nitrosoglutathione reductase (GSNO-R) that regulates formaldehyde also shows sex differences, with higher GSNO-R activity in the female heart possibly regulated by oestrogen.",
+   "kw": [
+    "GSNO-R",
+    "sex differences"
+   ],
+   "info": "GSNO-R acts as formaldehyde dehydrogenase on S-hydroxymethyl glutathione and converts formaldehyde to formate for one-carbon metabolism and nucleotide synthesis.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde and CVD - myocardial infarction",
+   "q": "What does GSNO-R inhibition or deletion do in ischaemia-reperfusion injury?",
+   "a": "It reduces functional recovery in females after I/R injury and increases infarct size, while male hearts show improved function.",
+   "kw": [
+    "I/R injury"
+   ],
+   "info": "",
+   "concl": "Formaldehyde is a new active substance in I/R injury whose sex-dependent levels are regulated by GSNO-R."
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde and CVD - heart failure",
+   "q": "What is the prognostic value of plasma SSAO in heart failure?",
+   "a": "Plasma SSAO is elevated in congestive HF and rises with severity; in a 5-year follow-up of 372 patients, higher plasma SSAO activity meant higher risk of death, making it an independent indicator of survival with a risk ratio of 1.5.",
+   "kw": [
+    "SSAO",
+    "heart failure"
+   ],
+   "info": "The increase is even more pronounced when diabetes mellitus is also present, suggesting an additive effect of the two diseases.",
+   "concl": "Plasma SSAO is a significant independent prognostic marker for mortality in HF."
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde and CVD - atherosclerosis",
+   "q": "What evidence links SSAO-derived formaldehyde to atherosclerosis?",
+   "a": "SSAO is very active in rat aorta and human umbilical artery homogenates and metabolizes methylamine to formaldehyde (shown with a specific SSAO inhibitor and HPLC); in AS-susceptible mice increased methylamine deamination significantly increased formaldehyde production.",
+   "kw": [
+    "methylamine",
+    "HPLC"
+   ],
+   "info": "Elevated methylamine in pathological states, or extra formaldehyde from exogenous sources, may raise SSAO activity and formaldehyde levels in tissues.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde and CVD - atherosclerosis",
+   "q": "Why are formaldehyde-induced crosslinks harmful in vessels?",
+   "a": "Formaldehyde induces protein-protein and DNA-protein crosslinks (DPCs); crosslinking long-lasting proteins such as those in vascular basal membranes forms irreversible adducts, and SSAO-derived formaldehyde may contribute to amyloid and vascular plaque formation.",
+   "kw": [
+    "DPC",
+    "crosslink"
+   ],
+   "info": "Crosslinking-mediated vascular sclerosis causes endothelial damage and is a potential AS risk factor.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde and CVD - atherosclerosis",
+   "q": "How does cigarette smoke fit in?",
+   "a": "Cigarette smoke contains reactive aldehydes (formaldehyde, acetaldehyde, acrolein) that may inactivate lecithin cholesterol acyltransferase (LCAT) by reacting with its active free cysteine sulfhydryl group, weakening HDL-mediated reverse cholesterol transport and promoting AS.",
+   "kw": [
+    "LCAT",
+    "HDL"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde and CVD - atherosclerosis",
+   "q": "What are the dose-dependent effects of formaldehyde on endothelial cells?",
+   "a": "0.1 mM enhances endothelial cell proliferation and reduces apoptosis; 1.0 mM enhances apoptosis and moderately reduces mitosis; 10.0 mM causes strong endothelial cell damage.",
+   "kw": [
+    "dose-response"
+   ],
+   "info": "Methylamine itself is relatively nontoxic to human umbilical vein and bovine pulmonary artery endothelial cells; it is the SSAO-generated formaldehyde that is highly cytotoxic. The selective SSAO inhibitor MDL-72974A protects endothelial cells.",
+   "concl": "Formaldehyde effects on endothelium are strongly concentration-dependent, from proliferative to destructive."
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde and CVD - atherosclerosis",
+   "q": "What is the chemistry of formaldehyde-protein crosslinking?",
+   "a": "Formaldehyde reacts with free amino, amide or imidazole groups of amino acids, notably the epsilon-amino group of lysine, forming a Schiff base that matures into a stable methylene bridge; with amide groups it forms unstable Schiff bases and hydroxymethyl groups.",
+   "kw": [
+    "Schiff base",
+    "lysine"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde and CVD - atherosclerosis",
+   "q": "Why do DNA-protein crosslinks matter for gene regulation?",
+   "a": "DPC formation changes DNA conformation and function; nucleoproteins crosslinked to DNA are needed for DNA conformation, replication and transcriptional regulation, and DPCs arising during replication exceed repair capacity, leading to abnormal expression of important genes.",
+   "kw": [
+    "DPC",
+    "transcriptional regulation"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde and CVD - atherosclerosis",
+   "q": "What did the DPC assay in rat aortic endothelial cells show?",
+   "a": "Using a K+/SDS precipitation assay, DPC formation increased in a concentration-dependent manner with 0.01-2 mM formaldehyde, and time-dependently at 0.05-0.1 mM.",
+   "kw": [
+    "K+/SDS precipitation"
+   ],
+   "info": "This suggests prolonged exposure to low-concentration formaldehyde contributes to endothelial damage during ageing.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde and CVD - atherosclerosis",
+   "q": "How does stress connect to endogenous formaldehyde?",
+   "a": "Stress increases epinephrine release, which monoamine oxidase deaminates to methylamine; the resulting formaldehyde and irreversible crosslinking adducts damage endothelium and can lead to vascular disease such as AS.",
+   "kw": [
+    "epinephrine",
+    "monoamine oxidase"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde and CVD - atherosclerosis",
+   "q": "How do vascular smooth muscle cells (VSMCs) differ from endothelial cells here?",
+   "a": "VAP-1 on VSMCs does not bind lymphocytes and sits on the plasma membrane; unlike endothelial cells (which depend on circulating serum SSAO), VSMCs have their own SSAO activity regardless of serum exposure.",
+   "kw": [
+    "VSMC",
+    "VAP-1"
+   ],
+   "info": "Rat VSMCs deaminate methylamine to formaldehyde but are relatively resistant, with cytotoxicity only at high methylamine (LC50 of 0.1 M); co-incubation of soluble SSAO plus methylamine in bovine serum is clearly toxic to human aortic smooth muscle cells.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde and CVD - stroke",
+   "q": "Is plasma SSAO linked to stroke?",
+   "a": "No; in 68 patients with stroke from cerebral thrombosis or cerebral infarction, plasma SSAO activity did not differ significantly from healthy individuals, so soluble plasma SSAO probably does not play a major role in causing stroke.",
+   "kw": [
+    "stroke",
+    "SSAO"
+   ],
+   "info": "By contrast, a case report describes increased anticardiolipin antibodies and stroke risk in chemical workers handling urea-formaldehyde resin (the furax process) for 20 years, possibly via inflammation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde and diabetes complications",
+   "q": "What is the relation between SSAO activity and diabetes?",
+   "a": "Serum SSAO measured by radio-enzymatic assay is significantly increased in T1DM and T2DM versus controls, and is higher in T2DM with AS than T2DM without AS; it correlates with AS risk factors such as obesity, total cholesterol, blood pressure and blood sugar.",
+   "kw": [
+    "T1DM",
+    "T2DM",
+    "radio-enzymatic assay"
+   ],
+   "info": "Increased SSAO raises cytotoxic metabolites (formaldehyde, H2O2) that damage endothelial cells and accelerate AS. Upregulation may be driven by increased substrate concentration.",
+   "concl": "Serum SSAO activity may be a predictive indicator of diabetes mellitus and early atherosclerosis."
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde and diabetes complications",
+   "q": "Why can creatine supplementation be a problem in T2DM?",
+   "a": "Creatine supplementation with exercise is used to lower blood sugar, but excess creatine yields methylamine, which SSAO deaminates to cytotoxic formaldehyde and H2O2, potentially causing diabetes complications such as CVD and stroke.",
+   "kw": [
+    "creatine"
+   ],
+   "info": "Caffeine, an antioxidant acting at the imidazoline binding inhibition site of SSAO, may balance SSAO activity; vitamin D lowers MAO-A and some MAO inhibitors suppress SSAO, so vitamin D plus creatine is speculated to be promising, though the authors note there is no evidence yet.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde and heart development",
+   "q": "Why is research on formaldehyde exposure in pregnancy limited?",
+   "a": "Because it is difficult to directly measure the level of long-term formaldehyde exposure.",
+   "kw": [],
+   "info": "Exposure in pregnancy is associated with spontaneous abortion, premature delivery, low birth weight, congenital malformations and other structural abnormalities.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde and heart development",
+   "q": "What did the Chinese miscarriage case-control study find?",
+   "a": "118 women diagnosed with miscarriage had significantly higher plasma formaldehyde than 191 women who delivered at term, and increased plasma formaldehyde was an independent risk factor for miscarriage.",
+   "kw": [
+    "miscarriage"
+   ],
+   "info": "Formaldehyde reaches the foetus via placental circulation after maternal skin absorption, inhalation or ingestion, and accumulates in foetal organs because foetal clearance is slower than maternal.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde and heart development",
+   "q": "What is the quantified risk of congenital heart malformation from ambient formaldehyde?",
+   "a": "Residential exposure to ambient formaldehyde above 2.42 microg/m3 tended to increase the risk of congenital heart malformations by 24% (OR = 1.24; 95% CI 0.81-2.07).",
+   "kw": [
+    "congenital heart malformation",
+    "odds ratio"
+   ],
+   "info": "The confidence interval crosses 1, so the association is only a trend. Pregnant women also spend more time indoors and their minute ventilation increases.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde and heart development",
+   "q": "What do the birth cohort studies on house renovation show?",
+   "a": "A nationwide Japanese birth cohort reported 1.1% prevalence of congenital heart disease among pregnant women exposed to house renovation, formaldehyde and organic solvents; a Chinese study found renovation or moving into newly renovated houses increased risk of certain CHDs.",
+   "kw": [
+    "house renovation",
+    "CHD"
+   ],
+   "info": "House renovation is the main form of non-occupational exposure for this group. Maternal exposure to organic dyes, varnishes or paints increases the risk of cone septal defects.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde and heart development",
+   "q": "Why are mouse embryos more sensitive than rat embryos?",
+   "a": "ADH1, ADH3 and catalase metabolize methanol into formaldehyde and formic acid, and the activity of these enzymes in mouse embryos during most heart development stages is lower than in rat embryos, so mouse embryos remove formaldehyde more slowly.",
+   "kw": [
+    "ADH1",
+    "ADH3",
+    "catalase"
+   ],
+   "info": "",
+   "concl": "Species differences in clearance enzymes determine embryonic susceptibility to formaldehyde-induced cardiac dysplasia."
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde and heart development",
+   "q": "What is the proposed oxidative-stress mechanism in offspring hearts?",
+   "a": "High-dose formaldehyde during mouse pregnancy induces oxidative stress and cardiomyocyte apoptosis in dams and offspring; formaldehyde decreases superoxide dismutase (SOD) activity and increases malondialdehyde (MDA), a sign of lipid peroxidation.",
+   "kw": [
+    "ROS",
+    "SOD",
+    "MDA"
+   ],
+   "info": "Excess ROS or low antioxidant levels damage DNA, proteins and lipids, so the underlying toxicity may act through DNA, chromatin and cell damage such as apoptosis.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Formaldehyde and heart development",
+   "q": "Which supplement reversed the effect in pregnant mice?",
+   "a": "Vitamin E supplementation during pregnancy reversed the systemic and cardiomyocyte toxicity induced by formaldehyde.",
+   "kw": [
+    "vitamin E"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Diagnosis and treatment",
+   "q": "What makes formaldehyde or SSAO attractive as a biomarker?",
+   "a": "Plasma SSAO rises with HF severity, so endogenous formaldehyde concentration may serve as a biomarker of HF severity and survival; measuring formaldehyde in air and in pregnant women's plasma could flag abnormal foetal heart development early.",
+   "kw": [
+    "biomarker"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Diagnosis and treatment",
+   "q": "What direct exposure experiments support cardiovascular toxicity?",
+   "a": "A 90-minute exposure at 197 plus/minus 79 ppb in healthy young women adversely affected vascular function, and intravenous infusion of 3.7% formaldehyde at 10 microlitres (3.7 mg)/kg/min in normal and hypertrophic rat hearts caused acute HF, especially in hypertrophic hearts.",
+   "kw": [
+    "vascular function"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Diagnosis and treatment",
+   "q": "What is the key confounding problem the authors raise?",
+   "a": "When hyperlipidaemia, obesity, diabetes, hypertension and other stresses are present, it cannot be determined whether formaldehyde is the main factor causing CVD or abnormal heart development.",
+   "kw": [
+    "confounding"
+   ],
+   "info": "The authors therefore call for more investigation of the molecular mechanisms and physiological significance of formaldehyde.",
+   "concl": "Causality between formaldehyde and CVD is not established in the presence of other risk factors."
+  },
+  {
+   "type": "qa",
+   "section": "Conclusion and future perspectives",
+   "q": "What is the authors' overall mechanistic conclusion?",
+   "a": "Endogenous formaldehyde interacts with nucleic acids and proteins to form irreversible crosslinked complexes that alter protein and gene structure and function, causing vascular, pathological and myocardial damage and contributing to CVD.",
+   "kw": [
+    "crosslink"
+   ],
+   "info": "Long-term maternal exposure to relatively high formaldehyde can cause foetal cardiac dysplasia such as conical neck defects and abnormal venous return.",
+   "concl": "Formaldehyde acts on the cardiovascular system mainly through irreversible crosslinking of nucleic acids and proteins."
+  },
+  {
+   "type": "qa",
+   "section": "Conclusion and future perspectives",
+   "q": "Which gene markers of formaldehyde exposure are listed?",
+   "a": "BHLHB2, CyclinL1 (CCNL1), cutaneous T-cell lymphoma-associated tumour antigen SE20-4, tribbles pseudokinase 1 (C8FW), polo-like kinase-2 (PLK2) and SGK were upregulated in human tracheal fibroblasts exposed to formaldehyde.",
+   "kw": [
+    "BHLHB2",
+    "PLK2",
+    "SGK"
+   ],
+   "info": "Proteomic work also found epigenetic effects, namely histone H3 phosphorylation. No toxicogenomic or proteomic studies of formaldehyde exist for CVD and heart development.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Conclusion and future perspectives",
+   "q": "What is FAsor?",
+   "a": "A genetically encoded, reaction-based formaldehyde sensor developed by Rongfeng Zhu that allows formaldehyde to be visualized in living systems including mammalian cells and mouse brain tissue.",
+   "kw": [
+    "FAsor",
+    "biosensor"
+   ],
+   "info": "Using FAsor they found formaldehyde induces transcriptional activation of HxlR through a helical crosslinking reaction. Real-time spatio-temporal measurement of formaldehyde in living cells has been methodologically difficult, which is why physiological roles are barely deciphered.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Conclusion and future perspectives",
+   "q": "What is known about formaldehyde and microRNAs?",
+   "a": "Inhaled formaldehyde disrupts miRNA profiles in nonhuman primate nasal epithelium, with the largest increase in miR-125b and the largest decrease in miR-142-3p, both predicted to affect apoptotic signal transduction; in human lung cells gaseous formaldehyde significantly downregulated 89 miRNAs.",
+   "kw": [
+    "miR-125b",
+    "miR-142-3p",
+    "ncRNA"
+   ],
+   "info": "A genome-wide study across rat nasal respiratory epithelium, circulating white blood cells and bone marrow indicated the inflammatory signal originates in the nose and may drive the WBC effect. The altered lung miRNAs relate to cancer, inflammatory response and endocrine regulation pathways.",
+   "concl": "Formaldehyde may act partly via ncRNA regulation, but ncRNA research in CVD and heart development is still insufficient."
+  },
+  {
+   "type": "note",
+   "section": "Conclusion and future perspectives",
+   "text": "ROS can trigger cardiomyocyte apoptosis and pyroptosis, but whether these processes are actually involved in formaldehyde-induced abnormal heart development has not been confirmed - an open mechanistic gap."
+  },
+  {
+   "type": "note",
+   "section": "Formaldehyde and CVD - myocardial infarction",
+   "text": "The review states the studies did not compare whether MPO-generated formaldehyde or oxidants such as superoxide/hydrogen peroxide is more harmful after MI; worth checking the Vasilyev 2005 Circulation paper directly."
+  },
+  {
+   "type": "note",
+   "section": "Sources of formaldehyde - endogenous",
+   "text": "Demethylation by DNMTs, KDMs and FTO as an endogenous formaldehyde source is the most relevant angle for regulatory genomics - chromatin turnover itself generates a crosslinking agent. The review only cites this in passing."
+  }
+ ]
+}

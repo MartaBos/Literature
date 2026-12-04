@@ -1,0 +1,430 @@
+{
+ "id": "Cammalleri_2021",
+ "title": "Occupational scenarios and exposure assessment to formaldehyde: A systematic review",
+ "link": "https://doi.org/10.1111/ina.12949",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/general/Cammalleri_2021_IndoorAir_formaldehyde_occupational_exposure.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What were the three objectives of this systematic review?",
+   "a": "To identify the work sectors at risk of formaldehyde exposure, to look at the procedures used to assess occupational exposure, and to evaluate the exposure levels reported in the different settings.",
+   "kw": [
+    "formaldehyde",
+    "occupational exposure"
+   ],
+   "info": "Literature published from January 1, 2004 to September 30, 2019.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "Which work settings had the highest airborne formaldehyde levels?",
+   "a": "Gross anatomy and pathology laboratories, hairdressing salons, and some production settings: wooden furniture factories, dairy facilities and fish hatcheries.",
+   "kw": [
+    "exposure levels"
+   ],
+   "info": "Across all studies, levels ranged from not detectable to a few mg/m3.",
+   "concl": "In almost all scenarios, airborne formaldehyde was higher than outdoor levels, so exposure should be eliminated or reduced when formaldehyde cannot be removed or substituted."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is formaldehyde physically, and where does it occur naturally?",
+   "a": "At room temperature and normal pressure it is a colourless, pungent, irritating gas that is very volatile and highly soluble in water. It occurs naturally in many living systems, in the environment, in some foods, and in mammals, including humans, as a product of oxidative metabolism.",
+   "kw": [
+    "formaldehyde"
+   ],
+   "info": "In the troposphere it forms when hydrocarbons are oxidised. However, the main sources of human exposure are man-made.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What are the main man-made sources of indoor formaldehyde?",
+   "a": "Products that contain and release it, such as insulating materials, resins, glues, chipboard, plywood and fabrics. It also comes from combustion, active and passive smoking of tobacco and e-cigarettes, and cooking, especially frying.",
+   "kw": [
+    "indoor sources"
+   ],
+   "info": "It is widely used in production processes and in sanitary applications because of its broad-spectrum microbicide activity.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which three occupational scenarios did IARC identify as giving formaldehyde levels well above background?",
+   "a": "Producing formaldehyde or its solutions, producing or using products that contain formaldehyde, and burning products that generate formaldehyde.",
+   "kw": [
+    "IARC"
+   ],
+   "info": "High-risk groups listed include industrial workers (resins, plastics, wood products, textiles), staff of gross anatomy and pathology labs, veterinarians, embalmers, breeders, carpenters, industrial launderers, firefighters, beauticians and print-room workers.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How has formaldehyde's carcinogen classification changed over time?",
+   "a": "In 2004, IARC classified it as a Group 1 carcinogen, with sufficient evidence for nasopharyngeal carcinoma and later for leukaemia. In 2011, the US NTP 12th Report on Carcinogens changed it to 'known to be a human carcinogen'. The European Commission then reclassified it as carcinogen category 1B and mutagen category 2.",
+   "kw": [
+    "IARC Group 1",
+    "Carc. 1B",
+    "Muta. 2"
+   ],
+   "info": "After the EC reclassification, the labelling regulation EC No. 1272/2008 was amended.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which hazard statements now apply to formaldehyde (Table 1)?",
+   "a": "H350 (may cause cancer by inhalation, Carc. 1B), H341 (suspected of causing genetic defects, Muta. 2), H301, H311 and H331 (toxic if swallowed, in contact with skin, or inhaled, Acute Tox. 3), H314 (severe skin burns and eye damage, Skin Corr. 1B) and H317 (allergic skin reaction, Skin Sens. 1).",
+   "kw": [
+    "hazard statements",
+    "CLP"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What did the carcinogen classification change for risk management at work?",
+   "a": "Risk assessment had to change from a standard chemical risk assessment to a carcinogen risk assessment. Employers must first try to replace formaldehyde with a non-carcinogenic substance. If that is not technically possible, often because of cost-benefit limits, they must reduce exposure.",
+   "kw": [
+    "risk assessment",
+    "substitution"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How is occupational formaldehyde exposure usually measured?",
+   "a": "With active or passive sampling at fixed positions (environmental sampling) and/or with personal samplers worn by workers. Air is drawn through sorbent tubes containing 2,4-dinitrophenylhydrazine (DNPH) or 2-(hydroxymethyl)piperidine as the derivatising agent, with a built-in ozone scrubber. The samples are then quantified by HPLC-MS/MS or GC-MS, which can detect ng/m3 levels.",
+   "kw": [
+    "2,4-DNPH",
+    "HPLC",
+    "GC-MS"
+   ],
+   "info": "An alternative is portable samplers/analysers with photoacoustic or electrochemical detectors, which have a sensitivity of a few micrograms per m3.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why does the review start in 2004?",
+   "a": "2004 is the year formaldehyde was first classified as a carcinogen. The authors also took it as the year from which analytical methods should reliably be sensitive enough.",
+   "kw": [],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Search strategy",
+   "q": "How was the literature search done?",
+   "a": "The review followed the PRISMA statement. Three investigators searched MEDLINE (via PubMed), Scopus and TOXNET for January 1, 2004 to September 30, 2019 with the query '(occupational OR workplace OR professional) AND exposure AND formaldehyde'. Results were merged in EndNote X9 and duplicates were removed.",
+   "kw": [
+    "PRISMA",
+    "EndNote X9"
+   ],
+   "info": "The abstract also lists Web of Science, but the Methods and Figure 1 only mention PubMed, Scopus and ToxNet. This is an inconsistency in the paper.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Inclusion/exclusion criteria",
+   "q": "Which studies were included and which were excluded?",
+   "a": "Included: original studies in Italian or English that reported the authors' own measured data on occupational formaldehyde exposure. Excluded: in vitro and animal studies, reviews of any kind, reports, monographs, book chapters and conference proceedings.",
+   "kw": [
+    "inclusion criteria"
+   ],
+   "info": "Three investigators screened titles and abstracts independently, then full texts. Disagreements were resolved by consensus, and two other investigators supervised the process.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Study quality and evaluation",
+   "q": "How did they assess study quality and risk of bias?",
+   "a": "With the Joanna Briggs Institute (JBI) Critical Appraisal Checklist for Analytical Cross-Sectional Studies. It has 8 questions: 2 on sample selection, 2 on exposure evaluation, 2 on confounding factors, and 2 on outcomes and statistics. Each question is answered yes, no, unclear or not applicable.",
+   "kw": [
+    "JBI checklist",
+    "risk of bias"
+   ],
+   "info": "Three investigators assessed quality independently.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Study quality and evaluation",
+   "q": "How were the checklist answers turned into a risk-of-bias rating?",
+   "a": "If 50% or more of the answers were 'yes', the study had low risk of bias. If 50% or more were 'no', the risk was high. If 50% or more were 'unclear', the risk was uncertain. Studies with high or uncertain risk were excluded from the synthesis.",
+   "kw": [
+    "risk of bias"
+   ],
+   "info": "Included studies were summarised by year, country, occupational setting, exposure assessment method and main results.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Study selection process",
+   "q": "How many records were found, and how many studies were included?",
+   "a": "They found 1581 records (584 PubMed, 889 Scopus, 108 ToxNet). After removing 461 duplicates, 1120 remained. Screening titles and abstracts removed 1051, leaving 69 for full-text review. In the end, 43 studies, all with low risk of bias, were included.",
+   "kw": [
+    "PRISMA flow"
+   ],
+   "info": "The text says 18 articles were excluded at full text, then 51 were bias-assessed and 8 more were removed for high risk of bias. But 69 minus 43 is 26, and the figure box labelled N=18 lists categories that add up to 26 (2+2+4+8+1+1+8). The counts are inconsistent.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Study selection process",
+   "q": "Why were full-text articles excluded?",
+   "a": "Reasons were: the study evaluated other chemicals, did not assess occupational exposure, estimated exposure from national or institutional databases, reported measurements from before 2004, reported only biological monitoring, or was a conference proceeding. Eight more were excluded for high risk of bias.",
+   "kw": [],
+   "info": "Figure 1 counts: other chemicals 2, other scenarios 2, no original data 4, monitoring before 2004 8, only biological monitoring 1, proceeding 1, high risk of bias 8.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Study selection process",
+   "q": "Which checklist items were weakest across studies (Figure 2)?",
+   "a": "The weakest items were 'strategies to deal with confounding factors stated' (only about 20% yes) and 'appropriate statistical analysis used' (about 40% yes). Exposure measured in a valid and reliable way was answered yes in nearly all studies.",
+   "kw": [
+    "confounding"
+   ],
+   "info": "The percentages are read approximately from the bar chart in Figure 2.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Study selection process",
+   "q": "What study design and which countries did the included studies cover?",
+   "a": "All 43 were cross-sectional studies. The largest numbers came from the USA (12), Brazil (4), and Australia, Japan, Taiwan and Thailand (3 each). The rest came from Malaysia, Portugal, Italy, China, Saudi Arabia, Iran, Greece, Spain, Egypt, Sweden and Korea.",
+   "kw": [
+    "cross-sectional"
+   ],
+   "info": "One study was carried out in Thailand and Malaysia at the same time. Table 4 also lists a study from Canada (Tikuisis 2010), which is not in the country list in the text.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Study selection process",
+   "q": "How were the included studies grouped?",
+   "a": "Into four scenarios: healthcare and research (12 studies, Table 2), esthetic and wellness (11, Table 3), industrial (10, Table 4), and firefighters plus other settings (10, Table 5).",
+   "kw": [
+    "occupational settings"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Healthcare and research",
+   "q": "Which healthcare and research settings were studied?",
+   "a": "Mostly gross anatomy (dissection) rooms and pathology or histology laboratories, sampled over a typical working day. Other settings were university research institutes, a learning institute and hospital operating theatres.",
+   "kw": [
+    "gross anatomy lab",
+    "pathology lab"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Healthcare and research",
+   "q": "Which methods were used in the healthcare and research studies?",
+   "a": "Most used active and/or passive environmental and/or personal sampling with 2,4-DNPH cartridges and HPLC with a UV/DAD or UV/VIS detector. The exceptions were Lakchayapakor 2010 (2-hydroxymethyl piperidine cartridges with GC-FID) and Kwong 2018 (a formaldehyde meter with an electrochemical sensor).",
+   "kw": [
+    "2,4-DNPH",
+    "HPLC-UV",
+    "GC-FID"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Healthcare and research",
+   "q": "What formaldehyde levels were reported in healthcare and research settings?",
+   "a": "From not detectable to roughly 1 to 3 mg/m3. The text names the hospital pathology and histology labs as highest, with a maximum passive personal value of 2.70 mg/m3 (Lee 2017).",
+   "kw": [
+    "exposure levels"
+   ],
+   "info": "Table 2 lists an even higher personal range of 1.89 to 4.82 mg/m3 for De Ochs 2012 (Brazilian morphology institute), which the text does not mention. The lowest values were in an operating theatre (personal mean 0.034 mg/m3, Bellisario 2016).",
+   "concl": "In every case, personal sampling gave higher concentrations than workplace (environmental) sampling."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Healthcare and research",
+   "q": "What were typical ranges in the dissection rooms?",
+   "a": "Ohmichi 2006 (Japan): environmental 0.27 to 1.36 mg/m3, personal 0.40 to 1.84. Vohra 2011 (Saudi Arabia): environmental 0.66 to 1.61, personal 0.77 to 2.15. Azari 2012 (Iran): environmental 0.257 to 0.714, personal 0.184 to 1.115 mg/m3.",
+   "kw": [
+    "dissection room"
+   ],
+   "info": "Sampling periods were usually 1 to 6 hours, covering dissection sessions.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Esthetic and wellness",
+   "q": "Which esthetic and wellness settings were included, and how was exposure measured?",
+   "a": "Beauty salons, hair salons, nail salons and an aromatherapy spa, sampled over a typical working day or shorter periods. Most studies used 2,4-DNPH cartridges or tapes with HPLC-UV/VIS or UV/DAD.",
+   "kw": [
+    "hair salon",
+    "nail salon"
+   ],
+   "info": "Other methods: chromatometric detector tubes, formaldehyde meters, 2-hydroxymethyl piperidine with GC-MS, and a colorimetric/photoelectric sensor. One study (Peteffi 2016) also did biological monitoring, measuring urine by headspace GC-FID: 2.72 to 53.91 mg/L.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Esthetic and wellness",
+   "q": "What levels were found in esthetic settings?",
+   "a": "Environmental levels ranged from not detectable to more than 4 mg/m3, with the highest in hair salons. Pierce 2011 measured up to 4.48 mg/m3, and Pexe 2019 up to 5.15 mg/m3 with active sampling.",
+   "kw": [
+    "hair straightening"
+   ],
+   "info": "Aglan 2020 (Egypt): 2.10 mg/m3 for hairstylists doing hair straightening for less than 5 years and 2.29 mg/m3 for more than 5 years. Nail salons were much lower, for example 0.005 to 0.021 (Lamplugh 2019) and 0.011 to 0.040 mg/m3 (Alaves 2013).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Industrial",
+   "q": "Which industrial sectors were studied?",
+   "a": "Machine shops, wooden furniture factories, commercial-scale polyethylene processing, tire manufacturing, a wastewater treatment plant, a materials recovery facility, dairy facilities, a decorating workplace, a fish hatchery incubation room, and the wood pellet industry.",
+   "kw": [
+    "industrial settings"
+   ],
+   "info": "Methods: 2,4-DNPH cartridges with HPLC-UV/VIS or GC-NPD, formaldehyde meters (electrochemical), and in one case 2-(hydroxymethyl)piperidine with GC-MS.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Industrial",
+   "q": "What levels were found in industrial settings?",
+   "a": "Mostly in the microgram per m3 range. The exceptions were wooden furniture factories (personal 2.07 to 2.72 mg/m3, Ratnasingam 2010), fish hatchery incubation rooms (up to about 2.5 mg/m3) and dairy facilities (up to about 3.0 mg/m3).",
+   "kw": [
+    "wooden furniture",
+    "fish hatchery",
+    "dairy"
+   ],
+   "info": "Polyethylene processing and the wastewater plant were always below the LOD. The text summarises the high cases as 2 to 3 mg/m3.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Firefighters and other settings",
+   "q": "What did the firefighter studies show?",
+   "a": "Three studies (two on Australian bushfire smoke and one on compartment fire behaviour training) used active environmental and passive personal sampling with 2,4-DNPH filters and HPLC-UV/VIS. The text gives exposure ranging from below the LOD to 5 mg/m3.",
+   "kw": [
+    "firefighters",
+    "bushfire smoke"
+   ],
+   "info": "In Table 5, the highest firefighter value is 0.817 mg/m3 personal (Reisen 2011). The '5 mg/m3' in the text does not match the table, which is unclear.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Firefighters and other settings",
+   "q": "Which other scenarios were studied, and what levels did they show?",
+   "a": "Gardening, vehicles (taxi, bus, subway), a highway tollbooth, a gas station, a university campus, dry cleaning shops and copy centres. Levels were in the microgram per m3 range, except gardening, which reached about 4 mg/m3 (personal, Baldauf 2006).",
+   "kw": [
+    "gardening"
+   ],
+   "info": "Most used 2,4-DNPH with HPLC. Copy centres used a formaldehyde meter, and dry cleaning used 2-(hydroxymethyl)piperidine with GC-FID.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why is formaldehyde exposure higher in anatomy and pathology labs?",
+   "a": "Solutions containing formaldehyde are used to fix and preserve tissues and to prepare cadavers, so the vapours pollute the indoor air. Exposure also comes from storing formaldehyde or treated materials badly, and from ineffective local exhaust ventilation.",
+   "kw": [
+    "fixation",
+    "ventilation"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why are hairdressers more exposed than nail and beauty salon workers?",
+   "a": "The authors suggest hairdressers routinely use products that contain formaldehyde, either knowingly or because it is not clearly stated on the label. Nail and beauty salons also had detectable levels because of care products.",
+   "kw": [
+    "hairdressers"
+   ],
+   "info": "This explanation is described as probable, not tested.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "When is formaldehyde high in industry?",
+   "a": "Levels are generally low (micrograms) except where formaldehyde is released directly from resins, as in furniture, or used as a biocide, as in dairy facilities and fish hatcheries.",
+   "kw": [
+    "biocide",
+    "resins"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Can the results of the studies be compared?",
+   "a": "According to the authors, yes: most studies used similar methodological and analytical approaches.",
+   "kw": [],
+   "info": "",
+   "concl": "Personal monitoring generally gave higher results than environmental monitoring, so a risk assessment should include both."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why couldn't they compare the exposures with regulatory limits?",
+   "a": "The USA, the EU and other countries evaluate formaldehyde data differently and so set different short- and long-term limits. Also, many studies reported only averages or min-max values, few measured short-term or peak concentrations, and monitoring times and sample numbers differed between studies.",
+   "kw": [
+    "occupational exposure limits"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why wasn't a meta-analysis done?",
+   "a": "The studies differed too much in exposed populations and measurement procedures, so the authors only summarised them. As a result, statistical heterogeneity and publication bias were not assessed.",
+   "kw": [
+    "meta-analysis",
+    "limitations"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Conclusions",
+   "q": "What is the main conclusion of the review?",
+   "a": "Many different occupational scenarios carry a risk of formaldehyde exposure, but the monitoring approaches (environmental and personal sampling followed by chromatography) are similar enough to compare data. Formaldehyde was found at levels above outdoor air in almost all scenarios.",
+   "kw": [],
+   "info": "Funded by INAIL, BRiC-2018 project B86C19000070001.",
+   "concl": "Because formaldehyde is a known carcinogen, targeted strategies to eliminate or reduce exposure are needed wherever it cannot be removed or substituted."
+  },
+  {
+   "type": "note",
+   "section": "Results - Healthcare and research",
+   "text": "Relevant to our own lab: formalin fixation and storage are exposure sources. How do our fixation workflows and fume hood use compare with the 0.2 to 2 mg/m3 seen in pathology and anatomy labs?"
+  },
+  {
+   "type": "note",
+   "section": "Results - Study selection process",
+   "text": "The counts don't add up: 69 full texts minus 43 included is 26, but the text says 18 excluded plus 8 high-bias. The text's firefighter maximum (5 mg/m3) and healthcare maximum (2.70 mg/m3) also don't match Tables 5 and 2."
+  }
+ ]
+}

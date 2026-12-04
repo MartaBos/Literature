@@ -1,0 +1,453 @@
+{
+ "id": "Bao_2020",
+ "title": "Association Between Bisphenol A Exposure and Risk of All-Cause and Cause-Specific Mortality in US Adults",
+ "link": "https://doi.org/10.1001/jamanetworkopen.2020.11620",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/general/Bao_2020_JAMANetwOpen_BPA_exposure_mortality.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What question does this paper ask?",
+   "a": "Whether exposure to bisphenol A (BPA) is associated with long-term risk of death from all causes, from cardiovascular disease (CVD), and from cancer in US adults.",
+   "kw": [
+    "bisphenol A",
+    "mortality"
+   ],
+   "info": "Prospective studies on BPA exposure and long-term health outcomes are sparse.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What kind of study is it and who was included?",
+   "a": "A nationally representative cohort study of 3883 adults aged 20 years or older from NHANES 2003-2008 who gave urine samples for BPA measurement. Their records were linked to mortality data up to December 31, 2015.",
+   "kw": [
+    "NHANES",
+    "cohort study"
+   ],
+   "info": "Weighted mean (SE) age was 43.6 (0.3) years. There were 2032 women (weighted 51.4%). The data were analysed in July 2019.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What was the main finding?",
+   "a": "After full adjustment, people in the highest tertile of urinary BPA had a hazard ratio (HR) of 1.49 (95% CI 1.01-2.19) for all-cause mortality compared with the lowest tertile. The HR was 1.46 (0.67-3.15) for CVD mortality and 0.98 (0.40-2.39) for cancer mortality.",
+   "kw": [
+    "hazard ratio"
+   ],
+   "info": "Only the all-cause association was statistically significant.",
+   "concl": "Higher BPA exposure was significantly associated with higher all-cause mortality in US adults. The findings still need to be replicated in other populations, and the mechanisms are unknown."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is BPA and what is it used for?",
+   "a": "BPA is a high-volume industrial chemical used mainly to make polycarbonate plastics and epoxy resins.",
+   "kw": [
+    "polycarbonate",
+    "epoxy resins"
+   ],
+   "info": "Polycarbonates are used in plastic bottles, sports equipment, CDs, some medical devices, and dental sealants and composites. Epoxy resins line water pipes and the inside of food and beverage cans, and are used to make thermal paper such as sales receipts.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How widespread is human exposure to BPA?",
+   "a": "Exposure is ubiquitous, from consumer products, food, water and dust. US biomonitoring data detect BPA in more than 90% of urine samples from the general population.",
+   "kw": [
+    "biomonitoring"
+   ],
+   "info": "At the time of writing, 12 US states and Washington, DC restricted BPA. The European Chemicals Agency had added BPA to the Candidate List of substances of very high concern.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What do animal studies show about BPA?",
+   "a": "BPA has endocrine-disrupting effects and can disturb metabolism, promoting obesity and metabolic disorders. In animal models it can also cause cardiac arrhythmias, accelerate atherosclerosis, reduce atrial contraction rate and force, and lead to cardiac remodelling.",
+   "kw": [
+    "endocrine disruptor"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What was the gap in the epidemiological evidence?",
+   "a": "Earlier studies linked BPA to obesity, diabetes, hypertension and CVD, but most were cross-sectional. Prospective cohorts on long-term outcomes were sparse, and the link between BPA and mortality was unknown.",
+   "kw": [
+    "cross-sectional",
+    "prospective"
+   ],
+   "info": "",
+   "concl": "This is the gap the study addresses: the first study of BPA exposure and mortality, according to the authors."
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Study population",
+   "q": "What is NHANES?",
+   "a": "The National Health and Nutrition Examination Survey is a nationally representative survey of the civilian, noninstitutionalized US resident population, run by the NCHS at the CDC. It combines in-person interviews with health examinations in a Mobile Examination Center and laboratory tests on specimens.",
+   "kw": [
+    "NHANES",
+    "NCHS"
+   ],
+   "info": "The protocol was approved by the NCHS Ethics Review Board and all participants gave written informed consent.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Study population",
+   "q": "What were the inclusion and exclusion criteria?",
+   "a": "Adults aged 20 years or older who took part in NHANES 2003-2008 and had BPA measurements were included. People with CVD or cancer at baseline were excluded.",
+   "kw": [
+    "inclusion criteria"
+   ],
+   "info": "Linkage to mortality data through 2015 gave about 10 years of follow-up. The study followed the STROBE reporting guideline for cohort studies.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Assessment of BPA exposure",
+   "q": "How was urinary BPA measured?",
+   "a": "BPA was measured in spot urine samples by online solid-phase extraction coupled to high-performance liquid chromatography-isotope dilution tandem mass spectrometry, at the CDC National Center for Environmental Health.",
+   "kw": [
+    "HPLC-MS/MS",
+    "spot urine"
+   ],
+   "info": "BPA was measured in a randomly selected one-third of NHANES participants. Spot urine is collected from participants aged 6 years or older.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Assessment of BPA exposure",
+   "q": "How were values below the detection limit handled?",
+   "a": "NHANES staff replaced values below the lower limit of detection (LLOD) with the LLOD divided by the square root of 2.",
+   "kw": [
+    "LLOD"
+   ],
+   "info": "The LLOD was 0.36 ug/L for 2003-2004 and 0.40 ug/L for 2005-2008. Fewer than 7% of samples in this study population were below the LLOD.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Ascertainment of mortality outcomes",
+   "q": "How were deaths and causes of death identified?",
+   "a": "Through the NHANES Public-Use Linked Mortality File (through December 31, 2015), which the NCHS linked to the National Death Index using a probabilistic matching algorithm. The underlying cause of death was coded by ICD-10.",
+   "kw": [
+    "National Death Index",
+    "ICD-10"
+   ],
+   "info": "CVD mortality covered heart disease (I00-I09, I11, I13, I20-I51) and cerebrovascular disease (I60-I69). Cancer mortality covered malignant neoplasms (C00-C97). The CDC has validated this approach.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Assessment of covariates",
+   "q": "Which covariates were collected, and how?",
+   "a": "Age, sex, race/ethnicity, education, family income, smoking, alcohol, physical activity and diet came from questionnaires. Weight and height were measured to calculate BMI, and urinary creatinine was measured.",
+   "kw": [
+    "covariates",
+    "confounders"
+   ],
+   "info": "Race/ethnicity followed the 1997 OMB standards: Hispanic, non-Hispanic White, non-Hispanic Black and other. Family income was expressed as the income-to-poverty ratio (<1.0, 1.0-1.9, 2.0-3.9, 4.0 or higher).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Assessment of covariates",
+   "q": "How were smoking and alcohol intake categorised?",
+   "a": "Never smokers had smoked fewer than 100 cigarettes in their lifetime. Former smokers had smoked more than 100 but did not smoke at the survey, and current smokers had smoked more than 100 and still smoked. Alcohol was none (0 g/d), moderate (0.1-27.9 g/d for men, 0.1-13.9 g/d for women) or heavy (28 g/d or more for men, 14 g/d or more for women).",
+   "kw": [
+    "smoking",
+    "alcohol"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Assessment of covariates",
+   "q": "How were physical activity and diet quality assessed?",
+   "a": "Physical activity was expressed as MET minutes per week and grouped as below (<600 MET min/wk), meet (600-1200) or exceed (1200 or more). Diet came from 24-hour dietary recall, and diet quality was scored with the Healthy Eating Index-2010 (HEI-2010, 0-100, where 100 is the best diet).",
+   "kw": [
+    "MET",
+    "HEI-2010"
+   ],
+   "info": "Physical activity was categorised per survey cycle because the questionnaire changed from 2007-2008 onward. Total energy intake was calculated with the USDA Automated Multiple-Pass Method.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Assessment of covariates",
+   "q": "How was urinary creatinine measured and why does it matter?",
+   "a": "It was measured by the Jaffe rate reaction, in which creatinine reacts with picrate in alkaline solution to form a red creatinine-picrate complex. Creatinine was included as a covariate in every model to account for urine dilution.",
+   "kw": [
+    "urinary creatinine",
+    "urine dilution"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Statistical analysis",
+   "q": "How did they account for the NHANES sampling design?",
+   "a": "NHANES uses a complex, multistage probability sampling design. The authors applied sample weights, strata and primary sampling units following the NHANES Analytic Guidelines.",
+   "kw": [
+    "survey weights"
+   ],
+   "info": "This accounts for unequal selection probabilities, oversampling of some subpopulations, and nonresponse.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Statistical analysis",
+   "q": "Which model was used to estimate the association with mortality?",
+   "a": "Cox proportional hazards regression, which gives hazard ratios (HRs) with 95% CIs. Follow-up ran from the NHANES examination date to the last known date alive or to censoring in the linked mortality file.",
+   "kw": [
+    "Cox regression",
+    "hazard ratio"
+   ],
+   "info": "All analyses used the survey modules of SAS version 9.4. Significance was set at a 2-sided P < .05. Baseline characteristics were compared with linear regression (continuous variables) or logistic regression (categorical variables).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Statistical analysis",
+   "q": "What was adjusted for in model 1 and model 2?",
+   "a": "Model 1 adjusted for age, sex, race/ethnicity and urinary creatinine. Model 2, the fully adjusted model, also adjusted for education, family income, smoking, alcohol, physical activity, total energy intake, HEI-2010 score and BMI.",
+   "kw": [
+    "adjustment"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Statistical analysis",
+   "q": "What is the E-value, and why did they use it?",
+   "a": "The E-value is a sensitivity analysis for unmeasured confounding. It is the minimum strength of association that an unmeasured confounder would need with both the exposure and the outcome to explain away the observed association.",
+   "kw": [
+    "E-value",
+    "unmeasured confounding"
+   ],
+   "info": "The authors also ran stratified and interaction analyses by age, sex, race/ethnicity, diet quality, physical activity and obesity.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Cohort and follow-up",
+   "q": "How long was follow-up and how many deaths occurred?",
+   "a": "Follow-up totalled 36 514 person-years (median 9.6 years, maximum 13.1 years). There were 344 deaths, of which 71 were from CVD and 75 from cancer.",
+   "kw": [
+    "follow-up"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Cohort and follow-up",
+   "q": "What were the BPA tertiles?",
+   "a": "Median urinary BPA was 0.7 ng/mL in tertile 1, 2.1 ng/mL in tertile 2 and 5.7 ng/mL in tertile 3. The tertiles had 1295, 1301 and 1287 participants.",
+   "kw": [
+    "tertiles"
+   ],
+   "info": "Tertile 1 is the reference group in all HR comparisons.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Cohort and follow-up",
+   "q": "How did people with high BPA differ from those with low BPA at baseline?",
+   "a": "People with higher BPA were more likely to be younger, male and non-Hispanic Black. They also had lower education, lower family income, less physical activity, higher energy intake, poorer diet quality and higher BMI.",
+   "kw": [
+    "baseline characteristics"
+   ],
+   "info": "Mean age was 46.8, 43.6 and 40.4 years across tertiles 1-3. HEI-2010 was 50.8, 48.4 and 45.7. Non-Hispanic Black participants made up 7.0%, 11.4% and 17.4%. The share with BMI 30 or more was 26.6%, 36.2% and 36.4%. Alcohol intake did not differ (P = .39). In Table 1 the SE for energy intake in tertile 3 is given as 0.5, which looks inconsistent with the other tertiles (34.6, 35.8).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - BPA and mortality",
+   "q": "What was the HR for all-cause mortality in model 1?",
+   "a": "The highest BPA tertile had a 51% higher risk of all-cause mortality than the lowest tertile (HR 1.51, 95% CI 1.07-2.13). For tertile 2 the HR was 1.06 (0.76-1.47).",
+   "kw": [
+    "all-cause mortality"
+   ],
+   "info": "Raw deaths per person-years were 133/11 897, 100/12 268 and 111/12 349 across tertiles 1-3. The crude count is highest in tertile 1, the oldest group. The paper does not comment on this.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - BPA and mortality",
+   "q": "Did the all-cause association hold after full adjustment?",
+   "a": "Yes, with little change. In model 2 the HR was 1.49 (95% CI 1.01-2.19) for the highest vs lowest tertile and 1.10 (0.78-1.55) for tertile 2.",
+   "kw": [
+    "all-cause mortality",
+    "model 2"
+   ],
+   "info": "The lower CI bound is just above 1, so the result is only borderline significant.",
+   "concl": "Higher BPA is associated with about 49% higher all-cause mortality, independent of demographic, socioeconomic, lifestyle factors and BMI."
+  },
+  {
+   "type": "qa",
+   "section": "Results - BPA and mortality",
+   "q": "What about CVD and cancer mortality?",
+   "a": "For CVD mortality the HR for the highest tertile was 1.46 (0.67-3.15) in model 2 and 1.68 (0.82-3.44) in model 1, neither significant. For cancer mortality it was 0.98 (0.40-2.39) in model 2, so no association.",
+   "kw": [
+    "CVD mortality",
+    "cancer mortality"
+   ],
+   "info": "Case numbers were small: 32, 18 and 21 CVD deaths and 31, 22 and 22 cancer deaths across tertiles. Table 2 lists 12 249 person-years for tertile 3 in the cancer row but 12 349 in the other rows, which is probably a typo.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - BPA and mortality",
+   "q": "Did the association differ across subgroups?",
+   "a": "No. None of the interactions were significant: age P = .24, sex P = .28, race/ethnicity P = .15, diet quality P = .24, physical activity P = .90, obesity P = .25.",
+   "kw": [
+    "stratified analysis",
+    "interaction"
+   ],
+   "info": "HRs for tertile 3 were significant only in some strata: White 1.90 (1.13-3.20), lower diet quality 1.83 (1.11-3.02) and BMI <30 1.90 (1.27-2.84). In non-White participants the HR was 0.87 (0.59-1.29) and in BMI 30 or more it was 0.98 (0.51-1.87). Lower or higher diet quality was split at the median HEI-2010. Stratified results for cause-specific mortality are in the supplement eTable.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - BPA and mortality",
+   "q": "What were the E-values?",
+   "a": "For all-cause mortality the E-value was 2.34 for the point estimate and 1.11 for the lower confidence bound. For CVD mortality it was 2.28 and 1.0, and for cancer mortality 1.16 and 1.0.",
+   "kw": [
+    "E-value"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "How do the authors place their findings among earlier studies?",
+   "a": "According to the authors, this is the first study of BPA exposure and mortality. The results fit earlier studies linking BPA with diabetes, hypertension, CVD, atherosclerosis, coronary artery stenosis and reduced heart rate variability.",
+   "kw": [
+    "cardiometabolic"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Which mechanisms might link BPA to higher mortality?",
+   "a": "These are still unknown. The authors list possible candidates: altered cardiac calcium handling, inhibition or activation of ion channels, oxidative stress and inflammation, epigenetic modifications, and changes in transcriptome or proteome expression.",
+   "kw": [
+    "mechanism",
+    "epigenetics"
+   ],
+   "info": "The study did not test any of these mechanisms.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What are the public health implications?",
+   "a": "BPA exposure affects more than 90% of the US population. Although exposure has fallen over time, BPA was still detected in 95.7% of NHANES urine samples in 2013-2014, so the authors argue exposure should be minimised.",
+   "kw": [
+    "public health"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Are BPA substitutes safer?",
+   "a": "Bisphenol F and bisphenol S are increasingly used as substitutes, but their health effects are largely unknown. Limited animal and epidemiological evidence suggests some may have toxic effects similar to BPA.",
+   "kw": [
+    "bisphenol F",
+    "bisphenol S"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion - Strengths and limitations",
+   "q": "What are the main strengths?",
+   "a": "The data are nationally representative, so the results generalise to a broader population. NHANES also provides detailed demographic, socioeconomic, anthropometric, diet and lifestyle data for adjusting for confounders.",
+   "kw": [
+    "generalisability"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion - Strengths and limitations",
+   "q": "Why is a single spot urine sample a limitation?",
+   "a": "BPA levels vary within and between people, and one spot sample may not capture an individual's usual exposure. Collecting 24-hour urine is not feasible in a large national cohort.",
+   "kw": [
+    "spot urine",
+    "exposure misclassification"
+   ],
+   "info": "Earlier evidence suggests single spot samples can reflect average population exposure when the sample is large and meal and bladder-emptying times are random.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion - Strengths and limitations",
+   "q": "What other limitations do the authors mention?",
+   "a": "Causes of death come from death certificates via the National Death Index, so misclassification is possible. Residual confounding by unmeasured factors also cannot be excluded.",
+   "kw": [
+    "residual confounding",
+    "misclassification"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion - Strengths and limitations",
+   "q": "How do the authors argue that unmeasured confounding is unlikely to explain the result?",
+   "a": "To cancel the all-cause association, an unmeasured confounder would need an HR of at least 2.34 with both BPA exposure and mortality. That is higher than the HRs of the measured confounders in the study (range 1.02-1.97).",
+   "kw": [
+    "E-value"
+   ],
+   "info": "The E-value for the lower confidence bound was only 1.11, so a much weaker confounder could move the CI to include 1.",
+   "concl": "An unmeasured confounder stronger than all the known risk factors is unlikely, according to the authors."
+  },
+  {
+   "type": "qa",
+   "section": "Conclusions",
+   "q": "What do the authors conclude?",
+   "a": "Higher BPA exposure was significantly associated with higher all-cause mortality in US adults. The nonsignificant association with CVD mortality needs further study, and the findings need replication in other populations along with work on mechanisms.",
+   "kw": [],
+   "info": "The study is observational, so it shows association, not causation.",
+   "concl": "BPA exposure is linked to higher long-term all-cause mortality, but replication and mechanistic studies are needed."
+  },
+  {
+   "type": "note",
+   "section": "Results - BPA and mortality",
+   "text": "Why is the association significant only in White participants, those with lower diet quality and those with BMI <30, and close to null in non-White and obese participants? The interaction tests were not significant, but the pattern is worth checking in other cohorts."
+  },
+  {
+   "type": "note",
+   "section": "Discussion - Strengths and limitations",
+   "text": "The high-BPA group was younger yet had higher adjusted mortality. How much could one spot urine measurement plus residual socioeconomic and lifestyle confounding drive this? Repeated BPA measurements would be useful."
+  },
+  {
+   "type": "note",
+   "section": "Discussion",
+   "text": "Could the proposed mechanisms (epigenetic modifications, transcriptome changes, ion channels) be tested in model organisms such as zebrafish exposed to BPA and its substitutes BPF and BPS?"
+  }
+ ]
+}

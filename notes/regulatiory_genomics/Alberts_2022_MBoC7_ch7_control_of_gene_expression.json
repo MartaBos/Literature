@@ -1,0 +1,875 @@
+{
+ "id": "Alberts_2022",
+ "title": "Molecular Biology of the Cell, 7th edition, Chapter 7: Control of Gene Expression",
+ "link": "",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/regulatiory_genomics/Alberts_2022_MBoC7_ch7_control_of_gene_expression.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What problem does this chapter address?",
+   "a": "Knowing a genome's DNA sequence does not tell you how the organism is built. The chapter asks how cells choose which subset of genes to express, and how much of each gene product to make.",
+   "kw": [
+    "gene expression"
+   ],
+   "info": "The chapter compares the genome to a list of English words: the list alone does not let you rebuild a Shakespeare play. The question is how and when each element is used.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "An overview of gene control",
+   "q": "Do the different cell types in one organism contain the same DNA?",
+   "a": "Yes. Cell differentiation generally happens without changes in the genome's nucleotide sequence. Cell types differ because they make and accumulate different sets of RNAs and proteins.",
+   "kw": [
+    "nuclear transplantation",
+    "cloning"
+   ],
+   "info": "Evidence: a nucleus from a differentiated frog skin cell injected into an enucleated egg can produce a normal tadpole (this needs an extra serial transfer step). Single differentiated carrot cells can regenerate a whole plant. Sheep, mice, pigs, goats, dogs and cattle have been cloned. DNA sequencing of different tissues gives the same answer.",
+   "concl": "Differentiated cells keep all the genetic instructions needed to make a whole organism."
+  },
+  {
+   "type": "qa",
+   "section": "An overview of gene control",
+   "q": "How many genes does a typical human cell express, and how different are cell types?",
+   "a": "At any one time a typical human cell expresses 30 to 60% of its roughly 25,000 genes at a meaningful level. Humans have about 20,000 protein-coding genes and an estimated 5000 noncoding RNA genes. When cell lines are compared, the expression level of almost every gene differs between cell types.",
+   "kw": [
+    "RNA-seq",
+    "housekeeping"
+   ],
+   "info": "Many products are common to all cells, such as polymerases, ribosomal proteins and actin. Some are restricted to one cell type: hemoglobin to red blood cells, and tyrosine aminotransferase to liver. Most differences between cell types are subtle differences in level rather than on/off.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "An overview of gene control",
+   "q": "Why do mRNA differences underestimate the differences between cell types?",
+   "a": "Many regulated steps come after RNA production, and proteins are covalently modified after they are made. Differences between cell types are therefore best seen by measuring protein levels and their post-translational modifications.",
+   "kw": [
+    "proteomics",
+    "mass spectrometry"
+   ],
+   "info": "2D gel electrophoresis of brain and liver proteins shows that the differences far outweigh the similarities. Mass spectrometry also identifies each protein and the position of each modification.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "An overview of gene control",
+   "q": "Can the set of mRNAs in a single cell identify its cell type?",
+   "a": "Yes. Single-cell mRNA sequencing can identify cell types unambiguously. The results mostly agree with classical microscopy-based classification but reveal many new subtypes among cells that look the same.",
+   "kw": [
+    "single-cell RNA-seq",
+    "unsupervised clustering"
+   ],
+   "info": "Example: about 4000 stimulus-activated mouse neurons, with about 200 genes plotted, fell into 7 subtypes by unsupervised clustering. The method also shows how cells within one tissue, such as liver, differ by their position.",
+   "concl": "Neurons that look identical can differ substantially in gene expression and therefore in function."
+  },
+  {
+   "type": "qa",
+   "section": "An overview of gene control",
+   "q": "Do different cell types respond to the same external signal in the same way?",
+   "a": "No. Glucocorticoids strongly induce a set of liver proteins, including tyrosine aminotransferase. Fat cells reduce tyrosine aminotransferase in response to the same hormone, and some cell types do not respond at all.",
+   "kw": [
+    "glucocorticoid"
+   ],
+   "info": "Glucocorticoids are released during starvation or intense exercise. In liver, the induced proteins return to baseline once the hormone is gone.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "An overview of gene control",
+   "q": "At which steps can eukaryotic gene expression be controlled, and which step matters most?",
+   "a": "There are seven steps: transcriptional control, RNA-processing control, RNA transport and localization control, translational control, mRNA degradation control, protein degradation control, and protein activity control. For most genes, transcription initiation is the most important control point.",
+   "kw": [
+    "transcriptional control"
+   ],
+   "info": "Transcriptional control is the only one of these points that ensures the cell does not make superfluous intermediates. Steps 6 and 7 are covered in other chapters.",
+   "concl": "For most genes, initiation of transcription is the paramount control point."
+  },
+  {
+   "type": "qa",
+   "section": "Control of transcription by sequence-specific DNA-binding proteins",
+   "q": "What are transcription regulators and cis-regulatory sequences?",
+   "a": "Transcription regulators are proteins that recognize specific DNA sequences, typically 5 to 12 bp long. These sequences are called cis-regulatory sequences because they must be on the same chromosome as the genes they control. About 10% of the protein-coding genes in most organisms encode transcription regulators.",
+   "kw": [
+    "transcription regulator",
+    "cis-regulatory sequence"
+   ],
+   "info": "Most genes are controlled by complex arrangements of cis-regulatory sequences, each bound by a different regulator. Their position, identity and arrangement determine when and where a gene is transcribed.",
+   "concl": "Transcription regulators are one of the largest protein classes in the cell."
+  },
+  {
+   "type": "qa",
+   "section": "Control of transcription by sequence-specific DNA-binding proteins",
+   "q": "How can a protein read a DNA sequence without opening the double helix?",
+   "a": "The outer edges of each base pair show a distinct pattern of hydrogen-bond donors, hydrogen-bond acceptors and hydrophobic methyl patches in the grooves, so each base pair can be told apart from outside. Most regulators contact mainly the major groove, which is wider and shows more features.",
+   "kw": [
+    "major groove"
+   ],
+   "info": "A typical interface has about 20 contacts (hydrogen bonds, ionic bonds and hydrophobic interactions). Each contact is weak, but together they make binding strong and specific. In the homeodomain example, the DNA-binding part is 60 amino acids long, and Asn51 contacts an adenine.",
+   "concl": "Protein-DNA interactions are among the tightest and most specific molecular interactions in biology."
+  },
+  {
+   "type": "qa",
+   "section": "Control of transcription by sequence-specific DNA-binding proteins",
+   "q": "What are the common DNA-binding structural motifs?",
+   "a": "Helix-turn-helix, homeodomain, leucine zipper, helix-loop-helix, zinc finger, and beta-sheet recognition motifs. Most use an alpha helix, or sometimes a beta sheet, inserted into the major groove. The side chains sticking out of the motif determine which sequence is recognized.",
+   "kw": [
+    "helix-turn-helix",
+    "homeodomain",
+    "zinc finger"
+   ],
+   "info": "Helix-turn-helix proteins often bind as dimers whose recognition helices are exactly one turn of DNA apart (3.4 nm). The homeodomain has three helices and was found in Drosophila homeotic selector genes; helices 2 and 3 resemble the helix-turn-helix. Leucine zippers dimerize through a coiled coil and grip DNA like a clothespin. Zinc fingers often occur in clusters that line the major groove.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Control of transcription by sequence-specific DNA-binding proteins",
+   "q": "Why do many transcription regulators bind DNA as dimers?",
+   "a": "A monomer recognizes only about 4 to 8 bp, which is not enough information to pick out a site in a genome. Dimerization roughly doubles the recognized sequence from about 6 to about 12 bp, which greatly increases both affinity and specificity.",
+   "kw": [
+    "dimerization",
+    "heterodimer",
+    "sequence logo"
+   ],
+   "info": "An exact 6-nt sequence occurs by chance about once every 4096 nt, and the range of sequences covered by a typical logo perhaps every 1000 nt. Genomes are 4.6 x 10^6 bp (bacteria) to 3 x 10^9 bp (mammals). Heterodimers with different partners let one regulator be reused for several binding specificities.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Control of transcription by sequence-specific DNA-binding proteins",
+   "q": "What is cooperative binding of transcription regulators?",
+   "a": "The proteins are mostly monomers in solution but form dimers on their DNA site. This gives an S-shaped binding curve, so over a range of concentrations the site is either nearly empty or nearly fully occupied.",
+   "kw": [
+    "cooperative binding"
+   ],
+   "info": "Stable, obligate dimers instead give a standard hyperbolic binding curve. The mathematics is covered in Chapter 8.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Control of transcription by sequence-specific DNA-binding proteins",
+   "q": "How do nucleosomes affect transcription regulator binding?",
+   "a": "Regulators usually bind nucleosomal DNA less tightly than naked DNA. Binding is about 20 times weaker near the end of a nucleosome and roughly 200-fold weaker in the middle. DNA at nucleosome ends 'breathes' open about 1/20th of the time.",
+   "kw": [
+    "nucleosome breathing",
+    "nucleosome-free regions"
+   ],
+   "info": "There are two reasons: the site may face the histone core, and many regulators bend DNA, which tight wrapping opposes. When one regulator enters during breathing, it loosens the DNA and helps a second regulator bind. This is a second, indirect mechanism of cooperativity. Passing replication forks also open windows for binding.",
+   "concl": "Cooperative assembly of regulator clusters probably explains why many key regulatory sequences are nucleosome-free."
+  },
+  {
+   "type": "qa",
+   "section": "Control of transcription by sequence-specific DNA-binding proteins",
+   "q": "What are pioneer factors?",
+   "a": "Pioneer factors are regulators that bind their sites on the nucleosome surface with nearly the same affinity as on naked DNA. They are often the first proteins to bind when a silent gene becomes active.",
+   "kw": [
+    "pioneer factors",
+    "Oct4",
+    "Sox2"
+   ],
+   "info": "Their main effect is probably to recruit chromatin remodelers, which then let other regulators bind nearby. Oct4 and Sox2 are shown bound together on a nucleosome (PDB 6T90).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Control of transcription by sequence-specific DNA-binding proteins",
+   "q": "Is binding of a transcription regulator to DNA stable or dynamic?",
+   "a": "It is highly dynamic. Single-molecule tracking of fluorescently tagged glucocorticoid receptor shows molecules leaving DNA at very different rates, some within a fraction of a second and others after minutes. A 'fully bound' site is a time average of many binding and unbinding events.",
+   "kw": [
+    "single-molecule tracking",
+    "residence time"
+   ],
+   "info": "The rate of finding a site hardly depends on its sequence, so differences in affinity appear as differences in how long the protein stays bound. Weak nonspecific binding lets regulators scan nearby DNA. Molecules that dissociate within seconds probably found no match, and those that stay for minutes probably engaged a real site.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Transcription regulators switch genes on and off",
+   "q": "How does the tryptophan repressor switch off the trp operon?",
+   "a": "In E. coli, five tryptophan biosynthesis genes are transcribed from one promoter as a single mRNA (an operon). When tryptophan is abundant, it binds the allosteric repressor, which can then bind the operator inside the promoter and block RNA polymerase.",
+   "kw": [
+    "operon",
+    "operator",
+    "allosteric"
+   ],
+   "info": "The E. coli genome is about 4.6 x 10^6 bp and encodes about 4300 proteins. The repressor gene is always transcribed at a low level, so the cell can respond quickly to changes in tryptophan.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Transcription regulators switch genes on and off",
+   "q": "How do bacterial activators work?",
+   "a": "Activators bind next to weak promoters and contact RNA polymerase to help it initiate transcription. This can raise the initiation rate up to 1000-fold.",
+   "kw": [
+    "activator",
+    "CAP",
+    "cAMP"
+   ],
+   "info": "A 1000-fold change in affinity corresponds to only about 18 kJ/mol, which a few weak noncovalent bonds can provide. CAP must bind cAMP to bind DNA. cAMP rises when glucose is no longer available.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Transcription regulators switch genes on and off",
+   "q": "How does the Lac operon integrate two signals?",
+   "a": "The Lac repressor shuts off the operon when lactose is absent. CAP-cAMP activates it only when glucose is absent. The operon is therefore highly expressed only when lactose is present AND glucose is absent.",
+   "kw": [
+    "Lac operon",
+    "logic gate"
+   ],
+   "info": "Lactose raises allolactose, which releases the repressor from the operator. CAP can also act as a repressor if its binding site overlaps the promoter.",
+   "concl": "A bacterial control region can work like a logic gate."
+  },
+  {
+   "type": "qa",
+   "section": "Transcription regulators switch genes on and off",
+   "q": "What role does DNA looping play in bacteria versus eukaryotes?",
+   "a": "Looping is the exception in bacteria, where cis-regulatory sequences usually lie close to the start site. NtrC is an example that acts from hundreds to thousands of bp away. In eukaryotes, looping is thought to occur in the regulation of nearly every gene.",
+   "kw": [
+    "DNA looping",
+    "NtrC"
+   ],
+   "info": "The looped DNA acts as a tether that greatly raises the chance that the regulator collides with RNA polymerase. The authors propose that bacterial switches stayed compact because of strong selection for small genomes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Transcription regulators switch genes on and off",
+   "q": "What is a eukaryotic gene control region, and how does it differ from bacterial regulation?",
+   "a": "A gene control region is all the DNA involved in regulating and initiating transcription of a gene: the promoter plus all its cis-regulatory sequences. These can be spread over up to 100,000 bp. In eukaryotes, regulators act on RNA polymerase almost always indirectly, through Mediator and histones.",
+   "kw": [
+    "gene control region",
+    "promoter",
+    "Mediator"
+   ],
+   "info": "RNA polymerase II needs five general transcription factors (27 subunits in total), whereas bacterial polymerase needs only sigma. The TATA box is bound by TFIID. Dozens of regulators can control one gene, and the many weak interactions may drive condensate formation. Much of the intervening 'spacer' DNA may be transcribed into lncRNAs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Transcription regulators switch genes on and off",
+   "q": "What are coactivators and co-repressors, and why is eukaryotic regulation described as a 'committee'?",
+   "a": "Coactivators and co-repressors are multisubunit proteins that do not bind DNA themselves but are recruited by DNA-bound regulators. The same regulator can sit in an activating complex at one gene and a repressing complex at another. The output depends on the whole assembly.",
+   "kw": [
+    "coactivator",
+    "co-repressor"
+   ],
+   "info": "Interactions too weak to assemble in solution can be 'crystallized' on the right combination of DNA sites. The most prevalent coactivator, Mediator, has more than 30 subunits and is about the size of RNA polymerase. Sites bound by activators were originally called enhancers and can be tens of thousands of bp from the promoter.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Transcription regulators switch genes on and off",
+   "q": "How do eukaryotic activators change local chromatin?",
+   "a": "They recruit coactivators that carry histone-modifying enzymes, ATP-dependent remodeling complexes and histone chaperones. These carry out covalent histone modification, nucleosome remodeling, nucleosome removal and histone replacement, making promoter DNA more accessible.",
+   "kw": [
+    "histone acetylation",
+    "bromodomain",
+    "TFIID"
+   ],
+   "info": "At the human interferon-beta promoter, the order is: H3K9 and H4K8 acetylation; then H3S10 phosphorylation, which needs K9ac first; then H3K14 acetylation. TFIID and a remodeler then recognize the acetylated tails through bromodomains. The order differs at other genes. Behind elongating Pol II, histones are deacetylated and methylated, which prevents spurious reinitiation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Transcription regulators switch genes on and off",
+   "q": "What is promoter-proximal pausing, and why is it useful?",
+   "a": "At some genes, RNA polymerase II stops after transcribing about 50 nucleotides. A separate activator is then needed to release it, by removing a nucleosome block, signaling through a coactivator, or loading elongation factors.",
+   "kw": [
+    "paused Pol II",
+    "elongation factors"
+   ],
+   "info": "Paused polymerases are common in humans, including at many genes that are not being transcribed. Because the slow assembly step is already done, cells can respond rapidly to signals.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Transcription regulators switch genes on and off",
+   "q": "What is transcriptional synergy?",
+   "a": "Several DNA-bound activators together produce far more transcription than the sum of their separate effects. Their effects multiply because each lowers the free-energy barrier: two factors that each give a 100-fold increase can together give 10,000-fold.",
+   "kw": [
+    "transcriptional synergy"
+   ],
+   "info": "In the experiment shown, one activator gave 1 unit, the other 2 units, and both together 100 units. Synergy is also seen between activators from different eukaryotic species, which reflects how conserved the initiation machinery is.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Transcription regulators switch genes on and off",
+   "q": "What role might biomolecular condensates play in transcription?",
+   "a": "At complex control regions, hundreds of subunits with low-complexity regions may undergo phase transitions and form condensates. These keep extra copies of proteins such as Mediator nearby, making initiation efficient but highly dynamic.",
+   "kw": [
+    "biomolecular condensate",
+    "Nanog",
+    "Mediator"
+   ],
+   "info": "A Mediator-GFP 'blob' was seen at the Nanog gene in mouse embryonic stem cells. Nanog's regulatory region is one of the most complex in the mouse genome.",
+   "concl": "Whether condensates form at most transcribed genes or only at very complex ones remains to be determined."
+  },
+  {
+   "type": "qa",
+   "section": "Transcription regulators switch genes on and off",
+   "q": "How do eukaryotic repressors work?",
+   "a": "Unlike bacterial repressors, they do not compete directly with RNA polymerase. There are six mechanisms: competing with activators for DNA, masking the activation surface, poisoning assembly of general transcription factors, recruiting remodelers, recruiting histone deacetylases, and recruiting histone methyltransferases to form heterochromatin.",
+   "kw": [
+    "repressor",
+    "H3K9me3",
+    "H3K27me3"
+   ],
+   "info": "Most of these mechanisms reverse easily. Heterochromatin is self-propagating through read-write mechanisms. H3K9me3 heterochromatin is the hardest to transcribe and is found at centromeres and inactive transposons. H3K27me3 heterochromatin is easier to activate but still heritable. Both are used to tightly silence early developmental genes in mature organisms.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Transcription regulators switch genes on and off",
+   "q": "What stops a gene's regulatory sequences from acting on neighboring genes?",
+   "a": "Barrier sequences block the spread of heterochromatin. Insulators, bound in mammals mainly by CTCF, form chromatin loops that keep each gene with its own control region and block enhancers in a directional way.",
+   "kw": [
+    "insulator",
+    "CTCF",
+    "loop extrusion"
+   ],
+   "info": "Mammalian chromosomes carry more than 10,000 loops, and their distribution changes during differentiation. Loops are continually extruded and released by cohesin rings, which may slide enhancers past promoters. In special cases, a control region acts on a gene on another chromosome.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Mechanisms that create and maintain specialized cell types",
+   "q": "What is cell memory?",
+   "a": "Cell memory is the maintenance of a gene expression pattern, once a cell commits to a fate, through many later cell divisions. It is needed to build organized tissues and keep differentiated cell types stable.",
+   "kw": [
+    "cell memory"
+   ],
+   "info": "In contrast, trp operon repression in bacteria lasts only while tryptophan is present, and descendants keep no memory of it.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Mechanisms that create and maintain specialized cell types",
+   "q": "How is the Drosophila Even-skipped (Eve) gene expressed in seven stripes?",
+   "a": "The roughly 20,000 bp Eve control region is made of separate modules, each reading the local concentrations of transcription regulators in the syncytial embryo to specify one stripe. Each stripe is initially 5 to 6 nuclei wide.",
+   "kw": [
+    "Eve",
+    "reporter gene",
+    "modular enhancer"
+   ],
+   "info": "A 480 bp stripe 2 module placed upstream of a lacZ reporter and put back into the fly genome drove beta-galactosidase only at stripe 2. Embryos lacking Eve fail to form many parts and die early.",
+   "concl": "Complex control regions are built from smaller, autonomous modules."
+  },
+  {
+   "type": "qa",
+   "section": "Mechanisms that create and maintain specialized cell types",
+   "q": "Which regulators control the Eve stripe 2 module?",
+   "a": "Bicoid and Hunchback activate it, and Krüppel and Giant repress it. Stripe 2 forms only where both activators are high and both repressors are absent. Either repressor alone can turn the module off.",
+   "kw": [
+    "Bicoid",
+    "Hunchback",
+    "Krüppel"
+   ],
+   "info": "Without Krüppel, or with its binding sites mutated, stripe 2 expands posteriorly. Some binding sites overlap, so Krüppel and Bicoid compete. The whole Eve control region binds more than 20 different regulators. Exactly how they work with coactivators to set the final level is not known.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Mechanisms that create and maintain specialized cell types",
+   "q": "How is the mouse alpha-globin control region organized?",
+   "a": "It has five modules (R1 to R5) spread over about 25,000 bp. Each can act as an independent enhancer, but only in erythroid cells, which express the needed regulators. Their contributions add up: R2 about 55%, R1 about 35%, R5 about 10%, and R3 and R4 less than 1% each.",
+   "kw": [
+    "alpha-globin",
+    "Gata1",
+    "Klf1"
+   ],
+   "info": "The 240 bp R2 module binds Gata1, Klf1 and Nfe2. Insulators flank the locus. R3 and R4 are thought to be once-functional modules slowly decaying through mutation.",
+   "concl": "Additive modules suggest they all act on the same step of transcription."
+  },
+  {
+   "type": "qa",
+   "section": "Mechanisms that create and maintain specialized cell types",
+   "q": "What is combinatorial gene control, and how is it shown experimentally?",
+   "a": "Each gene is controlled by a combination of regulators, and each regulator helps control many genes. A few regulators can therefore specify many cell types. Expressing the right combination can convert one cell type into another.",
+   "kw": [
+    "combinatorial control",
+    "MyoD",
+    "Eyeless"
+   ],
+   "info": "Three neuron-specific regulators convert cultured liver cells into neurons. MyoD alone turns fibroblasts into muscle-like cells, because fibroblasts already have the rest of the combination. Ectopic Eyeless in leg precursors produces eye structures on the leg. In a hypothetical scheme, 5 regulators create 8 cell types. The effect of adding a regulator depends on the cell's history.",
+   "concl": "Regulators are like words in a language: the meaning comes from the combination."
+  },
+  {
+   "type": "qa",
+   "section": "Mechanisms that create and maintain specialized cell types",
+   "q": "How are induced pluripotent stem (iPS) cells made?",
+   "a": "Artificially expressing three transcription regulators, Oct4, Sox2 and Klf4, in mouse fibroblasts turns some cells into iPS cells that look and behave like embryonic stem cells.",
+   "kw": [
+    "iPS cells",
+    "master transcription regulators"
+   ],
+   "info": "iPS cells proliferate indefinitely and can be induced to form almost any cell type. The method also works on human cells. These factors are called master transcription regulators because their expression is enough to change cell identity.",
+   "concl": "Cell differentiation is not irreversible."
+  },
+  {
+   "type": "qa",
+   "section": "Mechanisms that create and maintain specialized cell types",
+   "q": "How do master regulators specify a cell type?",
+   "a": "They bind cis-regulatory sequences of cell-type genes directly (for example, MyoD at muscle genes) or control downstream regulators. Specifying a cell type typically changes the expression of several thousand genes.",
+   "kw": [
+    "transcription network"
+   ],
+   "info": "In embryonic stem cells, many target genes are bound by more than one of Klf4, Oct4 and Sox2. These three also bind their own and each other's control regions.",
+   "concl": "We are still far from understanding how even a single cell type is completely specified."
+  },
+  {
+   "type": "qa",
+   "section": "Mechanisms that create and maintain specialized cell types",
+   "q": "How can one regulator rapidly switch on many genes at once?",
+   "a": "By supplying the last missing member of each gene's combination, like the final number of a combination lock. The hormone-bound glucocorticoid receptor has a site in each target gene's control region and switches the set to maximal expression together.",
+   "kw": [
+    "glucocorticoid receptor"
+   ],
+   "info": "When the hormone is gone, the receptor leaves the DNA and the genes return to their earlier levels. In other cell types the receptor affects different genes, because it combines with different cell-type-specific regulators.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Mechanisms that create and maintain specialized cell types",
+   "q": "How do positive feedback loops create cell memory?",
+   "a": "A master regulator activates its own gene as well as other cell-type genes. After each division it is passed to both daughters and keeps the loop going, even after the initial signal is gone.",
+   "kw": [
+    "positive feedback"
+   ],
+   "info": "Interlocking direct and indirect loops (A activates B, and B activates A) make the system more robust: if A falls below threshold, B can rescue it. Such loops exist in all species. They are probably the most common way daughter cells remember their identity.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Mechanisms that create and maintain specialized cell types",
+   "q": "What are network motifs, and what do they do?",
+   "a": "Network motifs are simple circuit arrangements that recur across species. Positive feedback gives memory. Negative feedback keeps a gene near a set level and can oscillate if there is a delay. Two-gene flip-flops switch between states. Feed-forward loops respond to prolonged inputs but ignore brief ones.",
+   "kw": [
+    "feed-forward loop",
+    "negative feedback"
+   ],
+   "info": "The feed-forward behavior shown was computed for one set of parameters; other values give other 'calculations'. These motifs combine into very complex circuits, such as the sea urchin endomesoderm network.",
+   "concl": "A circuit diagram alone is not enough to predict behavior; precise quantitative data and new approaches are needed."
+  },
+  {
+   "type": "qa",
+   "section": "Mechanisms that reinforce cell memory",
+   "q": "How are DNA methylation patterns inherited in vertebrates?",
+   "a": "Cytosines are methylated mainly in CG sequences, which are symmetric on the two strands. After replication, maintenance methyltransferase methylates the CG on the new strand opposite a methylated CG, so the parental pattern serves as a template.",
+   "kw": [
+    "5-methylcytosine",
+    "maintenance methyltransferase",
+    "CG"
+   ],
+   "info": "Methylation does not affect base pairing. Shortly after fertilization, a genome-wide demethylation wave occurs (passive loss or active demethylases). Later, de novo methyltransferases methylate about 70% of CGs, largely indiscriminately. Methylation patterns are broadly similar across differentiated cell types, and many methylated positions seem to have little effect on gene expression.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Mechanisms that reinforce cell memory",
+   "q": "How does dense DNA methylation contribute to gene repression?",
+   "a": "Methyl groups in the major groove block binding of some regulators and general factors. Methyl-binding proteins also recruit histone-modifying enzymes, so DNA methylation and repressive chromatin reinforce each other and are inherited together.",
+   "kw": [
+    "DNA methylation",
+    "heterochromatin"
+   ],
+   "info": "Vertebrate transcription rates can differ 10^6-fold between tissues, compared with about 1000-fold at most in bacteria. When endoderm becomes hepatocytes, about 6000 genes are released from this repressive chromatin and about 1600 are packaged into it. DNA demethylases convert 5-methylC to 5-hydroxymethylC, which is later replaced by C through repair or replication.",
+   "concl": "Unexpressed vertebrate genes are far less 'leaky' than bacterial genes."
+  },
+  {
+   "type": "qa",
+   "section": "Mechanisms that reinforce cell memory",
+   "q": "What are CG islands, and why do they exist?",
+   "a": "Deamination of 5-methylC gives T, which repair often misses. Over evolution, more than three of every four CGs have been lost. CG islands are regions of about 1000 bp with 10 times the average CG density. They survived because they stayed unmethylated in the germ line.",
+   "kw": [
+    "CG islands",
+    "housekeeping genes",
+    "H3K4 methylation"
+   ],
+   "info": "The human genome has about 20,000 CG islands. About 60% of protein-coding genes, including virtually all housekeeping genes, have promoters in CG islands. Islands stay unmethylated in most somatic tissues because proteins that bind unmethylated CG methylate H3K4, which repels de novo methylases. Pol II is often bound at these promoters even when the gene is not transcribed.",
+   "concl": "Unmethylated CG islands make promoters 'promoter friendly', but regulators bound upstream still give the final push."
+  },
+  {
+   "type": "qa",
+   "section": "Mechanisms that reinforce cell memory",
+   "q": "What is genomic imprinting, and what is the Igf2 example?",
+   "a": "In imprinting, only the maternal or only the paternal copy of a gene is expressed, depending on DNA methylation marks set in the germ line. About 300 human genes are imprinted. For Igf2 only the paternal copy is expressed: mice with a mutated paternal Igf2 are stunted, while those with a mutated maternal copy are normal.",
+   "kw": [
+    "genomic imprinting",
+    "Igf2",
+    "CTCF"
+   ],
+   "info": "Mice that express no Igf2 at all are born half-size. On the maternal chromosome, CTCF binds an insulator and blocks the enhancers. On the paternal chromosome the insulator is methylated, CTCF cannot bind, and Igf2 is expressed. Imprints escape the post-fertilization demethylation wave and are erased and reset in the germ line. Imprinting can unmask mutations, as in Angelman syndrome.",
+   "concl": "Features of DNA other than its sequence can be inherited."
+  },
+  {
+   "type": "qa",
+   "section": "Mechanisms that reinforce cell memory",
+   "q": "How is Kcnq1 imprinted?",
+   "a": "A lncRNA is made only from the unmethylated paternal allele and stays at its site of synthesis. There it recruits histone-modifying and DNA-methylating enzymes that silence paternal Kcnq1. On the maternal allele, methylation blocks the lncRNA, so Kcnq1 is expressed.",
+   "kw": [
+    "Kcnq1",
+    "lncRNA"
+   ],
+   "info": "The chapter describes Kcnq1 as a voltage-gated calcium channel needed for heart function. The histone-modifying enzymes are probably recruited indirectly through other proteins.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Mechanisms that reinforce cell memory",
+   "q": "What is X-inactivation, and how does it work in placental mammals?",
+   "a": "To compensate for dosage, one X in each female somatic cell is condensed into heterochromatin. This happens randomly when the embryo has a few hundred cells and is then inherited clonally, so every female is a mosaic.",
+   "kw": [
+    "X-inactivation",
+    "dosage compensation"
+   ],
+   "info": "The human X has about 900 protein-coding genes and the Y about 55. Calico cats show the mosaicism. Inactivation is reversed during germ-cell formation. Marsupials always silence the paternal X. Flies upregulate the single male X about twofold. Hermaphrodite worms halve expression from both X chromosomes.",
+   "concl": "Because the mechanisms differ so much between animals, dosage compensation is probably a relatively recent evolutionary innovation."
+  },
+  {
+   "type": "qa",
+   "section": "Mechanisms that reinforce cell memory",
+   "q": "How does Xist RNA inactivate an X chromosome?",
+   "a": "Xist is a lncRNA of about 20,000 nt made from only one X. It stays on that chromosome and coats it, with about 2000 molecules per X. It recruits DNA methylases, histone-modifying enzymes and structural proteins that compact the chromosome.",
+   "kw": [
+    "Xist",
+    "escape genes"
+   ],
+   "info": "15 to 20% of the roughly 900 X genes escape inactivation. They sit in CTCF-anchored loops that stick out of the compact domains, which are proposed to be condensates. How the choice of which X to silence is made is unknown. Xist may have evolved from transposons.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Mechanisms that reinforce cell memory",
+   "q": "What is epigenetic inheritance, and what mechanisms produce it?",
+   "a": "Epigenetic inheritance is a heritable change in phenotype that is not caused by a change in DNA sequence. Two mechanisms act in cis on one chromosome copy: DNA methylation and self-propagating histone modifications. Two act in trans on both copies: transcription regulator feedback loops and prion-like protein aggregates.",
+   "kw": [
+    "epigenetic inheritance",
+    "monoallelic expression"
+   ],
+   "info": "Besides X-linked and imprinted genes, another 1000 to 2000 human genes show random monoallelic expression, so tissues are clonal mosaics. Its mechanism and purpose are poorly understood. Cis mechanisms explain allele-specific memory, which feedback loops cannot.",
+   "concl": "The term epigenetic is often misused for all histone modifications, but many are erased at each division and are not heritable."
+  },
+  {
+   "type": "qa",
+   "section": "Post-transcriptional controls",
+   "q": "What is transcription attenuation, and how does HIV overcome it?",
+   "a": "In attenuation, the nascent RNA causes transcription to stop early. For integrated HIV, Pol II usually stops after a few hundred nucleotides. The viral Tat protein binds a stem-loop in the nascent RNA called TAR and recruits host proteins that let elongation continue.",
+   "kw": [
+    "attenuation",
+    "Tat",
+    "TAR"
+   ],
+   "info": "HIV hijacks a normal host mechanism that prevents pausing and premature termination.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Post-transcriptional controls",
+   "q": "What are riboswitches?",
+   "a": "Riboswitches are short RNA sequences, often near the 5' end of mRNAs, that change shape when they bind a specific small molecule. This can block or permit RNA polymerase, or affect other steps. No regulatory protein is needed.",
+   "kw": [
+    "riboswitch",
+    "RNA world"
+   ],
+   "info": "In a bacterial example, guanine binding forces transcription termination of the purine biosynthesis genes. Other riboswitches sense S-adenosylmethionine, coenzyme B12, FMN, adenine, lysine and glycine, with affinities similar to protein-ligand binding.",
+   "concl": "Riboswitches support the RNA world hypothesis and may be ancient forms of gene control."
+  },
+  {
+   "type": "qa",
+   "section": "Post-transcriptional controls",
+   "q": "What types of alternative splicing exist, and how much diversity can they create?",
+   "a": "The types are exon skipping, intron retention, mutually exclusive exons, alternative 5' or 3' splice sites, and back splicing. The Drosophila Dscam gene can in principle make 38,016 isoforms from 12 x 48 x 33 x 2 alternative exons.",
+   "kw": [
+    "alternative splicing",
+    "Dscam"
+   ],
+   "info": "Only a fraction of Dscam isoforms have been observed. Drosophila has about 14,000 protein-coding genes. Budding yeast has about 6200 genes, of which only about 300 are spliced, nearly all with one intron. Some alternative splicing is constitutive, caused by ambiguous splice sites.",
+   "concl": "Gene number underestimates the complexity of an organism."
+  },
+  {
+   "type": "qa",
+   "section": "Post-transcriptional controls",
+   "q": "How is splicing regulated?",
+   "a": "Negatively, by repressors that block a splice site, or positively, by activators that help the spliceosome use an otherwise overlooked site. Activator binding sites can be far away and are called splicing enhancers. Blocking a strong site often exposes a weak one.",
+   "kw": [
+    "splicing enhancers",
+    "P element"
+   ],
+   "info": "Drosophila P element transposase is functional only in germ cells, because one intron is removed only there. Tropomyosin has cell-type-specific splice forms.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Post-transcriptional controls",
+   "q": "How has the definition of a gene changed?",
+   "a": "A gene is now taken to be a DNA sequence transcribed as a single unit that encodes a set of closely related polypeptides (isoforms), or a functional RNA. Rare cases of one transcription unit making very different proteins are treated as overlapping genes.",
+   "kw": [
+    "gene definition"
+   ],
+   "info": "Historical sequence: a unit segregating in meiosis with a phenotype; then one gene, one enzyme (Neurospora, early 1940s); then one polypeptide or structural RNA (1960s); then introns (late 1970s).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Post-transcriptional controls",
+   "q": "What are circular RNAs?",
+   "a": "Circular RNAs are produced by back splicing, where a 3' splice site is joined to a downstream 5' splice site. This usually releases a single exon as a covalently closed circle. They are exported but rarely translated, and they are very stable because they lack free ends.",
+   "kw": [
+    "circRNA",
+    "back splicing"
+   ],
+   "info": "Proposed roles are soaking up complementary RNAs and RNA-binding proteins, and acting as scaffolds. They are especially prominent in mammalian brain and immune cells.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Post-transcriptional controls",
+   "q": "How can alternative cleavage and polyadenylation change a protein?",
+   "a": "Choosing a different 3' cleavage and poly-A site changes the protein's C-terminus. As many as half of human protein-coding genes produce mRNAs with more than one polyadenylation site.",
+   "kw": [
+    "alternative polyadenylation",
+    "CstF"
+   ],
+   "info": "In activated B cells, more CstF makes the weak upstream site get used. This gives a short transcript encoding the secreted antibody with a hydrophilic C-terminus, instead of the membrane-bound form with a hydrophobic tail.",
+   "concl": "A change in the level of a general processing factor can have a dramatic effect on one specific gene."
+  },
+  {
+   "type": "qa",
+   "section": "Post-transcriptional controls",
+   "q": "What is N6-methyladenosine (m6A) in mRNA, and what does it do?",
+   "a": "m6A is a reversible methylation of adenine, added during transcription and removed by demethylase 'erasers'. Human mRNAs carry on average 1 to 3 m6A each. It can destabilize hairpins (altering splicing), promote decay through reader proteins, or promote translation.",
+   "kw": [
+    "m6A",
+    "epitranscriptome"
+   ],
+   "info": "mRNA can carry more than 100 kinds of covalent changes. The function of most is unknown, and many may be spillover from modification of tRNA and rRNA.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Post-transcriptional controls",
+   "q": "What is RNA editing?",
+   "a": "RNA editing is covalent modification that changes the coded message. The main types are A-to-I (by ADARs, about 1000 human genes) and C-to-U. Because I pairs with C and U pairs with A, edits can change amino acids, create stop codons, or affect splicing, export, translation and miRNA binding.",
+   "kw": [
+    "ADAR",
+    "A-to-I",
+    "apolipoprotein B"
+   ],
+   "info": "ADARs recognize double-stranded RNA formed with a complementary sequence, usually in an intron. One edit in a brain ion-channel mRNA changes Q to R and alters Ca2+ permeability; mice that cannot make it have seizures and die around weaning. C-to-U editing of apoB in the gut creates a stop codon and a shorter protein than in liver.",
+   "concl": "Why editing exists is unclear; one hypothesis is defense against retroviruses, since HIV RNA is hyperedited."
+  },
+  {
+   "type": "qa",
+   "section": "Post-transcriptional controls",
+   "q": "How does HIV get unspliced RNA out of the nucleus?",
+   "a": "Normally intron-containing RNAs are retained in the nucleus. The viral Rev protein binds the Rev response element (RRE) in a viral intron and engages the export receptor Crm1, so unspliced and partly spliced RNAs can be exported.",
+   "kw": [
+    "Rev",
+    "RRE",
+    "Crm1"
+   ],
+   "info": "Only about 1/20th of the total RNA mass made in mammals leaves the nucleus. The HIV transcript is spliced into more than 30 mRNAs. Rev divides infection into an early phase (fully spliced RNAs) and a late phase (unspliced RNAs). Low Rev and Tat levels allow latency.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Post-transcriptional controls",
+   "q": "How are mRNAs localized in the cytoplasm?",
+   "a": "Signals, usually in the 3' UTR, direct mRNAs by motor-driven transport, by random diffusion and trapping, or by general degradation with local protection. Localization is coupled with translational repression until the mRNA arrives.",
+   "kw": [
+    "3' UTR",
+    "mRNA localization",
+    "Bicoid"
+   ],
+   "info": "Bicoid mRNA is anchored at the anterior of the Drosophila egg. Actin mRNA goes to the fibroblast cortex. Injected hairy RNA with its 3' UTR localized apically within 10 minutes, but without the 3' UTR it stayed diffuse.",
+   "concl": "The 3' UTR works like a ZIP code."
+  },
+  {
+   "type": "qa",
+   "section": "Post-transcriptional controls",
+   "q": "How is translation initiation controlled?",
+   "a": "Bacteria expose or block the Shine-Dalgarno sequence using repressor proteins, thermosensors, riboswitches or antisense RNAs. Eukaryotes use 5' end repressors and miRNAs. They also regulate translation globally by phosphorylating eIF2.",
+   "kw": [
+    "eIF2",
+    "eIF2B",
+    "Shine-Dalgarno"
+   ],
+   "info": "Phosphorylated eIF2 binds its exchange factor eIF2B very tightly. Since eIF2 is in excess, even a fraction phosphorylated traps nearly all eIF2B, and most eIF2 stays GDP-bound. In G0, total protein synthesis is about one-fifth that of proliferating cells. Listeria virulence genes are translated more at 37 degrees C because of an RNA thermosensor.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Post-transcriptional controls",
+   "q": "What are leaky scanning and uORFs, and how does Gcn4 use them?",
+   "a": "In leaky scanning, ribosomes skip a weak first AUG, producing isoforms with different N-termini. Upstream ORFs (uORFs) usually lower translation of the main ORF. In yeast Gcn4 mRNA, amino acid starvation lowers eIF2 activity, so ribosomes pass the uORFs before re-acquiring eIF2 and then translate Gcn4.",
+   "kw": [
+    "uORF",
+    "leaky scanning",
+    "Gcn4"
+   ],
+   "info": "Leaky scanning can make a protein with and without a signal sequence, for example targeted to mitochondria and to the cytosol. Higher eIF4F favors the 5'-most AUG.",
+   "concl": "eIF2 phosphorylation lowers overall translation while increasing synthesis of the proteins most needed under stress."
+  },
+  {
+   "type": "qa",
+   "section": "Post-transcriptional controls",
+   "q": "What are internal ribosome entry sites (IRESs)?",
+   "a": "IRESs are RNA structures, typically several hundred nucleotides long, that start translation without the 5' cap or eIF4E. About 10% of mammalian mRNAs are estimated to contain one.",
+   "kw": [
+    "IRES",
+    "eIF4G"
+   ],
+   "info": "Mechanisms: eIF4G binding directly, base pairing with 18S rRNA, or recruitment by IRES-binding proteins. Some viruses cleave host eIF4G to shut down cap-dependent translation, while their IRES mRNAs are still translated.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Post-transcriptional controls",
+   "q": "How is eukaryotic mRNA stability controlled?",
+   "a": "Deadenylation is a timer. Once the poly-A tail reaches about 25 nt in humans, the mRNA is either decapped and degraded 5' to 3', or degraded 3' to 5'. 3' UTR elements set the rates. Better translation protects an mRNA.",
+   "kw": [
+    "deadenylation",
+    "decapping",
+    "aconitase"
+   ],
+   "info": "Bacterial mRNA half-lives are under a couple of minutes. In eukaryotes, beta-globin mRNA lasts more than 10 hours, but most mRNAs last under 30 minutes. Some mRNAs are cut by endonucleases. In iron starvation, aconitase blocks translation of ferritin mRNA (at the 5' UTR) and stabilizes transferrin receptor mRNA (at the 3' UTR). With excess iron, both effects reverse.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Post-transcriptional controls",
+   "q": "What are P-bodies and stress granules?",
+   "a": "They are cytosolic condensates that handle untranslated mRNAs. P-bodies are rich in decay enzymes; they degrade mRNAs or store them in a repressed state for later reuse. Stress granules form when translation initiation is suddenly blocked and release mRNAs once the stress is relieved.",
+   "kw": [
+    "P-bodies",
+    "stress granules"
+   ],
+   "info": "The decapping enzyme Dcp1a and Argonaute co-localize in P-bodies. Stored mRNAs often encode proteins needed quickly, which avoids slow de novo synthesis.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Regulation of gene expression by noncoding RNAs",
+   "q": "What is RNA interference, and which small RNAs carry it out?",
+   "a": "In RNA interference, single-stranded guide RNAs of 20 to 30 nt find target RNAs by base pairing. The target is then cleaved, translationally repressed, or its DNA template is packaged into heterochromatin. The three classes are miRNAs, siRNAs and piRNAs.",
+   "kw": [
+    "RNAi",
+    "Argonaute",
+    "Piwi"
+   ],
+   "info": "The three classes differ in how they are made and what they do, but all generally reduce gene expression.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Regulation of gene expression by noncoding RNAs",
+   "q": "How do miRNAs work?",
+   "a": "Humans make more than 1000 miRNAs, which seem to regulate at least half of protein-coding genes. Pol II transcripts are cropped in the nucleus and diced by Dicer into miRNAs of about 23 nt. These load into RISC with Argonaute and base-pair, usually through a seed of at least 7 nt, with target 3' UTRs.",
+   "kw": [
+    "miRNA",
+    "RISC",
+    "Dicer"
+   ],
+   "info": "Extensive pairing, common in plants, leads to slicing and catalytic reuse of RISC. Partial pairing, typical in humans, recruits deadenylases, represses translation and often sends targets to P-bodies. One miRNA can control hundreds of mRNAs. RISCs can bind cooperatively through a scaffold protein. Three of the four human Argonautes cannot slice.",
+   "concl": "miRNAs give compact, combinatorial fine-tuning of gene expression."
+  },
+  {
+   "type": "qa",
+   "section": "Regulation of gene expression by noncoding RNAs",
+   "q": "How does siRNA-based RNAi defend cells?",
+   "a": "Double-stranded RNA from viruses or transposons is cut by Dicer into siRNAs of about 23 bp. These load into RISC and guide exact cleavage of matching RNAs. In some organisms, RNA-dependent RNA polymerases amplify the response, and in plants it spreads from cell to cell.",
+   "kw": [
+    "siRNA",
+    "RNA-dependent RNA polymerase"
+   ],
+   "info": "siRNAs are thought to be the oldest form of RNAi. They are crucial in plants, worms and insects, while mammals rely mainly on protein-based immunity. As therapy, lipid-vesicle-delivered siRNAs targeting liver mRNA are used to treat transthyretin amyloidosis.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Regulation of gene expression by noncoding RNAs",
+   "q": "How can RNAi produce heterochromatin?",
+   "a": "siRNAs in the RITS complex bind nascent transcripts as Pol II makes them and recruit enzymes that place H3K9me3 and often DNA methylation, forming constitutive heterochromatin. Recruited RdRP and Dicer can keep making siRNAs, which sustains silencing.",
+   "kw": [
+    "RITS",
+    "H3K9me3",
+    "centromere"
+   ],
+   "info": "This silences transposons. Centromeric repeats are transcribed in both directions, forming dsRNA that maintains pericentric heterochromatin, which is needed for accurate chromosome segregation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Regulation of gene expression by noncoding RNAs",
+   "q": "What are piRNAs, and why are they needed in the germ line?",
+   "a": "piRNAs come from long single-stranded transcripts of genomic piRNA clusters, are processed without Dicer, are 2'-O-methylated at the 3' end, and bind Piwi proteins. They cleave transposon RNAs and silence their DNA. This is needed during gametogenesis, when histone and DNA methylation marks are erased.",
+   "kw": [
+    "piRNA",
+    "Piwi",
+    "transposons"
+   ],
+   "info": "piRNA clusters are rich in transposon fragments and form a 'hit list', possibly a record of past bursts of transposon activity. Cleavage of a target generates new piRNAs, which amplifies and broadens the response. Many mammals express more than a million piRNA species in testes, and only a fraction target known transposons.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Regulation of gene expression by noncoding RNAs",
+   "q": "Besides RNAi, how do human cells silence transposons and integrated viruses?",
+   "a": "Hundreds of sequence-specific DNA-binding proteins, called KRAB-ZPF proteins in the chapter, bind transposon or viral sequences. They recruit H3K9me3 writers and DNA methylases, forming spreading repressive chromatin.",
+   "kw": [
+    "KRAB-ZPF",
+    "transposable elements"
+   ],
+   "info": "They often target sequences the element needs to move, which makes escape hard. They evolve fast, apparently keeping up with transposon mutations. Transposons make up nearly half of human DNA.",
+   "concl": "The many defense systems suggest that the short-term danger of transposons outweighs their long-term value as a source of variation."
+  },
+  {
+   "type": "qa",
+   "section": "Regulation of gene expression by noncoding RNAs",
+   "q": "How does CRISPR immunity work in bacteria and archaea?",
+   "a": "Short viral DNA fragments of 25 to 70 bp are integrated at the 5' end of a CRISPR locus between host repeats. The locus is transcribed and processed into crRNAs of about 30 nt, which bind Cas proteins and guide the destruction of matching viral DNA when the virus reinfects.",
+   "kw": [
+    "CRISPR",
+    "crRNA",
+    "Cas"
+   ],
+   "info": "The locus keeps an ordered record of past infections. PAM motifs outside the crRNA sequence are needed to attack a target, which spares the host locus. How viral sequences are first acquired is poorly understood. Viruses use anti-CRISPR proteins and protective coats.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Regulation of gene expression by noncoding RNAs",
+   "q": "What are lncRNAs, and how do they work?",
+   "a": "lncRNAs are non-protein-coding RNAs longer than 200 nt; the human genome has an estimated 5000. They mostly come from Pol II and are capped, polyadenylated and often spliced. They act as scaffolds for proteins, as guides that base-pair with RNA or DNA, and as organizers of condensates. Some act in cis and some in trans.",
+   "kw": [
+    "lncRNA",
+    "scaffold RNA",
+    "antisense RNA"
+   ],
+   "info": "About 75% of the human genome is transcribed at low levels, much of it probably noise, which makes annotation hard. Antisense lncRNAs can block translation or change splicing. Others act as miRNA sponges. Poor sequence conservation may reflect the scaffold role, where only short protein-binding motifs matter.",
+   "concl": "The functions, if any, of most lncRNAs, especially cytosolic ones, remain unknown."
+  },
+  {
+   "type": "note",
+   "section": "Transcription regulators switch genes on and off",
+   "text": "Do transcriptional condensates form at most transcribed genes, or only at very complex control regions such as Nanog? Relevant for interpreting enhancer clusters in cavefish and zebrafish data."
+  },
+  {
+   "type": "note",
+   "section": "Mechanisms that reinforce cell memory",
+   "text": "Why does imprinting exist? The chapter calls it a mystery and offers only the parental size conflict idea. The mechanism and purpose of random monoallelic expression of 1000 to 2000 human genes are also unknown."
+  },
+  {
+   "type": "note",
+   "section": "Regulation of gene expression by noncoding RNAs",
+   "text": "How do piRNAs spare the organism's own mRNAs, and what do the more than a million piRNA species that do not match known transposons do? Worth coming back to."
+  }
+ ]
+}

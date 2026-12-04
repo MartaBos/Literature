@@ -1,0 +1,816 @@
+{
+ "id": "Cimmino_2020",
+ "title": "Potential Mechanisms of Bisphenol A (BPA) Contributing to Human Disease",
+ "link": "https://doi.org/10.3390/ijms21165761",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/general/Cimmino_2020_IJMS_BPA_mechanisms_human_disease.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is BPA and what is it used for?",
+   "a": "Bisphenol A is an organic synthetic compound serving as a monomer to produce polycarbonate plastic, widely used in packaging for food and drinks, medical devices, thermal paper, and dental materials.",
+   "kw": [
+    "BPA",
+    "polycarbonate"
+   ],
+   "info": "It can contaminate food, beverage, air, and soil, and accumulates in several human tissues and organs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "Which receptors does BPA act through according to the abstract?",
+   "a": "Estrogen receptors (hormone-like properties, affecting body weight and tumorigenesis), GPR30 (metabolism and cancer progression), and androgen receptors (impairing male reproductive function).",
+   "kw": [
+    "GPR30",
+    "androgen receptor"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "Which transcription factors are highlighted as mediators of BPA action?",
+   "a": "PPARgamma, C/EBP, Nrf2, HOX, and HAND2, involved in BPA action on fat and liver homeostasis, the cardiovascular system, and cancer.",
+   "kw": [
+    "PPARgamma",
+    "HAND2"
+   ],
+   "info": "Epigenetic changes (DNA methylation, histone modification, microRNA expression) are also listed as contributors.",
+   "concl": "This is a review aiming to give a comprehensive analysis of the potential mechanisms by which BPA affects human health."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What are persistent organic pollutants (POPs)?",
+   "a": "Organic compounds resistant to degradation that bioaccumulate in the environment and affect human health; they are used to produce fertilizers, pharmaceuticals, and pesticides.",
+   "kw": [
+    "POPs"
+   ],
+   "info": "High concentrations of POPs have been found in animal and human tissues, milk, and blood.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is the chemical identity of BPA?",
+   "a": "BPA has a molecular weight of 228 Da and formula (CH3)2C(C6H4OH)2; it belongs to diphenylmethane derivatives and bisphenols, with two hydroxyphenyl groups.",
+   "kw": [
+    "BPA"
+   ],
+   "info": "First synthesized in 1891 by Aleksandr P. Dianin by combining phenol with acetone with an acid catalyst.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How did BPA become industrially important?",
+   "a": "In the 1950s it was discovered that reaction of BPA with phosgene (carbonyl chloride) produces a clear hard resin known as polycarbonate.",
+   "kw": [
+    "polycarbonate",
+    "phosgene"
+   ],
+   "info": "Polycarbonate then became widely used in food and drink packaging, safety and medical devices, thermal paper, and dental compounds.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why is classifying BPA as a POP controversial?",
+   "a": "Its half-life is short, about 4.5 days in water and soil and less than one day in air because of low volatility, so technically it is not persistent.",
+   "kw": [
+    "half-life"
+   ],
+   "info": "It is still grouped with POPs because it accumulates in human tissues and organs and contributes to disease pathogenesis. Its presence in air is due to attachment to solid particulates.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "When were the estrogenic properties of BPA first described?",
+   "a": "In 1936 by Dodds and Lawson, who discovered its estrogenic properties in vivo; in 1997 the involvement of estrogen receptors ERalpha and ERbeta in BPA action was described.",
+   "kw": [
+    "ERalpha",
+    "ERbeta"
+   ],
+   "info": "The paper writes the name as Dowds in the text but the reference list gives Dodds, E.C.; Lawson, W. (Nature 1936).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What are the routes of human BPA exposure?",
+   "a": "Digestive system (ingestion), vertical maternofetal transmission, respiratory system (inhalation), and the integumentary system (skin and eye contact).",
+   "kw": [
+    "exposure routes"
+   ],
+   "info": "BPA can be released into the environment at any stage of the product life cycle: production, consumption, or disposal.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What conditions increase release of BPA from plastics?",
+   "a": "Heating (for example heating food in packages or baby bottles), contact with acid or basic compounds, and high levels of sodium chloride or vegetable oils.",
+   "kw": [],
+   "info": "BPA exists as colorless crystals or powder.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which occupational group shows particularly high BPA levels?",
+   "a": "Cashiers, who are in frequent contact with thermal paper receipts, show very high plasma and urine BPA levels.",
+   "kw": [
+    "thermal paper"
+   ],
+   "info": "Other exposure routes: municipal wastewater treatment plant discharges, combustion of domestic waste, and degradation of plastic materials.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How is BPA metabolised and which biomarker is used?",
+   "a": "BPA is rapidly absorbed orally and conjugated in the liver with glucuronic acid; BPA glucuronate is sufficiently stable and is a valid exposure biomarker.",
+   "kw": [
+    "BPA glucuronate"
+   ],
+   "info": "Because of its lipophilic nature (logP 3.4) BPA accumulates in human and animal tissues.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What systemic effects of BPA are summarised in the introduction?",
+   "a": "Obesogenic effects via PPARs (adipogenesis, lipid accumulation in adipose tissue and liver, altered cytokines), interference with thyroid hormone synthesis, secretion and signaling, impaired spermatogenesis and sperm motility, and increased risk of hypertension and cardiovascular disease.",
+   "kw": [
+    "obesogen"
+   ],
+   "info": "Sperm motility is negatively affected in human, mouse, bovine, chicken, and fish. Results come from humans, rodents, and cell cultures.",
+   "concl": "Public concern led to bans on many plastic products, particularly those used for infants and young children."
+  },
+  {
+   "type": "qa",
+   "section": "BPA interaction with specific receptors",
+   "q": "Which receptors can BPA bind?",
+   "a": "Estrogen receptors ERalpha and ERbeta, GPR30, androgen receptor (AR), thyroid hormone receptors TRalpha and TRbeta, estrogen-related receptor gamma (ERRgamma), and the glucocorticoid receptor (GR).",
+   "kw": [
+    "ERRgamma",
+    "GR"
+   ],
+   "info": "BPA is an endocrine-disrupting compound with hormone-like properties; low doses affect reproduction, immune regulation, hormone-dependent cancers, and metabolism.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA interaction with specific receptors - estrogen receptors",
+   "q": "Where are the ERalpha and ERbeta genes located and what do they do?",
+   "a": "They are encoded by two separate genes on human chromosomes 6 and 14 respectively, and mediate estrogen effects on growth, development, and tissue homeostasis.",
+   "kw": [
+    "ERalpha",
+    "ERbeta"
+   ],
+   "info": "Both receptors bind a wide range of structurally different compounds, including BPA, with different binding preferences across ER subtypes and species.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA interaction with specific receptors - estrogen receptors",
+   "q": "How potent is BPA compared to estradiol?",
+   "a": "BPA acts like estradiol but its affinity for the estrogen receptor is lower and its activity is approximately 10,000 to 100,000 times weaker than 17 beta estradiol (E2).",
+   "kw": [
+    "E2"
+   ],
+   "info": "Delfosse et al. showed BPA binds ERalpha through 42 van der Waals interactions, instead of the 51 involved in E2-ERalpha binding.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA interaction with specific receptors - estrogen receptors",
+   "q": "What is surprising about the dose dependence of BPA estrogenic activity?",
+   "a": "BPA shows a stronger estrogen-like activity at nanomolar doses than at micromolar doses, i.e. it is non-monotonic.",
+   "kw": [
+    "non-monotonic dose"
+   ],
+   "info": "BPA and E2 both inhibit adiponectin secretion from human adipocytes in a non-monotonic dose-dependent manner.",
+   "concl": "Low doses cannot be assumed to be safe by extrapolating from high-dose results."
+  },
+  {
+   "type": "qa",
+   "section": "BPA interaction with specific receptors - estrogen receptors",
+   "q": "What did Rubin et al. report about BPA and body weight?",
+   "a": "Sex- and dose-dependent body weight differences in mice after early postnatal exposure to endocrine disruptors; tissue-specific alterations in ER expression may further modulate the effect.",
+   "kw": [
+    "body weight"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA interaction with specific receptors - estrogen receptors",
+   "q": "How does BPA-ER interaction contribute to tumorigenesis?",
+   "a": "It increases proliferation and migration of several ovarian cancer cell lines through a pathway involving Stat3 and ERK1/2, and nanomolar BPA increases proliferation of both ER-positive and ER-negative breast cancer cells.",
+   "kw": [
+    "Stat3",
+    "ERK1/2"
+   ],
+   "info": "Dairkee and co-workers reported that BPA inhibits pro-apoptotic effects of rapamycin by suppressing p53- and BAX-mediated signaling in human breast epithelial cells.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA interaction with specific receptors - GPR30",
+   "q": "What is GPR30?",
+   "a": "A seven-transmembrane domain receptor, a non-classical estrogen receptor, first identified in the late 1990s as an orphan member of the G-protein coupled receptor family.",
+   "kw": [
+    "GPR30"
+   ],
+   "info": "GPR30 mRNA is expressed in placenta, lung, liver, prostate, ovary, and endothelium with different expression patterns.",
+   "concl": "GPR30 mediates rapid non-genomic responses to low dose BPA."
+  },
+  {
+   "type": "qa",
+   "section": "BPA interaction with specific receptors - GPR30",
+   "q": "Which signaling events does GPR30 mediate for E2?",
+   "a": "Generation of second messengers Ca2+, cAMP, and NO, activation of tyrosine kinase receptors such as EGFR and IGF-1R, and induction of kinases such as PI 3-kinase, PKB, and ERK family members.",
+   "kw": [
+    "EGFR",
+    "PI3K"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA interaction with specific receptors - GPR30",
+   "q": "How do BPA and E2 affinities for GPR30 compare with ERalpha?",
+   "a": "E2 affinity to GPR30 is 10-fold lower than to ERalpha, while BPA affinity to GPR30 is about 50-fold higher than to ERalpha.",
+   "kw": [
+    "affinity"
+   ],
+   "info": "Demonstrated by Revankar et al.",
+   "concl": "This explains why GPR30 is a key route for low-dose BPA effects."
+  },
+  {
+   "type": "qa",
+   "section": "BPA interaction with specific receptors - GPR30",
+   "q": "What is the evidence that GPR30 mediates metabolic damage?",
+   "a": "GPR30 knockout (GPRKO) female mice are protected from high-fat-diet-induced obesity, glucose intolerance, and insulin resistance, while BPA exposure causes impaired glucose tolerance, body weight gain, and reduced insulin secretion in mice.",
+   "kw": [
+    "GPRKO",
+    "HFD"
+   ],
+   "info": "The authors' own work showed low dose BPA increases GPR30 and production of IL8, IL6, and MCP1alpha in cultured mature adipocytes and in stromal-vascular fraction cells from human mammary adipose tissue biopsies.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA interaction with specific receptors - GPR30",
+   "q": "What does GPR30 do in cancer cells exposed to BPA?",
+   "a": "BPA via GPR30 increases ERK1/2 phosphorylation and triggers rapid responses in ER-positive and ER-negative breast cancer cells; GPR30 is overexpressed in endometrial, breast, and ovarian cancers.",
+   "kw": [
+    "ERK1/2"
+   ],
+   "info": "In mouse spermatocyte-derived GC-2 cells, low-dose BPA binds GPR30 and activates the EGFR-MAPK pathway, activating c-Fos and inhibiting Cyclin D1. In testicular seminoma, the BPA-GPR30 complex induces proliferation in vitro and this is reverted by the GPR30 antagonist G15.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA interaction with specific receptors - androgen receptor",
+   "q": "How does BPA act on the androgen receptor?",
+   "a": "BPA is anti-androgenic: it competes with 5alpha-dihydrotestosterone (DHT) for binding to ARs, and in silico studies show it binds multiple sites on the AR surface through hydrophobic interactions.",
+   "kw": [
+    "AR",
+    "DHT"
+   ],
+   "info": "Proposed mechanisms include receptor stabilization, dissociation of heat shock protein 90, and nuclear translocation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA interaction with specific receptors - androgen receptor",
+   "q": "What reproductive effects are linked to the BPA-AR pathway?",
+   "a": "Adverse effects on spermatogenesis, steroidogenesis, testicular atrophy, and altered adult sperm parameters such as count, motility, and density, in animals and humans.",
+   "kw": [
+    "spermatogenesis"
+   ],
+   "info": "BPA also affects hypothalamic-pituitary-testicular function by modulating androgen and estrogen synthesis and the expression and activity of their receptors.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA interaction with specific receptors - androgen receptor",
+   "q": "What did epidemiological studies find in BPA-exposed men?",
+   "a": "Li et al. found men exposed daily to BPA report lower sexual function, including erectile and orgasmic dysfunction, reduced sexual desire and libido, and ejaculatory difficulties compared to controls.",
+   "kw": [],
+   "info": "These defects are paralleled by higher BPA levels in urine and plasma samples.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA interaction with specific receptors - other receptors",
+   "q": "What is special about ERRgamma as a BPA target?",
+   "a": "ERRs are orphan nuclear receptors that do not bind estradiol directly, yet BPA binds ERRgamma strongly even at nanomolar concentrations; ERRgamma is constitutively active with ligand-independent transcriptional activity.",
+   "kw": [
+    "ERRgamma"
+   ],
+   "info": "Low-dose BPA triggers MMP2-mediated invasion of triple-negative breast cancer through ERRgamma, and ERRgamma silencing attenuates BPA-induced breast cancer cell proliferation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA interaction with specific receptors - other receptors",
+   "q": "How does BPA interact with the glucocorticoid receptor?",
+   "a": "BPA interacts with GR with lower affinity than cortisol or dexamethasone; according to Atlas et al. it is not a full GR agonist but has a synergistic effect on adipogenesis.",
+   "kw": [
+    "GR"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA interaction with specific receptors - other receptors",
+   "q": "What is known about BPA and thyroid hormone receptors?",
+   "a": "Urinary BPA levels are associated with higher T3 and lower TSH; BPA is structurally similar to T3 and binds TR with both agonist and antagonist effects, increasing expression of genes involved in thyroid cell proliferation and activity.",
+   "kw": [
+    "TR",
+    "T3"
+   ],
+   "info": "The authors state that more data are needed to clarify the effect of BPA exposure on the thyroid hormone pathway.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA regulation of transcription factors - PPARgamma",
+   "q": "What are PPARs and why do they matter for BPA?",
+   "a": "PPARs (alpha, beta/delta, gamma) are nuclear receptor superfamily members regulating lipid and glucose metabolism, energy homeostasis, adipogenesis, proliferation, differentiation, and immune response; PPARgamma activity depends on binding of small lipophilic ligands, mainly fatty acids.",
+   "kw": [
+    "PPARgamma"
+   ],
+   "info": "BPA is proposed to modulate adipogenesis by inducing PPARgamma, but the molecular mechanism is still unclear.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA regulation of transcription factors - PPARgamma",
+   "q": "What did Somm et al. show about prenatal BPA and body weight?",
+   "a": "Both male and female rat pups prenatally exposed to low dose BPA (70 micrograms/kg/day) were overweight, but at weaning after postnatal exposure via milk only females showed increased body weight, with adipocyte hypertrophy and overexpression of proadipogenic factors such as PPARgamma.",
+   "kw": [
+    "PPARgamma"
+   ],
+   "info": "In agreement, gestational BPA enhances PPARgamma expression in preadipocytes from female but not male sheep progeny.",
+   "concl": "Sex is an important modifier of PPARgamma induction by BPA."
+  },
+  {
+   "type": "qa",
+   "section": "BPA regulation of transcription factors - PPARgamma",
+   "q": "What hepatic effects of BPA are linked to PPARgamma?",
+   "a": "Subcutaneous injection of 10 micrograms/kg/day BPA in mice upregulates liver PPARgamma and causes fasting hyperglycemia, glucose intolerance, and high non-esterified fatty acids; 5 micrograms/kg increases total body weight, fat mass, and hepatic PPARgamma expression.",
+   "kw": [
+    "liver"
+   ],
+   "info": "From Garcia-Arevalo et al. and Biasotto et al.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA regulation of transcription factors - PPARgamma",
+   "q": "Are the cell culture results on BPA and PPARgamma consistent?",
+   "a": "No. Both low (0.1-1 nM) and high (80 microM) BPA doses increased PPARgamma in murine 3T3-L1 cells in two studies, while Atlas et al. saw no difference in PPARgamma 1 or 2 in the same cells.",
+   "kw": [
+    "3T3-L1"
+   ],
+   "info": "In human cells, BPA increased PPARgamma in adult preadipocytes and in omental adipose tissue from child donors, but PPARgamma was not an essential mediator in human adipose-derived stem cells. The authors say the reason for the discrepancies is unknown but may be cell type and experimental procedure.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA regulation of transcription factors - C/EBP",
+   "q": "What are C/EBPs?",
+   "a": "CCAAT/enhancer-binding proteins are a family of six transcription factors with structural and functional homologies but different tissue specificity and transactivating ability; C/EBPalpha was the first member cloned.",
+   "kw": [
+    "C/EBP"
+   ],
+   "info": "C/EBPalpha mRNA is found in liver, fat, intestine, lung, adrenal, peripheral blood mononuclear cells, and placenta, similarly in mouse and human.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA regulation of transcription factors - C/EBP",
+   "q": "Is C/EBPalpha an established mediator of BPA effects?",
+   "a": "It is debated: Somm et al. saw increased C/EBPalpha in adipocytes of BPA-exposed female rats, while Atlas et al. found no effect in 3T3-L1 cells.",
+   "kw": [],
+   "info": "Salehpour et al. reported that BPA-induced triglyceride accumulation in human adipose-derived mesenchymal stem cells may involve upregulation of PPARgamma, C/EBPalpha, and also C/EBPbeta.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA regulation of transcription factors - C/EBP",
+   "q": "What did De Benedictis et al. find in fetal liver?",
+   "a": "In fetal livers of female but not male mice from dams fed a diet with 25 mg BPA/kg, C/EBPalpha, essential for hepatocyte maturation, was downregulated by 50% compared with controls.",
+   "kw": [
+    "fetal liver"
+   ],
+   "info": "The authors hypothesise the C/EBPalpha decrease is responsible for altered expression of albumin, alpha-fetoprotein, and glycogen synthase.",
+   "concl": "BPA disrupts fetal liver maturation in a sex-specific manner."
+  },
+  {
+   "type": "qa",
+   "section": "BPA regulation of transcription factors - NRF2",
+   "q": "What is Nrf2 and what role does it play in BPA-induced renal damage?",
+   "a": "Nrf2 is a basic leucine zipper transcription factor that protects against oxidative damage by regulating antioxidant protein expression; oral BPA in lupus-prone MRL/lpr mice decreases renal Nrf2 and exacerbates lupus nephritis, so Nrf2 appears protective in kidney.",
+   "kw": [
+    "Nrf2",
+    "lupus nephritis"
+   ],
+   "info": "Nrf2 knockout mice suffer severe renal alterations after pristane treatment, a terpenoid alkane inducing autoimmune disease in rodents.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA regulation of transcription factors - NRF2",
+   "q": "How does Nrf2 behave differently in the liver?",
+   "a": "In liver Nrf2 impairs function: in leptin-deficient mice constitutive Nrf2 activation downregulates Keap1 and increases lipid accumulation, and BPA induces Nrf2 via Keap1 inactivation in a human hepatoma cell line.",
+   "kw": [
+    "Keap1"
+   ],
+   "info": "Shimpi et al. showed BPA at 25 micrograms/kg/day in pregnant CD-1 mice induces Nrf2 expression and its recruitment to the Srebp-1c promoter, causing hepatic lipid deposition.",
+   "concl": "The direction of Nrf2's effect is tissue-dependent."
+  },
+  {
+   "type": "qa",
+   "section": "BPA regulation of transcription factors - HOX",
+   "q": "What are HOX genes?",
+   "a": "A group of related genes encoding transcription factors with a conserved DNA sequence called the homeobox; humans and rodents have 39 HOX genes in four clusters (A-D), expressed in embryogenesis and early development as master regulators and in adults for maintaining the normal phenotype.",
+   "kw": [
+    "HOX",
+    "homeobox"
+   ],
+   "info": "HOXA9, HOXA10, HOXA11, HOXA13 are expressed in the female reproductive system; HOXB9 and HOXC6 in mammary gland development.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA regulation of transcription factors - HOX",
+   "q": "What does BPA do to HOXA10?",
+   "a": "In utero BPA exposure (0.5-1.0 mg/kg) raises HOXA10 levels in uterine stromal cells of female pups, which may mediate decidualization defects.",
+   "kw": [
+    "HOXA10"
+   ],
+   "info": "HOXA10 deregulation has been associated with ectopic pregnancy, PCOS, endometriosis, hydrosalpinx, and improper implantation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA regulation of transcription factors - HOX",
+   "q": "What is the link between BPA, HOXB9/HOXC6 and breast cancer?",
+   "a": "BPA increases HOXB9 and HOXC6 expression in cultured human MCF7 breast cancer cells and in mammary glands of ovariectomized rats (25 micrograms/kg); both genes are overexpressed in several tumors including breast cancer.",
+   "kw": [
+    "HOXB9",
+    "HOXC6"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA regulation of transcription factors - HAND2",
+   "q": "What is HAND2 and how does BPA affect it in the uterus?",
+   "a": "HAND2 is a basic helix-loop-helix transcription factor needed for a proper implantation environment; chronic BPA exposure of female mice (60 or 600 micrograms/kg/day) decreases HAND2 in uterine stroma, affecting embryo implantation and decidua formation in early pregnancy.",
+   "kw": [
+    "HAND2"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA regulation of transcription factors - HAND2",
+   "q": "What is HAND2's role in the heart?",
+   "a": "HAND2 is involved in ventricular chamber development and cardiac morphogenesis; its overexpression causes excessive proliferation of cardiac progenitor cells, heart enlargement, and increased outflow tract size.",
+   "kw": [
+    "cardiac morphogenesis"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA regulation of transcription factors - HAND2",
+   "q": "What did Lombo et al. see in zebrafish embryos exposed to BPA?",
+   "a": "More than 30% of zebrafish embryos exposed to BPA (4000 micrograms/L) showed cardiac edema, defects in looping and ballooning, blood accumulation, and elongated heart chambers.",
+   "kw": [
+    "zebrafish",
+    "cardiac edema"
+   ],
+   "info": "BPA significantly increased ERbeta expression and H3K9 and H4K12 histone acetylation, which may in turn drive HAND2 upregulation and the heart malformations.",
+   "concl": "BPA impairs HAND2 through both genetic and epigenetic mechanisms, linking it to reproductive and cardiac disorders."
+  },
+  {
+   "type": "qa",
+   "section": "BPA-regulated epigenetic mechanisms",
+   "q": "What counts as an epigenetic change in this review?",
+   "a": "Mitotically heritable chemical modifications affecting chromatin three-dimensional conformation and gene expression: DNA methylation of CpG dinucleotides, post-translational modifications of histone tails, and small non-coding RNA levels.",
+   "kw": [
+    "DNA methylation",
+    "histone tails"
+   ],
+   "info": "Nutritional agents and xenobiotic contaminants are environmental factors that modulate these patterns.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA-regulated epigenetic mechanisms",
+   "q": "What was the first evidence that BPA modulates DNA methylation?",
+   "a": "In 2006, neonatal exposure of rats to a low environmentally relevant BPA dose increased susceptibility to neoplastic prostatic lesions, with early and prolonged hypomethylation and elevated expression of the PDE4D4 gene.",
+   "kw": [
+    "PDE4D4"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA-regulated epigenetic mechanisms",
+   "q": "What is the agouti mouse evidence?",
+   "a": "Prenatal BPA exposure of Agouti mice shifts offspring coat colour in genetically identical individuals, caused by BPA-induced reduced methylation of nine CpG sites in an intracisternal A particle retrotransposon upstream of the agouti gene.",
+   "kw": [
+    "agouti",
+    "retrotransposon"
+   ],
+   "info": "The yellow agouti gene was later used as an epigenetic biosensor in dose-response experiments supplementing the maternal diet with three BPA amounts.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA-regulated epigenetic mechanisms",
+   "q": "Why is the prenatal window important for BPA epigenetic effects?",
+   "a": "In CD-1 mice, in utero intraperitoneal BPA decreased HOXA10 methylation, deregulating developmental gene expression and affecting embryo viability, whereas adult mice given the same amount showed no change in HOXA10 methylation.",
+   "kw": [
+    "HOXA10"
+   ],
+   "info": "",
+   "concl": "Developmental timing determines whether BPA leaves a methylation mark."
+  },
+  {
+   "type": "qa",
+   "section": "BPA-regulated epigenetic mechanisms",
+   "q": "Why might BPA affect microRNAs?",
+   "a": "Because BPA is an estrogen mimic, it may be involved in miRNA processing and in direct regulation of specific miRNAs that carry estrogen response elements (EREs) in their promoters.",
+   "kw": [
+    "miRNA",
+    "ERE"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA-regulated epigenetic mechanisms",
+   "q": "Which histone modifications does prenatal BPA exposure induce?",
+   "a": "It upregulates the histone methyltransferase EZH2, increasing H3K27me3 in the mammary gland, and induces H3K4 trimethylation at the transcriptional initiation site of the alpha-lactalbumin gene, enhancing its expression.",
+   "kw": [
+    "EZH2",
+    "H3K27me3"
+   ],
+   "info": "The review describes the mammary H3K27me3 as a marker of transcriptional activation typical of breast cancer cells; this is the paper's own wording even though H3K27me3 is usually a repressive mark.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA-regulated epigenetic mechanisms in metabolism",
+   "q": "What did Ma et al. observe in offspring of BPA-exposed pregnant Wistar rats?",
+   "a": "Increased insulin resistance and reduced hepatic glycogen storage, with DNMT3B mRNA overexpression, decreased hepatic global DNA methylation, but promoter hypermethylation and decreased expression of hepatic glucokinase (Gck), leading to diminished glycogen synthesis.",
+   "kw": [
+    "Gck",
+    "DNMT3B"
+   ],
+   "info": "Contrasting data from van Esterik et al. show perinatal BPA does not influence liver DNA methylation; the authors attribute discrepancies to species, strain, tissue, BPA dose and administration method, background diet, and unidentified factors.",
+   "concl": "BPA-induced epigenetic change in fetal reprogramming is proposed as a mechanism for metabolic disorders."
+  },
+  {
+   "type": "qa",
+   "section": "BPA-regulated epigenetic mechanisms in metabolism",
+   "q": "Is the metabolic effect of BPA transmitted across generations?",
+   "a": "Yes. In Sprague-Dawley rats, F2 offspring of BPA-treated F0 dams had higher glucose intolerance and insulin resistance and decreased Gck protein and mRNA, with altered Gck promoter methylation in F2 liver and in F1 sperm.",
+   "kw": [
+    "F2 offspring",
+    "Gck"
+   ],
+   "info": "Oral BPA during gestation and lactation worsened the risk of T2D and its progression in the F2 generation.",
+   "concl": "BPA-induced epigenetic changes allow transmission of altered glucose metabolism through generations."
+  },
+  {
+   "type": "qa",
+   "section": "BPA-regulated epigenetic mechanisms in metabolism",
+   "q": "What happens in CD-1 mice after 10 months of BPA exposure?",
+   "a": "Decreased DNA methyltransferase levels with hypomethylation and overexpression of lipid synthesis genes Srebf1 and Srebf2, plus obesity, increased fasting blood glucose and serum insulin, and hepatic accumulation of triglycerides and cholesterol.",
+   "kw": [
+    "Srebf1",
+    "Srebf2"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA-regulated epigenetic mechanisms in metabolism",
+   "q": "How is BPA linked to non-alcoholic fatty liver disease (NAFLD)?",
+   "a": "Male C57BL/6 mice given BPA by oral gavage for 90 days develop a NAFLD-like phenotype with reduced miR-192, which upregulates Srebf1 and de novo lipogenesis genes, impaired hepatic insulin signaling, and systemic insulin resistance.",
+   "kw": [
+    "NAFLD",
+    "miR-192"
+   ],
+   "info": "In male Sprague-Dawley rats, early-life BPA promotes adult NAFLD and worsens effects of a post-weaning high fat diet.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA-regulated epigenetic mechanisms in metabolism",
+   "q": "What is the Cpt1a mechanism?",
+   "a": "BPA induces DNA hypermethylation within Cpt1a (carnitine palmitoyltransferase 1a), the enzyme transporting long-chain fatty acids into mitochondria for beta-oxidation; this downregulates Cpt1a and leads to free fatty acid accumulation.",
+   "kw": [
+    "Cpt1a",
+    "beta-oxidation"
+   ],
+   "info": "BPA also modifies histone marks including H3Me2K4 in histone tails within Cpt1a, reducing transcription factor binding, paralleled by reduced expression of Kmt2c which methylates and activates H3Me2K4.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA-regulated epigenetic mechanisms in metabolism",
+   "q": "What are the epigenetic findings in adipose models?",
+   "a": "BPA at 80 microM significantly increases global DNA methylation in 3T3-L1 cells, and in murine preadipocytes BPA decreases miR-21-a-5p, which normally interferes with MKK3/p38/MAPK and blocks BPA-induced adipocyte differentiation.",
+   "kw": [
+    "miR-21-a-5p",
+    "3T3-L1"
+   ],
+   "info": "miR-21-a-5p overexpression mitigates the BPA obesogenic effect in vivo.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA-regulated epigenetic mechanisms in metabolism",
+   "q": "Is there human evidence for an epigenetic obesity link?",
+   "a": "Yes. Prenatal BPA exposure seems to favour an overweight phenotype in children by modifying CpG methylation, including one hypomethylated CpG in the promoter of the mesoderm-specific transcript gene (MEST), an obesity-related member of the alpha/beta hydrolase fold family.",
+   "kw": [
+    "MEST"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA-regulated epigenetic mechanisms in metabolism",
+   "q": "How does BPA affect pancreatic beta cells epigenetically?",
+   "a": "In Sprague-Dawley rats exposed during gestation and lactation, sperm of adult F1 males and islets of F2 males show Igf2 hypermethylation and decreased expression, paralleled by impaired glucose tolerance and beta-cell dysfunction.",
+   "kw": [
+    "Igf2",
+    "beta cells"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA-regulated epigenetic mechanisms in metabolism",
+   "q": "What is the role of miR-338 and Pdx1?",
+   "a": "Primary islets treated for 48 h with BPA show reduced glucose-stimulated insulin secretion and downregulated Pdx1; Pdx1 is a target of miR-338, and long-term BPA upregulates miR-338, decreasing Pdx-1 and preventing compensatory insulin secretion.",
+   "kw": [
+    "miR-338",
+    "Pdx1"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA-regulated epigenetic mechanisms in metabolism",
+   "q": "Which histone changes accompany reduced Pdx1 after maternal BPA exposure?",
+   "a": "Maternal BPA reduces beta-cell mass and Pdx1 levels at birth and at gestational day 15.5, with H3 and H4 deacetylation, H3K4 demethylation, and H3K9 methylation at the Pdx1 promoter.",
+   "kw": [
+    "Pdx1",
+    "H3K9"
+   ],
+   "info": "These alterations give a compact chromatin structure and persist into adult life together with glucose intolerance.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA-regulated epigenetic mechanisms in cancer",
+   "q": "What epigenetic mechanisms link BPA to breast cancer?",
+   "a": "BPA treatment of MCF-7 cells increases EZH2 mRNA and protein and histone H3 trimethylation, and increases HOXC6 expression by enhancing H3K4me3, histone acetylation, and RNA polymerase II recruitment; similar EZH2 induction occurs in mammary tissue of exposed mice.",
+   "kw": [
+    "EZH2",
+    "HOXC6"
+   ],
+   "info": "In utero BPA exposure caused transcriptional and genome-wide epigenetic changes in the Wistar-Furth rat mammary gland from end of exposure to adulthood. In humans BPA modifies fetal mammary gland morphogenesis in females and induces gynecomastia in males.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA-regulated epigenetic mechanisms in cancer",
+   "q": "Which DNA methylation changes does low dose BPA cause in breast cells?",
+   "a": "Hypermethylation and silencing of the LAMP3 gene in primary human breast epithelial cells, and increased methylation of BRCA-1 and p16 INK4 in human mammary epithelial cells.",
+   "kw": [
+    "LAMP3",
+    "BRCA-1"
+   ],
+   "info": "LAMP3 overexpression is usually linked to cancer invasiveness, so the direction here is notable.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA-regulated epigenetic mechanisms in cancer",
+   "q": "Which non-coding RNAs change with BPA in breast models?",
+   "a": "BPA-enhanced MCF-7 proliferation goes with overexpression of oncogenic miR-21, miR-19a, and miR-19b and silencing of miR-19 targets such as PTEN; in human placental cell lines BPA induces miR-146a upregulation linked to triple-negative breast cancer.",
+   "kw": [
+    "miR-21",
+    "PTEN",
+    "miR-146a"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA-regulated epigenetic mechanisms in cancer",
+   "q": "What is the evidence for BPA and prostate cancer?",
+   "a": "Genome-wide DNA methylation analysis in rodents showed neonatal BPA induces permanent differential methylation in 86 genes and increases prostate cancer susceptibility; BPA also increases prostate stem-progenitor cell self-renewal dose-dependently.",
+   "kw": [
+    "prostate cancer"
+   ],
+   "info": "Dose-specific DNA methylation changes were seen in Creb3L4, Tpd52, Pitx3, Paqr4, and Sox2 after postnatal BPA exposure in male neonatal Sprague-Dawley rats.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA-regulated epigenetic mechanisms in cancer",
+   "q": "What did genome-wide and PCR array studies in human prostate cells show?",
+   "a": "A whole-genome microarray in healthy primary human prostate epithelial cells showed BPA affects genes in angiogenesis, proliferation, cell cycle, DNA replication and repair, metabolism, inflammation, and immune pathways, and deregulates histone and DNA methylation modifying enzymes.",
+   "kw": [
+    "microarray"
+   ],
+   "info": "PCR arrays in PC-3 prostate adenocarcinoma cells profiled chromatin-modifying enzymes and methylation of tumor suppressors p16, Cyclin D2, and Rassf1; ChIP showed a BPA-induced histone modification affecting chromatin accessibility of p16.",
+   "concl": "DNA methylation and histone modifications could serve as molecular biomarkers of BPA-induced prostate cancer progression."
+  },
+  {
+   "type": "qa",
+   "section": "Conclusions",
+   "q": "Why are results on BPA toxicity contradictory?",
+   "a": "Because studies use a wide range of BPA concentrations and different experimental models, often non-oral routes of administration, different doses, no dose-response relationships, or small numbers of test animals.",
+   "kw": [
+    "dose-response"
+   ],
+   "info": "The authors argue that integrating knowledge of BPA molecular pathways with epidemiology would improve understanding of the toxic effects.",
+   "concl": "This is the main limitation the review identifies in the field."
+  },
+  {
+   "type": "qa",
+   "section": "Conclusions",
+   "q": "What is the integrative model of BPA action proposed by the authors?",
+   "a": "BPA action starts with binding to relatively specific hormone receptors (ERs, ARs, TRs) directly regulating gene expression, plus rapid non-genomic actions via membrane-associated ERs and/or GPR30, which recruit key transcription factors of growth, differentiation, and energy and nutrient metabolism, and all these upstream pathways can produce stable, heritable epigenetic modifications.",
+   "kw": [
+    "non-genomic",
+    "GPR30"
+   ],
+   "info": "Summarised in Figure 2, with effects on the cardiovascular system, metabolism, cancer, immune and reproductive systems.",
+   "concl": "Receptors, transcription factors and epigenetics form one connected cascade rather than separate mechanisms."
+  },
+  {
+   "type": "qa",
+   "section": "Conclusions",
+   "q": "Are BPS and BPF safe alternatives to BPA?",
+   "a": "No. BPS is as effective as BPA in promoting certain breast cancers and is even more harmful to the reproductive system; it stimulates breast cancer cell proliferation by modulating cyclin D and E through ER-dependent signaling and induces epigenetic and transcriptional changes in attachment, adhesion, and migration genes.",
+   "kw": [
+    "BPS",
+    "BPF"
+   ],
+   "info": "The authors state BPS is likely worthy of the same legal restriction as BPA.",
+   "concl": "The best current practice is limiting consumption of plastic materials and using BPA-free products."
+  },
+  {
+   "type": "note",
+   "section": "BPA interaction with specific receptors - estrogen receptors",
+   "text": "The non-monotonic dose response (stronger estrogenic activity at nanomolar than micromolar BPA) is stated but not mechanistically explained here; worth following up on how low-dose effects are modelled in toxicology."
+  },
+  {
+   "type": "note",
+   "section": "BPA regulation of transcription factors - HAND2",
+   "text": "The zebrafish cardiogenesis result (Lombo et al.) links BPA to H3K9 and H4K12 acetylation and HAND2 upregulation; relevant as a fish model entry point into BPA regulatory genomics."
+  },
+  {
+   "type": "note",
+   "section": "BPA-regulated epigenetic mechanisms",
+   "text": "The review calls mammary H3K27me3 a marker of transcriptional activation typical of breast cancer cells, which conflicts with its usual repressive role; check the primary source (Doherty et al. 2010) before using this claim."
+  }
+ ]
+}

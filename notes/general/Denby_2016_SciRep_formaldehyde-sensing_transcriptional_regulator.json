@@ -1,0 +1,604 @@
+{
+ "id": "Denby_2016",
+ "title": "The mechanism of a formaldehyde-sensing transcriptional regulator",
+ "link": "https://doi.org/10.1038/srep38879",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/general/Denby_2016_SciRep_formaldehyde-sensing_transcriptional_regulator.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What problem does this paper address?",
+   "a": "How a bacterial transcriptional regulator specifically perceives formaldehyde, a genotoxic chemical that all organisms encounter from endogenous or environmental sources.",
+   "kw": [
+    "formaldehyde",
+    "FrmR"
+   ],
+   "info": "The frmRA(B) operon present in many bacteria is one such sensing and detoxification system.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is FrmR and what does it do?",
+   "a": "FrmR is a transcriptional repressor that is specifically inactivated by formaldehyde, which allows expression of the formaldehyde detoxification machinery FrmA and FrmB (when FrmB is present).",
+   "kw": [
+    "FrmR",
+    "frmRAB"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is the key structural finding of the paper?",
+   "a": "The X-ray structure of formaldehyde-treated E. coli FrmR (EcFrmR) shows methylene bridges linking adjacent Pro2 and Cys35 residues in the EcFrmR tetramer.",
+   "kw": [
+    "methylene bridge",
+    "Pro2",
+    "Cys35"
+   ],
+   "info": "Methylene bridge formation strongly changes the surface charge pattern of EcFrmR.",
+   "concl": "Cross-linking remodels the tetramer surface and this is the basis of the proposed formaldehyde-sensing and derepression mechanism."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Where does formaldehyde in cells come from?",
+   "a": "From endogenous and exogenous sources: as an intermediate in methylotrophic metabolism, glycine degradation (via methylglyoxal or Fenton chemistry), heme degradation, lipid peroxidation of sugars, histone demethylation, methylated-DNA repair by AlkB, and the action of N-methyltryptophan oxidase (SolA).",
+   "kw": [
+    "AlkB",
+    "SolA"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How is formaldehyde toxic?",
+   "a": "It chemically modifies vital cell components: it forms DNA-DNA and DNA-protein cross-links and covalent DNA monoadducts, and it covalently modifies proteins and inhibits their function.",
+   "kw": [
+    "genotoxicity",
+    "cross-links"
+   ],
+   "info": "This broad reactivity drove the evolution of detoxification systems and of regulators that must induce them before serious damage occurs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What observation was the starting point of this work?",
+   "a": "That E. coli generates formaldehyde when adapting to the alternative electron acceptor trimethylamine-N-oxide, and that failure to induce frmRAB led to growth inhibition instead of growth promotion in anaerobic cultures supplied with TMAO.",
+   "kw": [
+    "trimethylamine-N-oxide"
+   ],
+   "info": "Previous work by the same group (Denby et al. 2015).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What do the three genes of the frmRAB operon encode?",
+   "a": "FrmR, the regulator; FrmA, a formaldehyde dehydrogenase; and FrmB, an S-formylglutathione hydrolase.",
+   "kw": [
+    "frmRAB",
+    "FrmA",
+    "FrmB"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is the biochemical route of formaldehyde detoxification in E. coli?",
+   "a": "Cytosolic formaldehyde reacts with glutathione to give S-hydroxymethylglutathione, which FrmA oxidizes to S-formylglutathione; this is hydrolyzed to formate and glutathione by FrmB or by the less efficient hydrolase YeiG.",
+   "kw": [
+    "glutathione",
+    "YeiG"
+   ],
+   "info": "Salmonella Typhimurium lacks frmB but has yeiG.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which protein family does EcFrmR belong to?",
+   "a": "The CsoR/RcnR family of transcriptional repressors, most characterized members of which are metal-ion sensors.",
+   "kw": [
+    "CsoR/RcnR family"
+   ],
+   "info": "Known sensors in the family: Cu(I) (CsoR, RicR), Ni(II) (InrS), Ni(II)/Co(II) (RcnR, DmeR) and the sulfite/sulfide sensor CstR.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is the W-X-Y-Z fingerprint?",
+   "a": "A set of characteristic amino acid positions in CsoR/RcnR family proteins associated with signal (usually metal) binding, now treated spatially around the absolutely conserved Cys at position X (residue 35 in RcnR and FrmR) rather than as a linear sequence motif.",
+   "kw": [
+    "W-X-Y-Z fingerprint",
+    "Cys35"
+   ],
+   "info": "Position Y is a highly conserved His. RcnR and InrS use all four positions plus the N-terminal residue (spatially part of W); CsoR binds Cu(I) via X-Y-Z. Variation at these positions underlies signal specificity.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What was already known about Salmonella FrmR (StyFrmR)?",
+   "a": "StyFrmR binds Co(II), Cu(I) and Zn(II) in vitro but with affinities too weak to compete with the real metal sensors in Salmonella, so in vivo it acts only as a formaldehyde-responsive regulator; sensing is specific, direct and requires Pro2 (W) and Cys35 (X).",
+   "kw": [
+    "StyFrmR"
+   ],
+   "info": "The crystal structure of the engineered metal-sensing variant StyFrmR(E64H) is a homotetrameric disc with a positively charged surface patch predicted to bind DNA.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How similar are EcFrmR and StyFrmR?",
+   "a": "The first 63 amino acids are strongly conserved (67% identical, 89% similar) but conservation is weak thereafter (21% identical, 39% similar).",
+   "kw": [
+    "sequence alignment"
+   ],
+   "info": "Both have Cys35 and His60 (X and Y) and Pro2 (W), but EcFrmR has Ser not His at residue 3, Thr not Glu at position Z (Thr64), and an extra non-conserved Cys70.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What was the aim of this work?",
+   "a": "To gain new insight into the mechanism bacteria use to sense formaldehyde, because the detoxifying enzymes are well described but the sensing mechanism of the regulators is poorly understood.",
+   "kw": [],
+   "info": "",
+   "concl": "The answer: EcFrmR senses formaldehyde directly, without metal dependence, via inter-subunit methylene bridges between Pro2 and Cys35, which remodels the tetramer surface and dissociates the Pfrm-EcFrmR complex."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - EcFrmR is a formaldehyde sensor",
+   "q": "What reporter construct was used to measure frmRAB expression?",
+   "a": "A Pfrm-frmR-lacZ reporter fusion containing about 500 bp upstream of the frmA open reading frame, so that frmR itself was included.",
+   "kw": [
+    "lacZ reporter",
+    "Pfrm"
+   ],
+   "info": "Beta-galactosidase activity in Miller units was the proxy for in vivo transcription from the frmRAB promoter.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - EcFrmR is a formaldehyde sensor",
+   "q": "How strongly did formaldehyde induce the reporter?",
+   "a": "Beta-galactosidase activity was induced 28-fold in the presence of 700 microM formaldehyde.",
+   "kw": [],
+   "info": "n = 3 cultures; error bars are standard deviations.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - EcFrmR is a formaldehyde sensor",
+   "q": "What did the frmR stop-codon reporter show?",
+   "a": "Mutating codon six of frmR to a stop codon (Pfrm-frmRstop-lacZ) gave constitutive high expression, confirming that EcFrmR represses frmRAB in the absence of formaldehyde.",
+   "kw": [],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - EcFrmR is a formaldehyde sensor",
+   "q": "How specific is the induction for formaldehyde?",
+   "a": "Formaldehyde was by far the strongest inducer, but acetaldehyde, methylglyoxal and glyoxal also induced expression to lesser extents, while bulky aldehydes such as furaldehyde and tribromoacetaldehyde did not.",
+   "kw": [
+    "signal specificity"
+   ],
+   "info": "This differs from StyFrmR, which did not respond to acetaldehyde, suggesting sequence differences around the sensory site affect selectivity. The authors note induction might in principle reflect sensing of S-hydroxymethylglutathione rather than formaldehyde itself.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - EcFrmR binds Pfrm",
+   "q": "What method measured EcFrmR binding to promoter DNA?",
+   "a": "Bio-Layer Interferometry (BLItz), with biotin-labelled Pfrm DNA immobilized on a streptavidin probe and ten different EcFrmR concentrations, at 20 degrees C.",
+   "kw": [
+    "BLItz",
+    "bio-layer interferometry"
+   ],
+   "info": "Data were fitted to a 1:1 binding model using global fitting (BLItz Pro 1.1.0.31 software).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - EcFrmR binds Pfrm",
+   "q": "What is the affinity of EcFrmR for the frmRAB promoter?",
+   "a": "Kd was about 220 nM, from an on-rate constant of about 13000 per M per s and an off-rate constant of about 0.003 per s at 20 degrees C.",
+   "kw": [
+    "Kd"
+   ],
+   "info": "Similar to StyFrmR (about 100 nM), but should be treated as an upper limit because effects of low-level metal contamination and protein oxidation are unknown.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - EcFrmR binds Pfrm",
+   "q": "How was DNA-binding specificity demonstrated?",
+   "a": "EcFrmR bound an unrelated E. coli ydhY promoter fragment with a Kd of only about 3600 nM, roughly 16-fold weaker than for Pfrm.",
+   "kw": [
+    "PydhY"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - EcFrmR binds Pfrm",
+   "q": "What does formaldehyde do to the Pfrm-EcFrmR complex?",
+   "a": "Pre-treating EcFrmR with excess formaldehyde for 3 min essentially abolished specific binding to Pfrm, and adding formaldehyde to pre-formed complexes caused dissociation with an apparent second-order rate constant of about 4 per M per s at 20 degrees C.",
+   "kw": [
+    "dissociation"
+   ],
+   "info": "Dissociation curves fitted to a single exponential; kobs depended linearly on formaldehyde concentration (0 to 7.38 mM tested).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - EcFrmR binds Pfrm",
+   "q": "What did the in vitro transcription experiments show?",
+   "a": "1 nM EcFrmR tetramer inhibited synthesis of the frmRAB transcript, and inhibition was relieved when EcFrmR had been pre-treated with a 200-fold molar excess of formaldehyde; transcription from the ndh promoter was unaffected.",
+   "kw": [
+    "in vitro transcription",
+    "ndh"
+   ],
+   "info": "Confirms that the EcFrmR and formaldehyde effects on frmRAB transcription are specific.",
+   "concl": "EcFrmR is a repressor of frmRAB that responds directly to formaldehyde by dissociating from Pfrm."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Properties of isolated EcFrmR",
+   "q": "What is the oligomeric state and mass of EcFrmR?",
+   "a": "EcFrmR is a homotetramer: the monomer lacks the N-terminal methionine and has mass 10186.50 Da, and analytical ultracentrifugation gave 44.9 kDa for the assembled protein.",
+   "kw": [
+    "homotetramer",
+    "LC-MS"
+   ],
+   "info": "Size exclusion chromatography also eluted it at a tetramer volume; N-terminal amino acid sequencing confirmed loss of the initiator Met.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Properties of isolated EcFrmR",
+   "q": "How many reactive thiols does EcFrmR have, and what happens on storage?",
+   "a": "DTNB titration gave 1.86 plus or minus 0.21 reactive thiols per monomer, dropping to 1.02 plus or minus 0.08 after aerobic storage for more than 72 h.",
+   "kw": [
+    "DTNB"
+   ],
+   "info": "Suggests an oxidized form with two disulfide bonds per tetramer forms during prolonged exposure to oxygen. The isolated protein was metal-free by ICP-MS.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Properties of isolated EcFrmR",
+   "q": "Does EcFrmR bind Zn(II), and how tightly?",
+   "a": "Yes, with saturation at 4 Zn(II) per tetramer; a mag-fura2 competition assay (dye Kd 61.9 nM) fitted best to two pairs of independent sites with K1 = 3.1 plus or minus 0.3 nM and K3 = 219 plus or minus 19 nM.",
+   "kw": [
+    "Zn(II)",
+    "mag-fura2"
+   ],
+   "info": "K1/K2 is an upper limit. Under non-reducing conditions affinity was much weaker (Kd app 146 plus or minus 32 nM), implicating a Cys thiolate (likely Cys35). Mn(II) gave only non-specific linear binding up to a 19:1 ratio.",
+   "concl": "The stepwise affinities indicate negative cooperativity for the third and fourth Zn(II) sites."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Properties of isolated EcFrmR",
+   "q": "What did X-ray absorption spectroscopy say about the Zn site?",
+   "a": "XANES suggested a five-coordinate site, but the best EXAFS fit was a tetrahedral model with a His N at 2.00 A (likely His60), one thiolate at 2.27 A (likely Cys35), an N/O ligand at 2.00 A and a solvent ligand (Br- or Cl- from buffer).",
+   "kw": [
+    "XAS",
+    "EXAFS"
+   ],
+   "info": "So three protein side chains bind Zn(II), leaving the fourth coordination position free, possibly for formaldehyde, by analogy with Zn-dependent alcohol dehydrogenases.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Properties of isolated EcFrmR",
+   "q": "Is formaldehyde sensing metal-dependent?",
+   "a": "No. Loading 4 Zn(II) per tetramer increased the Kd for Pfrm about 2-fold (220 to 520 nM) and lowered the formaldehyde-driven dissociation rate constant about 7-fold (4.2 to 0.7 per M per s), so Zn(II) antagonizes rather than assists sensing.",
+   "kw": [
+    "Zn(II)"
+   ],
+   "info": "Zn(II) appears to block residues needed for formaldehyde sensing; given the affinities, Zn(II) could only inhibit FrmR in vivo if Zn homeostasis were severely perturbed.",
+   "concl": "Formaldehyde sensing and DNA binding by EcFrmR are not metal-dependent."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Residues necessary for sensing",
+   "q": "Which residues are essential for formaldehyde sensing by EcFrmR?",
+   "a": "Pro2 (position W) and Cys35 (position X): the EcFrmR(P2A) and EcFrmR(C35A) reporter variants failed to respond to formaldehyde.",
+   "kw": [
+    "P2A",
+    "C35A"
+   ],
+   "info": "Reporters were grown anaerobically with or without 250 microM formaldehyde.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Residues necessary for sensing",
+   "q": "What did the H60A, T64A, A2* and C70A variants show?",
+   "a": "H60A gave high basal activity further enhanced by formaldehyde; T64A (position Z) had no effect; inserting an Ala codon before Pro2 (A2*) caused formaldehyde insensitivity with higher basal activity; C70A still responded normally.",
+   "kw": [
+    "His60",
+    "Cys70"
+   ],
+   "info": "The A2* result implicates the free Pro2 imino group in sensing; the C70A result shows the second Cys is dispensable for the response.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Residues necessary for sensing",
+   "q": "What phenotype do strains expressing EcFrmR(P2A) or EcFrmR(C35A) have?",
+   "a": "Enhanced sensitivity to formaldehyde: maximum growth rates of the frmRAB mutant complemented with these variants were significantly lower than with wild-type EcFrmR at 600, 900 and 1050 microM formaldehyde.",
+   "kw": [
+    "growth rate"
+   ],
+   "info": "E. coli MG1655 frmRAB mutant with plasmid-borne frmRAB under Pfrm; one-tailed t-tests, p < 0.02 at 600, p < 0.01 at 900, p < 0.01 and p < 0.003 at 1050 microM; n = 3. Consistent with constitutive repression of frmRAB.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Reaction with formaldehyde",
+   "q": "What species did LC-MS detect after formaldehyde treatment of EcFrmR?",
+   "a": "The monomer (10187.02 Da), a dimer at 20396.87 Da with an extra 23.67 Da, and a tetramer at 40768.73 Da with an extra 22.30 Da.",
+   "kw": [
+    "LC-MS",
+    "methylene bridge"
+   ],
+   "info": "8-fold molar excess formaldehyde for 3 min, quenched with 10 mM glycine. A methylene bridge gives a net gain of 12 Da; a disulfide gives -2.2 Da; hydroxymethylation +30 Da.",
+   "concl": "The dimer carries two methylene bridges; the tetramer is two singly cross-linked dimers joined by one disulfide bond."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Reaction with formaldehyde",
+   "q": "Did Zn(II) prevent methylene bridge formation?",
+   "a": "No. Adding stoichiometric Zn(II) (4 per tetramer) before or after formaldehyde still gave the doubly cross-linked dimer species (20396.95 and 20396.99 Da).",
+   "kw": [],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Reaction with formaldehyde",
+   "q": "What did LC-MS of the P2A and C35A variants reveal about the reaction order?",
+   "a": "Unquenched formaldehyde treatment of EcFrmR(P2A) gave a monomer with +29.91 Da (a hydroxymethyl adduct), whereas EcFrmR(C35A) showed no modification at all with or without quenching.",
+   "kw": [
+    "hydroxymethylation"
+   ],
+   "info": "Both variants still eluted as tetramers, so the mutations do not change oligomeric state.",
+   "concl": "Reaction with Cys35 (hydroxymethylation) is likely the first step of formaldehyde perception, followed by attack from Pro2."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Structure",
+   "q": "How was the EcFrmR structure solved and to what resolution?",
+   "a": "By SAD phasing on SeMet-labelled EcFrmR at Diamond beamline i03; the final formaldehyde-soaked structure was refined to 2.7 A (PDB 5LBM), Rfactor 0.21 and Rfree 0.27.",
+   "kw": [
+    "SAD",
+    "PDB 5LBM"
+   ],
+   "info": "First crystal in P3112, autoSHARP located eight Se sites and a poly-alanine model was built with COOT, Buccaneer and Refmac5 (CCP4i); the second SeMet crystal, soaked in formaldehyde for 3 h, was in P31 with a tetramer per asymmetric unit, solved by molecular replacement and validated with MolProbity.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Structure",
+   "q": "What is the architecture of the EcFrmR subunit and tetramer?",
+   "a": "Each subunit has three helices (alpha1 residues 2-30, alpha2 residues 35-68, alpha3 residues 73-91) linked by loops L1 (31-34) and L2 (69-72) in a flattened S-shape; the tetramer is a disc made of two homodimers, each forming one face from a platform of five parallel helices with a central hole.",
+   "kw": [
+    "tetramer",
+    "alpha-helices"
+   ],
+   "info": "Unlike CsoR and StyFrmR(E64H) (PDB 5LCY), the alpha3 helix of EcFrmR is not domain-swapped onto the opposite face.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Structure",
+   "q": "How well do EcFrmR and StyFrmR superpose?",
+   "a": "Residues 10-63 (alpha1-alpha2) superpose with RMSD about 1.0 A for both cross-linked and uncross-linked chains, but full-length chains give RMSD about 5 A because of the different placement of alpha3.",
+   "kw": [
+    "RMSD"
+   ],
+   "info": "The alpha3 difference may follow from sequence divergence spanning the end of alpha2, L2 and the start of alpha3.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Structure",
+   "q": "Why is the formaldehyde-treated tetramer so informative?",
+   "a": "It is asymmetric: the A/B face is an unmodified homodimer with a disordered N-terminus (Pro2-Lys8 invisible), while the A'/B' face has ordered Pro2-Lys8 and carries the methylene bridges, so one crystal captures both the 'on' and 'off' states.",
+   "kw": [
+    "asymmetry"
+   ],
+   "info": "This had never been seen before for a single CsoR/RcnR family member from one source. No Zn or other metal density was present.",
+   "concl": "The structure shows directly the conformational change caused by signal perception."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Structure",
+   "q": "What is the evidence for the methylene bridge in the structure?",
+   "a": "The Pro2'-N atom lies within about 2.5 A of the Cys35-SG atom of the corresponding subunit on the opposite face, with extra electron density between them into which a -CH2- bridge was modelled, consistent with the LC-MS data.",
+   "kw": [
+    "Pro2",
+    "Cys35"
+   ],
+   "info": "The omit 2Fo-Fc map (Pro2 and bridge left out of refinement) was contoured at 1 sigma. In StyFrmR(E64H) the equivalent distance is about 3 A even without the bridge.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Structure",
+   "q": "What conformational changes does cross-linking produce?",
+   "a": "On the A'/B' face alpha1 and alpha2 slide across the equivalent helices of the opposite face by about 1.5 alpha-helical turns, the C-terminal half of alpha2 twists and buckles towards alpha3 giving a 10 degree off-parallel angle, and the face expands and elongates by about 10 A on the diagonal.",
+   "kw": [
+    "allostery"
+   ],
+   "info": "A comparable expansion of the CsoR envelope on Cu(I) binding was seen by small angle X-ray scattering.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Structure",
+   "q": "What new interaction forms when the N-terminus becomes ordered?",
+   "a": "Signal perception creates a hydrogen bond between Glu7 (alpha1) and Ser59 (alpha2) that is absent in the uncross-linked EcFrmR, in StyFrmR(E64H) and in Cu(I)-free S. lividans CsoR.",
+   "kw": [
+    "Glu7",
+    "Ser59"
+   ],
+   "info": "Equivalent positions form an electrostatic interaction in Cu(I)-loaded G. thermodenitrificans CsoR (Glu22-Arg74) and in M. tuberculosis CsoR (Lys8-Glu63).",
+   "concl": "N-terminal ordering and new alpha1-alpha2 contacts may be a common signal-transduction feature of the CsoR/RcnR family."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Structure",
+   "q": "How does cross-linking change the DNA-binding surface?",
+   "a": "Each face carries two positively charged patches flanking the central hole, containing Arg14, Arg16, Gln41, Arg46 and Lys91; these patches are about 35 A apart on the uncross-linked A/B face but about 45 A apart on the cross-linked A'/B' face.",
+   "kw": [
+    "surface charge"
+   ],
+   "info": "The distance was measured between Arg14 C-alpha atoms. StyFrmR(E64H) also shows about 35 A in its formaldehyde-free form.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Structure",
+   "q": "Why are there only two methylene bridges in the tetramer?",
+   "a": "Models of a fully cross-linked tetramer (four bridges) had many inter-subunit clashes, so both faces probably cannot adopt the extended conformation while remaining a tetramer; the authors suggest negative cooperativity for the third and fourth cross-links, as seen for the third and fourth Zn(II) sites.",
+   "kw": [
+    "negative cooperativity"
+   ],
+   "info": "A fully cross-linked protein might dissociate into dimers incapable of DNA binding. The H60A phenotype (high constitutive activity but low maximal induction) is consistent with this; His60 is 3.2 A from Cys35 in the unmodified dimer, so H60A may mimic the modified form at all four sites.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Modelling the Pfrm complex",
+   "q": "What does the frmRAB operator look like?",
+   "a": "Pfrm contains a large inverted repeat centred at -29 relative to the predicted transcription start site, comprising tandem type I FrmR-binding sites: 9 bp GC-rich tracts flanked by ATAC/GTAT inverted repeats.",
+   "kw": [
+    "operator",
+    "type I site"
+   ],
+   "info": "Type I CsoR/RcnR sites are GC tracts of 3-8 bp flanked by AT-rich inverted repeats; type II sites have shorter interrupted GC tracts. Recognition is thought to combine shape selectivity (A-DNA propensity of the GC tract), specific contacts with the inverted repeats and non-specific distant binding/DNA wrapping.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Modelling the Pfrm complex",
+   "q": "What did modelling the Pfrm-EcFrmR complex suggest?",
+   "a": "Lys10, Arg14, Arg16 and Arg17 of the positively charged protrusions on the A/B face could contact the DNA major grooves with Lys91 from the central hole in the minor groove; the fit is better with B-form than A-form DNA, and the 45 A spacing on the cross-linked face precludes binding to either form.",
+   "kw": [
+    "B-form DNA",
+    "Lys91"
+   ],
+   "info": "In the cell Pfrm DNA is likely a hybrid form, further distorted by FrmR binding.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Modelling the Pfrm complex",
+   "q": "What is the proposed molecular route from cross-linking to release of DNA?",
+   "a": "Cross-linking pulls alpha1 and alpha2 away from the centre of the face with loop 2 as a pivot; Arg14 moves away from Lys91, breaking its ion pair with the C-terminal carboxyl so Lys91 rotates about 90 degrees into the central hole and buries its NZ atom, while the positively charged clusters move about 10 A further apart and can no longer reach the major groove.",
+   "kw": [
+    "de-repression"
+   ],
+   "info": "",
+   "concl": "This breaks the EcFrmR-DNA complex and de-represses frmRAB."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Modelling the Pfrm complex",
+   "q": "How does Pfrm site spacing compare with the rcnR-A site?",
+   "a": "The centres of the tandem binding sites at Pfrm are 31 bp apart versus 19 bp at the rcnR-A intergenic region, raising the possibility that unlike RcnR both faces of a single EcFrmR tetramer could bind the tandem sites.",
+   "kw": [
+    "RcnR"
+   ],
+   "info": "For RcnR, one tetramer binds at each site on the same face of the DNA helix.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Concluding remarks",
+   "q": "What chemical mechanism do the authors propose for sensing?",
+   "a": "His60, conserved and close to Cys35 of the adjacent subunit, may abstract a proton from the thiol so Cys35 reacts with formaldehyde to form an S-hydroxymethyl adduct; the N-terminal Pro2 imino group of a subunit on the opposite face then attacks nucleophilically to form the methylene bridge.",
+   "kw": [
+    "His60",
+    "nucleophile"
+   ],
+   "info": "An N-terminal Pro acting as a nucleophile has precedent in the DNA-repair enzyme formamidopyrimidine-DNA glycosylase (Fpg).",
+   "concl": "Ultimately all four Pro2 residues can be methylene-bridged to their partner Cys35, giving full derepression of frmRAB."
+  },
+  {
+   "type": "qa",
+   "section": "Concluding remarks",
+   "q": "Why can Zn(II) not drive EcFrmR off the DNA?",
+   "a": "Because Zn(II) binding cannot order the N-terminal region of alpha1, which the authors argue is the key step that initiates the allosteric network in FrmR and RcnR.",
+   "kw": [
+    "allosteric network"
+   ],
+   "info": "CsoR does not coordinate its signal via the N-terminus and instead uses a His60-Tyr34-Glu80 network, which is absent in FrmR and RcnR; even there the CsoR N-terminus caps the Cu(I) site.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Concluding remarks",
+   "q": "What role might Cys70 play, and what is left open?",
+   "a": "Cys70, not conserved in StyFrmR, forms a disulfide linking loop 2 of the A/B' and B/A' chains; whether this disulfide fine-tunes how many subunits can be methylene-bridged was not tested, but it raises the possibility of EcFrmR acting as a redox sensor.",
+   "kw": [
+    "Cys70",
+    "redox sensor"
+   ],
+   "info": "Formaldehyde exposure is associated with glutathione depletion and oxidative stress in higher organisms. Ongoing work: the role of glutathione and oxidative stress in vivo, and the structure of the Pfrm-EcFrmR complex.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - strains and reporters",
+   "q": "How were the reporter assays performed?",
+   "a": "E. coli PC677 (delta frmR) carrying the reporter plasmid was grown aerobically in LB with 0.1 mM chloramphenicol to OD600 about 0.5, then used to inoculate 1.87 ml LB in capped microcentrifuge tubes with aldehydes, grown overnight (12-15 h) in triplicate before beta-galactosidase measurement.",
+   "kw": [
+    "PC677"
+   ],
+   "info": "Aldehyde concentrations were the maximum that inhibited growth by less than 15%: 700 microM formaldehyde, 7 mM acetaldehyde, 100 microM chloroacetaldehyde, 11 microM tribromoacetaldehyde, 4 mM propionaldehyde, 10 mM furaldehyde, 3.5 mM glyoxal, 350 microM methylglyoxal, 500 microM glutaraldehyde.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - protein purification",
+   "q": "How was EcFrmR purified?",
+   "a": "Overexpressed from pET22b in E. coli with 1 mM IPTG for 3 h, lysed by sonication, cleared at 70000 g, purified on a Heparin-HP column with a 0 to 0.5 M NaCl gradient, dialyzed, then run on a HiLoad Superdex 200 column in 50 mM Tris-HCl, 0.5 M NaCl pH 8.0.",
+   "kw": [
+    "Heparin-HP",
+    "Superdex 200"
+   ],
+   "info": "For crystallography, selenomethionine-labelled protein was made by resuspending cells in Se-Met overexpression medium before induction, and protein was concentrated to 10 mg/ml. Concentrations were calibrated by total amino acid analysis.",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Results and discussion - Reaction with formaldehyde",
+   "text": "Open question from the paper: does EcFrmR respond to formaldehyde itself or to S-hydroxymethylglutathione formed in the cytoplasm? The in vivo reporter data cannot distinguish the two."
+  },
+  {
+   "type": "note",
+   "section": "Concluding remarks",
+   "text": "Worth going back to: the possible redox-sensing role of the Cys70-Cys70' disulfide and whether it limits how many of the four Pro2-Cys35 cross-links can form; the authors state this was not assessed."
+  }
+ ]
+}

@@ -1,0 +1,546 @@
+{
+ "id": "Fan_2025",
+ "title": "Health effects of low-dose formaldehyde exposure: a cross-sectional study in occupational settings",
+ "link": "https://doi.org/10.13075/ijomeh.1896.02503",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/general/Fan_2025_IJOMEH_low-dose_formaldehyde_health_effects.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What was the objective of this study?",
+   "a": "To evaluate the health effects of low-dose formaldehyde exposure in occupational settings, focusing on dermatological and respiratory symptoms and the influence of work tenure.",
+   "kw": [
+    "formaldehyde",
+    "occupational exposure"
+   ],
+   "info": "Cross-sectional study of 414 workers at a medical center in Taiwan.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "How were participants grouped?",
+   "a": "242 individuals were exposed (high exposure N = 57, low exposure N = 185) and 172 were controls.",
+   "kw": [],
+   "info": "All exposure levels were below 10% of the permissible exposure limits.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What were the main symptom findings?",
+   "a": "The exposure group reported higher rates of irritation-related symptoms (9.5% vs. 0.6%, p = 0.009) and skin symptoms (1.7% vs. 0%, p < 0.001) than controls.",
+   "kw": [
+    "irritation"
+   ],
+   "info": "",
+   "concl": "Even below regulatory limits, formaldehyde was associated with irritation and skin symptoms."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "Which conditions stayed significant after adjusting for confounders?",
+   "a": "Allergic rhinitis (OR = 16.78, 95% CI: 4.00-70.55, p < 0.001) and allergic dermatitis (OR = 18.83, 95% CI: 2.52-140.56, p = 0.004).",
+   "kw": [
+    "allergic rhinitis",
+    "allergic dermatitis"
+   ],
+   "info": "No significant differences in complete blood count parameters or pulmonary function between groups.",
+   "concl": "The pattern suggests potential immune sensitization rather than lung function damage."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is formaldehyde and where is it used?",
+   "a": "A colorless volatile organic compound with a pungent odor, used in resins, textiles, plastics, cosmetics, cleaning agents and pressed wood products.",
+   "kw": [
+    "volatile organic compound"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How is formaldehyde classified by IARC?",
+   "a": "As a group 1 human carcinogen by the WHO International Agency for Research on Cancer, meaning definitive evidence of carcinogenicity in humans.",
+   "kw": [
+    "IARC",
+    "group 1 carcinogen"
+   ],
+   "info": "Long-term exposure is implicated in nasopharyngeal carcinoma and leukemia.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why is formaldehyde toxic at the molecular level?",
+   "a": "Its toxic potential arises from reactivity with biological macromolecules, which can induce oxidative stress, trigger inflammatory pathways and lead to cellular apoptosis.",
+   "kw": [
+    "oxidative stress",
+    "apoptosis"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How is low-dose exposure defined in this paper?",
+   "a": "Exposure levels below 10% of the permissible exposure limit (PEL) for an 8-hour time-weighted average (TWA).",
+   "kw": [
+    "PEL",
+    "TWA"
+   ],
+   "info": "Reference PELs: OSHA 0.75 ppm, EU 0.3 ppm, Taiwan 1 ppm.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What do animal studies show about low-dose formaldehyde?",
+   "a": "Zhou et al. showed long-term low-dose exposure causes oxidative stress and reproductive toxicity in male rats with dose-dependent effects, and Wang et al. showed ovarian toxicity in female rats, again via oxidative stress.",
+   "kw": [
+    "oxidative stress"
+   ],
+   "info": "These biological impacts were demonstrated primarily in animal models, not humans.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What did earlier human studies find at low doses?",
+   "a": "Kilburn et al. found reduced pulmonary function in histology technicians chronically exposed to low doses, and Casset et al. reported enhanced bronchial responsiveness in asthmatic individuals at low levels.",
+   "kw": [],
+   "info": "These support formaldehyde acting as a respiratory irritant and sensitizer.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What gap does the study address?",
+   "a": "Limited research has focused on the dermatological and respiratory effects of low-dose formaldehyde exposure in occupational settings; most prior work targeted high-dose effects.",
+   "kw": [],
+   "info": "",
+   "concl": "The study targets the subtler health impacts relevant to workplace safety policy."
+  },
+  {
+   "type": "qa",
+   "section": "Methods - study design",
+   "q": "What design and data source were used?",
+   "a": "A cross-sectional study retrospectively analyzing health examination reports from a medical center in Taiwan, collected during 2020.",
+   "kw": [
+    "cross-sectional"
+   ],
+   "info": "Informed consent was obtained before examinations; approved by the Chang Gung Medical Foundation IRB (No. 202100796B0), in line with the Declaration of Helsinki.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - participants",
+   "q": "How was the final sample of 414 reached?",
+   "a": "416 individuals were initially assessed, and 2 were excluded for multiple workplace exposures, leaving 242 exposed workers and 172 controls.",
+   "kw": [],
+   "info": "Exclusion criteria: incomplete occupational or medical histories, and exposure to multiple workplace chemicals (mixed exposure makes attribution to formaldehyde difficult).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - participants",
+   "q": "How were high and low exposure defined?",
+   "a": "By occupational role and environmental monitoring data: high-exposure individuals worked in the anatomic pathology department, while the low-exposure group came from other departments with lower formaldehyde usage.",
+   "kw": [
+    "anatomic pathology"
+   ],
+   "info": "Eligibility: all employees who had undergone annual health check-ups as part of occupational health surveillance.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - exposure assessment",
+   "q": "How was formaldehyde in air measured?",
+   "a": "By a laboratory certified under ISO/IEC 17025:2017 and CNS 17025:2018, following NIOSH Method 2016, which uses high-performance liquid chromatography (HPLC) with UV detection.",
+   "kw": [
+    "NIOSH Method 2016",
+    "HPLC"
+   ],
+   "info": "Exposure was assessed as standard 8-hour TWA and 15-minute short-term exposure limit (STEL).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - exposure assessment",
+   "q": "What concentrations were actually measured?",
+   "a": "The high-exposure group had a STEL of 0.826 ppm and TWA of 0.0273-0.0475 ppm; the low-exposure group had less than 0.274 ppm STEL and 0.0213 ppm TWA.",
+   "kw": [
+    "STEL",
+    "TWA"
+   ],
+   "info": "These are primary data from on-site environmental monitoring done as part of the study.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - exposure assessment",
+   "q": "What protective equipment was in use?",
+   "a": "Only surgical masks were worn, because formaldehyde exposure levels were relatively low; no other chemical exposures were reported in the daily work environment.",
+   "kw": [],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - outcomes",
+   "q": "Which outcome data were collected?",
+   "a": "Demographic and occupational data (gender, age, employment duration, smoking), self-reported respiratory and skin symptoms plus medical history via a structured questionnaire, physical examination, complete blood count and spirometry.",
+   "kw": [
+    "CBC",
+    "spirometry"
+   ],
+   "info": "Physical examinations were done by general practice physicians.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - outcomes",
+   "q": "Which CBC parameters were measured?",
+   "a": "White and red blood cell counts, hemoglobin, hematocrit, platelet count, mean corpuscular volume, mean corpuscular hemoglobin, mean corpuscular hemoglobin concentration and red blood cell distribution width.",
+   "kw": [
+    "CBC"
+   ],
+   "info": "Tests followed laboratory SOPs certified by the College of American Pathologists.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - outcomes",
+   "q": "How was pulmonary function measured?",
+   "a": "By spirometry performed by certified technicians following the American Thoracic Society 1994 guidelines, using a dry rolling seal spirometer (Spirolab III, Medical International Research, Rome).",
+   "kw": [
+    "spirometry",
+    "FEV1"
+   ],
+   "info": "Measurements: FVC, FEV1 and FEV1/FVC ratio; predicted FVC and FEV1 came from the equations of Knudson et al.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - outcomes",
+   "q": "How were spirometry patterns classified?",
+   "a": "Per GOLD guidelines: normal = FEV1 and FVC >80% predicted with FEV1/FVC >0.7; obstructive = FEV1 <80% predicted with FEV1/FVC <0.7; restrictive = FVC >80% predicted with FEV1/FVC >0.7.",
+   "kw": [
+    "GOLD"
+   ],
+   "info": "The restrictive definition as printed (FVC >80% predicted) looks inconsistent with the usual restrictive pattern; the paper does not comment on this.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - statistics",
+   "q": "Which statistical tests were used?",
+   "a": "IBM SPSS Statistics v. 29.0, with chi-square tests for categorical variables, independent t-tests for continuous variables, and Fisher's exact test when expected counts were <5.",
+   "kw": [
+    "SPSS"
+   ],
+   "info": "Significance set at p < 0.05.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - statistics",
+   "q": "How were the logistic regressions set up?",
+   "a": "Odds ratios with 95% CIs were calculated adjusting for age (continuous), smoking (categorical), gender (categorical) and work tenure (continuous).",
+   "kw": [
+    "logistic regression",
+    "odds ratio"
+   ],
+   "info": "Reference groups were the control group, the low-exposure group, or the tenure <10 years group, depending on the model.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - statistics",
+   "q": "Why was tenure <10 years used as the reference?",
+   "a": "Because it gave a balanced sample size (N = 126 vs. N = 116), allowing a more statistically stable comparison, and the aim was to compare symptoms across tenure lengths within exposed workers.",
+   "kw": [
+    "tenure"
+   ],
+   "info": "The non-exposed group was excluded from that model to keep focus on exposure-related effects, but a separate regression used controls as the reference.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - statistics",
+   "q": "What were the two adjustment models in the tenure analysis using controls as reference?",
+   "a": "Model 1 adjusted for gender and smoking; model 2 additionally adjusted for self-reported clinical history (respiratory symptoms for respiratory history, skin conditions for skin history).",
+   "kw": [],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - exposure vs. control",
+   "q": "What were the basic characteristics of the two groups?",
+   "a": "Both groups were mostly female (83.1% exposed, 80.2% control), mean age 41.3 years in exposed vs. 39.4 years in controls (p = 0.270), and smoking was rare (3.3% vs. 1.2%, p = 0.162).",
+   "kw": [],
+   "info": "No significant demographic differences between groups.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - exposure vs. control",
+   "q": "How did overall symptom rates compare?",
+   "a": "23.6% of exposed workers reported clinical symptoms vs. 7.0% of controls (p < 0.001).",
+   "kw": [],
+   "info": "Subcategories: skin system 1.7% vs. 0% (p < 0.001), irritation-related 9.5% vs. 0.6% (p = 0.009), sore or dry eye/throat 7.9% vs. 0% (p < 0.001), eye irritation 4.5% vs. 0% (p = 0.005).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - exposure vs. control",
+   "q": "Did respiratory symptoms differ between exposed and controls?",
+   "a": "No. Respiratory symptoms were 5.4% vs. 4.7% (p = 0.96), with cough 2.5% vs. 4.1%, dyspnea 0.4% vs. 0%, chest tightness 2.1% vs. 0.6% and asthma 0.8% vs. 0%, all non-significant.",
+   "kw": [],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - exposure vs. control",
+   "q": "What did the self-reported medical histories show?",
+   "a": "Exposed workers reported more respiratory history (18.6% vs. 2.9%, p < 0.001), allergic rhinitis (16.9% vs. 1.2%, p < 0.001), skin conditions (9.9% vs. 0.6%, p < 0.001) and allergic dermatitis (9.9% vs. 0.6%, p < 0.001).",
+   "kw": [
+    "allergic rhinitis",
+    "allergic dermatitis"
+   ],
+   "info": "No cases of irritant dermatitis or chemical burn in either group.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - exposure vs. control",
+   "q": "Were blood counts affected?",
+   "a": "No. All CBC parameters were similar, for example WBC 6.37 vs. 6.38 x10^3/ul (p = 0.428) and hemoglobin 13.22 vs. 13.47 g/dl (p = 0.828).",
+   "kw": [
+    "CBC"
+   ],
+   "info": "Pulmonary function was reported only for the exposure group in Table 1: FVC 92.19%, FEV1 93.09%, FEV1/FVC 82.25%.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - exposure vs. control",
+   "q": "Which adjusted associations with exposure were significant?",
+   "a": "Total symptoms (OR = 4.11, 95% CI: 2.13-7.93), irritation-related symptoms (OR = 17.49, 95% CI: 2.33-131.16), respiratory medical history (OR = 7.39, 95% CI: 2.86-19.10), allergic rhinitis (OR = 16.78) and allergic dermatitis (OR = 18.83).",
+   "kw": [
+    "odds ratio"
+   ],
+   "info": "Adjusted for age, smoking, gender and work tenure, with controls as reference. Current respiratory symptoms were not associated (OR = 0.92, 95% CI: 0.36-2.38). The very wide CIs reflect small case counts.",
+   "concl": "Allergic and irritation outcomes, not respiratory function, drive the exposure signal."
+  },
+  {
+   "type": "qa",
+   "section": "Results - high vs. low exposure",
+   "q": "How did irritation symptoms compare between high and low exposure?",
+   "a": "Irritation-related symptoms were far more common in the high-exposure group: 26.3% vs. 5.9% (p = 0.002), eye irritation 10.5% vs. 2.7% (p = 0.016), throat irritation 3.5% vs. 0% (p = 0.009), sore or dry eye/throat 17.5% vs. 4.9% (p = 0.003).",
+   "kw": [],
+   "info": "",
+   "concl": "There is an internal dose gradient even within this low-exposure population."
+  },
+  {
+   "type": "qa",
+   "section": "Results - high vs. low exposure",
+   "q": "What were the adjusted ORs for the high-exposure group?",
+   "a": "Irritation-related symptoms OR = 4.57 (95% CI: 1.74-12.03), allergic rhinitis OR = 3.15 (1.52-6.54), allergic dermatitis OR = 3.23 (1.32-7.92), respiratory medical history OR = 3.30 (1.63-6.69).",
+   "kw": [],
+   "info": "Adjusted for age, smoking, gender and work tenure; reference is the low-exposure group.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - high vs. low exposure",
+   "q": "What was the prevalence of allergic disease history by exposure level?",
+   "a": "Allergic rhinitis 31.6% in high exposure vs. 12.4% in low exposure (p = 0.002) and allergic dermatitis 19.3% vs. 7.0% (p = 0.01).",
+   "kw": [],
+   "info": "Respiratory symptoms, CBC and pulmonary function tests showed no significant differences (for example FVC 92.77% vs. 92.02%, p = 0.821).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - tenure",
+   "q": "Did unadjusted comparisons by tenure show anything?",
+   "a": "No. Comparing exposed workers with tenure of 10 years or more (N = 116) to those with less than 10 years (N = 126), no symptom or history category differed significantly by chi-square or Fisher test.",
+   "kw": [
+    "tenure"
+   ],
+   "info": "For example total symptoms 22.4% vs. 24.6% (p = 0.688), irritation-related 8.6% vs. 12.7% (p = 0.306).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - tenure",
+   "q": "What did adjusted analysis within exposed workers show for tenure?",
+   "a": "Longer tenure was associated with lower odds of respiratory symptoms (OR = 0.08, 95% CI: 0.01-0.66, p = 0.019) and irritation-related symptoms (OR = 0.21, 95% CI: 0.05-0.94, p = 0.041), with tenure <10 years as reference.",
+   "kw": [],
+   "info": "Adjusted for smoking, gender, age and work hours in the past 6 months.",
+   "concl": "Fewer symptoms in longer-tenured workers, interpreted as an accommodation or desensitization effect."
+  },
+  {
+   "type": "qa",
+   "section": "Results - tenure",
+   "q": "What did the analysis using controls as reference show?",
+   "a": "Longer tenure was associated with reduced odds of respiratory symptoms (OR = 0.59, 95% CI: 0.37-0.94, p = 0.028) and skin-related symptoms (OR = 0.96, 95% CI: 0.92-0.99, p = 0.014).",
+   "kw": [],
+   "info": "After further adjustment for medical history the associations persisted: respiratory OR = 0.52 (0.32-0.85, p = 0.008), skin OR = 0.96 (0.92-0.99, p = 0.016). Irritation symptoms also decreased with tenure (OR = 0.92, 0.86-0.98, p = 0.010).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What mechanism do the authors invoke for the allergic skin findings?",
+   "a": "Formaldehyde may exacerbate atopic conditions by increasing transepidermal water loss, causing skin barrier dysfunction and heightened sensitivity to allergens, with oxidative stress also implicated (altered antioxidant enzyme activity, increased malondialdehyde).",
+   "kw": [
+    "skin barrier",
+    "malondialdehyde"
+   ],
+   "info": "This is cited from other studies, not measured here.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What mechanism is proposed for allergic rhinitis?",
+   "a": "Molecular studies suggest formaldehyde induces inflammatory processes through upregulation of adhesion molecules and eosinophil activity.",
+   "kw": [
+    "adhesion molecules",
+    "eosinophils"
+   ],
+   "info": "The authors note evidence across studies is inconsistent and dose-response relationships need further work.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why do the authors think they saw no pulmonary function effects?",
+   "a": "They propose a threshold effect: their measured TWA of 0.0273-0.0475 ppm and STEL of 0.826 ppm are far below the OSHA PEL of 0.75 ppm TWA and STEL of 2 ppm, so respiratory dysfunction may only appear above a certain level.",
+   "kw": [
+    "threshold effect"
+   ],
+   "info": "They cite guidance recommending exposure below 0.1 mg/m3 (about 0.08 ppm) to minimize acute and chronic effects.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What population factors might also explain the absent respiratory effect?",
+   "a": "Susceptibility varies with pre-existing allergic conditions, genetic predisposition and exposure duration; atopic individuals may react at lower concentrations while non-atopic workers tolerate chronic exposure.",
+   "kw": [
+    "susceptibility"
+   ],
+   "info": "The authors suggest future work using genetic susceptibility markers and biomarkers of airway inflammation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What is the accommodation effect?",
+   "a": "Longer-tenured workers reported fewer irritation-related symptoms than those with under 10 years of exposure, suggesting sensory adaptation or desensitization over time.",
+   "kw": [
+    "accommodation effect",
+    "desensitization"
+   ],
+   "info": "Proposed basis is reduced neurogenic inflammation and diminished sensory nerve responsiveness with chronic low-level irritant exposure.",
+   "concl": "Adaptation does not necessarily mean reduced toxicological impact."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "How should the protective look of longer tenure be interpreted?",
+   "a": "Tenure may protect against acute irritation symptoms, but this does not preclude cumulative cellular damage, oxidative stress and long-term health risks in chronically exposed workers.",
+   "kw": [],
+   "info": "The authors call for longitudinal biomarker studies to tell true physiological tolerance from underreporting due to desensitization.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What are the main limitations?",
+   "a": "The cross-sectional design prevents causal conclusions, self-reported symptoms allow recall bias (especially for fluctuating conditions like allergic rhinitis and dermatitis), and there is potential selection bias.",
+   "kw": [
+    "recall bias",
+    "selection bias"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What is the healthy worker effect here?",
+   "a": "Because participants came from mandatory workplace health screenings, workers with more severe symptoms may already have left the workforce, leading to underestimation of health impacts.",
+   "kw": [
+    "healthy worker effect"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What is the limitation of the exposure measurement?",
+   "a": "Exposure levels were assessed at a single time point, so fluctuations in environmental concentrations were not captured, potentially affecting exposure classification accuracy.",
+   "kw": [],
+   "info": "The authors recommend longitudinal exposure assessment and health monitoring to evaluate dose-response relationships.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "How generalizable are the findings?",
+   "a": "Limited: the population came from a medical center and may not represent workers in higher-exposure industries such as wood processing, textile manufacturing or chemical production.",
+   "kw": [
+    "generalizability"
+   ],
+   "info": "Multi-industry studies comparing low- and high-dose groups are suggested.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Conclusions",
+   "q": "What is the overall conclusion?",
+   "a": "Even low-dose occupational formaldehyde exposure is associated with higher prevalence of allergic rhinitis, allergic dermatitis and irritation-related symptoms, particularly in workers with higher relative exposure, despite no significant respiratory function impairment.",
+   "kw": [],
+   "info": "",
+   "concl": "Chronic low-dose exposure may contribute to dermatological and allergic conditions."
+  },
+  {
+   "type": "qa",
+   "section": "Conclusions",
+   "q": "What do the authors recommend practically?",
+   "a": "Routine air quality monitoring, exposure mitigation strategies and regular health evaluations, plus longitudinal studies with biomarkers of oxidative stress and immune response to set evidence-based exposure limits for low-exposure environments.",
+   "kw": [],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Discussion",
+   "text": "The accommodation effect is confounded by the healthy worker effect: workers who stayed 10 or more years may simply be those who never reacted. A longitudinal cohort with biomarkers, as the authors suggest, would separate adaptation from survivor selection."
+  },
+  {
+   "type": "note",
+   "section": "Results - exposure vs. control",
+   "text": "Allergic rhinitis and dermatitis are lifetime medical histories, often predating the job, yet they are modelled as outcomes of exposure. With 41 vs. 2 and 24 vs. 1 cases the ORs are huge with very wide CIs, so reverse timing and reporting differences between departments deserve a closer look."
+  },
+  {
+   "type": "note",
+   "section": "Discussion",
+   "text": "The cited mechanisms (DNA methylation disruption, adhesion molecule upregulation, oxidative stress) are all from other papers; nothing molecular was measured here. Worth going back to Zhang et al. 2010 on formaldehyde and leukemia-specific chromosome changes in myeloid progenitors."
+  }
+ ]
+}

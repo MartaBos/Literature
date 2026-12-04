@@ -1,0 +1,570 @@
+{
+ "id": "Cramer_2019",
+ "title": "Organization and regulation of gene transcription",
+ "link": "https://doi.org/10.1038/s41586-019-1517-4",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/regulatiory_genomics/Cramer_2019_Nature_organization_regulation_gene_transcription.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is this review about?",
+   "a": "It summarizes recent structural studies on how transcription by RNA polymerases is regulated during initiation and elongation. It also covers microscopy studies showing that transcription factors condense in the nucleus.",
+   "kw": [
+    "transcription regulation",
+    "condensates"
+   ],
+   "info": "This is a single-author Nature review (Patrick Cramer, Max Planck Institute for Biophysical Chemistry, Göttingen). It has no primary data or methods.",
+   "concl": "A model is proposed in which separate, transient condensates form at promoters and in gene bodies to concentrate the factors needed for initiation and elongation."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "How does Pol II move between the proposed condensates?",
+   "a": "Pol II may shuttle between promoter condensates and gene-body condensates, depending on its phosphorylation state.",
+   "kw": [
+    "Pol II",
+    "phosphorylation"
+   ],
+   "info": "",
+   "concl": "Phosphorylation-dependent shuttling of Pol II links transcription initiation and elongation to nuclear organization."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why does understanding gene regulation require knowing how transcription works?",
+   "a": "Specific genes must be expressed in distinct cells to establish different cell types. This regulation happens to a large extent when genes are transcribed into RNA.",
+   "kw": [
+    "cell identity"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What are the key steps of the transcription cycle?",
+   "a": "The polymerase recognizes the promoter, opens the DNA duplex, starts RNA synthesis and escapes from the promoter. The elongation complex then extends the RNA until it reaches a termination signal and releases DNA and RNA.",
+   "kw": [
+    "transcription cycle",
+    "promoter escape"
+   ],
+   "info": "Fig. 1 shows the order: closed promoter complex (PIC), open promoter complex, initially transcribing complex, elongation complex. Escape happens when the RNA reaches a critical length.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which classes of genes do the three eukaryotic RNA polymerases transcribe?",
+   "a": "Pol I makes the large ribosomal RNA precursor. Pol II makes mRNAs and many non-coding RNAs. Pol III makes tRNAs and the small ribosomal RNA.",
+   "kw": [
+    "Pol I",
+    "Pol II",
+    "Pol III"
+   ],
+   "info": "The three polymerases were isolated from eukaryotic cells half a century ago (1969). They differ in their associated factors and in how they are regulated.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Box 1 - RNA polymerase enzymes",
+   "q": "How many subunits do Pol I, Pol II and Pol III have?",
+   "a": "In yeast, Pol I has 14 subunits, Pol II has 12 and Pol III has 17.",
+   "kw": [
+    "subunits"
+   ],
+   "info": "The two largest subunits form a cleft that holds the active centre, and the smaller subunits sit around the periphery. Pol I and Pol III have extra small subunits along the cleft that resemble Pol II initiation factors.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Box 1 - RNA polymerase enzymes",
+   "q": "What are the clamp, wall, dock and CTD of the polymerase?",
+   "a": "The clamp is mobile and can close the active centre. The wall and dock bind TFIIB and related initiation factors. The CTD is a unique extension of the Pol II Rpb1 subunit made of tandem heptapeptide repeats.",
+   "kw": [
+    "CTD",
+    "clamp",
+    "Rpb1"
+   ],
+   "info": "The CTD is not visible in structures because it is mobile.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Box 1 - RNA polymerase enzymes",
+   "q": "What other RNA polymerases exist outside the eukaryotic Pol I, II and III?",
+   "a": "The simplest RNA polymerases are single polypeptides encoded by bacteriophages. The mitochondrial RNA polymerase resembles these but needs two extra factors for initiation and one for elongation. Archaea have a single Pol II-like enzyme, and plants have two more Pol II-like enzymes (Pol IV and Pol V) that work in gene silencing.",
+   "kw": [
+    "mitochondrial RNA polymerase",
+    "Pol IV",
+    "Pol V"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Promoters and enhancers",
+   "q": "How does chromatin affect access to the promoter?",
+   "a": "Nucleosomes can inhibit initiation and must be removed or shifted. Active promoters lie in nucleosome-depleted regions flanked by specialized +1 (downstream) and -1 (upstream) nucleosomes.",
+   "kw": [
+    "nucleosome-depleted region",
+    "+1 nucleosome"
+   ],
+   "info": "Different classes of promoters regulate chromatin opening in different ways.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Promoters and enhancers",
+   "q": "What are the two main classes of Pol II promoters?",
+   "a": "CpG island promoters, which can impair assembly of inhibitory nucleosomes and are often found at housekeeping genes. TATA element promoters, which have a TATA box upstream of the TSS and are often found at cell-type-specific genes regulated during differentiation.",
+   "kw": [
+    "CpG island",
+    "TATA box",
+    "housekeeping genes"
+   ],
+   "info": "DNA methylation can change the activity of CpG island promoters.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Promoters and enhancers",
+   "q": "How do transcription factors activate promoters?",
+   "a": "They bind DNA elements in a sequence-specific way and guide polymerases to their target promoters. They use intrinsically disordered, low-complexity transactivation regions to recruit proteins that regulate promoter accessibility and initiation.",
+   "kw": [
+    "transcription factors",
+    "transactivation domain",
+    "intrinsically disordered"
+   ],
+   "info": "About 1,600 human transcription factors are known. Only a fraction of Pol II promoters is active in a given cell.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Promoters and enhancers",
+   "q": "What are pioneer factors?",
+   "a": "Transcription factors that can bind nucleosomal DNA, unlike most factors, which bind free DNA. They open chromatin locally to enable transcription.",
+   "kw": [
+    "pioneer factors"
+   ],
+   "info": "They often do this by recruiting histone acetyltransferases and chromatin remodelling complexes that make promoters accessible to Pol II.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Promoters and enhancers",
+   "q": "What are enhancers and how do they behave?",
+   "a": "Enhancers are distant DNA elements that regulate transcription. They can sit one million base pairs or more from their target promoter and usually contain binding sites for several cooperating transcription factors.",
+   "kw": [
+    "enhancers",
+    "TAD"
+   ],
+   "info": "Enhancer-promoter communication needs proximity and depends on dynamic chromatin architecture. Enhancers usually act within topologically associated domains.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Promoters and enhancers",
+   "q": "What is bidirectional transcription and what does it suggest?",
+   "a": "Active enhancers are transcribed in both directions and produce unstable enhancer RNA, and promoters often show this too. It suggests that nucleosome depletion lets Pol II bind in either orientation.",
+   "kw": [
+    "eRNA",
+    "bidirectional transcription"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Promoter recognition",
+   "q": "Can RNA polymerases recognize promoter elements on their own?",
+   "a": "No. Initiation factors bridge the polymerases to their promoters and assemble with them into pre-initiation complexes (PICs) on promoter DNA.",
+   "kw": [
+    "PIC",
+    "initiation factors"
+   ],
+   "info": "In all three systems, initiation factors bind DNA upstream of the TSS and position downstream DNA along the active-centre cleft. The topology is similar, but other aspects differ.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Promoter recognition",
+   "q": "How is the Pol II PIC assembled?",
+   "a": "TBP binds upstream DNA. The promoter-TBP complex then assembles with TFIIB, which binds the dock and wall domains of Pol II and recruits a Pol II-TFIIF complex.",
+   "kw": [
+    "TBP",
+    "TFIIB",
+    "TFIIF"
+   ],
+   "info": "TFIIB bridges Pol II and the promoter, and it also stimulates initial RNA synthesis allosterically.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Promoter recognition",
+   "q": "How do the Pol I and Pol III PICs compare with the Pol II PIC?",
+   "a": "Pol III uses the TFIIB-related factor BRF1 and forms a PIC with an architecture similar to Pol II. Pol I uses the TFIIB-related TAF1B (Rrn7 in yeast), which binds the protrusion domain instead. In the Pol I PIC, upstream DNA is bent in a different direction and loaded deeper into the cleft.",
+   "kw": [
+    "BRF1",
+    "Rrn7",
+    "TAF1B"
+   ],
+   "info": "The yeast Pol I PIC also lacks TBP (Fig. 2). Some Pol I and Pol III subunits are distantly similar to TFIIE and TFIIF, but the three systems also contain unrelated factors.",
+   "concl": "PIC architecture is similar for Pol II and Pol III but differs for Pol I."
+  },
+  {
+   "type": "qa",
+   "section": "Promoter recognition",
+   "q": "How might promoters without obvious sequence elements be recognized?",
+   "a": "Initiation factors may recognize the flanking +1 nucleosome, as reported for TFIID. They may also sense physical properties of the DNA, such as bendability or local DNA strain.",
+   "kw": [
+    "TFIID",
+    "DNA shape"
+   ],
+   "info": "This indirect readout of DNA shape could explain why the Pol II PIC looks similar at promoters with very different sequences. PIC factor composition may also differ between promoters, which could help select promoters.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Promoter opening",
+   "q": "How is promoter DNA opened in the Pol I and Pol III systems?",
+   "a": "DNA opens spontaneously, using binding energy alone.",
+   "kw": [
+    "promoter melting"
+   ],
+   "info": "The authors speculate that this needs sequence features that make strand separation easier ('meltability'), and that these may have been maintained during evolution for the small number of Pol I and Pol III promoters. Opening is probably coupled to recognition, because some DNA contacts can only form after the strands separate.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Promoter opening",
+   "q": "How does Pol II open promoter DNA?",
+   "a": "It generally needs XPB, a DNA translocase subunit of TFIIH that binds DNA downstream of Pol II. XPB hydrolyses ATP to unwind DNA and push it into the active centre.",
+   "kw": [
+    "XPB",
+    "TFIIH",
+    "triptolide"
+   ],
+   "info": "Promoter opening can be regulated in cells and is blocked by the XPB inhibitor triptolide. How much a promoter depends on XPB can vary.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Promoter opening",
+   "q": "Why might Pol II need XPB when Pol III does not?",
+   "a": "The Pol II open promoter complex appears to have fewer protein-DNA contacts than the related Pol III PIC.",
+   "kw": [
+    "evolution"
+   ],
+   "info": "This is speculative: during evolution, the Pol II PIC may have lost elements that stabilize open DNA and gained elements that stabilize closed DNA.",
+   "concl": "XPB dependence may have added an extra layer of transcriptional regulation for Pol II."
+  },
+  {
+   "type": "qa",
+   "section": "Initiation regulation",
+   "q": "How is PIC formation regulated for Pol I and Pol III?",
+   "a": "The yeast Pol I PIC needs Rrn3, and phosphorylation of Rrn3 stops it binding a Pol I subcomplex, which represses transcription and restrains cell growth. The Pol III PIC is regulated by phosphorylation and by the repressor MAF1.",
+   "kw": [
+    "Rrn3",
+    "TIF-IA",
+    "MAF1"
+   ],
+   "info": "The human Rrn3 counterpart TIF-IA also regulates PIC assembly. Cell-cycle kinases and tumour-suppressor proteins control Pol III recruitment by sequestering TFIIIB.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Initiation regulation",
+   "q": "What is Mediator and what does it do in Pol II initiation?",
+   "a": "Mediator is a co-activator complex of about 35 subunits that regulates Pol II initiation. Its conserved core (head and middle modules) contacts Pol II, TFIIB and TFIIH, and it stimulates the TFIIH kinase CDK7 to phosphorylate the Pol II CTD.",
+   "kw": [
+    "Mediator",
+    "CDK7"
+   ],
+   "info": "Mediator stabilizes the PIC in vitro, but the PIC-Mediator complex is short-lived in vivo. The tail module binds activating transcription factors, and the dissociable kinase module is linked to repression. The periphery differs between species.",
+   "concl": "CTD phosphorylation by CDK7 helps the transition into elongation."
+  },
+  {
+   "type": "qa",
+   "section": "Initiation regulation",
+   "q": "What are the general Pol II initiation factors and their subunit counts?",
+   "a": "TFIIB (1 subunit) bridges Pol II and promoter DNA. TFIID (14) helps recognize promoter DNA and includes TBP. TFIIE (2) activates TFIIH and stabilizes the open complex. TFIIF (2) stabilizes TFIIB and the PIC. TFIIH (10) catalyses DNA opening and CTD phosphorylation and stimulates promoter escape.",
+   "kw": [
+    "general transcription factors"
+   ],
+   "info": "From Table 1, which lists human Pol II factors.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Elongation regulation",
+   "q": "What happens in the nucleotide-addition cycle during elongation?",
+   "a": "The elongation complex holds about one turn of DNA-RNA hybrid inside a DNA bubble. To add a nucleotide, the polymerase closes the active site, forms a phosphodiester bond by a two-metal-ion mechanism, and moves to the next template position.",
+   "kw": [
+    "DNA-RNA hybrid",
+    "two-metal-ion mechanism"
+   ],
+   "info": "Some DNA sequences interrupt this cycle and cause pausing, which can lead to backtracking, arrest and termination.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Elongation regulation",
+   "q": "How is arrested Pol II rescued?",
+   "a": "The elongation factor TFIIS binds the Pol II funnel and pore, aligns the DNA-RNA hybrid with the active site, and triggers cleavage of the backtracked RNA so transcription can restart.",
+   "kw": [
+    "TFIIS",
+    "backtracking"
+   ],
+   "info": "Pol II can arrest in front of nucleosomes. In Pol I and Pol III, a built-in TFIIS-like subunit prevents pausing and arrest.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Elongation regulation",
+   "q": "What is promoter-proximal pausing?",
+   "a": "In metazoan cells, Pol II often pauses about 50 base pairs downstream of the TSS, and this pausing is highly regulated.",
+   "kw": [
+    "promoter-proximal pausing"
+   ],
+   "info": "Mechanistically, pausing involves tilting of the DNA-RNA hybrid, which hinders nucleotide addition and pause escape.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Elongation regulation",
+   "q": "Which factors stabilize paused Pol II and how?",
+   "a": "DSIF and NELF. DSIF binds around the exiting DNA and RNA, and NELF binds the funnel on the opposite side of Pol II.",
+   "kw": [
+    "DSIF",
+    "NELF"
+   ],
+   "info": "NELF blocks TFIIS binding to the funnel and restricts Pol II mobility, which suppresses release from pausing.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Elongation regulation",
+   "q": "How is paused Pol II released into the gene body?",
+   "a": "The kinase CDK9, a subunit of P-TEFb, phosphorylates DSIF, NELF and the Pol II CTD, which triggers formation of an activated elongation complex. In that complex, SPT6 binds the phosphorylated CTD linker, and the PAF complex binds the funnel and competes with NELF.",
+   "kw": [
+    "P-TEFb",
+    "CDK9",
+    "SPT6",
+    "PAF"
+   ],
+   "info": "DSIF stays in both the paused and the activated complex but changes conformation (Fig. 4, Pol II-DSIF-NELF versus Pol II-DSIF-PAF-SPT6, called EC*).",
+   "concl": "P-TEFb phosphorylation switches Pol II from the paused to the active elongation state."
+  },
+  {
+   "type": "qa",
+   "section": "Elongation regulation",
+   "q": "How can pausing regulate gene expression?",
+   "a": "Pausing can limit how often transcription initiates, which changes how much RNA is made per unit time.",
+   "kw": [
+    "initiation frequency"
+   ],
+   "info": "Transcription factors can act on both initiation and elongation. For example, the oncogenic factor MYC can promote pause release.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Elongation regulation",
+   "q": "How is P-TEFb recruited and inhibited?",
+   "a": "BET family factors such as BRD4 can bind enhancers and recruit P-TEFb. P-TEFb can also come in as part of the super elongation complex (SEC). It is inhibited when bound to the non-coding RNA 7SK.",
+   "kw": [
+    "BRD4",
+    "SEC",
+    "7SK"
+   ],
+   "info": "The SEC, also called TATCOM1, contains fusion partner proteins of the mixed-lineage leukaemia protein.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Elongation regulation",
+   "q": "What do the two steps of CTD phosphorylation recruit?",
+   "a": "CDK7 first phosphorylates serine-5 of the heptapeptide repeats, which recruits the capping enzyme to protect the RNA 5' end. CDK9 then phosphorylates the CTD further, which recruits positive elongation factors, including the histone methyltransferases SET1 (H3K4) and SET2 (H3K36).",
+   "kw": [
+    "Ser5 phosphorylation",
+    "capping",
+    "SET2"
+   ],
+   "info": "The phosphorylated CTD also recruits factors for co-transcriptional RNA processing, histone modification and chromatin remodelling.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Elongation regulation",
+   "q": "Which transcription inhibitors are listed and what do they target?",
+   "a": "Triptolide targets XPB and blocks promoter opening. THZ1 targets CDK7 and blocks CTD phosphorylation and promoter escape. Flavopiridol and DRB target CDK9 (and other kinases) and block pause release. Alpha-amanitin blocks Pol II translocation, and actinomycin D intercalates into DNA.",
+   "kw": [
+    "triptolide",
+    "flavopiridol",
+    "alpha-amanitin"
+   ],
+   "info": "From Table 2. Elongation inhibitors are being explored as treatments for human cancers.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Transcription condensates",
+   "q": "What organizational problem do condensates address?",
+   "a": "Transcription needs a very large number of factors. This raises the question of how they are delivered quickly and how initiation and elongation factors are kept apart.",
+   "kw": [
+    "nuclear organization"
+   ],
+   "info": "Pol I transcription has long been known to occur in a membrane-less compartment, the nucleolus. For Pol II, earlier microscopy suggested hubs or static transcription factories.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Transcription condensates",
+   "q": "What has live-cell super-resolution microscopy shown about Pol II?",
+   "a": "It shows dynamic foci of Pol II, called hubs, clusters or condensates. These are suggested to form by liquid-liquid phase separation of proteins with disordered regions.",
+   "kw": [
+    "liquid-liquid phase separation",
+    "super-resolution microscopy"
+   ],
+   "info": "Pol II and Mediator condensates locate to sites of transcription. Condensates containing Mediator and BRD4 sit at super-enhancers.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Transcription condensates",
+   "q": "What are promoter condensates?",
+   "a": "The author's term for condensates that form around transcription factors through their disordered transactivation regions. They attract Pol II and Mediator and seem to concentrate initiation proteins at sites of high transcription.",
+   "kw": [
+    "promoter condensates"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Transcription condensates",
+   "q": "What is the evidence that the Pol II CTD joins condensates?",
+   "a": "Transcription factors can phase-separate and recruit the disordered CTD, and the CTD alone can phase-separate in the presence of a crowding agent.",
+   "kw": [
+    "CTD",
+    "phase separation"
+   ],
+   "info": "The author notes it is hard to test whether in vitro phase separation drives condensation in vivo, but considers it highly likely that the same intermolecular forces (multivalent, cooperative interactions between disordered regions) underlie both.",
+   "concl": "The unphosphorylated CTD is likely a client of promoter condensates, which helps recruit Pol II to active genes."
+  },
+  {
+   "type": "qa",
+   "section": "Transcription condensates",
+   "q": "What are gene-body condensates?",
+   "a": "Proposed condensates containing phosphorylated, transcribing Pol II with nascent RNA. CDK7 phosphorylation counteracts CTD self-association, but the phosphorylated CTD can enter droplets formed by a disordered region of P-TEFb.",
+   "kw": [
+    "gene-body condensates",
+    "splicing speckles"
+   ],
+   "info": "They may correspond to splicing speckles, which contain phosphorylated Pol II, and to paraspeckles. RNA can support phase separation by RNA-binding proteins. Support for separate condensates: differently phosphorylated forms of Pol II occupy similar but adjacent nuclear locations.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Model for the organization of transcription",
+   "q": "What does the condensate-based model of Pol II transcription propose?",
+   "a": "Dynamic promoter condensates hold transcription factors, co-activators, unphosphorylated Pol II and initiation factors, and support high rates of initiation. Transient gene-body condensates hold phosphorylated Pol II, nascent RNA, elongation factors and RNA processing factors, and support elongation and processing.",
+   "kw": [
+    "condensate model"
+   ],
+   "info": "The two condensates are chemically distinct, which keeps initiation and elongation factors apart. The author calls this a simplified, hypothetical model (Fig. 5).",
+   "concl": "Pol II shuttles between the two condensates as its CTD phosphorylation changes."
+  },
+  {
+   "type": "qa",
+   "section": "Model for the organization of transcription",
+   "q": "How does the model explain Pol II recycling?",
+   "a": "At the end of the gene, Pol II is dephosphorylated, which frees it from the gene-body condensate. The CTD may then return to the promoter condensate, and Pol II can be recycled after termination.",
+   "kw": [
+    "dephosphorylation",
+    "recycling"
+   ],
+   "info": "Unstructured condensates allow rapid formation of structured transcription complexes on DNA (promoter condensate) or on nascent RNA (gene-body condensate). Reactions in these complexes trigger the shuttling.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Model for the organization of transcription",
+   "q": "How does the model explain rapid changes in gene expression, for example during differentiation?",
+   "a": "Promoter condensates are short-lived and depend on transcription factor concentration, so they can grow, shrink and reform at other sites. Phase separation also explains how different transcription factors can recruit the same general Pol II machinery.",
+   "kw": [
+    "differentiation",
+    "post-translational modifications"
+   ],
+   "info": "Phosphorylation, methylation, acetylation or ubiquitination may change the phase-separation properties of proteins and so control condensates.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Model for the organization of transcription",
+   "q": "What further predictions does the model make?",
+   "a": "Several active genes probably share condensates, which would explain how one enhancer can activate two target genes. Genes with low transcription are expected to lack condensates, and other transcription-related condensates likely exist, for example for storing transcription complexes.",
+   "kw": [
+    "shared condensates"
+   ],
+   "info": "Gene-body condensates are a transient, downstream consequence of promoter activity. Some enhancers and transcription factors may help form or stabilize them.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Future perspectives",
+   "q": "What approaches does the author recommend for future work?",
+   "a": "Combining bottom-up approaches (reconstitution and structural analysis) with top-down approaches (microscopy and functional genomics) to get mechanistic insights that are relevant in cells.",
+   "kw": [
+    "bottom-up",
+    "top-down"
+   ],
+   "info": "The contents, biophysical properties, location and dynamics of condensates need study, as do the structural details of the initiation-elongation and elongation-termination transitions.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Future perspectives",
+   "q": "Which questions about chromatin remain open?",
+   "a": "How pioneer factors invade chromatin, how condensates and chromatin influence each other (histones can also phase-separate), how the +1 nucleosome affects initiation and pausing and what positions it, and how Pol II passes through nucleosomes.",
+   "kw": [
+    "CHD1",
+    "FACT",
+    "+1 nucleosome"
+   ],
+   "info": "Passage through nucleosomes needs the ATP-dependent remodeller CHD1 and the histone chaperone FACT.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Future perspectives",
+   "q": "What later study supported the model (note added in proof)?",
+   "a": "A study published after acceptance found that the unphosphorylated CTD is incorporated into Mediator condensates, while the phosphorylated CTD goes into condensates formed by splicing factors.",
+   "kw": [
+    "splicing condensates"
+   ],
+   "info": "Those authors suggested that CTD phosphorylation drives the exchange of Pol II from initiation condensates to splicing condensates.",
+   "concl": "This is consistent with phosphorylation-driven shuttling of Pol II between promoter and gene-body condensates."
+  },
+  {
+   "type": "note",
+   "section": "Future perspectives",
+   "text": "Is paused Pol II a shuttling intermediate between promoter and gene-body condensates, and how often is it released from DNA by premature termination (attenuation)?"
+  },
+  {
+   "type": "note",
+   "section": "Transcription condensates",
+   "text": "Does phase separation seen in vitro actually drive factor condensation in vivo? The author admits this is hard to test."
+  },
+  {
+   "type": "note",
+   "section": "Future perspectives",
+   "text": "How is transcription coupled mechanistically to splicing and to 3' processing and termination?"
+  }
+ ]
+}

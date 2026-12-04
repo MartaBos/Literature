@@ -1,0 +1,615 @@
+{
+ "id": "Nachman_2014",
+ "title": "Early Life Metabolism of Bisphenol A: A Systematic Review of the Literature",
+ "link": "https://doi.org/10.1007/s40572-013-0003-7",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/general/Nachman_2014_CurrEnvironHealthRep_early_life_BPA_metabolism.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What question does this review address?",
+   "a": "Whether the known poor glucuronidation capacity of infants and young children affects the internal dose of BPA, using evidence published since the 2008 NTP-CERHR report.",
+   "kw": [
+    "BPA",
+    "glucuronidation"
+   ],
+   "info": "Three evidence types are summarised: human biomarker studies in children aged 0-5 years, animal neonatal toxicokinetic studies, and physiologically based pharmacokinetic (PBPK) models.",
+   "concl": "In 2008 there were few data to judge the impact of low infant glucuronidation on BPA internal dose."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What do the authors recommend for future work?",
+   "a": "More human biomonitoring in children 0-5 years with free BPA and BPA metabolites quantified separately and detailed quality-control reported, study of human-versus-animal metabolic differences, and enzyme ontogeny studies.",
+   "kw": [
+    "biomonitoring",
+    "ontogeny"
+   ],
+   "info": "These would together reduce uncertainty in PBPK models of early-life BPA metabolism.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is BPA and where is it used?",
+   "a": "Bisphenol A is a high-production-volume chemical used to make polycarbonate plastics and epoxy resins, found in drink and food containers, can liners, electronics, car parts and dental sealants.",
+   "kw": [
+    "Bisphenol A",
+    "polycarbonate"
+   ],
+   "info": "It is also a thin coating on thermal printing paper where it acts as an ink developer, so it is widely found on cash register receipts and high-recycled-content paper.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How widespread is BPA exposure in the population?",
+   "a": "Detection of BPA in human urine exceeds 90% in representative population samples from several countries and regions.",
+   "kw": [
+    "exposure"
+   ],
+   "info": "Exposure is thought to occur mainly through the diet because of BPA in food packaging.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why is BPA a health concern?",
+   "a": "Because of its estrogenic properties, which could confer or modify developmental and reproductive effects, diabetes and metabolic disease, obesity, reproductive organ cancers and cardiovascular disease.",
+   "kw": [
+    "endocrine disruptor",
+    "estrogenic"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why is early life a period of special concern for endocrine disruptors?",
+   "a": "Because exposures can hit key stages of rapid growth and development; infancy and childhood have unique scenarios such as disruption of estrogen- and testosterone-driven synaptogenesis, which peaks in early childhood.",
+   "kw": [
+    "synaptogenesis",
+    "critical window"
+   ],
+   "info": "Most research has focused on prenatal exposure, leaving postnatal early life less studied.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How does BPA body burden vary with age in the US?",
+   "a": "Urinary biomarker data from the US population over age 5 years show that BPA body burden decreases with age and that intake rates are higher in children and adolescents than in adults.",
+   "kw": [
+    "intake rate"
+   ],
+   "info": "Data in children under 6 years are limited; source-aggregation estimates of weight-normalised intake suggest the highest exposures may occur in infants, mainly through diet. BPA can be in infant formula and baby food via leaching from packaging or bottles, or passed through breast milk.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What happens to BPA after ingestion in adults?",
+   "a": "The biologically active parent molecule undergoes rapid first-pass metabolism to BPA glucuronide, which is biologically inert and rapidly cleared in the urine.",
+   "kw": [
+    "BPA glucuronide",
+    "first-pass metabolism"
+   ],
+   "info": "Glucuronidation is driven by uridine diphosphate glucuronosyltransferases (UGTs) in the liver and gut.",
+   "concl": "Glucuronidation is the main detoxication pathway for BPA in humans and other species."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How does UGT enzyme activity change with age?",
+   "a": "Hepatic UGT activity is lower at birth than in adults and increases with age, reaching adult levels somewhere between 3-6 months and 10 years depending on the UGT isoform.",
+   "kw": [
+    "UGT",
+    "ontogeny"
+   ],
+   "info": "Low UGT activity at birth can manifest clinically as newborn jaundice.",
+   "concl": "Understanding the impact of low infant hepatic UGT activity on BPA metabolism is key to evaluating early-life health risk."
+  },
+  {
+   "type": "qa",
+   "section": "Methods",
+   "q": "What literature was searched and over what period?",
+   "a": "PubMed articles published between June 2008 and August 2013, found by searching the term \"Bisphenol\", evaluated independently by two investigators (RMN and JCH).",
+   "kw": [
+    "systematic review",
+    "PubMed"
+   ],
+   "info": "The 2008 NTP-CERHR monograph already reviewed the literature through mid-2008, so this review starts there.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods",
+   "q": "What three categories of study were eligible?",
+   "a": "1) studies reporting both free BPA and either conjugated or total BPA in biologic fluids from children aged 0-5 years; 2) neonatal toxicokinetic studies in animal models; 3) PBPK models of internal BPA dose in infants and young children.",
+   "kw": [
+    "PBPK"
+   ],
+   "info": "Human studies were included even if not designed to investigate toxicokinetics.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods",
+   "q": "Why was the upper age limit set at 5 years?",
+   "a": "Because enzyme activity develops rapidly and usually reaches adult levels by this age.",
+   "kw": [],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods",
+   "q": "What analytical-method criteria were required?",
+   "a": "Analytes had to be quantified by high- or ultra-performance liquid chromatography or gas chromatography coupled with mass spectrometry.",
+   "kw": [
+    "LC-MS/MS"
+   ],
+   "info": "Studies using ELISA or electrochemical and ultraviolet detection were excluded as insufficiently specific and likely to overestimate BPA concentrations.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods",
+   "q": "Why were only urine measurements accepted in human studies?",
+   "a": "Because serum BPA concentrations in children in the general population are generally too low to be detected.",
+   "kw": [
+    "urine"
+   ],
+   "info": "Cord blood, amniotic fluid and fluids from mothers during pregnancy (prenatal exposure) were excluded. All concentrations were converted to micrograms per litre for comparability.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods",
+   "q": "How many sources were screened and how many were included?",
+   "a": "8039 sources were identified in PubMed with the search term \"bisphenol\", 8030 were excluded, and 9 were included: 4 human biomarker studies, 3 animal studies and 2 PBPK models.",
+   "kw": [
+    "study selection"
+   ],
+   "info": "Figure 1 gives the selection diagram with category-specific exclusion criteria.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - human biomarker studies",
+   "q": "How many human biomarker studies met inclusion criteria, and why were most excluded?",
+   "a": "Of 13 studies reporting urinary BPA in children birth to 5 years, only 4 met criteria because they reported both free BPA and either total BPA or BPA glucuronide.",
+   "kw": [],
+   "info": "The 9 excluded studies reported only total BPA and had study populations aged 2-5 years.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - human biomarker studies",
+   "q": "What were the settings and sizes of the 4 included human studies?",
+   "a": "They were conducted in Boston (USA), Munich (Germany) and Baltimore (USA), with sample sizes from 12 to 47 individuals and ages from 7 days to 15 months.",
+   "kw": [],
+   "info": "Three of 4 studies included both sexes; sex was not reported by Volkel et al., but participants were recruited randomly during pregnancy so both sexes were likely represented.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - human biomarker studies",
+   "q": "What is \"total BPA\" and how is it measured?",
+   "a": "Total BPA is the sum of free BPA and BPA glucuronide, quantified by measuring free BPA in a sample treated with beta-glucuronidase, which hydrolyses the glucuronide group off the metabolite.",
+   "kw": [
+    "total BPA",
+    "beta-glucuronidase"
+   ],
+   "info": "Nachman et al. instead measured free BPA and BPA glucuronide directly, without enzymatic hydrolysis.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - human biomarker studies",
+   "q": "What were the detection frequencies across the 4 studies?",
+   "a": "Detection of total BPA or BPA glucuronide ranged from 66% to 100%, while detection of free BPA was much more variable, from 0% to 92%.",
+   "kw": [
+    "detection frequency"
+   ],
+   "info": "The high conjugate detection shows widespread exposure in all study populations.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - human biomarker studies",
+   "q": "What was special about the Calafat et al. 2009 NICU study?",
+   "a": "It gave the first urinary BPA measurements in infants: 41 premature infants in a neonatal intensive care unit, both factors that could influence BPA exposure and metabolism.",
+   "kw": [
+    "NICU",
+    "premature"
+   ],
+   "info": "Urine was collected from cotton gauze and cotton diaper filling; PVC bags and tubing used in NICUs are known BPA sources. Infants were less than or equal to 44 weeks corrected gestational age (gestational age plus weeks since birth), assessed visually since exact ages were unavailable.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - human biomarker studies",
+   "q": "How high were the BPA concentrations in the NICU infants?",
+   "a": "Median total BPA was 28.6 micrograms per litre, an order of magnitude above the median in the US general population aged 6 and over, and the maximum of 946 micrograms per litre exceeded concentrations in an occupationally exposed population.",
+   "kw": [
+    "total BPA"
+   ],
+   "info": "Detection frequencies were 92% for free BPA and 100% for total BPA; median free BPA was 1.7 micrograms per litre (geometric mean 1.8), much lower than total BPA.",
+   "concl": "Even these premature infants were capable of a significant level of BPA conjugation."
+  },
+  {
+   "type": "qa",
+   "section": "Results - human biomarker studies",
+   "q": "How is the correlation of r = 0.86 between free and total BPA in the NICU study interpreted?",
+   "a": "It may indicate that a consistent percentage of BPA went unconjugated, so infants with the highest total BPA also had the highest free BPA; alternatively it may reflect BPA contamination driving both values up.",
+   "kw": [
+    "contamination"
+   ],
+   "info": "The two explanations cannot be distinguished from the data.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - human biomarker studies",
+   "q": "What did Volkel et al. 2011 find in German infants?",
+   "a": "In 47 healthy full-term infants aged 1-5 months, free BPA was detected in only 8 of 91 samples while total BPA was detected in 66% of infants; median concentrations of both analytes were below the limit of quantification.",
+   "kw": [
+    "Volkel"
+   ],
+   "info": "Detection frequencies were 9%/66% per limit of detection (0.15 micrograms per litre) and 3%/42% per LOQ (0.45 micrograms per litre). Urine was collected in polyethylene bags, not expected to contain BPA.",
+   "concl": "With total BPA so close to the LOQ, free BPA would be expected below the LOQ unless glucuronidation were severely impaired."
+  },
+  {
+   "type": "qa",
+   "section": "Results - human biomarker studies",
+   "q": "What did Mendonca et al. 2012 report in Boston infants?",
+   "a": "In 29 healthy full-term infants aged 2-15 months, median urinary total BPA was 1.8 micrograms per litre (mean 6.0, geometric mean 2.3) and free BPA was detected in 28% of samples although the median was below the 0.4 micrograms per litre detection limit.",
+   "kw": [
+    "Mendonca"
+   ],
+   "info": "The authors noted that small sample size and low free BPA detection prevented using free BPA as an indicator of metabolic capacity, and that wood pulp and cotton diapers used for collection are possible but unconfirmed contamination sources.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - human biomarker studies",
+   "q": "What single-subject observations hinted at incomplete glucuronidation?",
+   "a": "One Mendonca infant with a high urinary total BPA of 89 micrograms per litre had detectable free BPA, and Volkel et al. quantified free BPA at 16 micrograms per litre in an infant with an unusually high total BPA of 17.35 micrograms per litre.",
+   "kw": [],
+   "info": "Both cases could also have been random contamination.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - human biomarker studies",
+   "q": "What did Nachman et al. 2013 find in Baltimore newborns?",
+   "a": "In 12 healthy full-term infants aged 1-6 weeks, BPA glucuronide was detected in all samples (median 0.66, mean 0.87 micrograms per litre) while free BPA was undetected in all but one sample, whose replicate was a nondetect.",
+   "kw": [
+    "BPA glucuronide"
+   ],
+   "info": "LOQ was 0.1 micrograms per litre. Direct measurement of BPA glucuronide and derivatization of both analytes with dansyl chloride may explain the low contamination. Total BPA was not reported, so any BPA sulfate was unaccounted for.",
+   "concl": "Confirmed BPA exposure with no free BPA suggests efficient glucuronidation at a very young age."
+  },
+  {
+   "type": "qa",
+   "section": "Results - human biomarker studies",
+   "q": "What caveat applies to the small Baltimore study?",
+   "a": "With only 12 infants, there may be unmeasured variability in conjugation capacity at this age and the study may have inadvertently included only infants with higher glucuronidation enzyme activity.",
+   "kw": [],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - human biomarker studies",
+   "q": "What is the overall conclusion from the human studies?",
+   "a": "A significant degree of glucuronidation occurred in infants in all four studies, but conjugation in premature NICU infants may be less efficient than in full-term or older infants.",
+   "kw": [],
+   "info": "The youngest infant of known age studied was 1 week old, so the results may not apply to the first days of life, potentially a critical period for both impaired metabolism and developmental susceptibility.",
+   "concl": "When total BPA is close to the LOQ, free BPA may be undetectable even if glucuronidation is impaired."
+  },
+  {
+   "type": "qa",
+   "section": "Results - animal studies",
+   "q": "Which animal studies were included?",
+   "a": "Three studies, all from the Doerge laboratory, in CD-1 mice, Sprague Dawley rats and rhesus monkeys; a fourth was excluded because serum concentrations were measured in only one age group.",
+   "kw": [
+    "Doerge"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - animal studies",
+   "q": "What dose and tracer were used in the animal studies?",
+   "a": "100 micrograms per kilogram of d6-BPA, given orally and subcutaneously (and intravenously in monkeys), with free and total d6-BPA quantified by HPLC-MS/MS using 13C-BPA as internal standard.",
+   "kw": [
+    "d6-BPA",
+    "HPLC-MS/MS"
+   ],
+   "info": "Using deuterated d6-BPA for dosing eliminated any influence of background BPA contamination on the measurements.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - animal studies",
+   "q": "Why was 100 micrograms per kilogram chosen as the dose?",
+   "a": "The authors considered it close enough to human exposure to be relevant to the general population yet high enough to be detectable in serum for toxicokinetic parameters.",
+   "kw": [],
+   "info": "It is about the same dose given to adult human volunteers by Volkel et al., 5 times the estimated 95th percentile daily intake for 6-11-year-olds in the US (assuming 40 kg body weight), and twice the 50 micrograms per kilogram reference dose for BPA.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - animal studies",
+   "q": "What was the effect of age in rodents?",
+   "a": "Age significantly affected peak serum free BPA (Cmax) in neonatal CD-1 mice and SD rats; free BPA decreased with age and by postnatal day 21 was no longer statistically different from adults.",
+   "kw": [
+    "Cmax",
+    "PND21"
+   ],
+   "info": "Pups were dosed at PND 3, 10 and 21. At the lowest age group with oral dosing, free BPA was 23% of total per Cmax (2.2% per AUC) in mice and 6.6% per Cmax (1.4% per AUC) in rats.",
+   "concl": "Early-life impairment of BPA conjugation does affect internal BPA dose in rodents."
+  },
+  {
+   "type": "qa",
+   "section": "Results - animal studies",
+   "q": "What was found in rhesus monkeys?",
+   "a": "Age-related differences in BPA conjugation were not statistically significant at PND 5, 35, 70 or in adults, and free BPA was less than 1% of total BPA in serum at all postnatal ages by both Cmax and AUC.",
+   "kw": [
+    "rhesus monkey"
+   ],
+   "info": "The study used 4 adult females and 6 neonates (3 female, 3 male), with oral dosing at PND 5, 35 and 70 and intravenous at PND 77; serum, urine and feces were analysed.",
+   "concl": "Rhesus monkeys show no neonatal impairment of BPA conjugation at this dose."
+  },
+  {
+   "type": "qa",
+   "section": "Results - animal studies",
+   "q": "What unexpected result appeared in the adult monkeys?",
+   "a": "Free BPA at Cmax accounted for 29 plus or minus 19 percent of total BPA in the 4 adult female rhesus monkeys, higher than in the younger age groups.",
+   "kw": [
+    "interindividual variability"
+   ],
+   "info": "This suggests interindividual variability in BPA glucuronidation that exists independently of age, possibly not captured by the small sample size.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - animal studies",
+   "q": "What do the animal data imply for humans?",
+   "a": "The null finding in neonatal rhesus monkeys suggests that, contrary to previous thinking, neonatal versus adult metabolic differences may not significantly affect BPA internal dosimetry after oral exposure.",
+   "kw": [],
+   "info": "Monkeys are expected to be the most human-relevant of the three models, but species differences between humans and rhesus monkeys cannot be dismissed.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - PBPK studies",
+   "q": "What is the difference between steady-state and peak concentration in these models?",
+   "a": "Steady-state concentration is the average serum free BPA concentration over time, while peak concentration is analogous to Cmax in a controlled toxicokinetic study.",
+   "kw": [
+    "steady state",
+    "Cmax"
+   ],
+   "info": "Peak is argued to be the appropriate metric because most BPA exposure occurs episodically with food intake, so blood concentrations fluctuate over time.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - PBPK studies",
+   "q": "What did Mielke and Gundert-Remy 2009 estimate?",
+   "a": "The highest peak serum free BPA was 0.34 micrograms per litre in newborns and infants up to 3 months fed from polycarbonate bottles, versus 0.071 micrograms per litre for non-polycarbonate bottles.",
+   "kw": [
+    "Mielke",
+    "polycarbonate bottle"
+   ],
+   "info": "Steady-state values included 0.096 micrograms per litre (polycarbonate bottle), 0.020 (non-pc bottle), 0.0008 (breast) and 0.004 for adults. Intake rates came from two European Union reports (EFSA 2006, EU 2008). This model uniquely includes both sulfation and glucuronidation as presystemic pathways.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - PBPK studies",
+   "q": "What did Edginton and Ritter 2009 model?",
+   "a": "Steady-state serum concentrations of free BPA and BPA glucuronide using a model with reduced glucuronidation capacity in the 0-3-month group followed by rapid maturation; results were presented only in graph form.",
+   "kw": [
+    "Edginton and Ritter"
+   ],
+   "info": "Values were similar to Mielke et al. except in newborns, where a lower external exposure was assumed. Peak concentrations were not estimated. Modelled oral bioavailability was 88% in newborns, 48% at 3 months, 32% at 6 months, 23% at 1.5 years and 18% in adults.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - PBPK studies",
+   "q": "What is the main uncertainty shared by both PBPK models?",
+   "a": "Both use toxicokinetic parameters derived from clinical data on early-life metabolism of morphine, which is glucuronidated mainly by UGT2B7, whereas UGT2B15 plays a much larger role in BPA glucuronidation.",
+   "kw": [
+    "UGT2B7",
+    "UGT2B15"
+   ],
+   "info": "Comparable age-specific toxicokinetic data for UGT2B15 are not available.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "How much did the evidence base grow since 2008?",
+   "a": "From only 2 studies of neonatal metabolism in rats (one in vitro, one in vivo) in 2008 to 4 human biomarker studies, 3 animal studies and 2 PBPK models within the following 5 years.",
+   "kw": [
+    "NTP-CERHR"
+   ],
+   "info": "The NTP-CERHR list of 10 Critical Data Needs specifically asked for more free and conjugated BPA measurements in neonatal samples and for PBPK models of early-life internal dose.",
+   "concl": "Significant progress, but findings differ by study type."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why might the human biomarker studies disagree with each other?",
+   "a": "Differences in exposure levels, developmental stage, small sample sizes and population demographics; NICU urinary concentrations were 2-3 orders of magnitude higher than in other infant studies.",
+   "kw": [],
+   "info": "BPA may be more likely to be detected in a high-exposure scenario, so low conjugation capacity may be invisible at low exposures; impaired glucuronidation may also be more pronounced or widespread in premature infants.",
+   "concl": "Prematurity and/or high exposure may be the factors that mediate the impact of neonatal toxicokinetics on internal BPA dose."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why is sample contamination such a problem for free BPA measurements?",
+   "a": "BPA is ubiquitous in field and laboratory settings, and contamination is indistinguishable from free BPA excreted after absorption, metabolism and distribution in the body.",
+   "kw": [
+    "contamination"
+   ],
+   "info": "Background concentrations are highly variable, so no mean background level can be quantified for blank-correcting samples. BPA glucuronide is not expected to occur outside the body, so contamination should not affect it.",
+   "concl": "Contamination may account for free BPA detections in healthy infants."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why can't the adult d16-BPA dosing design be repeated in children?",
+   "a": "An experimental toxicokinetic study using the stable isotope d16-BPA was done in adults, but intentionally dosing children is not possible for ethical reasons.",
+   "kw": [
+    "d16-BPA"
+   ],
+   "info": "Therefore measurements in infants exposed through everyday activities remain the only route for exploring early-life BPA metabolic profiles.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What is the advantage of animal toxicokinetic studies here?",
+   "a": "Administering controlled doses of d6-BPA lets investigators circumvent sample contamination and limited method sensitivity, since contamination with ordinary BPA does not affect measured d6-BPA.",
+   "kw": [
+    "d6-BPA"
+   ],
+   "info": "The limitation is uncertain relevance to humans due to possible interspecies differences in UGT isoform sequences or UGT ontogeny, such that conjugation could be slower or develop later in humans than in rhesus monkeys.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What did both PBPK models predict about infants under 3 months?",
+   "a": "That reduced glucuronidation capacity increases the bioavailability of free BPA; for the same weight-normalised intake, steady-state serum free BPA was predicted to be 3 times adult levels by Mielke et al. and 11 times adult levels by Edginton and Ritter.",
+   "kw": [
+    "bioavailability"
+   ],
+   "info": "Consistency between models and with toxicokinetic data from intentionally exposed adult volunteers supports model validity.",
+   "concl": "The PBPK models disagree with the rhesus monkey null finding."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why does first-pass metabolism matter so much in the PBPK models?",
+   "a": "Because the oral route accounts for as much as 99% of BPA exposure, first-pass metabolism determines whether BPA enters the blood as the active unconjugated or the inactive conjugated form.",
+   "kw": [
+    "first-pass metabolism"
+   ],
+   "info": "The age-dependent rate of hepatic BPA glucuronidation is therefore one of the most influential model inputs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "How do morphine and acetaminophen illustrate the problem of isoform-specific ontogeny?",
+   "a": "Both undergo glucuronidation, but because they have different UGT isoform affinities with different developmental timelines, hepatic morphine metabolism reaches adult levels by age 1 year compared with 10 years for acetaminophen.",
+   "kw": [
+    "morphine",
+    "acetaminophen"
+   ],
+   "info": "This shows that toxicokinetic parameters for glucuronidation vary greatly by substance and by age, so borrowing parameters from one drug for another is risky.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "How much more active is UGT2B15 than UGT2B7 for BPA?",
+   "a": "UGT2B15 enzyme activity toward BPA is about 3 times higher than UGT2B7 activity in an in vitro model testing several recombinant UGT isoforms.",
+   "kw": [
+    "UGT2B15"
+   ],
+   "info": "Both PBPK models nevertheless relied on UGT2B7 ontogeny data for their toxicokinetic inputs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What exposure-side limitation affects the PBPK models?",
+   "a": "The scarcity of urine biomarker data in infants meant exposure estimates were based on source aggregations, which are much less certain than estimates derived from urine biomarkers.",
+   "kw": [
+    "source aggregation"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion - conclusion and future research",
+   "q": "What five recommendations do the authors make?",
+   "a": "Better quality-control reporting; more urinary free and total BPA measurements in larger, more diverse populations aged 5 and under; separate quantification of BPA glucuronide and BPA sulfate; more study of the UGT isoforms responsible for BPA metabolism across species; and in vitro work on UGT2B15 ontogeny and interindividual variability.",
+   "kw": [
+    "quality control",
+    "UGT2B15"
+   ],
+   "info": "More urinary measurements serve two purposes: back-calculating intake rates for better exposure estimates, and using free BPA as an indicator of presystemic metabolism under real-life conditions.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion - conclusion and future research",
+   "q": "Why does BPA sulfate need separate quantification?",
+   "a": "BPA sulfate can also be hydrolysed by beta-glucuronidase, so measurements of total BPA by enzymatic hydrolysis may reflect free BPA plus BPA glucuronide plus BPA sulfate.",
+   "kw": [
+    "BPA sulfate",
+    "sulfation"
+   ],
+   "info": "Sulfation of BPA has been shown in vitro and is known to be more developed in the neonate than glucuronidation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion - conclusion and future research",
+   "q": "Can efficient first-pass metabolism fully protect target tissues?",
+   "a": "No. Even with rapid and efficient first-pass metabolism, biologically active BPA may still reach target tissues by bypassing presystemic conjugation as plasma-bound BPA or through deconjugation at target tissues.",
+   "kw": [
+    "deconjugation"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion - conclusion and future research",
+   "q": "What caveat do the authors raise about recent declines in BPA exposure?",
+   "a": "Declines in the general population are likely due in part to BPA replacements, some structurally similar and possibly acting by a similar mode of action, raising concerns about other phenolic exposures and cumulative effects.",
+   "kw": [
+    "BPA replacements"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion - conclusion and future research",
+   "q": "What is the authors' overall bottom line?",
+   "a": "BPA toxicokinetics alone cannot answer whether BPA causes health risks, but conjugation via glucuronidation (and potentially sulfation) is an important detoxication pathway that may be impaired at birth and for a period of early development.",
+   "kw": [],
+   "info": "Inconsistent findings between the three study types may be explained by the limitations of each design.",
+   "concl": "Addressing contamination, interspecies differences and exposure data quality would clarify age-dependent differences in BPA metabolism."
+  },
+  {
+   "type": "note",
+   "section": "Results - animal studies",
+   "text": "The rhesus monkey null result and the PBPK models (3- to 11-fold higher free BPA in 0-3-month infants) point in opposite directions. Which is more trustworthy depends on whether UGT2B15 ontogeny in humans resembles that in monkeys, which is exactly the missing data."
+  },
+  {
+   "type": "note",
+   "section": "Results - human biomarker studies",
+   "text": "No infant younger than 7 days was studied anywhere in this review, yet the first days of life are likely the period of lowest UGT activity. Worth checking whether later work filled this gap."
+  }
+ ]
+}

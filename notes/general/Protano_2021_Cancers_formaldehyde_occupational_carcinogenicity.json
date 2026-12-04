@@ -1,0 +1,464 @@
+{
+ "id": "Protano_2021",
+ "title": "The Carcinogenic Effects of Formaldehyde Occupational Exposure: A Systematic Review",
+ "link": "https://doi.org/10.3390/cancers14010165",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/general/Protano_2021_Cancers_formaldehyde_occupational_carcinogenicity.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is the aim of this systematic review?",
+   "a": "To update the scientific evidence on the relationship between occupational exposure to formaldehyde (FA) and the onset of cancer, using epidemiological studies published after the 2004 IARC classification.",
+   "kw": [
+    "formaldehyde",
+    "systematic review"
+   ],
+   "info": "FA was classified as a human carcinogen in 2004; the review asks whether later studies confirm that classification.",
+   "concl": "The evidence of correlation between FA occupational exposure and cancer occurrence is limited."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What search window and databases were used?",
+   "a": "Articles in English published from 1 January 2000 to 30 July 2021, selected from PubMed and Scopus.",
+   "kw": [
+    "PubMed",
+    "Scopus"
+   ],
+   "info": "The abstract gives 30 July 2021, the Methods section gives 31 July 2021 as the end date.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "How many articles were included and what did they show?",
+   "a": "21 articles from European, American and Asian countries were included; results showed weak associations with lung cancer, nasopharyngeal cancer, leukemia and non-Hodgkin's lymphoma.",
+   "kw": [
+    "nasopharyngeal cancer",
+    "leukemia"
+   ],
+   "info": "Some studies covered all cancers, others specific sites: thyroid, respiratory, lympho-hematopoietic, central nervous system.",
+   "concl": "Further original studies on representative samples with measured FA levels are needed."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Where does formaldehyde come from?",
+   "a": "FA occurs naturally in the atmosphere, in some foods and in mammalian organisms as a product of oxidative metabolism, so it is considered a ubiquitous pollutant; it is also released by combustion and by degradation of hydrocarbons such as methane.",
+   "kw": [
+    "ubiquitous pollutant"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which industries use formaldehyde?",
+   "a": "Construction materials, chemical industry (resins, paints), wood-processing and furniture, food industry, biomedical laboratories, gross anatomy rooms and handicrafts.",
+   "kw": [
+    "resins"
+   ],
+   "info": "FA is also found in restaurants (grilling, sauces), copy shops, gardening, agri-food, veterinary clinics, embalming labs and industrial laundries.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What fraction of Australian workers was likely exposed to FA?",
+   "a": "In the Australian Workplace Exposures Study (Driscoll et al.), 2.5% of workers were likely to have been exposed to FA.",
+   "kw": [],
+   "info": "Main exposing activities: processing chipboard or plywood panels for carpentry, building maintenance, sanding before painting. Firefighters, healthcare workers and beauticians were also among the most exposed.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How does occupational exposure to FA occur?",
+   "a": "Primarily by inhaling airborne FA, but it can also be absorbed through the skin or ingested.",
+   "kw": [
+    "inhalation"
+   ],
+   "info": "Because inhalation is the main entry route, most included studies focus on upper-airway neoplasms.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What did IARC conclude in 2004?",
+   "a": "IARC concluded there was sufficient evidence of carcinogenicity in humans and reclassified FA from Group 2A (probably carcinogenic) to Group 1 (carcinogenic to humans).",
+   "kw": [
+    "IARC",
+    "Group 1"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What did the IARC monograph no. 100 (2012) say?",
+   "a": "It confirmed sufficient epidemiological evidence that FA causes nasopharyngeal tumors, insufficient evidence of a causal relationship with leukemia, and limited epidemiological evidence for nasal sinus cancer.",
+   "kw": [
+    "nasopharynx"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How does EU regulation classify FA?",
+   "a": "EU Regulation 2015/491 reclassified FA from suspected carcinogen to human carcinogen category 1B, based on sufficient evidence in humans and in experimental animals.",
+   "kw": [
+    "category 1B"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What cellular damage has been reported for FA in vitro?",
+   "a": "DNA and RNA alterations, DNA-protein crosslinks, changes in p53 protein expression, and histone modifications.",
+   "kw": [
+    "DNA-protein crosslinks",
+    "p53",
+    "histone modifications"
+   ],
+   "info": "Most of the mechanistic evidence behind the classification comes from in vitro cell-culture experiments, while epidemiological studies have not confirmed the association.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is the gap that motivates this review?",
+   "a": "All scientific evidence behind the FA classifications dates to before 2005, and no recent systematic review had examined occupational FA exposure and cancer except one published 15 years earlier.",
+   "kw": [],
+   "info": "That earlier review concluded there was no appreciable excess risk for cancers of the oral cavity and pharynx, sinus and nasal cavity, nasopharynx and lung. Previous reviews on specific cancers often reached conflicting conclusions.",
+   "concl": "The review may either confirm existing evidence or show a need to revise the classification."
+  },
+  {
+   "type": "qa",
+   "section": "Methods - reporting standard",
+   "q": "Which reporting guideline was followed?",
+   "a": "The latest PRISMA statement (2020); the first steps had been done under PRISMA 2009, which was less stringent about protocol registration.",
+   "kw": [
+    "PRISMA"
+   ],
+   "info": "The protocol was not registered in any database, because registration must happen before the review process starts and it was then too late. This is a transparency weakness the authors state openly.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - literature search",
+   "q": "What keywords and tools were used for the search?",
+   "a": "A combination of controlled vocabulary and free-text terms: formaldehyde, cancer, tumor, neoplasm, occupational, exposure; Zotero (RRID:SCR_013784) managed duplicates and screening.",
+   "kw": [
+    "Zotero"
+   ],
+   "info": "A hand search of reference lists of selected articles was added. Four independent reviewers screened titles and abstracts, disagreements resolved by consensus and supervised by two further investigators.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - inclusion criteria",
+   "q": "Which exposure assessment methods were accepted?",
+   "a": "Direct (personal or environmental) sampling of FA, occupational history data, or a job exposure matrix.",
+   "kw": [
+    "job exposure matrix"
+   ],
+   "info": "Studies with no information on exposure assessment, or with self-assessment by participants, were excluded.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - inclusion criteria",
+   "q": "What other inclusion and exclusion rules applied?",
+   "a": "Only peer-reviewed studies on humans (men and/or women) occupationally exposed to FA reporting any cancer type were included; reviews, editorials, conference contributions, purely descriptive conference studies and non-English articles were excluded.",
+   "kw": [
+    "ICD-10"
+   ],
+   "info": "Cancers were classified with ICD-10.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - data extraction",
+   "q": "What data were extracted from each study?",
+   "a": "Publication year, exposure time period, study design, working population, cancer type (ICD-10), exposure assessment and main conclusions.",
+   "kw": [],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - quality evaluation",
+   "q": "How was study quality assessed?",
+   "a": "With the Newcastle-Ottawa Scale (NOS), adapted for case-control, cross-sectional and cohort studies, by four independent reviewers.",
+   "kw": [
+    "Newcastle-Ottawa Scale"
+   ],
+   "info": "NOS has eight categories covering selection, comparability and outcome/exposure; scores range 0-9. High quality = 7-9, intermediate = 4-6, low = 0-3.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - selection",
+   "q": "How did 1029 records become 21 included articles?",
+   "a": "1029 records (629 Scopus, 400 PubMed) were filtered by automation tools to 390; 350 were removed as duplicates, 1 after abstract reading, leaving 39 full texts; 14 failed inclusion criteria and 8 shared a cohort (only the most recent kept), plus 4 added by citation search, giving 21.",
+   "kw": [
+    "PRISMA flow"
+   ],
+   "info": "Six articles were found via citation search; two of them were discarded because FA exposure could not be extrapolated. The flow diagram is in Supplementary Figure S1.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - study characteristics",
+   "q": "Where were the included studies conducted?",
+   "a": "Six from Europe, nine from North America, four from Asia, one from South America and one multicenter study.",
+   "kw": [],
+   "info": "11 studies included both sexes, seven only males, three only females.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - study characteristics",
+   "q": "What study designs were represented?",
+   "a": "11 case-control studies, eight cohort studies and two case-cohort studies.",
+   "kw": [
+    "case-control",
+    "cohort"
+   ],
+   "info": "Industry and manufacturing were the most examined contexts, especially chemical, plywood and textile production; 11 studies covered workers in several different contexts.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - study characteristics",
+   "q": "How many studies used direct exposure measurement?",
+   "a": "Only three research groups performed direct exposure assessment by personal or environmental sampling; the rest used job exposure matrices or occupational history data.",
+   "kw": [
+    "personal sampling"
+   ],
+   "info": "Twelve studies treated smoking as a confounder and adjusted for it.",
+   "concl": "Indirect exposure assessment is a major weakness of the available evidence."
+  },
+  {
+   "type": "qa",
+   "section": "Results - study characteristics",
+   "q": "Which cancers did the included studies target?",
+   "a": "Five looked at any cancer, seven at upper airway cancers, four at lung cancer, two at lympho-hematopoietic cancers, one at thyroid cancer and one at meningioma.",
+   "kw": [],
+   "info": "The Discussion states five studies explored lung cancer, while the Results section says four; the paper is inconsistent here.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - study characteristics",
+   "q": "How variable were the sample sizes?",
+   "a": "From two cases and five controls in the smallest case-cohort study up to a cohort of 1.2 million workers in the Finnish study by Siew et al.",
+   "kw": [],
+   "info": "Table 1 lists the smallest case-cohort studies as 2 cases with 11 subcohort non-cases (Chinese textile workers).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - quality scoring",
+   "q": "What was the overall methodological quality?",
+   "a": "The median NOS score of the included studies was 7, indicating a high average quality level.",
+   "kw": [
+    "NOS score"
+   ],
+   "info": "Individual scores ranged from 6 to 8 in Table 2.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - nasopharyngeal cancer",
+   "q": "What were the nasopharyngeal cancer (NPC) results?",
+   "a": "They were inconsistent: OR 0.88 (CI 0.70-1.12) in Malaysia, OR 1.3 (CI 0.80-2.1) in the USA, OR 1.4 (CI 0.93-2.2, not significant) in Taiwan, RR 0.87 (CI 0.34-2.20) in Finland, but SMR 4.43 (CI 1.78-9.13) in the US metal/plastic industry cohort.",
+   "kw": [
+    "NPC",
+    "SMR"
+   ],
+   "info": "The authors of the cohort with SMR 4.43 concluded the NPC excess was not associated with FA itself, since risks were not elevated in subjects exposed only to FA.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - lung cancer",
+   "q": "What were the lung cancer results?",
+   "a": "Mostly null or weak: OR 1.33 (CI 0.76-2.34) in vitreous fiber workers, OR 1.06 (CI 0.89-1.27) in Canada, HR 2.10 (CI 0.40-11.00) in Chinese textile workers, RR 1.18 (CI 1.12-1.25) in Finland, and OR 1.7 (CI 1.1-2.8) for lung adenocarcinoma in Uruguay.",
+   "kw": [
+    "lung cancer",
+    "adenocarcinoma"
+   ],
+   "info": "The Uruguayan study linked constant FA exposure to increased odds of lung adenocarcinoma, but used occupational history data.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - upper airway cancer",
+   "q": "What was found for laryngeal and hypopharyngeal cancer?",
+   "a": "In France, hypopharyngeal cancer OR 1.35 (CI 0.86-2.14) and oropharyngeal OR 1.14 (CI 0.76-1.70); in Central and Eastern Europe, laryngeal cancer OR 1.68 (CI 0.85-3.31), not statistically significant.",
+   "kw": [
+    "hypopharyngeal cancer"
+   ],
+   "info": "The French study concluded an increased risk of hypopharyngeal but not laryngeal cancer; no overall association with laryngeal cancer was found in Central/Eastern Europe.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - lympho-hematopoietic cancers",
+   "q": "What were the leukemia and lymphoma findings?",
+   "a": "Myeloid leukemia SMR 1.44 (CI 0.80-2.37) in garment workers and OR 3.9 (CI 1.2-12.5) in embalmers; non-Hodgkin lymphoma OR 1.3 (CI 1.0-1.7); lympho-hematopoietic cancers SMR 2.07 (CI 1.22-3.49) in the 2016 cohort.",
+   "kw": [
+    "myeloid leukemia",
+    "non-Hodgkin lymphoma"
+   ],
+   "info": "The NHL association was mainly in workers with low exposure intensity or probability, which argues against a dose-response relation. The embalmer study linked duration of embalming practice to myeloid leukemia mortality.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - thyroid cancer and meningioma",
+   "q": "What did the thyroid cancer and meningioma studies find?",
+   "a": "Thyroid cancer HR 8.33 (CI 1.16-60) among Chinese women textile workers with 10 or more years of FA exposure; meningioma OR 1.02 (CI 0.80-1.29) in the multicenter INTEROCC-type study.",
+   "kw": [
+    "thyroid cancer",
+    "meningioma"
+   ],
+   "info": "The thyroid HR has an extremely wide confidence interval because it rests on only 2 cases and 11 subcohort non-cases. The meningioma study found an increased risk mainly in women with more than 15 years of exposure, but trends were not statistically significant.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - all-cancer cohorts",
+   "q": "What did the large all-cancer cohorts report?",
+   "a": "All-cancer SMR values were 0.89 (CI 0.82-0.97), 0.96 (CI 0.90-1.02), 1.08 (CI 1.05-1.12), 1.10 (CI 1.06-1.15) and 79.8 (CI 67.5-93.6) in the Italian laminated plastic cohort.",
+   "kw": [
+    "SMR"
+   ],
+   "info": "The Italian value of 79.8 is reported as an SMR in Table 2 but is clearly on a different scale (per 100), which the paper does not explain.",
+   "concl": "Internal analyses in these cohorts generally revealed no positive association with FA exposure."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why do the authors question the evidence IARC used?",
+   "a": "Earlier studies suggesting a modest excess of nasopharyngeal cancer risk were done on workers co-exposed to several other chemicals, giving additive, synergic or misleading effects, and later analysis found no statistical significance and criticized the exposure assessment approach.",
+   "kw": [
+    "co-exposure"
+   ],
+   "info": "",
+   "concl": "Co-exposure to other carcinogens is the central bias in the FA literature."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Which occupational settings are underrepresented in the literature?",
+   "a": "The health sector and the agri-food industry, where FA is used as a preservative, were covered by very few studies.",
+   "kw": [],
+   "info": "The authors find this surprising since there is much research on FA exposure levels in pathological anatomy settings and dissection rooms stressing the need for preventive measures.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why is FA used in textile and wood industries?",
+   "a": "In textile and garment plants it gives resistance to the folds of clothing fabrics and is used in leather processing; in woodworking it is combined with resins to give strength to chipboard panels.",
+   "kw": [
+    "chipboard"
+   ],
+   "info": "In medicine FA was used to disinfect instruments for its antibacterial power and is still used to preserve human tissues for histopathological analysis.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "How do mechanistic and epidemiological evidence compare?",
+   "a": "The genotoxicity and immunotoxicity of FA are well known from studies of its influence on DNA and pro-oxidative effects on cells, but the evidence from human studies and diagnosed cancers is much less consistent.",
+   "kw": [
+    "genotoxicity"
+   ],
+   "info": "This mismatch is the core tension of the review.",
+   "concl": "Cellular evidence of damage does not translate into consistent epidemiological cancer risk."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What did the authors conclude about lung cancer specifically?",
+   "a": "Findings contrasted: three studies gave no evidence of a carcinogenic effect on the lungs, while two found a correlation but were performed on very small samples with limitations such as self-reported exposure data.",
+   "kw": [],
+   "info": "A 2020 meta-analysis by Kwak et al. found no significant increase in lung cancer risk even among highly exposed workers.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What are the limitations of this review?",
+   "a": "Only the last 20 years of papers were considered, only English-language articles were included, and no formal meta-analysis was performed.",
+   "kw": [
+    "publication bias"
+   ],
+   "info": "Because no meta-analysis was done, statistical heterogeneity and publication bias were not evaluated.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why was no meta-analysis performed?",
+   "a": "The included studies differed too much in exposure assessment methodology, cancer types considered and study design, and Cochrane guidance says meta-analysis should only be done when studies are sufficiently homogeneous.",
+   "kw": [
+    "meta-analysis",
+    "Cochrane"
+   ],
+   "info": "The authors quote the apples-and-oranges analogy: combining heterogeneous studies can yield a meaningless result.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Conclusions",
+   "q": "What is the authors' overall verdict?",
+   "a": "The 21 additional epidemiological studies give contrasting results and do not completely confirm the IARC Group 1 classification, which was based on pre-2004 evidence, so an update of the classification based on new evidence is needed.",
+   "kw": [
+    "IARC classification"
+   ],
+   "info": "",
+   "concl": "Further original studies on representative worker samples with measured FA levels, designed to minimize bias from co-exposure to other carcinogens, are essential."
+  },
+  {
+   "type": "qa",
+   "section": "Conclusions",
+   "q": "Who funded the review?",
+   "a": "INAIL, BRiC-2018, project number B86C19000070001; the funders had no role in design, analysis, writing or the decision to publish, and the authors declare no conflict of interest.",
+   "kw": [
+    "INAIL"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Discussion",
+   "text": "Only 3 of 21 studies measured FA directly; the rest relied on job exposure matrices or occupational history. Worth checking whether any post-2021 study with real personal sampling and dose-response has appeared."
+  },
+  {
+   "type": "note",
+   "section": "Results - all-cancer cohorts",
+   "text": "The Italian laminated plastic cohort SMR of 79.8 (CI 67.5-93.6) is on a different scale from the other SMRs (around 1.0) and the paper never explains it; go back to the original Pira et al. 2014 paper."
+  },
+  {
+   "type": "note",
+   "section": "Introduction",
+   "text": "The in vitro mechanisms listed (DNA-protein crosslinks, histone modifications, RNA oxidation in chromatin modification) are the regulatory-genomics angle here; the cited Lu et al. 2008 and Gonzalez-Rivera et al. 2020 papers could be relevant for chromatin work."
+  }
+ ]
+}

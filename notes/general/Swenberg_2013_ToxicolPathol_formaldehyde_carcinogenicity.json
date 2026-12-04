@@ -1,0 +1,596 @@
+{
+ "id": "Swenberg_2013",
+ "title": "Formaldehyde Carcinogenicity Research: 30 Years and Counting for Mode of Action, Epidemiology, and Cancer Risk Assessment",
+ "link": "https://doi.org/10.1177/0192623312466459",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/general/Swenberg_2013_ToxicolPathol_formaldehyde_carcinogenicity.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What does this paper set out to do?",
+   "a": "It reviews more than thirty years of research on formaldehyde carcinogenicity, placing the carcinogenicity bioassays, mode of action (MOA) studies, epidemiology and cancer risk assessment in perspective.",
+   "kw": [
+    "formaldehyde",
+    "mode of action"
+   ],
+   "info": "It is a review/perspective by the group that first reported formaldehyde-induced nasal cancer in 1980, not a new primary study.",
+   "concl": "Over 30 years of research gives a path forward for science-based risk assessment of carcinogens."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How much formaldehyde is produced worldwide and where is it found?",
+   "a": "Global production is over 20 million tons per year. It is used in industrial and consumer products, released from building materials such as particle board and carpet, used in pathology fixation and embalming, and is a byproduct of fires, cigarette smoke and automotive exhaust.",
+   "kw": [
+    "exposure sources"
+   ],
+   "info": "Numbers from IARC 2012.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why do the authors call formaldehyde one of the oldest chemicals in the world?",
+   "a": "Life started with one-carbon chemistry, and formaldehyde was one of the earliest chemicals formed and used in cells.",
+   "kw": [
+    "one-carbon chemistry"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What are the endogenous sources of formaldehyde?",
+   "a": "The one-carbon pool, amino acid metabolism, methanol metabolism, lipid peroxidation, and P450-dependent demethylation (O-, N-, and S-methyl).",
+   "kw": [
+    "endogenous formaldehyde",
+    "P450"
+   ],
+   "info": "This endogenous background is central to the paper's argument about low-dose risk.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Carcinogenicity studies",
+   "q": "What was the design of the original 1978 CIIT/Battelle bioassay?",
+   "a": "A 2-year inhalation carcinogenicity study in F344 rats and B6C3F1 mice exposed to 0, 2, 5.6 or 14.3 ppm formaldehyde.",
+   "kw": [
+    "F344 rat",
+    "B6C3F1 mouse"
+   ],
+   "info": "Run at Battelle, Columbus, as part of the mission of the newly formed Chemical Industry Institute of Toxicology (CIIT) to test commodity chemicals.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Carcinogenicity studies",
+   "q": "What triggered the early alarm about formaldehyde?",
+   "a": "The 12-month interim report found two rats in the 14.3 ppm group with nasal squamous cell carcinomas, and a third appeared in month 13; these tumors are very rare in rats.",
+   "kw": [
+    "squamous cell carcinoma"
+   ],
+   "info": "FDA, CPSC, EPA and the CIIT sponsors were alerted simultaneously; the first peer-reviewed report appeared in September 1980 (Swenberg et al. 1980).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Carcinogenicity studies",
+   "q": "What were the tumor findings at 18 months?",
+   "a": "36 rats exposed to 14.3 ppm had developed nasal squamous cell carcinomas, while no nasal cancers were present in rats at 2 or 5.6 ppm or in mice at any concentration (2, 5.6, 14.3 ppm).",
+   "kw": [],
+   "info": "",
+   "concl": "Carcinogenicity was strongly concentration-dependent and species-dependent."
+  },
+  {
+   "type": "qa",
+   "section": "Carcinogenicity studies",
+   "q": "What did the full Kerns et al. 1983 report show?",
+   "a": "Exposures ran up to 24 months (6 hr/day, 5 days/week) in male and female rats and mice; in total 103 rats and 2 mice exposed to 14.3 ppm developed nasal squamous cell carcinomas, as did two rats at 5.6 ppm.",
+   "kw": [
+    "Kerns 1983"
+   ],
+   "info": "Additional animals were held up to 6 months post exposure to follow progression or regression of lesions.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Carcinogenicity studies",
+   "q": "Which non-malignant lesions were seen and were they reversible?",
+   "a": "Rhinitis, squamous metaplasia and epithelial dysplasia in all formaldehyde-exposed rat groups and in the 5.6 and 14.3 ppm mouse groups; these non-malignant lesions regressed with increasing post-exposure time.",
+   "kw": [
+    "squamous metaplasia"
+   ],
+   "info": "Lesions were confined to nasal tissues and proximal trachea, with concentration-dependent distribution and severity.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Carcinogenicity studies",
+   "q": "What did the second (Monticello) inhalation study add?",
+   "a": "It added 0.7 and 10 ppm to the original 0, 2, 6 and 15 ppm exposures in F344 rats and included detailed cell proliferation measurements at 6, 12 and 18 months of exposure.",
+   "kw": [
+    "cell proliferation"
+   ],
+   "info": "Figure 1 plots squamous cell carcinoma incidence (Kerns 1983; Monticello 1996) together with cell proliferation as fold increase over control; both rise steeply above about 6 ppm.",
+   "concl": "Persistent, strongly concentration-dependent increases in cell proliferation are key events in the MOA for formaldehyde carcinogenesis."
+  },
+  {
+   "type": "qa",
+   "section": "Epidemiology of formaldehyde and cancer",
+   "q": "On what basis did IARC classify formaldehyde as a human carcinogen?",
+   "a": "On an increase in nasopharyngeal cancer (NPC) in the National Cancer Institute cohort of more than 25,000 formaldehyde workers in 10 plants (Hauptmann et al. 2004).",
+   "kw": [
+    "IARC",
+    "nasopharyngeal cancer"
+   ],
+   "info": "The literature was reviewed by IARC in 2004 and published in 2006.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Epidemiology of formaldehyde and cancer",
+   "q": "Why do the authors question the NPC evidence?",
+   "a": "NPC was significantly elevated in only one of the 10 plants, with 6 of 10 NPC cases in Wallingford, CT workers, while the other 9 plants had a 35% deficit in NPC; the other two largest cohorts found no NPC increase.",
+   "kw": [
+    "Wallingford"
+   ],
+   "info": "The other large cohorts are Coggon et al. 2003 (UK) and Pinkerton et al. 2004 (garment workers).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Epidemiology of formaldehyde and cancer",
+   "q": "What did the independent Marsh study of the Wallingford plant find?",
+   "a": "It confirmed the NPC increase but showed little evidence of a dose-dependent relationship with formaldehyde, and 5 of 6 workers had worked in silver smithing, brass plating and metal work, which involves acid mists linked to human NPC.",
+   "kw": [
+    "confounding"
+   ],
+   "info": "So confounding by other chemical exposures could not be excluded.",
+   "concl": "Four recent reviews/meta-analyses concluded there was little support for formaldehyde causing NPC, while IARC reiterated in 2012 that formaldehyde causes nasopharyngeal cancer."
+  },
+  {
+   "type": "qa",
+   "section": "Epidemiology of formaldehyde and cancer",
+   "q": "What is the evidence on formaldehyde and hematolymphopoietic cancers?",
+   "a": "In the NCI cohort the association was strongest with peak exposures but not with cumulative exposure, which IARC judged limited evidence; the UK cohort had a deficit in these cancers despite having the highest exposures of the three large cohorts.",
+   "kw": [
+    "leukemia",
+    "peak exposure"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Epidemiology of formaldehyde and cancer",
+   "q": "What happened when the NCI cohort was updated?",
+   "a": "The 2009 update added workers who died 1994-2004 and restored 1006 deaths that had been left out of the earlier analysis; evidence for leukemia was weakened and no relationship between cumulative formaldehyde exposure and hematolymphopoietic malignancies was found.",
+   "kw": [
+    "Beane Freeman 2009"
+   ],
+   "info": "A third study reported increased myeloid leukemia in embalmers related to years of embalming, but no formaldehyde exposure measurements were made.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Epidemiology of formaldehyde and cancer",
+   "q": "What is the central biological objection to the leukemia hypothesis?",
+   "a": "There have been no reports demonstrating if or how inhaled formaldehyde reaches sites distant from the initial point of contact, so the hypothesis that it causes leukemia is biologically implausible.",
+   "kw": [
+    "biological plausibility"
+   ],
+   "info": "The NRC committee reviewing EPA's draft IRIS assessment raised the same questions (2011).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Early mode of action studies",
+   "q": "Why are mice less susceptible than rats?",
+   "a": "Mice reduce their respiratory minute volume when exposed; at 15 ppm their delivered dose is equivalent to a rat exposed to 6 ppm.",
+   "kw": [
+    "minute volume"
+   ],
+   "info": "From Chang et al. 1983; this species difference in breathing explains much of the difference in carcinogenicity.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Early mode of action studies",
+   "q": "How large was the cell proliferation response in rats?",
+   "a": "Rats exposed to 15 ppm for 5 days had more than 20-fold increases in cell proliferation in the nasal respiratory epithelium; mice also increased but less markedly.",
+   "kw": [
+    "labeling index"
+   ],
+   "info": "Monticello et al. 1996 was the most extensive study, counting cells in each nasal region and the extent of proliferation in each region at 6, 12 and 18 months.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Early mode of action studies",
+   "q": "What did upper respiratory castings show about species differences?",
+   "a": "Castings of rat, nonhuman primate and human upper airways (Kimbell et al. 2001b) demonstrated differences between species in the distribution and quantity of formaldehyde exposure.",
+   "kw": [
+    "airflow modeling"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Early mode of action studies",
+   "q": "What is the dose-response of DNA-protein cross-links (DPC)?",
+   "a": "It is nonlinear: disproportionately more DPC form per ppm at 6 ppm and above, reflecting saturation of the glutathione detoxication pathways.",
+   "kw": [
+    "DNA-protein cross-links",
+    "glutathione"
+   ],
+   "info": "Figure 2 (adapted from Casanova et al. 1984) shows covalently bound HCHO per ppm rising from ~0.007-0.011 at 0-2 ppm to a plateau of ~0.039-0.042 at 6-15 ppm.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Early mode of action studies",
+   "q": "What were the limitations of the early DPC methods?",
+   "a": "They found no DPC accumulation over multiple days but could not distinguish loss, repair and protease degradation of cross-links to small peptides, and could not quantify DPC arising from endogenously formed formaldehyde.",
+   "kw": [],
+   "info": "They could distinguish inhaled formaldehyde only when radiolabeled formaldehyde was used.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Early mode of action studies",
+   "q": "What do the biologically-based models predict?",
+   "a": "The data are consistent with high concentrations of formaldehyde being causal for nasal cancer, with disproportionately lower risks as exposures fall below 2 ppm.",
+   "kw": [
+    "Conolly model"
+   ],
+   "info": "The National Academy of Sciences review of EPA's 2010 draft IRIS assessment strongly endorsed using these biologically-based models.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Recent mode of action studies - endogenous vs exogenous adducts",
+   "q": "What is the key trick for separating endogenous from exogenous formaldehyde damage?",
+   "a": "Exposing cells and animals to stable-isotope [13CD2]-formaldehyde, so that mass spectrometry can distinguish adducts from inhaled formaldehyde from the [12CH2] adducts formed by endogenous formaldehyde.",
+   "kw": [
+    "13CD2-formaldehyde",
+    "LC-MS/MS"
+   ],
+   "info": "Figure 3: exposure, tissue collection, DNA isolation, reduction with NaCNBH3, digestion and HPLC fractionation, then nano-LC-MS/MS; endogenous 282.2 to 166.1 m/z, exogenous 285.2 to 169.1 m/z, internal standard 297.2 to 176.1 m/z.",
+   "concl": "This stable-isotope approach is the methodological core of the modern MOA work."
+  },
+  {
+   "type": "qa",
+   "section": "Recent mode of action studies - endogenous vs exogenous adducts",
+   "q": "What did the in vitro chemistry study show about formaldehyde reactivity?",
+   "a": "Formaldehyde reacted predominantly with deoxyguanosine (dG); it readily formed lysine-dG cross-links, but these disintegrated with a half-life of minutes, whereas cysteine-dG cross-links were much more stable.",
+   "kw": [
+    "deoxyguanosine",
+    "cross-links"
+   ],
+   "info": "Lu et al. 2010b analysed reactions of formaldehyde with all amino acids and deoxynucleosides and their oligomers.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Recent mode of action studies - endogenous vs exogenous adducts",
+   "q": "Why must N2-hydroxy-methyl-dG adducts be reduced before analysis?",
+   "a": "Because N2-hydroxy-methyl-dG adducts are unstable, so they are reduced to stable N2-methyl-dG adducts with cyanoborohydride (NaCNBH3).",
+   "kw": [
+    "N2-hydroxy-methyl-dG",
+    "NaCNBH3"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Recent mode of action studies - endogenous vs exogenous adducts",
+   "q": "What was the design and result of the first rat stable-isotope study?",
+   "a": "Rats were exposed nose-only to 10 ppm [13CD2]-formaldehyde, 6 hr/day for 1 or 5 days; exogenous adducts were found only in the nose (1.28 ± 0.49 adducts/10^7 dG at 1 day, 2.43 ± 0.78 at 5 days) and were not detected in lung, liver, spleen, bone marrow, thymus or mononuclear white blood cells.",
+   "kw": [
+    "Lu 2010a",
+    "nose-only exposure"
+   ],
+   "info": "Table 1. Endogenous N2-HOCH2-dG was present in all tissues (about 1.05-3.24 adducts/10^7 dG).",
+   "concl": "Inhaled formaldehyde reaches the site of first contact but not distant tissues."
+  },
+  {
+   "type": "qa",
+   "section": "Recent mode of action studies - endogenous vs exogenous adducts",
+   "q": "What was found for deoxyadenosine adducts?",
+   "a": "Endogenous N6-hydroxy-methyl-dA adducts were found in all tissues (about 1.85-3.95 adducts/10^7 dA), but no exogenous [13CD2]-N6-hydroxy-methyl-dA adducts were detected in any tissue.",
+   "kw": [
+    "dA adducts"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Recent mode of action studies - endogenous vs exogenous adducts",
+   "q": "Are dG-dG cross-links a useful biomarker?",
+   "a": "No. dG-[13CD2]-dG cross-links formed at about 10% of the exogenous monoadduct level, but they were shown to form artifactually during sample preparation, so they are not a reliable biomarker of exposure.",
+   "kw": [
+    "artifact"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Recent mode of action studies - endogenous vs exogenous adducts",
+   "q": "How was adduct detection improved?",
+   "a": "By switching from capillary liquid chromatography to a nano-UPLC system, giving a 10-fold lower detection limit of 20 amol.",
+   "kw": [
+    "nano-UPLC"
+   ],
+   "info": "This improved method was used in three further inhalation studies.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Recent mode of action studies - endogenous vs exogenous adducts",
+   "q": "How do endogenous and exogenous adduct levels compare across exposure concentrations?",
+   "a": "At 0.7 ppm there were about 100 endogenous adducts for every exogenous adduct in rat nasal DNA; only 15 ppm for 6 hours produced more exogenous than endogenous adducts.",
+   "kw": [
+    "molecular dosimetry"
+   ],
+   "info": "Table 2 (Lu et al. 2011, 6 hr nose-only): exogenous adducts/10^7 dG were 0.039 ± 0.019 at 0.7 ppm, 0.19 ± 0.08 at 2.0 ppm, 1.04 ± 0.24 at 5.8 ppm, 2.03 ± 0.43 at 9.1 ppm and 11.15 ± 3.01 at 15.2 ppm, against endogenous levels of about 3.4-6.1.",
+   "concl": "At occupationally relevant concentrations the exogenous DNA damage is a small fraction of the ever-present endogenous damage."
+  },
+  {
+   "type": "qa",
+   "section": "Recent mode of action studies - endogenous vs exogenous adducts",
+   "q": "What caveat applies to comparing endogenous and exogenous adduct numbers?",
+   "a": "The endogenous adducts are at steady state, whereas a single 6-hour exposure does not produce steady-state exogenous amounts, so the comparison underestimates exogenous adducts at steady state.",
+   "kw": [
+    "steady state"
+   ],
+   "info": "Experiments to determine how many daily exposures are needed to reach near-steady-state were underway at the time of writing.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Recent mode of action studies - endogenous vs exogenous adducts",
+   "q": "What is the half-life of exogenous N2-hydroxy-methyl-dG adducts in rat nasal mucosa?",
+   "a": "After a single 6-hour, 10 ppm exposure nearly half the adducts were lost in the first 6 hours post-exposure, followed by a steady decline with a T1/2 of 63 hours (R2 = 0.771).",
+   "kw": [
+    "adduct half-life"
+   ],
+   "info": "Post-exposure times 6, 12, 24, 48, 72 hours, n = 4-5 rats per time point; regression on the last 5 time points (Fig. 4). The rapid initial loss is attributed to cell death, the later decline to DNA repair and/or spontaneous decomposition.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Recent mode of action studies - endogenous vs exogenous adducts",
+   "q": "What follow-up study was planned to refine the repair rate?",
+   "a": "A 28-day study with 2 ppm [13CD2]-formaldehyde (6 hr/day, 7 days/week) with post-exposure times of 0, 6, 24, 72 and 168 hours; exposures were done but adducts had not yet been analysed.",
+   "kw": [],
+   "info": "The rapid 6-hour loss is not expected at 2 ppm, since 2 ppm has not caused prominent cytotoxicity or increased cell repair; conditions would be closer to past human occupational exposures.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Recent mode of action studies - endogenous vs exogenous adducts",
+   "q": "Why was a nonhuman primate study needed?",
+   "a": "Rats are obligatory nose breathers while humans and nonhuman primates breathe both nasally and orally, so primate data are needed to extrapolate to humans.",
+   "kw": [
+    "nonhuman primate"
+   ],
+   "info": "Moeller et al. 2011: whole-body exposures to 1.9 or 6.1 ppm [13CD2]-formaldehyde, 6 hr/day for 2 consecutive days.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Recent mode of action studies - endogenous vs exogenous adducts",
+   "q": "What did the primate study find, and how sensitive was it?",
+   "a": "Exogenous adducts were detected only in nasal DNA; none were found in bone marrow even though at least 300 micrograms of DNA were analysed with HPLC fraction collection, giving the ability to detect one exogenous adduct in 10 billion dG.",
+   "kw": [
+    "bone marrow"
+   ],
+   "info": "No exogenous adducts in multiple brain regions, several lung sections or nasopharynx. In the dorsal nasal cavity at 6 ppm, exogenous adducts were about 15% of maxilloturbinate levels.",
+   "concl": "Inhaled formaldehyde does not reach the bone marrow of primates, so the plausibility of inhaled formaldehyde causing leukemia must be seriously questioned."
+  },
+  {
+   "type": "qa",
+   "section": "Recent mode of action studies - epigenetic effects",
+   "q": "Which epigenetic changes were considered?",
+   "a": "Altered DNA methylation, histone methylation, and changes in microRNA expression; these are not mutations.",
+   "kw": [
+    "epigenetics"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Recent mode of action studies - epigenetic effects",
+   "q": "How does formaldehyde affect histones?",
+   "a": "In vitro, formaldehyde binds lysine residues of histone 4; an adducted lysine cannot be acetylated, and an already acetylated lysine cannot bind formaldehyde.",
+   "kw": [
+    "histone H4",
+    "lysine acetylation"
+   ],
+   "info": "Lu et al. 2008.",
+   "concl": "Formaldehyde adduction and acetylation compete for the same histone lysines."
+  },
+  {
+   "type": "qa",
+   "section": "Recent mode of action studies - epigenetic effects",
+   "q": "Why are miRNAs relevant to formaldehyde toxicity?",
+   "a": "miRNAs regulate gene expression by binding mRNA, causing rapid message decay, translational repression, or cleavage of newly translated polypeptides; increased miRNA reduces target mRNA and protein, decreased miRNA increases them.",
+   "kw": [
+    "miRNA"
+   ],
+   "info": "Mechanistic framing taken from Filipowicz et al. 2008.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Recent mode of action studies - epigenetic effects",
+   "q": "What did formaldehyde do to miRNAs in human lung cells?",
+   "a": "Human A549 lung epithelial cells exposed to 1 ppm formaldehyde showed decreased expression of 89 of 534 miRNAs measured on human miRNA microarrays; all modulated miRNAs were down-regulated.",
+   "kw": [
+    "A549",
+    "miRNA microarray"
+   ],
+   "info": "An in vitro exposure system that physically simulates in vivo human lung exposure was used (Rager et al. 2010). The same down-regulation trend is seen in rat lung cells exposed to cigarette smoke and in lung cancer, breast cancer and leukemia cells.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Recent mode of action studies - epigenetic effects",
+   "q": "What were the miRNA results in monkeys?",
+   "a": "In maxilloturbinate tissue of Cynomolgus monkeys, 3 miRNAs were altered at 2 ppm formaldehyde and 13 miRNAs at 6 ppm; miR-125b had the greatest increase, confirmed by RT-PCR.",
+   "kw": [
+    "miR-125b",
+    "Cynomolgus"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Recent mode of action studies - epigenetic effects",
+   "q": "Which pathway did the miR-125b targets point to?",
+   "a": "Apoptosis signaling: a systems biology analysis predicted it, and at the gene expression level all apoptosis-related miR-125b targets (BAK1, CASP2, MAP2K7, MCL1) were decreased in formaldehyde-exposed samples.",
+   "kw": [
+    "apoptosis",
+    "BAK1",
+    "MCL1"
+   ],
+   "info": "MAP2K7 and MCL1 had previously shown altered expression in rat nasal tissue (Andersen et al. 2010).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Recent mode of action studies - epigenetic effects",
+   "q": "What was found in rats exposed to 2 ppm for 4 weeks?",
+   "a": "59 miRNAs with altered expression in nasal epithelium, 8 in mononuclear white blood cells, and none in bone marrow.",
+   "kw": [
+    "tissue specificity"
+   ],
+   "info": "Exposures were 2 ppm [13CD2]-formaldehyde, 6 hr/day, 7 days/week for 4 weeks; work was ongoing, with 1-week exposure and 1-week post-exposure groups and DNA methylation still to come.",
+   "concl": "The miRNA response mirrors the adduct data: strong locally, absent in bone marrow."
+  },
+  {
+   "type": "qa",
+   "section": "Recent mode of action studies - epigenetic effects",
+   "q": "Which miRNA changed most in rat and primate nose, and what are its targets?",
+   "a": "miRNA-203 had the greatest decrease in nasal tissue of both rats and nonhuman primates; predicted targets included Rap1 and RAP1A, members of the ras oncogene family.",
+   "kw": [
+    "miR-203",
+    "RAP1A"
+   ],
+   "info": "Andersen et al. 2010 also observed altered Rap1 and RAP1A expression in formaldehyde-exposed rat nasal epithelium.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Cancer risk assessment of formaldehyde",
+   "q": "What approach has dominated formaldehyde risk assessment?",
+   "a": "Linearized multistage models fitted to high administered-dose cancer incidence from animal bioassays, without use of mode of action data.",
+   "kw": [
+    "linearized multistage model"
+   ],
+   "info": "Early assessments date from 1981-1984 (CPSC, EPA).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Cancer risk assessment of formaldehyde",
+   "q": "What difference does using delivered dose make?",
+   "a": "Starr and Gibson (1985) showed that simply using delivered-dose formaldehyde data from the early 1980s lowered the multistage maximum likelihood risk estimates by a factor of 53.",
+   "kw": [
+    "delivered dose"
+   ],
+   "info": "Despite this, most quantitative risk assessments still use administered dose with the linearized multistage approach.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Cancer risk assessment of formaldehyde",
+   "q": "What two molecular findings do the authors say should change risk assessment?",
+   "a": "(1) Every living cell contains formaldehyde and measurable N2-hydroxy-methyl-dG adducts, and (2) there is no evidence that inhaled formaldehyde reaches sites distant to the initial site of contact, with strong evidence that it does not.",
+   "kw": [],
+   "info": "The NRC criticized EPA's 2010 draft IRIS assessment for not using mode of action data or biologically-based models; confounding for NPC in the Wallingford plant was also ignored.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Cancer risk assessment of formaldehyde",
+   "q": "What is the bottom-up risk assessment approach?",
+   "a": "It uses molecular dose data to place upper bounds on low-dose cancer risks without relying on high-dose human or animal cancer data; it is consistent with additivity to background, gives risk estimates linear at all doses, and needs only background risk and background exposure information.",
+   "kw": [
+    "bottom-up risk assessment",
+    "additivity to background"
+   ],
+   "info": "Starr and Swenberg 2012/2013. It used the primate adduct data of Moeller et al. 2011 and the 20 x 10^-18 mol detection limit for N2-hydroxy-methyl-dG, with central and lower 95% confidence bound estimates of steady-state exogenous adducts in nasal mucosa and bone marrow for continuous 24 hr/day, 7 days/week exposure to 2 ppm.",
+   "concl": "It provides an independent reality check on low-dose risk estimates from high-dose models."
+  },
+  {
+   "type": "qa",
+   "section": "Cancer risk assessment of formaldehyde",
+   "q": "How did the bottom-up risk estimates compare with EPA's?",
+   "a": "The upper bound NPC risk was nearly 29-fold lower than EPA's plausible upper bound, and the upper bound leukemia risk was more than 14,000-fold lower than EPA's corresponding estimate.",
+   "kw": [],
+   "info": "Background human risks were taken from the 2010 EPA draft (NPC) and SEER Cancer Statistics Review 1975-2007 (leukemia).",
+   "concl": "The authors conclude EPA's risk estimates are overly conservative and that mode of action data must enter risk assessment."
+  },
+  {
+   "type": "qa",
+   "section": "Cancer risk assessment of formaldehyde",
+   "q": "What is EPA's rat-to-human flux ratio and what does it imply?",
+   "a": "Computational fluid dynamics modeling gave a rat-to-human average flux ratio of 0.46, implying about twice as much formaldehyde is deposited in human nasal tissue as in non-olfactory rat nasal tissue at the same airborne concentration, so humans would be about twice as sensitive as rats.",
+   "kw": [
+    "CFD modeling",
+    "Kimbell"
+   ],
+   "info": "Rat flux excluded the olfactory region, human flux included it; human breathing rates were for equal 8-hour durations of resting, light and moderate activity.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Cancer risk assessment of formaldehyde",
+   "q": "What do the molecular dosimetry data say about that ratio?",
+   "a": "DPC formation in rats versus primates gave a rat-to-primate ratio of about 6 at both 2 and 6 ppm, suggesting a data-driven rat-to-human ratio of about 6 rather than 0.46.",
+   "kw": [
+    "DPC",
+    "species extrapolation"
+   ],
+   "info": "Using exogenous adducts divided by exposure length (6 hours rats, 12 hours primates), the rat-to-primate ratios were about 1.5 at 2 ppm and 5.1 at 6 ppm; the two biomarkers agree well at 6 ppm, less so at 2 ppm.",
+   "concl": "Two completely different methods nearly 20 years apart give similar species ratios, which questions EPA's assumption that humans are more sensitive than rats."
+  },
+  {
+   "type": "qa",
+   "section": "Cancer risk assessment of formaldehyde",
+   "q": "What is the overall conclusion of the review?",
+   "a": "Over 30 years of formaldehyde research provides a path forward for evaluating carcinogens, examining dose-response and conducting mode of action studies, and these results should play a major role in science-based risk assessments that more accurately predict human risk.",
+   "kw": [],
+   "info": "",
+   "concl": "Formaldehyde is a nasal (site-of-contact) carcinogen at high concentrations; the leukemia hypothesis lacks a demonstrated molecular basis."
+  },
+  {
+   "type": "note",
+   "section": "Recent mode of action studies - endogenous vs exogenous adducts",
+   "text": "Not detecting exogenous adducts in distant tissues sets an upper bound but cannot prove absence; worth checking whether later work with even more sensitive methods, or with repeated near-steady-state exposures, changed this conclusion."
+  },
+  {
+   "type": "note",
+   "section": "Recent mode of action studies - epigenetic effects",
+   "text": "The miRNA work is presented as ongoing and partly unpublished (rat 4-week study, DNA methylation). Worth following up the published versions for the actual statistics and for whether miR-203 and RAP1A hold up."
+  },
+  {
+   "type": "note",
+   "section": "Cancer risk assessment of formaldehyde",
+   "text": "The authors are themselves the source of both the molecular dosimetry data and the bottom-up risk model used to argue EPA is too conservative; IARC reached the opposite conclusion in 2012. Worth reading an IARC-side review for balance."
+  }
+ ]
+}

@@ -24,7 +24,8 @@
     },
     "general": {
       "label": "General", "category": "Genome & chromosome evolution",
-      "subcategories": {"Genome & chromosome evolution": "gen", "Computational methods": "oth", "RNA & transcriptomics": "mex", "Human genetics": "dam", "Genomic resources & assembly": "ali"}
+      "subcategories": {"Genome & chromosome evolution": "gen", "Computational methods": "oth", "RNA & transcriptomics": "mex", "Human genetics": "dam", "Genomic resources & assembly": "ali",
+                        "Toxicology & health": "emb", "Metabolism & gene regulation": "mex"}
     },
     "signaling": {
       "label": "Signaling pathways", "category": "TGF-β / Nodal",

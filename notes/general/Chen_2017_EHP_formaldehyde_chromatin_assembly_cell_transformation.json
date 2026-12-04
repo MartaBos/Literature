@@ -1,0 +1,556 @@
+{
+ "id": "Chen_2017",
+ "title": "Regulation of Chromatin Assembly and Cell Transformation by Formaldehyde Exposure in Human Cells",
+ "link": "https://doi.org/10.1289/EHP1275",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/general/Chen_2017_EHP_formaldehyde_chromatin_assembly_cell_transformation.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "Why did the authors look for an epigenetic mechanism of formaldehyde carcinogenicity?",
+   "a": "Because recent studies showed that exogenous FA causes only a modest increase in DNA adduct formation compared with the adducts already formed by endogenous FA, so genetic damage alone may not explain the carcinogenicity.",
+   "kw": [
+    "formaldehyde",
+    "DNA adducts"
+   ],
+   "info": "FA is classified by IARC as a Group 1 human carcinogen.",
+   "concl": "Raises the possibility that epigenetic mechanisms contribute to FA-mediated carcinogenicity."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What were the objectives of the study?",
+   "a": "To investigate the effects of FA exposure on histone modifications and chromatin assembly, and to examine the role of defective chromatin assembly in FA-mediated transcription and cell transformation.",
+   "kw": [
+    "chromatin assembly"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is the main proposed conclusion of the paper?",
+   "a": "Inhibition of chromatin assembly represents a novel mechanism of cell transformation induced by the environmental and occupational carcinogen formaldehyde.",
+   "kw": [],
+   "info": "",
+   "concl": "FA blocks acetylation of cytosolic histones, compromises their deposition into chromatin, increases chromatin accessibility, and dysregulates cancer-related genes."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Where do people get exposed to formaldehyde?",
+   "a": "FA is in industrial and consumer products, building materials (particle board, carpet), tobacco smoke, automotive exhaust and fires, and in occupations such as resin, plastic, wood, paper and textile production and embalming or disinfecting.",
+   "kw": [
+    "exposure"
+   ],
+   "info": "Reported US means: FA-based resin production up to 14.2 ppm, plastic product production up to 38.2 ppm, pathology autopsy laboratories up to 4.35 ppm.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What FA exposure levels are still seen in modern industry?",
+   "a": "0.18 to 2.37 ppm in a wood processing factory and 0.51 to 2.60 ppm in a utensil factory, i.e. several parts per million.",
+   "kw": [],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which cancers are linked to FA exposure?",
+   "a": "Human nasopharyngeal cancer and nasal carcinoma in animals, with FA exposure also implicated in leukemia.",
+   "kw": [
+    "nasopharyngeal cancer",
+    "leukemia"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What genetic damage has FA research focused on so far?",
+   "a": "DNA-protein cross-links (DPCs), DNA cross-links, nucleotide base adducts, mutations and micronuclei in nasal tissues of exposed animals and humans.",
+   "kw": [
+    "DPC"
+   ],
+   "info": "Examples: DPCs in the respiratory tract of rhesus monkeys; N2-hydroxymethyl-dG adducts and p53 mutations at G:C base pairs in rats.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What adducts does FA form with lysine residues?",
+   "a": "FA reacts with lysine to give the intermediate N6-hydroxymethyl-lysine, which can then form a labile Schiff base (by dehydration) or the more stable N6-formyllysine (by oxidation).",
+   "kw": [
+    "Schiff base",
+    "N6-formyllysine"
+   ],
+   "info": "FA is electrophilic and reacts with nucleophilic amino acid side chains such as lysine.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How abundant is N6-formyllysine in histones?",
+   "a": "N6-formyllysine residues were found in several histone sources at 0.04 to 0.1% of all lysines in acid-soluble chromatin proteins.",
+   "kw": [],
+   "info": "FA was later shown to be the major source of N6-formyllysine, and its levels rise dose-dependently in cells and in rat nasal epithelium.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why are FA-lysine adducts expected to be a problem for chromatin?",
+   "a": "Both Schiff bases and N6-formyllysine are refractory to acetylation and resistant to physiological modifications, so FA-histone lysine adducts should interfere with chromatin function.",
+   "kw": [],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which histone acetylation marks are important for chromatin assembly?",
+   "a": "K5 and K12 on most newly synthesized cytosolic H4 are acetylated and required for histone deposition; in yeast acetylation of H3 K9, K14, K18, K23 and K27 facilitates chromatin assembly, and H3K56ac is important for assembly during replication and repair.",
+   "kw": [
+    "H4K12ac",
+    "H3K56ac"
+   ],
+   "info": "H4 K5/K12 acetylation regulates the interaction of H3/H4 with Importin-4 and with the chaperone ASF1; H3K56ac enhances H3 interaction with CAF-1.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - cells and treatment",
+   "q": "Which cell lines were used?",
+   "a": "Immortalized human bronchial epithelial BEAS-2B cells (main model), human osteosarcoma UTA6 cells, and the human nasal septum quasidiploid tumor line RPMI2650.",
+   "kw": [
+    "BEAS-2B",
+    "RPMI2650"
+   ],
+   "info": "BEAS-2B and UTA6 in DMEM with 10% FBS; RPMI2650 in EMEM with 2 mM glutamine, 1% non-essential amino acids and 10% FBS. BEAS-2B were grown in DMEM rather than the recommended keratinocyte growth medium.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - cells and treatment",
+   "q": "What FA doses and exposure times were used?",
+   "a": "Acute: 0 to 0.5 mM FA for 6 h; chronic: 0 to 0.1 mM FA for 96 h. Cells (1 x 10^7) were seeded in 15 cm dishes and grown to 60% confluence before exposure.",
+   "kw": [],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - fractionation and ChIP",
+   "q": "How were the cytosolic, nuclear and chromatin fractions separated?",
+   "a": "Cells were lysed in hypotonic buffer and spun at 2,500 x g (supernatant = cytosol); the pellet was extracted at a final 0.42 M KCl and spun at 14,000 x g (supernatant = nuclear extract); the insoluble pellet was MNase-digested and extracted to give the S1 and S2 supernatants, combined as the chromatin fraction.",
+   "kw": [
+    "cellular fractionation"
+   ],
+   "info": "MNase digestion of the pellet: 12 x 10^-2 units/uL for 12 min at 37C on material adjusted to A260 = 100; stopped with 10 mM EDTA.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - fractionation and ChIP",
+   "q": "How was histone adduct formation detected?",
+   "a": "By protein carbonyl assay: acid-extracted total histones (15 ug) were derivatized with 0.5% 2,4-dinitrophenyl hydrazine (DNPH) in 10% trifluoroacetic acid and carbonylated proteins detected by Western blot with anti-DNP antibodies.",
+   "kw": [
+    "protein carbonylation",
+    "DNPH"
+   ],
+   "info": "Aldehydes react with proteins to form carbonyl-retaining adducts, so carbonylated protein is a sensitive indicator of protein adduction.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - fractionation and ChIP",
+   "q": "Why was histone variant H3.3 chosen for the ChIP assays?",
+   "a": "Because H3.3 localizes mainly to active genomic regions with high histone turnover, so the impact of a lack of histone supply should be greatest there.",
+   "kw": [
+    "H3.3"
+   ],
+   "info": "Mono- and dinucleosomes were isolated by MNase digestion and sucrose gradient purification; ChIP used BEAS-2B cells stably expressing FLAG-H3.3 and anti-FLAG antibodies, normalized to input and a no-antibody control.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - MNase assays",
+   "q": "How was chromatin accessibility measured?",
+   "a": "By MNase digestion assay: nuclei (A260 adjusted to 1.25) were digested with 3, 6, 12 or 24 x 10^-3 units/uL MNase for 10 min at 37C, and the purified DNA (3 ug) was run on a 2% agarose gel with ethidium bromide staining.",
+   "kw": [
+    "MNase digestion"
+   ],
+   "info": "Reaction stopped with 10 mM EDTA, then proteinase K and SDS overnight at 37C, phenol/chloroform extraction.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - MNase assays",
+   "q": "What is the logic of MNase-qPCR for nucleosome occupancy?",
+   "a": "A locus occupied by nucleosomes is protected from MNase and amplifies well; if occupancy drops after FA, the fragment is digested away, so the ratio of target abundance in FA-treated versus untreated cells is below 1.",
+   "kw": [
+    "nucleosome occupancy"
+   ],
+   "info": "Mononucleosomes were purified on 5-30% sucrose gradients and DNA was quantified with a PicoGreen fluorescence kit so that equal DNA amounts entered the qPCR.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - RNA-seq",
+   "q": "How was the RNA-seq done and analysed?",
+   "a": "TruSeq RNA Sample Prep V2 libraries sequenced on an Illumina HiSeq2500; QC with FastQC 0.10.1, mapping to human hg19/GRCh37 with STAR 2.5.2, counts normalized with Gfold 1.0.8 and DESeq 1.6.1, with the DESeq negative binomial test for differential expression.",
+   "kw": [
+    "STAR",
+    "DESeq",
+    "hg19"
+   ],
+   "info": "654 genes called differentially expressed at p < 0.05, from two biological replicates. Data in GEO under accession GSE87541. Functional annotation with Ingenuity Pathway Analysis (IPA, Qiagen).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - RT-qPCR and statistics",
+   "q": "How were RT-qPCR data quantified?",
+   "a": "Mostly with the delta-delta-Ct method relative to Tubulin, valid because Tubulin amplification efficiency was 2.18 and most target efficiencies were 2.14 to 2.21.",
+   "kw": [
+    "ddCt",
+    "Pfaffl method"
+   ],
+   "info": "HMGA2, SERPINB5, MYEOV, HES1 and LAMA4 had efficiencies of 1.54 to 1.99 and were analysed with the Pfaffl method instead. Gel intensities were quantified with ImageJ 1.46r; significance by Student's t-test (p < 0.05).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - soft agar",
+   "q": "How was anchorage-independent growth tested?",
+   "a": "Cells were seeded in soft agar growth medium in 6-well plates at 5,000 cells per well, incubated at 37C for 4 to 5 weeks, stained with INT/BCIP, and colonies larger than 50 um were counted.",
+   "kw": [
+    "soft agar assay"
+   ],
+   "info": "0.35% soft agar; experiments in triplicate, results reported as fold change.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - FA-histone adducts",
+   "q": "How was the working FA dose chosen?",
+   "a": "Trypan blue assays showed over 90% viability after 6 h at 0.25 or 0.5 mM FA and no cleaved caspase-3 up to 1 mM for 6 h, so 0.5 mM for 6 h was used.",
+   "kw": [
+    "cell viability"
+   ],
+   "info": "0.5 mM is equivalent to 15 ppm, within the 1-15 ppm range routinely used for in vivo studies; subcytotoxic doses (over 80% viability) are considered meaningful for in vitro toxicogenomics.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - FA-histone adducts",
+   "q": "Did FA form adducts with histones in cells?",
+   "a": "Yes. Carbonylated protein bands detected with anti-DNP partially overlapped the H3 bands when the membrane was reprobed with anti-H3, indicating FA-histone adducts in BEAS-2B cells.",
+   "kw": [
+    "carbonylation"
+   ],
+   "info": "Histone adducts are on proteins of about 17 kDa, so other proteins of similar size could also be adducted.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - cytosolic histone acetylation",
+   "q": "What happened to histone modifications when total histones were analysed?",
+   "a": "Nothing significant: acid-extracted total histones from FA-treated cells showed no marked change in H3K4me3, H3K9me2, H3K27me3, H3K18ac, H3K9/K14ac, H4K12ac or total H3.",
+   "kw": [],
+   "info": "Explained by the fact that FA cannot react with already acetylated sites, so it targets unmodified newly synthesized histones, which are cytoplasmic and only a small percentage of total histones.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - cytosolic histone acetylation",
+   "q": "What did cellular fractionation reveal about acetylation after FA?",
+   "a": "FA caused a drastic decrease in cytosolic H3K9ac, H3K14ac and H4K12ac (for example cytosolic H3K9&K14ac fell to 0.14 and H4K12ac to 0.30 of control), while these marks increased in the nuclear extract and were slightly decreased in the chromatin fraction.",
+   "kw": [
+    "H3K9ac",
+    "H3K14ac",
+    "H4K12ac"
+   ],
+   "info": "Doses 0.5 mM FA, 6 h; n = 2.",
+   "concl": "FA specifically blocks acetylation of the N-terminal tails of cytosolic (newly synthesized) histones."
+  },
+  {
+   "type": "qa",
+   "section": "Results - histone deposition",
+   "q": "What is the evidence that histone deposition into chromatin is compromised?",
+   "a": "Histone H3 in the chromatin fraction decreased by about 20% after FA, while total H3 protein was unchanged, and H3, H3K9ac, H3K14ac and H4K12ac accumulated in the nuclear extract.",
+   "kw": [],
+   "info": "The increase in the nuclear extract implies histones reach the nucleus but are blocked before deposition.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - histone deposition",
+   "q": "What did the MG132 experiment show?",
+   "a": "Cytosolic H3 increased after FA only in the presence of the proteasome inhibitor MG132 (20 uM, 2 h), suggesting that FA reduces histone nuclear import and that aggregated FA-modified histones are degraded by the proteasome.",
+   "kw": [
+    "MG132",
+    "proteasome"
+   ],
+   "info": "Cytosolic H3 relative values 1.00, 1.12, 1.45, 0.33 across the four lanes.",
+   "concl": "Reveals quality control mechanisms in histone homeostasis."
+  },
+  {
+   "type": "qa",
+   "section": "Results - histone deposition",
+   "q": "What did the H3.3 ChIP at 0.5 mM FA show?",
+   "a": "FLAG-H3.3 was significantly reduced at the majority of loci tested, including EGR2, IAP, S100A10, GAPDH, OSTF1 and TP53TG1, while H3.3 and CSRP3 loci were unchanged.",
+   "kw": [
+    "ChIP",
+    "H3.3"
+   ],
+   "info": "Loci were mostly promoters, except GAPDH (gene body) and CSRP3 (gene end). qPCR in triplicate, p < 0.05 or p < 0.01.",
+   "concl": "FA compromises chromatin assembly."
+  },
+  {
+   "type": "qa",
+   "section": "Results - physiological FA concentrations",
+   "q": "Why was 100 uM chosen as a physiologically relevant FA concentration?",
+   "a": "Endogenous blood FA is about 0.1 mM in rats, monkeys and humans, and rat liver and nasal mucosa contain 0.2 and 0.4 mM, respectively.",
+   "kw": [],
+   "info": "The authors argue that since endogenous FA mostly comes from demethylation of histones, RNA and DNA in the nucleus, cytoplasmic endogenous FA may be low, so exogenous FA has a large impact on cytoplasmic processes even at physiological doses.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - physiological FA concentrations",
+   "q": "Did 100 uM FA reduce cytosolic H4K12ac?",
+   "a": "Yes, in BEAS-2B, UTA6 and RPMI2650 cells, but the time needed varied from 24 h to 72 h between cell lines.",
+   "kw": [
+    "H4K12ac"
+   ],
+   "info": "In BEAS-2B, cytosolic H4K12ac dropped to about 0.25 at 36 h and 0.22 at 48 h of 100 uM FA.",
+   "concl": "Continuous exposure to physiological FA concentrations significantly affects PTMs of cytosolic histones."
+  },
+  {
+   "type": "qa",
+   "section": "Results - physiological FA concentrations",
+   "q": "Was nucleosome assembly affected at 100 uM FA?",
+   "a": "Yes. ChIP after 48 h of 100 uM FA showed H3.3 depletion at the promoters of EGR2, S100A10 and H3.3 itself.",
+   "kw": [],
+   "info": "TP53TG1 instead showed an increase (about 3.4-fold) in this experiment.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - chromatin structure",
+   "q": "How did FA change MNase sensitivity of chromatin?",
+   "a": "0.25 mM FA gave no change, but 0.5 mM FA increased overall MNase sensitivity, with polynucleosome bands (above 4-mers at 12 x 10^-3 U/uL and above 3-mers at 24 x 10^-3 U/uL) missing from FA-treated nuclei.",
+   "kw": [
+    "MNase",
+    "chromatin accessibility"
+   ],
+   "info": "At the physiological dose (0.1 mM for 48 h), trinucleosome and dinucleosome band intensities were greatly reduced at 6 and 12 x 10^-3 U/uL MNase.",
+   "concl": "FA exposure increases chromatin accessibility."
+  },
+  {
+   "type": "qa",
+   "section": "Results - chromatin structure",
+   "q": "What did MNase-qPCR show about nucleosome occupancy?",
+   "a": "Nucleosome occupancy decreased at the majority of sites tested (EGR2, S100A10, MT1F, GAPDH, H3.3, OSTF1), while IAP increased and SAT2 was unchanged.",
+   "kw": [
+    "nucleosome occupancy"
+   ],
+   "info": "0.5 mM FA; qPCR in triplicate, p < 0.05 or p < 0.01.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - FA-responsive genes",
+   "q": "How many genes responded to FA and what were they enriched for?",
+   "a": "654 genes were differentially expressed after 100 uM FA for 48 h (p < 0.05); the top IPA diseases and functions were dermatological diseases (114 molecules), cancer (361), inflammatory response (143), tumor morphology (73) and neurological disease (125).",
+   "kw": [
+    "RNA-seq",
+    "IPA"
+   ],
+   "info": "Cancer p-value range 1.06E-06 to 7.64E-26.",
+   "concl": "361 of the 654 FA-responsive genes are cancer-related."
+  },
+  {
+   "type": "qa",
+   "section": "Results - FA-responsive genes",
+   "q": "Which signalling pathways were associated with the FA-responsive cancer genes?",
+   "a": "p53 signalling, HER-2 signalling and Wnt/beta-catenin signalling, among others, and notably chronic myeloid leukemia signalling.",
+   "kw": [
+    "p53 signaling",
+    "Wnt/beta-catenin"
+   ],
+   "info": "The leukemia pathway provides a potential mode of action for FA-induced leukemia.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - FA-responsive genes",
+   "q": "Which genes were used to validate the RNA-seq and how strong were the changes?",
+   "a": "Eight up-regulated (HES1 53.0-fold, FOS 51.0, EGR1 18.1, DUSP1 5.3, LAMA4 3.8, JUN 3.8, JUNB 3.7, CDH1 3.5) and eight down-regulated (CDKN1A 0.20, MMP3 0.20, CSF2 0.20, CCND1 0.11, HMGA2 0.11, SERPINB5 0.099, MYEOV 0.020, MMP1 0.019), all confirmed by RT-qPCR.",
+   "kw": [
+    "HES1",
+    "FOS",
+    "CDKN1A"
+   ],
+   "info": "All 16 genes are associated with head/neck neoplasia, hematological neoplasia or both; selected from the top and bottom 60 FA-responsive genes.",
+   "concl": "RT-qPCR agreed with RNA-seq, confirming the 16 cancer-related genes are dysregulated by FA."
+  },
+  {
+   "type": "qa",
+   "section": "Results - H3.3 knockdown and transcription",
+   "q": "Why is H3.3 knockdown used to mimic inhibition of chromatin assembly?",
+   "a": "H3.3 is expressed throughout the cell cycle and deposited independently of DNA replication, mainly at active regions with high turnover, so its assembly is hit first and hardest by a shortage of histone supply.",
+   "kw": [
+    "H3.3",
+    "replication-independent"
+   ],
+   "info": "By contrast H3.1 and H3.2 peak in S phase and are assembled replication-dependently.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - H3.3 knockdown and transcription",
+   "q": "How effective was the H3.3 knockdown?",
+   "a": "H3.3 mRNA was reduced by approximately 74% with siRNA 1 and 60% with siRNA 2 relative to control siRNA, with FLAG-H3.3 and likely endogenous H3.3 protein also reduced.",
+   "kw": [
+    "siRNA"
+   ],
+   "info": "Two distinct siRNAs were used; transfection with Lipofectamine 2000 for 48 h.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - H3.3 knockdown and transcription",
+   "q": "How many FA-responsive genes were also changed by H3.3 knockdown?",
+   "a": "Six of the eight genes strongly up-regulated by FA (including FOS, JUN and JUNB) and three of the eight strongly down-regulated genes (including CDKN1A and SERPINB5) were also abnormally expressed after H3.3 knockdown.",
+   "kw": [],
+   "info": "",
+   "concl": "Aberrant chromatin assembly can account for part of the FA-induced dysregulation of cancer-related genes."
+  },
+  {
+   "type": "qa",
+   "section": "Results - anchorage-independent growth",
+   "q": "Did physiologically relevant FA induce anchorage-independent growth?",
+   "a": "Yes. 100 uM FA for 48 h, but not for 24 h, greatly enhanced colony formation of BEAS-2B cells in 0.35% soft agar after 5 weeks.",
+   "kw": [
+    "soft agar",
+    "cell transformation"
+   ],
+   "info": "This matches the timing of cytosolic H4K12ac loss, which also required 36 h or longer and was absent at 24 h.",
+   "concl": "Cells exposed to physiologically relevant FA doses acquire a hallmark characteristic of cell transformation."
+  },
+  {
+   "type": "qa",
+   "section": "Results - anchorage-independent growth",
+   "q": "What did H3.3 knockdown do to colony formation?",
+   "a": "Knockdown of H3.3 significantly increased colony formation compared with control siRNA, and further facilitated FA-mediated anchorage-independent growth (highest colony numbers in H3.3 KD plus FA).",
+   "kw": [],
+   "info": "A caveat: the control siRNA itself induced some colony formation, possibly by randomly targeting genes related to soft agar growth. p < 0.01, triplicate experiments.",
+   "concl": "Partial inhibition of chromatin assembly is sufficient to promote transformation-like growth."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why might lysine formylation matter biologically even though it resembles acetylation?",
+   "a": "Formyllysine is not removed by histone deacetylases (only about 10% removed in vitro versus complete removal of acetyl), so unlike transient acetylation it is considered to persist for the lifetime of the histone and can disrupt the chromatin landscape.",
+   "kw": [
+    "formyllysine",
+    "HDAC"
+   ],
+   "info": "H4K5ac and H4K12ac are normally removed 20-60 min after deposition, and this removal is required for chromatin maturation. Formyllysine may also inhibit lysine methylation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why were more acetylated histones found in the nuclear fraction after FA?",
+   "a": "Histone deposition into chromatin requires both H3 and H4 tails, whereas nuclear import requires only H4 tails, so an H3/H4 complex with abnormal H3 tail acetylation can be imported but then blocked in the nuclear fraction.",
+   "kw": [
+    "Importin-4"
+   ],
+   "info": "This explains the apparently paradoxical increase in nuclear H3 and H4K12ac after FA.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why would defective chromatin assembly promote cancer?",
+   "a": "It can cause defects in DNA repair, replication and transcription that lead to genomic instability; for example CAF-1 depletion stalls replication, causes double-strand breaks and activates the S-phase checkpoint, and Asf1 depletion causes chromosomal aberrations and micronuclei.",
+   "kw": [
+    "CAF-1",
+    "ASF1",
+    "genomic instability"
+   ],
+   "info": "Other examples given: reduced H2A.X affects gamma-H2A.X domains at damage sites, H2A.Z knockout increases DNA damage sensitivity, H4 repression impairs chromosome segregation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "How does this work address the FA-leukemia link?",
+   "a": "DNA adducts are not detectable in the bone marrow of FA-exposed animals, but the RNA-seq identified hematological neoplasia genes (HES1, EGR1, JUN, JUNB, CDKN1A, CSF2, CCND1, HMGA2, SERPINB5), with JUN, JUNB, CDKN1A and SERPINB5 also dysregulated by H3.3 knockdown.",
+   "kw": [
+    "leukemia"
+   ],
+   "info": "",
+   "concl": "Inhibition of chromatin assembly might play a role in FA-associated leukemia."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What alternative mechanisms could the authors not rule out?",
+   "a": "That FA also changes the expression or activity of histone-modifying enzymes such as HAT1 (specific for H4K5 and H4K12), or forms adducts with histone chaperones (CAF-1, HIRA, ASF1) or translocators such as Importin 4.",
+   "kw": [
+    "HAT1",
+    "HIRA"
+   ],
+   "info": "They state it is important to test whether expression levels and activities of HATs, chaperones and translocation factors change after FA exposure.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What limitations do the authors state?",
+   "a": "Most experiments used immortalized human bronchial epithelial cells rather than normal human nasal epithelial cells, and the exact adducted residues were not mapped (mass spectrometry is planned); other proteins of similar size (about 17 kDa) may also be adducted.",
+   "kw": [
+    "limitations"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What is the final conclusion and its wider claim?",
+   "a": "FA forms adducts with histones, inhibits covalent modification of cytosolic H3 and H4, leads to aberrant chromatin assembly, alters cancer-related gene expression and facilitates anchorage-independent growth; the authors propose that blocking chromatin assembly is a novel mechanism by which certain chemical carcinogens cause cancer.",
+   "kw": [],
+   "info": "They note other electrophilic carcinogens could produce similar effects.",
+   "concl": "Inhibition of chromatin assembly is proposed as a general epigenetic mechanism of chemical carcinogenesis."
+  },
+  {
+   "type": "note",
+   "section": "Results - chromatin structure",
+   "text": "The low-dose (0.1 mM) MNase and ChIP effects need 48 h, while 0.5 mM acts within 6 h; worth checking whether the mechanism is the same at both doses or whether the slow low-dose effect reflects gradual glutathione depletion as the authors suggest."
+  },
+  {
+   "type": "note",
+   "section": "Results - anchorage-independent growth",
+   "text": "The control siRNA itself induced colonies in soft agar, so the baseline for the H3.3 knockdown transformation result is shaky; a better control (for example scrambled plus rescue with siRNA-resistant H3.3) would be needed."
+  },
+  {
+   "type": "note",
+   "section": "Discussion",
+   "text": "A ChIP-seq or MNase-seq instead of the handful of qPCR loci would show whether histone loss after FA is genome-wide or targeted to specific chromatin states; could be a useful design idea for regulatory genomics work."
+  }
+ ]
+}

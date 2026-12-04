@@ -1,0 +1,681 @@
+{
+ "id": "vomSaal_2020",
+ "title": "Update on the Health Effects of Bisphenol A: Overwhelming Evidence of Harm",
+ "link": "https://doi.org/10.1210/endocr/bqaa171",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/general/vomSaal_2020_Endocrinology_BPA_health_effects.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What was the first in vivo BPA study by endocrinologists and what did it find?",
+   "a": "In 1997 feeding BPA to pregnant mice induced adverse reproductive effects in male offspring at a low dose of 2 micrograms/kg/day.",
+   "kw": [
+    "BPA",
+    "low dose"
+   ],
+   "info": "Since then thousands of animal studies reported adverse effects at low doses, and more than 100 epidemiological studies suggest associations with disease.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What was CLARITY-BPA designed to do?",
+   "a": "To evaluate traditional toxicity endpoints and modern hypothesis-driven, disease-relevant outcomes in the same set of animals, to settle the disagreement between regulators and endocrinologists.",
+   "kw": [
+    "CLARITY-BPA"
+   ],
+   "info": "Adverse effects were found in both toxicity and mechanistic endpoints at the lowest dose tested, 2.5 micrograms/kg/day.",
+   "concl": "Independent experts called for the LOAEL to be dropped 20 000-fold from the current 50 000 micrograms/kg/day."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What four assumptions of the FDA do the authors call incorrect?",
+   "a": "That dose responses must be monotonic, that a threshold exists below which there are no effects, that both sexes must respond similarly, and that only toxicological guideline studies are valid.",
+   "kw": [
+    "monotonicity",
+    "threshold"
+   ],
+   "info": "The FDA rejected all low-dose data as not biologically plausible despite criticism from Endocrine Society members.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What do the authors mean by 'low doses' of BPA?",
+   "a": "Any dose below the previously EPA/FDA-determined lowest observed adverse effect level (LOAEL), which for orally administered BPA is 50 000 micrograms/kg/day.",
+   "kw": [
+    "LOAEL",
+    "low dose"
+   ],
+   "info": "Any significant adverse effect below the LOAEL would lower the calculated acceptable daily intake (ADI, FDA) or reference dose (EPA), currently 50 micrograms/kg/day in the US.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How is the assumed 'safe' daily dose calculated?",
+   "a": "By assuming a dose 1000-fold lower than the LOAEL would be without effect if oral exposure happened each day over a lifetime.",
+   "kw": [
+    "ADI",
+    "safety factor"
+   ],
+   "info": "This linear extrapolation gives 50 micrograms/kg/day from a LOAEL of 50 000 micrograms/kg/day.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Who ran CLARITY-BPA and how was it organised?",
+   "a": "It was created in 2012 as a government-academic collaboration: NIEHS funded 14 academic programs that used tissues from rats produced by the FDA's National Center for Toxicological Research (NCTR), alongside the FDA's own guideline study.",
+   "kw": [
+    "NIEHS",
+    "NCTR",
+    "GLP"
+   ],
+   "info": "Academic endpoints included gene and protein expression, epigenetic markers, morphometric analyses, and neuroendocrine and behavioural responses. The whole study used good laboratory practice (GLP)-compliant protocols so it would be acceptable for regulatory decisions.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What happened to the planned consensus publication of CLARITY-BPA?",
+   "a": "It was never produced; immediately after finishing the toxicological guideline portion and before peer review, the FDA declared BPA 'safe', and a majority of the academic scientists disagreed with the FDA's conclusions.",
+   "kw": [
+    "CLARITY-BPA"
+   ],
+   "info": "The academic investigators instead concluded that the FDA's acceptable daily intake should be 20 000-fold lower than the current estimated safe dose.",
+   "concl": "The authors say there is no expectation that the FDA will complete the agreed collaboration."
+  },
+  {
+   "type": "qa",
+   "section": "BPA, an endocrine disrupting chemical",
+   "q": "When and how was BPA first shown to be estrogenic?",
+   "a": "In 1936, when injection into female rats induced cornification of vaginal epithelium, during work on the structural characteristics of estrogenic compounds.",
+   "kw": [
+    "estrogenic activity"
+   ],
+   "info": "BPA has 2 benzene rings and 2 (4,4')-OH substituents, so it fits the binding pockets of both ERalpha and ERbeta.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA, an endocrine disrupting chemical",
+   "q": "Which receptors besides nuclear ERs does BPA act on?",
+   "a": "Membrane ERs and GPR30/GPER (agonist, activating nongenomic rapid signalling), thyroid hormone receptor (antagonist), androgen receptor (modest antiandrogenic activity), estrogen-related receptor gamma, and the aryl hydrocarbon receptor.",
+   "kw": [
+    "GPER",
+    "ERRgamma",
+    "AhR"
+   ],
+   "info": "Thyroid antagonism is through interference with normal binding of 3,5,3'-triiodothyronine. Antiandrogenic activity comes from a yeast reporter assay.",
+   "concl": "The large number of receptors and pathways led the NTP to give BPA the third highest Toxicological Priority Index score of more than 300 chemicals examined."
+  },
+  {
+   "type": "qa",
+   "section": "BPA, an endocrine disrupting chemical",
+   "q": "How many 'key characteristics' of an EDC does BPA trigger?",
+   "a": "A recent application of the Key Characteristics approach found evidence that BPA triggers 9 of the 10 characteristics of an EDC.",
+   "kw": [
+    "Key Characteristics"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA, an endocrine disrupting chemical",
+   "q": "What is MBP and why does it matter?",
+   "a": "MBP (4-methyl-2,4-bis(4-hydroxyphenyl)pent-1-ene) is a BPA metabolite produced in small amounts that is about 1000 times more biologically active than BPA.",
+   "kw": [
+    "MBP",
+    "metabolite"
+   ],
+   "info": "Metabolism to MBP increases the spacing between the two phenolic rings, so its contacts with ERalpha and ERbeta more closely mimic those of estradiol-17beta. The main phase 2 metabolites, BPA-glucuronide and BPA-sulfate, are not ER agonists.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA, an endocrine disrupting chemical",
+   "q": "Why do the authors object to calling BPA a 'weak' estrogen?",
+   "a": "Because potency is not equal to affinity of a ligand for a specific receptor subtype in a specific tissue, even though BPA's Kd for ERalpha is about 370 nM, roughly 3700-fold higher than that of estradiol-17beta.",
+   "kw": [
+    "Kd",
+    "potency"
+   ],
+   "info": "The physiological range of estradiol-17beta (1-10 pM) is up to 100-fold lower than its own Kd for ERalpha (about 100 pM), and the EC50 for MCF-7 cell proliferation is at about 1% to 3% receptor occupancy.",
+   "concl": "Effects occur far below receptor saturation, so low affinity does not mean low biological effect."
+  },
+  {
+   "type": "qa",
+   "section": "BPA, an endocrine disrupting chemical",
+   "q": "At what BPA concentrations are cellular effects seen, and are humans in that range?",
+   "a": "BPA at 1 to 10 nM (0.23-2.3 ng/mL) stimulates MCF-7 cell proliferation and initiates transcription of Esr1 and Ar in fetal urogenital sinus mesenchyme; biomonitoring studies show humans are exposed to unconjugated BPA in that same 1 to 10 nM serum range.",
+   "kw": [
+    "MCF-7",
+    "Esr1",
+    "Ar"
+   ],
+   "info": "Even lower serum levels are bioactive during fetal life via maternal exposure. Toxicokinetics of BPA are similar in mice, rhesus monkeys and humans after oral administration.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA, an endocrine disrupting chemical",
+   "q": "How does BPA change tissue sensitivity to other hormones?",
+   "a": "It alters expression of ERs and responses to progesterone, androgens and oxytocin, and it modulates aromatase activity, creating a double hit of BPA plus extra intracellular estradiol.",
+   "kw": [
+    "aromatase",
+    "androgen receptor"
+   ],
+   "info": "Low doses typically increase receptor number while high doses are inhibitory. Low BPA doses increase androgen receptor gene expression in fetal mouse prostate mesenchyme, permanently upregulating prostate androgen receptor.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA, an endocrine disrupting chemical",
+   "q": "How widely is BPA produced and used?",
+   "a": "About 10 billion kilograms are produced per year; it is a building block for polycarbonate plastics and epoxy resins, is added to many other plastics as antioxidant, hardener or stabiliser, and free BPA is used as a thermal paper developer and in cosmetics.",
+   "kw": [
+    "polycarbonate",
+    "thermal paper"
+   ],
+   "info": "Polycarbonate first appeared on the market in 1958 and the FDA approved BPA for food contact materials in 1963 without any published safety information.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA, an endocrine disrupting chemical",
+   "q": "Is BPA an environmental contaminant?",
+   "a": "Yes. The US Geological Survey reported a maximum of 6.4 mg/L BPA in US landfill leachates, and BPA accounted for 84% of the estrogenic activity detected in Japanese landfill leachate.",
+   "kw": [
+    "landfill leachate"
+   ],
+   "info": "A US study found BPA accounted for virtually all estrogenic activity in landfill leachates.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Thousands of studies of BPA show harm at low doses",
+   "q": "What did Nagel et al. in 1997 show about BPA binding in blood?",
+   "a": "BPA binds only weakly to sex hormone binding globulin, the high-affinity plasma protein that transports estradiol and testosterone, so a higher percentage of BPA stays free in blood.",
+   "kw": [
+    "SHBG"
+   ],
+   "info": "This, with ERalpha binding studies in MCF-7 cells, led to the first low-dose finding: 2 micrograms BPA/kg/day orally to pregnant CD-1 mice enlarged prostates in male offspring.",
+   "concl": "That effective dose was 25 000-fold lower than the presumed LOAEL of 50 000 micrograms/kg/day."
+  },
+  {
+   "type": "qa",
+   "section": "Thousands of studies of BPA show harm at low doses",
+   "q": "How has the BPA literature grown?",
+   "a": "From 115 publications before 2005, to over 500 publications in 2011, and over 1000 publications in 2017.",
+   "kw": [
+    "literature growth"
+   ],
+   "info": "Figure 2 counts animal experiments and human epidemiological studies as of September 2018 and does not include in vitro mechanistic studies.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Thousands of studies of BPA show harm at low doses",
+   "q": "What did the 2007 Chapel Hill Consensus Statement conclude?",
+   "a": "That there was strong evidence that prenatal and/or neonatal exposure to low doses of BPA causes organisational changes in the prostate, breast, testis, mammary glands, body size, brain structure and chemistry, and behaviour of laboratory animals.",
+   "kw": [
+    "Chapel Hill statement"
+   ],
+   "info": "It came out of a NIEHS-hosted workshop, together with a series of 5 literature reviews.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Thousands of studies of BPA show harm at low doses",
+   "q": "What prostate effects follow perinatal BPA exposure?",
+   "a": "Increased sensitivity of the prostate to adult hormone exposure, with urethral obstruction and hydronephrosis, prostatitis, prostatic epithelial hyperplasia and prostatic intraepithelial neoplasia.",
+   "kw": [
+    "prostate",
+    "hydronephrosis"
+   ],
+   "info": "In Figure 3, males treated perinatally with 20 micrograms/kg/day BPA and then given testosterone and estradiol in adulthood (second hit) developed obstructive voiding disorder. In rats BPA shifts dorsolateral prostate stem cell commitment toward basal cell progenitors.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Thousands of studies of BPA show harm at low doses",
+   "q": "What are the mammary gland effects of perinatal BPA?",
+   "a": "Altered rodent mammary gland morphology and enhanced responsiveness to hormones and carcinogens, at micrograms/kg/day or even nanograms/kg/day doses.",
+   "kw": [
+    "mammary gland"
+   ],
+   "info": "BPA acts via ER activation in the fetal mesenchyme, altering gene expression and stromal/adipose development and promoting fetal mammary epithelial growth. Figure 3D shows increased alveolar buds after 0.25 micrograms BPA/kg/day from osmotic pumps.",
+   "concl": "At least one study suggests BPA induces mammary carcinoma in sensitive rat strains, that is, acts as a complete carcinogen."
+  },
+  {
+   "type": "qa",
+   "section": "Thousands of studies of BPA show harm at low doses",
+   "q": "What triggered much of the BPA work on the ovary?",
+   "a": "A study showing that BPA leached from polycarbonate animal cages and bottles at levels sufficient to alter reproductive outcomes in female mice, including meiotic abnormalities in oocytes.",
+   "kw": [
+    "oocyte",
+    "meiotic spindle"
+   ],
+   "info": "BPA alters follicle maturation and meiosis, disrupts steroidogenesis and reduces oocyte quality. Perinatal exposure to 25 ng/kg/day decreased lifetime fertility and fecundity in mice.",
+   "concl": "This challenged the assumption that BPA leaching from plastic is always too low to matter."
+  },
+  {
+   "type": "qa",
+   "section": "Thousands of studies of BPA show harm at low doses",
+   "q": "What are the effects of BPA on male germ cells?",
+   "a": "BPA disrupts spermatogonial stem cell differentiation during fetal life in mice, reducing sperm production in adulthood; adult exposure markedly reduces spermatogenesis with inhibition of the brain-pituitary-testicular axis and reduced testosterone.",
+   "kw": [
+    "spermatogenesis"
+   ],
+   "info": "Figure 3F shows significantly decreased daily sperm production at and above 20 micrograms BPA/kg/day in adult male rats fed BPA for 6 days.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Thousands of studies of BPA show harm at low doses",
+   "q": "Why is BPA described as a selective estrogen receptor modulator?",
+   "a": "Because like tamoxifen its effects differ by dose and by tissue: in mammary gland and prostate low-dose BPA acts as an ER agonist, while in rat or monkey hippocampus and prefrontal cortex it is antiestrogenic.",
+   "kw": [
+    "SERM",
+    "tamoxifen"
+   ],
+   "info": "The antiestrogenic brain action inhibits estrogen stimulation of synaptic spines, which is associated with dementia and loss of short-term memory. Figure 3G shows inhibition at and above 40 micrograms/kg/day.",
+   "concl": "Effects of BPA are typically different, and sometimes opposite, in males and females."
+  },
+  {
+   "type": "qa",
+   "section": "Thousands of studies of BPA show harm at low doses",
+   "q": "What is the lowest BPA concentration reported with a significant in vitro effect?",
+   "a": "BPA showed mixed agonist/antagonist estrogenic activity in rat pituitary cells with significant effects at concentrations as low as 10 to the minus 14 M, that is 2.3 fg/mL.",
+   "kw": [
+    "pERK1/2",
+    "pituitary cells"
+   ],
+   "info": "Figure 3H shows oscillating pERK1/2 responses across BPA doses from 10^-14 to 10^-7 M, alone or with 1 nM estradiol-17beta, with antiestrogenic effects in combination.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Creating the controversy: early chemical industry studies",
+   "q": "Why were the two early industry-funded studies disputing the first low-dose finding discounted?",
+   "a": "An NTP review panel discounted them because they not only failed to show effects of BPA but also failed to show effects of the positive control diethylstilbestrol at a dose previously shown to cause adverse effects, possibly due to laboratory contamination.",
+   "kw": [
+    "positive control",
+    "DES"
+   ],
+   "info": "An independent academic replication later confirmed significant effects on the mouse prostate after prenatal exposure to low doses of BPA and diethylstilbestrol.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Creating the controversy: early chemical industry studies",
+   "q": "What did the NTP statistics panel say about the CIIT (Elswick et al.) study?",
+   "a": "It called the authors' conclusion of no BPA effects 'flawed', 'illogical' and 'misleading', and found a statistically significant increase in adult prostate size at 10, 1000 and 10 000 micrograms/kg/day BPA.",
+   "kw": [
+    "CIIT",
+    "NTP"
+   ],
+   "info": "Elswick et al. had argued their positive findings could be false positives from sampling 1 male per litter; the panel replied that using fewer pups per litter increases variability, so claiming it produces more significant findings is illogical. The American Chemistry Council then falsely claimed in public comment that the study showed no significant effects.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Continuing the controversy: industry and regulatory agency studies",
+   "q": "What is a 'guideline' GLP study and what does it measure?",
+   "a": "A study following well-established, often early-1900s methods with few deviations to administer chemicals and quantify pre-established endpoints such as organ weight, histopathology and haematology, which regulatory toxicology accepts as adverse effects.",
+   "kw": [
+    "GLP",
+    "guideline study"
+   ],
+   "info": "Such endpoints do not examine signs relevant to many diseases or endocrine-related dysfunctions.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Continuing the controversy: industry and regulatory agency studies",
+   "q": "What problems do the authors raise with the first industry-funded guideline study at RTI?",
+   "a": "Use of the CD-SD rat, which is less sensitive to estrogenic chemicals, lack of a positive control, and an arson attack at the facility that burned polycarbonate cages and contaminated rooms and food used in the study.",
+   "kw": [
+    "CD-SD rat",
+    "contamination"
+   ],
+   "info": "A chemical industry review panel judged the contamination of no concern, but the authors say it complicates interpretation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Continuing the controversy: industry and regulatory agency studies",
+   "q": "What was odd about the Tyl et al. CD-1 mouse study?",
+   "a": "Control prostate weights at 14 weeks were about 72 mg, nearly twice the normal 42 mg; the anterior prostate (enlarged by BPA) was weighed together with the seminal vesicle (reduced by BPA); and an apparent low-dose increase and high-dose decrease in body weight was not analysed with methods for nonlinear data.",
+   "kw": [
+    "Tyl",
+    "anterior prostate"
+   ],
+   "info": "The positive control was 100 micrograms/kg/day oral 17beta-estradiol, a very high dose of a compound with limited oral bioactivity; 17alpha-ethinylestradiol, with over 10-fold greater oral activity, is the usual oral positive control. The prostate weight discrepancy has never been resolved.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Continuing the controversy: industry and regulatory agency studies",
+   "q": "What evidence is there for a 'funder effect' in the BPA literature?",
+   "a": "In an evaluation of 115 BPA studies published before 2005, 100% of industry-funded studies concluded BPA was safe, whereas over 90% of academic studies found low doses caused harm.",
+   "kw": [
+    "funder effect"
+   ],
+   "info": "Guideline endpoints were often many orders of magnitude less sensitive than the disease-relevant endpoints used in academic mechanistic studies.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Continuing the controversy: industry and regulatory agency studies",
+   "q": "What inconsistency do the authors point out in FDA toxicokinetic work on monkeys?",
+   "a": "A 2010 FDA abstract claimed no age-related changes in internal exposure to unconjugated BPA in monkeys, yet the data show about a 4-fold reduction in BPA metabolism in newborn rhesus monkeys relative to adults.",
+   "kw": [
+    "toxicokinetics"
+   ],
+   "info": "A similar age-related change in BPA metabolism has been shown in mice and rats. The European Food Safety Authority's 2008 claim that fetal exposure to free BPA would be negligible has also been shown to be incorrect.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Human exposures: biomonitoring and epidemiology",
+   "q": "What was the 'contamination hypothesis' about human BPA measurements?",
+   "a": "FDA and industry-funded researchers argued that serum samples with biologically active unconjugated BPA must be contaminated, because the levels were incongruent with their oral exposure models estimating under 1 microgram/kg/day.",
+   "kw": [
+    "contamination hypothesis"
+   ],
+   "info": "A blinded round-robin analysis funded by NIEHS showed 3 groups, including the vom Saal and Gerona laboratories, could accurately quantify unconjugated BPA in human serum without contamination. The FDA laboratory left the round robin and was later shown to have BPA contamination problems in its laboratory and animal facility.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Human exposures: biomonitoring and epidemiology",
+   "q": "Why do the authors say oral gavage is a poor model of human BPA exposure?",
+   "a": "Gavage gives very low bioavailability, increases stress hormones, bypasses absorption in the mouth, and a single daily dose ignores transdermal absorption and the fact that people are exposed by multiple routes multiple times per day.",
+   "kw": [
+    "gavage",
+    "transdermal"
+   ],
+   "info": "Metabolism of BPA is limited when it is absorbed through skin compared with gavage, which may contribute to elevated exposure in cashiers handling thermal receipts. Analyses of NHANES data and of week-long urine collections indicated multiple routes and repeated daily exposure.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Human exposures: biomonitoring and epidemiology",
+   "q": "What did newer direct assay methods reveal about BPA measurement?",
+   "a": "Using newly available authentic standards for direct analysis, the indirect assay used by the CDC in NHANES was shown to underestimate urinary BPA levels by as much as 170-fold.",
+   "kw": [
+    "NHANES",
+    "direct assay"
+   ],
+   "info": "The qualitative ranking of people from low to high exposure based on indirect data remained accurate, but people in the highest exposure range may have had dramatically higher real exposures. The CDC has not indicated willingness to reassess its indirect method.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Human exposures: biomonitoring and epidemiology",
+   "q": "What does the epidemiological evidence show?",
+   "a": "More than 100 epidemiological studies exist, including one suggesting higher BPA exposure is associated with increased mortality over the following decade in an NHANES cohort; dozens of prospective cohort studies link maternal BPA exposure to anxiety, depression, hyperactivity and aggression in children, metabolic disease in adults, and fertility outcomes.",
+   "kw": [
+    "epidemiology",
+    "prospective cohort"
+   ],
+   "info": "Many BPA epidemiology studies are cross-sectional, which makes causal conclusions difficult.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "The BPA dispute - Problem 1",
+   "q": "Why does the FDA's framing of risk let it ignore the BPA hazard literature?",
+   "a": "Because in chemical risk assessment risk = hazard x exposure, so by declaring exposure too low to be of concern the FDA can treat risk as negligible regardless of the hazard data.",
+   "kw": [
+    "risk assessment"
+   ],
+   "info": "Regulatory agencies rely almost exclusively on GLP-compliant guideline studies and exclude nonguideline academic studies, assuming guideline data are reproducible and interpreted similarly across regulators.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "The BPA dispute - Problem 2",
+   "q": "What is the dogma behind linear dose-response models?",
+   "a": "The assumption formulated in the early 1500s that dose-response relationships are monotonic, often phrased as 'the dose makes the poison', meaning higher doses cause an increasing response.",
+   "kw": [
+    "monotonic",
+    "dose makes the poison"
+   ],
+   "info": "The authors say this core risk assessment assumption is false for hormones, hormonally active drugs and EDCs such as BPA.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "The BPA dispute - Problem 2",
+   "q": "How does BPA produce a nonmonotonic effect on calcium entry in pancreatic beta cells?",
+   "a": "At 1 nM, BPA acts through ERbeta to decrease transcription of calcium channel genes (Cacna1e) and reduce calcium influx; at 100 nM an additional ERalpha-mediated activation of PI3K activates calcium channels, giving the opposite effect.",
+   "kw": [
+    "Cacna1e",
+    "ERbeta",
+    "PI3K"
+   ],
+   "info": "At 100 nM both mechanisms operate at once, while at 1 nM only the ERbeta mechanism does; each separate mechanism is monotonic. Measured in mouse pancreatic beta cells in primary culture with 11 mM glucose.",
+   "concl": "The nonmonotonic curve is the sum of two monotonic mechanisms acting through different ER subtypes."
+  },
+  {
+   "type": "qa",
+   "section": "The BPA dispute - Problem 2",
+   "q": "What other mechanisms can generate nonmonotonic dose responses?",
+   "a": "Overlapping monotonic responses on a common endpoint, low-dose stimulation with high-dose toxicity, mixed cell populations with different receptor expression, compounds binding several receptors with different affinities, altered receptor expression, and receptor desensitisation.",
+   "kw": [
+    "NMDR"
+   ],
+   "info": "Examples from Table 2: in the uterus ERalpha promotes proliferation while ERbeta promotes apoptosis; in rat uterus low estradiol doses upregulate and high doses downregulate ER expression; G protein-coupled receptors desensitise under continuous peptide hormone binding.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "The BPA dispute - Problem 2",
+   "q": "What is receptor crosstalk as a source of nonmonotonicity for BPA?",
+   "a": "BPA binds GPR30/GPER at very low concentrations with rapid intracellular signalling, nuclear ERs at higher concentrations, then androgen and finally thyroid receptors at still higher concentrations, so effects at high doses integrate signalling from multiple receptors.",
+   "kw": [
+    "receptor crosstalk"
+   ],
+   "info": "Which receptors matter varies with the tissue examined.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "The BPA dispute - Problem 2",
+   "q": "Why do the authors reject the threshold assumption for BPA?",
+   "a": "Because no threshold exists for disruption of a hormonal system that is already operating above any putative threshold.",
+   "kw": [
+    "threshold"
+   ],
+   "info": "The point is supported both by experimental data and on theoretical grounds; neither regulatory agencies nor chemical corporations have accepted it.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "The BPA dispute - Problem 3",
+   "q": "What is the dispute about group sizes?",
+   "a": "NIH rules require academics to use the minimum number of animals justified by power analysis, while guideline studies use large preset sample sizes (n = 20-50 per dose per sex) that are not based on power analysis, and the FDA then excludes academic studies for being too small.",
+   "kw": [
+    "power analysis",
+    "sample size"
+   ],
+   "info": "Preset sizes mean guideline studies could be over- or underpowered; large group sizes are used because much guideline data are categorical (yes/no presence of a condition). The authors note that requiring them biases decisions toward industry-conducted studies.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Failure to get CLARITY on BPA",
+   "q": "What were the CLARITY-BPA doses and exposure design?",
+   "a": "Rats were gavaged with 2.5, 25, 250, 2500 or 25 000 micrograms BPA/kg/day, first through the pregnant mother and then directly, from gestational day 6 to postnatal day 21 or throughout postnatal life; positive controls were 0.05 or 0.5 micrograms/kg/day 17alpha-ethinylestradiol.",
+   "kw": [
+    "CLARITY-BPA",
+    "ethinylestradiol"
+   ],
+   "info": "Animals were euthanised at 1 or 2 years of age, with a smaller subset at earlier ages for academic endpoints. The ethinylestradiol doses are low because about 0.5 micrograms/kg/day is enough to inhibit fertility in women using oral contraceptives.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Failure to get CLARITY on BPA",
+   "q": "What design concerns did the academic scientists raise about CLARITY-BPA?",
+   "a": "The use of an NCTR rat strain less sensitive to estrogenic hormones than the CD-1 mouse, initial resistance to including a positive control, gavage administration with no naive (unrestrained, ungavaged) negative control, and possible BPA contamination of the FDA rodent colony.",
+   "kw": [
+    "study design",
+    "negative control"
+   ],
+   "info": "The FDA abandoned its biomonitoring protocol and only reported testing a few CLARITY-BPA animals for BPA levels, so the contamination question stayed largely unanswered. Group size requirements of academic investigators were not met, and skewed body weights were seen in some academic studies.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Failure to get CLARITY on BPA",
+   "q": "At which doses did CLARITY-BPA guideline endpoints show significant effects?",
+   "a": "At 2.5 micrograms/kg/day (mammary gland, liver, kidney, male reproductive tract), 25 (female reproductive tract, kidney, thyroid), 250 (thyroid, liver, kidney, pituitary, spleen), 2500 (female reproductive tract, thyroid, testis, liver, kidney, adrenal, pancreas) and 25 000 (ovary, female reproductive tract, pituitary, male reproductive tract).",
+   "kw": [
+    "guideline endpoints"
+   ],
+   "info": "The academic investigators also reported effects in all dose groups, with differences depending on organ, outcome and sex.",
+   "concl": "Adverse effects appeared at the lowest dose tested in both the FDA's own guideline study and the academic studies."
+  },
+  {
+   "type": "qa",
+   "section": "Failure to get CLARITY on BPA",
+   "q": "What did the mathematical reanalyses of CLARITY-BPA add?",
+   "a": "Montevil and colleagues showed mathematically that nonmonotonic mammary gland growth responses were not random, with the break between low and higher dose responses repeatedly falling between the 25 and 250 micrograms/kg/day groups; a second analysis showed correlated, nonrandom patterns across organs even at 2.5 micrograms/kg/day.",
+   "kw": [
+    "nonmonotonic",
+    "statistics"
+   ],
+   "info": "Organs in the second analysis were evaluated blind to treatment group by different investigators, so the effects should not be dismissed as biologically implausible.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Failure to get CLARITY on BPA",
+   "q": "What new LOAEL and ADI do the academic collaborators propose?",
+   "a": "A LOAEL of 2.5 micrograms/kg/day and, after a 1000-fold safety correction, a new acceptable daily intake of 2.5 ng/kg/day, 20 000-fold below the current ADI of 50 micrograms/kg/day set in the 1980s.",
+   "kw": [
+    "LOAEL",
+    "ADI"
+   ],
+   "info": "The 1000-fold factor is 10x for animal-to-human variability, 10x for variability among people and 10x for using a LOAEL rather than a NOAEL. Because effects have been seen below 2.5 micrograms/kg/day on brain and behaviour, mammary development and female reproduction, even 2.5 ng/kg/day may not be fully protective.",
+   "concl": "The central quantitative conclusion of the review."
+  },
+  {
+   "type": "qa",
+   "section": "Failure to get CLARITY on BPA",
+   "q": "On what grounds did the FDA reject the low-dose CLARITY-BPA findings?",
+   "a": "Because the dose-response relationships were not always monotonic and effects were not consistent across all tissues, so the agency judged the effects not to show a coherent and plausible pattern and concluded there was no plausible hazard at the lower end of the dose range.",
+   "kw": [
+    "weight of evidence"
+   ],
+   "info": "The authors note it is mathematically straightforward to show a monotonic response but harder to distinguish a nonmonotonic response from noise. ANSES in France has accepted that nonmonotonic dose responses are biologically plausible for EDCs and proposed a framework for evaluating them.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Failure to get CLARITY on BPA",
+   "q": "What is the problem with using 'historical controls'?",
+   "a": "The FDA compared BPA-exposed animals with nongavaged negative controls from previous experiments to dismiss significant differences from the concurrent gavaged negative controls, even though CLARITY-BPA rats differed in many ways from prior non-gavage studies of the same strain.",
+   "kw": [
+    "historical controls"
+   ],
+   "info": "One example: 17alpha-ethinylestradiol delayed puberty in CLARITY-BPA female rats, while in earlier studies in rats from the same NCTR colony, and in many other studies of low-dose estrogens including BPA, puberty was accelerated.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA safety: what do we know now",
+   "q": "Did CLARITY-BPA settle the question for regulators?",
+   "a": "No. It cost millions of dollars and years of work but did not change the FDA's position; it confirmed what expert groups had concluded more than a decade earlier, that low doses of BPA cause effects acknowledged to be adverse.",
+   "kw": [
+    "CLARITY-BPA"
+   ],
+   "info": "Similar designs elsewhere agree: a Danish National Food Institute study found low-dose BPA effects on neurobehaviour, male and female mammary glands and sperm count, with relatively few effects on guideline endpoints; a shared-tissue rhesus monkey pregnancy study found numerous adverse effects in fetal tissues.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "BPA safety: what do we know now",
+   "q": "How does federal law define 'safe' for a food additive, and why is that relevant?",
+   "a": "21 CFR 170.3(i) defines safe as 'reasonable certainty in the minds of competent scientists that the substance is not harmful under the intended conditions of use', yet competent scientists worldwide dispute the FDA's conclusion that BPA is safe.",
+   "kw": [
+    "CFSAN",
+    "21 CFR 170.3"
+   ],
+   "info": "An FDA scientific advisory panel rejected the agency's 2008 BPA risk assessment for failing to consider academic studies.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "From BPA to other EDCs: broader lessons",
+   "q": "Why does the CLARITY-BPA design matter beyond BPA?",
+   "a": "Because it showed that disease-relevant outcomes evaluated by academic laboratories are sensitive and represent adverse effects, so guideline studies would be improved by incorporating them, which needs collaboration since no single laboratory has that range of expertise.",
+   "kw": [
+    "guideline studies"
+   ],
+   "info": "The ethinylestradiol positive control results in CLARITY-BPA were wildly divergent from a previous guideline study of the same chemical, which challenges the claim that guideline studies are reliable because they are reproducible.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "From BPA to other EDCs: broader lessons",
+   "q": "What are 'regrettable substitutions'?",
+   "a": "Replacing one hazardous chemical with closely related, equally hazardous compounds, as when BPA-free products use bisphenol analogues such as BPS and BPF.",
+   "kw": [
+    "BPS",
+    "BPF"
+   ],
+   "info": "Fewer studies exist on the analogues, but there is sufficient evidence that some of them also cause harm at low doses similar to BPA. The authors call this a whack-a-mole approach.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Conclusions",
+   "q": "What is the authors' overall conclusion?",
+   "a": "The evidence is overwhelming that low doses of BPA alter hormone-sensitive organs and relate to a wide range of human noncommunicable diseases, supported by animal experiments and in vitro mechanistic studies.",
+   "kw": [
+    "BPA"
+   ],
+   "info": "Lowering the ADI 20 000-fold might require eliminating BPA from food contact items in the US, as has already happened in France.",
+   "concl": "Traditional toxicity testing methods are insufficient for evaluating endocrine disrupting chemicals."
+  },
+  {
+   "type": "qa",
+   "section": "Conclusions",
+   "q": "What regulatory limitation did the FDA acknowledge in 2010?",
+   "a": "That by having determined in 1963 that BPA met the reasonable-certainty-of-no-harm standard for food contact use, the FDA gave up even the ability to require industry to identify which products contain BPA.",
+   "kw": [
+    "FDA",
+    "food contact"
+   ],
+   "info": "The authors argue the FDA has abrogated its responsibility and continues to allow industry to declare chemicals such as BPA safe.",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "The BPA dispute - Problem 2",
+   "text": "The pancreatic beta cell example (two monotonic ER-subtype mechanisms summing to a nonmonotonic curve) is a clean template for thinking about how dose-dependent transcriptional versus nongenomic responses combine; worth reading Villar-Pazos 2017 directly."
+  },
+  {
+   "type": "note",
+   "section": "Human exposures: biomonitoring and epidemiology",
+   "text": "If indirect assays underestimated urinary BPA by up to 170-fold, how should previously published exposure-response associations be reinterpreted quantitatively? The review says ranking stays valid but does not resolve the absolute scale."
+  },
+  {
+   "type": "note",
+   "section": "Failure to get CLARITY on BPA",
+   "text": "This is a review written by participants in the dispute (both authors are CLARITY-BPA academic investigators and disclose industry travel reimbursements and SUDOC LLC roles), so the framing of the FDA's position is one side of an ongoing argument."
+  }
+ ]
+}

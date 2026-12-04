@@ -1244,7 +1244,10 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1093/nar/gkv054",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "tags": [
+   "Basics"
+  ]
  },
  "regulatiory_genomics/Harbers_2005_NatMethods_tag-based_transcriptome_approaches": {
   "provided_link": "Google Drive folder (shared)",
@@ -1600,5 +1603,246 @@
   "shared_year": "",
   "link": "https://doi.org/10.1016/j.gendis.2014.09.005",
   "pdf_from": "Google Drive (2026-12-04_drive)"
+ },
+ "general/Cimmino_2020_IJMS_BPA_mechanisms_human_disease": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_industrial",
+  "title": "Potential Mechanisms of Bisphenol A (BPA) Contributing to Human Disease",
+  "category": "Toxicology & health",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.3390/ijms21165761",
+  "pdf_from": "Google Drive (2026-12-04_industrial)",
+  "tags": [
+   "Regulation of metabolism of industrial microorganisms"
+  ]
+ },
+ "general/Bao_2020_JAMANetwOpen_BPA_exposure_mortality": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_industrial",
+  "title": "Association Between Bisphenol A Exposure and Risk of All-Cause and Cause-Specific Mortality in US Adults",
+  "category": "Toxicology & health",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1001/jamanetworkopen.2020.11620",
+  "pdf_from": "Google Drive (2026-12-04_industrial)",
+  "tags": [
+   "Regulation of metabolism of industrial microorganisms"
+  ]
+ },
+ "general/MolinaLopez_2023_Animals_BPA_One_Health": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_industrial",
+  "title": "An Overview of the Health Effects of Bisphenol A from a One Health Perspective",
+  "category": "Toxicology & health",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.3390/ani13152439",
+  "pdf_from": "Google Drive (2026-12-04_industrial)",
+  "tags": [
+   "Regulation of metabolism of industrial microorganisms"
+  ]
+ },
+ "general/Nachman_2014_CurrEnvironHealthRep_early_life_BPA_metabolism": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_industrial",
+  "title": "Early Life Metabolism of Bisphenol A: A Systematic Review of the Literature",
+  "category": "Toxicology & health",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1007/s40572-013-0003-7",
+  "pdf_from": "Google Drive (2026-12-04_industrial)",
+  "tags": [
+   "Regulation of metabolism of industrial microorganisms"
+  ]
+ },
+ "general/vomSaal_2020_Endocrinology_BPA_health_effects": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_industrial",
+  "title": "Update on the Health Effects of Bisphenol A: Overwhelming Evidence of Harm",
+  "category": "Toxicology & health",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1210/endocr/bqaa171",
+  "pdf_from": "Google Drive (2026-12-04_industrial)",
+  "tags": [
+   "Regulation of metabolism of industrial microorganisms"
+  ]
+ },
+ "general/Cammalleri_2021_IndoorAir_formaldehyde_occupational_exposure": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_industrial",
+  "title": "Occupational scenarios and exposure assessment to formaldehyde: A systematic review",
+  "category": "Toxicology & health",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1111/ina.12949",
+  "pdf_from": "Google Drive (2026-12-04_industrial)",
+  "tags": [
+   "Regulation of metabolism of industrial microorganisms"
+  ]
+ },
+ "general/Chen_2017_EHP_formaldehyde_chromatin_assembly_cell_transformation": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_industrial",
+  "title": "Regulation of Chromatin Assembly and Cell Transformation by Formaldehyde Exposure in Human Cells",
+  "category": "Toxicology & health",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1289/EHP1275",
+  "pdf_from": "Google Drive (2026-12-04_industrial)",
+  "tags": [
+   "Regulation of metabolism of industrial microorganisms"
+  ]
+ },
+ "general/Fan_2025_IJOMEH_low-dose_formaldehyde_health_effects": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_industrial",
+  "title": "Health effects of low-dose formaldehyde exposure: a cross-sectional study in occupational settings",
+  "category": "Toxicology & health",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.13075/ijomeh.1896.02503",
+  "pdf_from": "Google Drive (2026-12-04_industrial)",
+  "tags": [
+   "Regulation of metabolism of industrial microorganisms"
+  ]
+ },
+ "general/Fischer_1905_JExpMed_toxic_effects_formaldehyde_formalin": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_industrial",
+  "title": "THE TOXIC EFFECTS OF FORMALDEHYDE AND FORMALIN",
+  "category": "Toxicology & health",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1084/jem.6.4-6.487",
+  "pdf_from": "PMC open data PMC2124506.1 (scan with OCR text layer; Drive copy was a scan without text)",
+  "tags": [
+   "Regulation of metabolism of industrial microorganisms",
+   "Scan"
+  ],
+  "prompt_extra": "This is a 1905 article available only as a scanned print with OCR text (expect small OCR errors, e.g. CH~O = CH2O); organise sections by the article's own numbered parts. Write study notes about what was studied and found: the tissue and histological findings per organ, the mechanisms proposed and the conclusions. Mention exposure levels and lethal doses only in one short summary item in general terms; do not list per-animal doses, exposure procedures or step-by-step experimental protocols."
+ },
+ "general/Protano_2021_Cancers_formaldehyde_occupational_carcinogenicity": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_industrial",
+  "title": "The Carcinogenic Effects of Formaldehyde Occupational Exposure: A Systematic Review",
+  "category": "Toxicology & health",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.3390/cancers14010165",
+  "pdf_from": "Google Drive (2026-12-04_industrial)",
+  "tags": [
+   "Regulation of metabolism of industrial microorganisms"
+  ]
+ },
+ "general/Swenberg_2013_ToxicolPathol_formaldehyde_carcinogenicity": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_industrial",
+  "title": "Formaldehyde Carcinogenicity Research",
+  "category": "Toxicology & health",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1177/0192623312466459",
+  "pdf_from": "Google Drive (2026-12-04_industrial)",
+  "tags": [
+   "Regulation of metabolism of industrial microorganisms"
+  ]
+ },
+ "general/Zhang_2021_JCellMolMed_formaldehyde_cardiovascular_disease": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_industrial",
+  "title": "The cellular function and molecular mechanism of formaldehyde in cardiovascular disease and heart development",
+  "category": "Toxicology & health",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1111/jcmm.16602",
+  "pdf_from": "Google Drive (2026-12-04_industrial)",
+  "tags": [
+   "Regulation of metabolism of industrial microorganisms"
+  ]
+ },
+ "general/Denby_2016_SciRep_formaldehyde-sensing_transcriptional_regulator": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_industrial",
+  "title": "The mechanism of a formaldehyde-sensing transcriptional regulator",
+  "category": "Metabolism & gene regulation",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1038/srep38879",
+  "pdf_from": "Google Drive (2026-12-04_industrial)",
+  "tags": [
+   "Regulation of metabolism of industrial microorganisms"
+  ]
+ },
+ "general/Hopkinson_2018_Biochemistry_intracellular_formaldehyde_functions": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_industrial",
+  "title": "Deciphering Functions of Intracellular Formaldehyde: Linking Cancer and Aldehyde Metabolism",
+  "category": "Metabolism & gene regulation",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1021/acs.biochem.7b01304",
+  "pdf_from": "Google Drive (2026-12-04_industrial)",
+  "tags": [
+   "Regulation of metabolism of industrial microorganisms"
+  ]
+ },
+ "general/Li_2018_NatRevMCB_metabolic_enzymes_chromatin_gene_expression": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_industrial",
+  "title": "Regulation of chromatin and gene expression by metabolic enzymes and metabolites",
+  "category": "Metabolism & gene regulation",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1038/s41580-018-0029-7",
+  "pdf_from": "Google Drive (2026-12-04_industrial)",
+  "tags": [
+   "Regulation of metabolism of industrial microorganisms"
+  ]
+ },
+ "regulatiory_genomics/Cramer_2019_Nature_organization_regulation_gene_transcription": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_industrial",
+  "title": "Organization and regulation of gene transcription",
+  "category": "Transcription initiation & promoters",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "https://doi.org/10.1038/s41586-019-1517-4",
+  "pdf_from": "Google Drive (2026-12-04_industrial)",
+  "tags": [
+   "Regulation of metabolism of industrial microorganisms"
+  ]
+ },
+ "regulatiory_genomics/Alberts_2022_MBoC7_ch7_control_of_gene_expression": {
+  "provided_link": "Google Drive folder (shared)",
+  "preprint_doi": null,
+  "batch": "2026-12-04_industrial",
+  "title": "Molecular Biology of the Cell, 7th edition — Chapter 7: Control of Gene Expression (Alberts et al.)",
+  "category": "Transcription initiation & promoters",
+  "shared_by": "",
+  "shared_year": "",
+  "link": "",
+  "pdf_from": "Google Drive (2026-12-04_industrial)",
+  "tags": [
+   "Regulation of metabolism of industrial microorganisms"
+  ],
+  "prompt_extra": "This is a 78-page textbook chapter, not a research article: organise the notes by the chapter's own sections, focus on core concepts, keep it to about 60 items, no Methods section."
  }
 }

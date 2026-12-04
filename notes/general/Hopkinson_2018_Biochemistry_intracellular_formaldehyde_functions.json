@@ -1,0 +1,434 @@
+{
+ "id": "Hopkinson_2018",
+ "title": "Deciphering Functions of Intracellular Formaldehyde: Linking Cancer and Aldehyde Metabolism",
+ "link": "https://doi.org/10.1021/acs.biochem.7b01304",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/general/Hopkinson_2018_Biochemistry_intracellular_formaldehyde_functions.pdf",
+ "added": "2026-12-04",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Viewpoint - introduction",
+   "q": "What kind of article is this?",
+   "a": "A short Viewpoint (3 pages, Biochemistry 2018, 57, 904-906) by Hopkinson and Schofield that discusses and puts into context recent work (mainly from the K. J. Patel group) linking formaldehyde metabolism, one-carbon metabolism and DNA damage.",
+   "kw": [
+    "Viewpoint"
+   ],
+   "info": "It is a commentary, not primary research: there are no new experiments, methods or statistics of its own, and only five references.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - introduction",
+   "q": "What is formaldehyde in the simplest terms?",
+   "a": "The simplest aldehyde; it is both an environmental pollutant and a human toxin.",
+   "kw": [
+    "formaldehyde"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - introduction",
+   "q": "What does acute exposure to exogenous formaldehyde cause?",
+   "a": "Irritation, nausea, renal failure and coma.",
+   "kw": [
+    "acute toxicity"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - introduction",
+   "q": "What does chronic formaldehyde exposure correlate with?",
+   "a": "Increased cancer incidence, in particular nasopharyngeal cancer and leukemia.",
+   "kw": [
+    "nasopharyngeal cancer",
+    "leukemia"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - introduction",
+   "q": "Which endogenous eukaryotic pathways produce formaldehyde?",
+   "a": "Xenobiotic metabolism and enzyme-catalyzed N-methyl demethylation of the N-methylated histone and DNA components of chromatin, as well as of RNA.",
+   "kw": [
+    "demethylases",
+    "chromatin"
+   ],
+   "info": "This is the link to regulatory genomics: every demethylation event by an N-methyl demethylase releases formaldehyde as a by-product.",
+   "concl": "Formaldehyde is not only exogenous; chromatin demethylation makes cells produce it continuously."
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - introduction",
+   "q": "What is the gap the authors point to?",
+   "a": "Because formaldehyde is produced endogenously, it may have biological roles, but there have been very few studies connecting the biochemistry of formaldehyde with physiology.",
+   "kw": [],
+   "info": "",
+   "concl": "The central question: is intracellular formaldehyde only a toxic by-product, or does it have a function?"
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - formaldehyde chemistry",
+   "q": "Why is formaldehyde so reactive?",
+   "a": "Its carbonyl group is electrophilic and reacts efficiently with nucleophiles, including water.",
+   "kw": [
+    "electrophile"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - formaldehyde chemistry",
+   "q": "In which form does formaldehyde mostly exist in aqueous solution?",
+   "a": "Predominantly in its hydrated form, methanediol, H2C(OH)2.",
+   "kw": [
+    "hydrate"
+   ],
+   "info": "Important when thinking about what 'free formaldehyde concentration' in a cell actually means.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - formaldehyde chemistry",
+   "q": "What kinds of complex products can formaldehyde reactions give?",
+   "a": "Oligomeric, cyclized and disproportionated products, including via Mannich and Cannizzaro type reactions.",
+   "kw": [
+    "Mannich",
+    "Cannizzaro"
+   ],
+   "info": "This has been known for a long time; the Mannich (1912) and Cannizzaro (1853) references are the two oldest in the article.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - formaldehyde chemistry",
+   "q": "Are formaldehyde's reactions reversible?",
+   "a": "Many but not all of them are readily reversible, including hydration; the degree of reversibility depends on the nucleophile, the conditions and the nature of the reaction product.",
+   "kw": [
+    "reversibility"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - formaldehyde chemistry",
+   "q": "Where is formaldehyde's toxicity proposed to come from?",
+   "a": "From its reaction with nucleophiles in cells, i.e. with nucleic acid bases and nucleophilic amino acid side chains such as the cysteinyl thiol and the lysyl N-epsilon-amino group.",
+   "kw": [
+    "nucleophiles",
+    "lysine",
+    "cysteine"
+   ],
+   "info": "The same chemistry that makes formaldehyde a fixative for cells and chromatin makes it genotoxic.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - detoxification",
+   "q": "How is formaldehyde detoxified in plants, animals and some bacteria?",
+   "a": "It reacts with the cysteinyl thiol of glutathione to give S-hydroxymethylglutathione, which is the substrate of an NAD-dependent dehydrogenase (ADH5 in humans).",
+   "kw": [
+    "glutathione",
+    "ADH5"
+   ],
+   "info": "",
+   "concl": "Glutathione-dependent oxidation is the main formaldehyde detoxification route."
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - detoxification",
+   "q": "What happens after S-formylglutathione is formed?",
+   "a": "S-formylglutathione is enzymatically hydrolyzed, giving formate, which is less reactive than formaldehyde, and recycling glutathione.",
+   "kw": [
+    "S-formylglutathione",
+    "formate"
+   ],
+   "info": "Shown in Figure 1 as the 'glutathione metabolism' arm of the cycle.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - detoxification",
+   "q": "Do bacteria use the same thiol?",
+   "a": "Mycobacteria have a similar pathway but use mycothiol instead of glutathione.",
+   "kw": [
+    "mycothiol"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - Fanconi anemia link",
+   "q": "What is Fanconi anemia (FA)?",
+   "a": "A rare genetic disorder with increased cancer risk, characterized by mutations causing deficiencies in a specific DNA damage repair pathway.",
+   "kw": [
+    "Fanconi anemia",
+    "DNA repair"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - Fanconi anemia link",
+   "q": "What was the breakthrough finding of the Patel group on FA and aldehydes?",
+   "a": "That a functional glutathione-dependent formaldehyde metabolism pathway is required for survival of FA models, linking the FA DNA repair pathway to impaired aldehyde metabolism.",
+   "kw": [
+    "aldehyde metabolism"
+   ],
+   "info": "Rosado et al. 2011, Nat. Struct. Mol. Biol. 18, 1432-1434.",
+   "concl": "Elevated endogenous formaldehyde causes DNA damage that FA repair-deficient cells cannot tolerate."
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - Fanconi anemia link",
+   "q": "What phenotypes do ADH5-deficient FA mice show?",
+   "a": "Toxic phenotypes including kidney failure, bone marrow dysfunction and liver cancer.",
+   "kw": [
+    "ADH5",
+    "mouse model"
+   ],
+   "info": "Pontel et al. 2015, Mol. Cell. The same symptoms are seen in human DNA cross-link repair-deficient syndromes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - Fanconi anemia link",
+   "q": "What connects formaldehyde to DNA cross-linking drugs?",
+   "a": "DNA cross-linking is induced by drugs such as cis-platin and by electrophiles, notably including formaldehyde, which explains the overlap of phenotypes with cross-link repair-deficient syndromes.",
+   "kw": [
+    "DNA cross-links",
+    "cis-platin"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - C1 metabolism as a formaldehyde source",
+   "q": "What are the formaldehyde levels in blood?",
+   "a": "Relatively high, 20-100 micromolar.",
+   "kw": [],
+   "info": "This high level motivated the search for a major endogenous source.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - C1 metabolism as a formaldehyde source",
+   "q": "What source of endogenous formaldehyde did the Patel group hypothesize?",
+   "a": "The ubiquitous folate-utilizing C1 (one-carbon) metabolic cycle, which is crucial for nucleotide/nucleic acid and amino acid/protein biosynthesis.",
+   "kw": [
+    "one-carbon metabolism",
+    "folate"
+   ],
+   "info": "Burgos-Barragan et al. 2017, Nature 548, 549.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - C1 metabolism as a formaldehyde source",
+   "q": "How is 5,10-methylenetetrahydrofolate connected to formaldehyde?",
+   "a": "It is formed by reaction of tetrahydrofolate (THF) with formaldehyde, and it fragments back to give formaldehyde and THF.",
+   "kw": [
+    "5,10-methylene-THF",
+    "THF"
+   ],
+   "info": "Because the reaction is reversible, THF was first expected to act as a formaldehyde sink.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - C1 metabolism as a formaldehyde source",
+   "q": "What was the surprising result of adding THF to cells?",
+   "a": "Instead of sequestering formaldehyde and reducing its concentration, added THF was cytotoxic, especially to cells deficient in ADH5 and to FA models.",
+   "kw": [
+    "THF toxicity"
+   ],
+   "info": "",
+   "concl": "THF is a source, not just a sink, of cellular formaldehyde."
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - C1 metabolism as a formaldehyde source",
+   "q": "Which C1 metabolism genes were tested together with ADH5 deficiency?",
+   "a": "Serine hydroxymethyltransferases 1 and 2 (which enable formation of 5,10-methylene-THF), the mitochondrial folate transporter (which regulates mitochondrial THF levels) and folylpolyglutamate synthase (crucial in folate homeostasis).",
+   "kw": [
+    "SHMT1",
+    "SHMT2",
+    "folylpolyglutamate synthase"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - C1 metabolism as a formaldehyde source",
+   "q": "How can cells with diminished C1 metabolism still grow?",
+   "a": "Diminished C1 metabolism is toxic, but supplementation with glycine, hypoxanthine or thymidine enables cell growth.",
+   "kw": [
+    "glycine",
+    "hypoxanthine",
+    "thymidine"
+   ],
+   "info": "These supplements bypass the biosynthetic products that C1 metabolism normally provides.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - C1 metabolism as a formaldehyde source",
+   "q": "Was THF toxicity caused by disrupting C1 metabolism itself?",
+   "a": "No; all tested cell types were similarly sensitive to THF, suggesting that THF toxicity is independent of 'direct' C1 metabolism.",
+   "kw": [],
+   "info": "Deletion of ADH5 did exacerbate the growth defect in C1 metabolism-deficient cells without supplementation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - C1 metabolism as a formaldehyde source",
+   "q": "How does THF release formaldehyde?",
+   "a": "By oxidative decomposition; formaldehyde release from THF and its derivatives is promoted by hydrogen peroxide and inhibited by ascorbate.",
+   "kw": [
+    "oxidation",
+    "hydrogen peroxide",
+    "ascorbate"
+   ],
+   "info": "This introduces redox state as a control on how much formaldehyde folates release.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - C1 metabolism as a formaldehyde source",
+   "q": "Which folate derivatives were cytotoxic?",
+   "a": "Testing THF derivatives (folate, dihydrofolate, 5-methyl-THF and 5-formyl-THF) in C1 metabolism/ADH5-deficient cell lines implied that only the derivatives susceptible to oxidative formaldehyde release are cytotoxic.",
+   "kw": [
+    "5-methyl-THF",
+    "5-formyl-THF"
+   ],
+   "info": "",
+   "concl": "Folate derivative toxicity is principally due to formaldehyde release."
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - formaldehyde as a C1 unit",
+   "q": "What was paradoxical about formaldehyde and THF in C1-deficient cells?",
+   "a": "Addition of either formaldehyde or THF rescued growth in C1 metabolism-deficient cells when they were not appropriately supplemented, even though both can be toxic.",
+   "kw": [
+    "rescue"
+   ],
+   "info": "The THF rescue effect required active ADH5, implying a role for glutathione-dependent metabolism in converting formaldehyde into a usable C1 unit.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - formaldehyde as a C1 unit",
+   "q": "What did the [13C]formaldehyde labeling experiments show?",
+   "a": "Mass spectrometry of cells treated with [13C]formaldehyde showed that a significant proportion of cellular formate is derived from ADH5-dependent oxidation of formaldehyde.",
+   "kw": [
+    "13C labeling",
+    "mass spectrometry",
+    "formate"
+   ],
+   "info": "Consistent with this, blood formate levels are decreased in ADH5-deficient mice.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - formaldehyde as a C1 unit",
+   "q": "Did the formaldehyde-derived carbon end up in nucleotides?",
+   "a": "Yes; 13C was incorporated into deoxyadenosine, adenosine triphosphate and thymidine.",
+   "kw": [
+    "nucleotides",
+    "ATP"
+   ],
+   "info": "Incorporation was most prevalent in C1 metabolism-deficient cells and was inhibited by loss of ADH5, although some incorporation still occurred in ADH5-deficient cells, so ADH5 is not the only route.",
+   "concl": "Formaldehyde can act as a C1 precursor and feed nucleotide synthesis via formate."
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - formaldehyde as a C1 unit",
+   "q": "What therapeutic idea do the authors raise?",
+   "a": "Upregulating formaldehyde levels (for example by drug or diet therapy) combined with ADH5 inhibition may selectively target cancer cells with defective DNA repair pathways, such as BRCA mutant cancers.",
+   "kw": [
+    "ADH5 inhibition",
+    "BRCA"
+   ],
+   "info": "This is a proposal, not something tested in the cited work.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - Figure 1",
+   "q": "What does Figure 1 summarize?",
+   "a": "How formaldehyde links the glutathione and THF 'metabolic systems': it is toxic above threshold levels, detoxified by reaction with the cysteinyl thiol of glutathione, and can also act as a C1 precursor for THF-mediated metabolism, while THF and some derivatives are oxidized back to formaldehyde (dashed arrows).",
+   "kw": [
+    "Figure 1",
+    "SHMT",
+    "ADH5"
+   ],
+   "info": "The figure also shows exogenous sources (cosmetics, food, industry), serine/glycine interconversion by SHMTs, SAM-dependent methyltransferases and demethylases acting on methylated nucleic acids and proteins as formaldehyde inputs, and 'healthy' THF metabolism leading to thymidine monophosphate, adenosine monophosphate and ATP.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - conclusions",
+   "q": "What is the authors' main conclusion about formaldehyde's dual role?",
+   "a": "Formaldehyde can act both as a genotoxin and as a benign, metabolically relevant C1 metabolite.",
+   "kw": [
+    "genotoxin",
+    "C1 metabolite"
+   ],
+   "info": "",
+   "concl": "The same molecule is poison or building block depending on context."
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - conclusions",
+   "q": "What determines the balance between the two roles?",
+   "a": "Context-dependent factors including concentration, localization, pH and, as suggested by this work, redox state.",
+   "kw": [
+    "redox state"
+   ],
+   "info": "The authors present this as presumption rather than demonstrated fact ('presumably altered by').",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Viewpoint - conclusions",
+   "q": "Why do the authors think the findings matter beyond genetic disease research?",
+   "a": "Folate is widely used as a dietary supplement because its deficiency causes birth and neural defects, and there is widespread societal use of the alcohol precursors of aldehydes and of formaldehyde and its derivatives.",
+   "kw": [
+    "folate supplementation",
+    "acetaldehyde"
+   ],
+   "info": "They also note the potential of altered levels of formaldehyde and other aldehydes, including acetaldehyde, to regulate multiple cell functions in health and disease.",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Viewpoint - introduction",
+   "text": "The article states that histone, DNA and RNA demethylases release formaldehyde, but it does not quantify how much of the cellular formaldehyde pool comes from chromatin demethylation versus folate oxidation or xenobiotic metabolism. Worth going back to the primary literature if thinking about demethylase activity in a tissue as a local formaldehyde source."
+  },
+  {
+   "type": "note",
+   "section": "Viewpoint - formaldehyde as a C1 unit",
+   "text": "Some 13C incorporation into nucleotides still happened in ADH5-deficient cells, so there must be an ADH5-independent route from formaldehyde to C1 units; the Viewpoint does not say what it is."
+  },
+  {
+   "type": "note",
+   "section": "Viewpoint - conclusions",
+   "text": "No methods, parameters or statistics are given anywhere in this article, since it is a commentary; all experimental detail would have to be taken from Rosado 2011 (NSMB), Pontel 2015 (Mol Cell) and Burgos-Barragan 2017 (Nature)."
+  }
+ ]
+}
