@@ -1,0 +1,474 @@
+{
+ "id": "Shiraki_2003",
+ "title": "Cap analysis gene expression for high-throughput analysis of transcriptional starting point and identification of promoter usage",
+ "link": "https://doi.org/10.1073/pnas.2136655100",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/regulatiory_genomics/Shiraki_2003_PNAS_CAGE.pdf",
+ "added": "2026-12-06",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is CAGE?",
+   "a": "Cap analysis gene expression: a method that prepares and sequences concatamers of DNA tags taken from the first 20 nucleotides at the 5' end of mRNAs. It gives high-throughput expression analysis and maps transcriptional start points (TSPs), including promoter usage.",
+   "kw": [
+    "CAGE",
+    "TSP",
+    "promoter usage"
+   ],
+   "info": "Keywords of the paper: full-length cDNA, transcriptome, sequencing, cap-trapping.",
+   "concl": "CAGE combines digital expression counting (like SAGE) with exact mapping of 5' ends and promoters."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What libraries did they analyse and what was the headline result?",
+   "a": "Four mouse libraries (whole brain, cortex, hippocampus and cerebellum). They redefined the TSPs of 11-27% of the transcriptional units that were hit more accurately.",
+   "kw": [
+    "mouse brain"
+   ],
+   "info": "CAGE tag frequency correlated well with other analyses such as SAGE, and CAGE mapped TSPs more accurately, including in tissue-specific cases.",
+   "concl": "CAGE can help to understand gene networks by correlating promoter usage with transcription factor expression."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What gap does the paper address?",
+   "a": "Even with mammalian genome drafts, it was unclear exactly which genes are expressed, where their promoters are, and which network of promoters and transcription factors drives expression. No existing method gave both high-throughput expression data and exact TSPs.",
+   "kw": [
+    "promoter identification"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What are the limits of full-length cDNA 5' end sequencing for finding promoters?",
+   "a": "Sequencing 5' ends of full-length cDNA libraries and mapping them to the genome can define several thousand promoters. But the throughput is too low to give enough data for genes with intermediate or low expression, mainly because sequencing cDNA libraries comprehensively is too expensive.",
+   "kw": [
+    "full-length cDNA"
+   ],
+   "info": "This approach has been useful for finding promoter sequences, including alternative promoters.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why are microarrays not enough?",
+   "a": "Microarrays cannot find transcription start points, so they cannot be used to identify cis-regulatory elements accurately. They also only measure transcripts that have already been identified by sequencing.",
+   "kw": [
+    "microarrays"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What are SAGE and LongSAGE, and why can't they find promoters?",
+   "a": "SAGE clones and sequences concatamers of short tags from the 3' ends of mRNAs, which makes digital expression counting cheap. LongSAGE gives 20-nt tags that mostly map to single loci. Because both use 3' ends, they can count transcriptional units but cannot find mRNA 5' ends, which may lie tens or hundreds of kilobases upstream.",
+   "kw": [
+    "SAGE",
+    "LongSAGE"
+   ],
+   "info": "SAGE tags also cannot be used for full-length cDNA cloning.",
+   "concl": "CAGE uses the concatamer idea from SAGE but applies it to the 5' cap end."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why is comparative genomics not enough to define promoters?",
+   "a": "Conserved regions upstream of genes can point to promoter elements, but they do not tell you when, or in which conditions, those promoters are active. Approaches that link genomic elements to expression were still preliminary and did not describe the TSP.",
+   "kw": [
+    "comparative genomics"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What are the main steps of CAGE?",
+   "a": "Cap-trapped full-length cDNAs get a linker at the 5' end. A class II restriction enzyme (MmeI) then cuts off the first 20 bp, and the tags are PCR amplified, concatamerized, cloned and sequenced. The tags are mapped to the genome for TSP and expression analysis.",
+   "kw": [
+    "cap-trapper",
+    "MmeI",
+    "concatamer"
+   ],
+   "info": "The authors say concatamer sequencing is more cost-effective than full-length cDNA sequencing because each read identifies many more tags.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - CAGE protocol",
+   "q": "How was the first-strand cDNA made and how were full-length cDNAs selected?",
+   "a": "They used 25 ug of mRNA with an oligo dT12-18 primer and SuperScript II RT in the presence of trehalose and sorbitol. Full-length cDNAs were then selected with biotinylated cap-trapper.",
+   "kw": [
+    "cap-trapper",
+    "SuperScript II"
+   ],
+   "info": "Trehalose and sorbitol were added during reverse transcription.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - CAGE protocol",
+   "q": "What did the first linker contain and how was it attached?",
+   "a": "A biotinylated linker with recognition sites for XhoI, I-CeuI, XmaJI and the class II enzyme MmeI. It was ligated to the single-strand cDNA. The upper oligonucleotides GN5 and N6 were mixed 4:1, and this mix was combined 1:1 with the lower oligonucleotide.",
+   "kw": [
+    "linker",
+    "MmeI"
+   ],
+   "info": "The second strand was made with a biotinylated second-strand primer and Elongase polymerase: 5 min at 65°C, 30 min at 68°C, 10 min at 72°C.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Preparation of 5' end tags",
+   "q": "How were the 5' end tags cut off and isolated?",
+   "a": "Double-stranded cDNA was cut with MmeI (3 units/ug cDNA, 37°C for 1 h). A second linker with an XbaI site was ligated to the 2-bp overhang, and the biotinylated products were captured on streptavidin magnetic beads.",
+   "kw": [
+    "MmeI",
+    "streptavidin beads"
+   ],
+   "info": "Ligation used T4 DNA ligase at 16°C for 16 h. Beads were Dynabeads M-280 blocked with tRNA. Tags were released with excess free biotin in guanidine thiocyanate buffer at 45°C for 30 min, repeated three times, then cleaned up on a G-50 column and treated with RNase I.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Amplification of CAGE tags",
+   "q": "How were the CAGE tags amplified?",
+   "a": "With two biotinylated linker-specific primers (uni-PCR and MmeI-PCR) in 20 parallel 50 ul PCRs using ExTaq, for 15 cycles. The 119-bp product was cut out of a 12% polyacrylamide gel.",
+   "kw": [
+    "PCR"
+   ],
+   "info": "Cycling: 94°C 30 s, 55°C 1 min, 70°C 2 min. A second large-scale PCR of 7 cycles in 20 tubes followed, then digestion with XmaJI and XbaI.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Separation of 32-nt tag and cloning",
+   "q": "How were the 32-bp tags purified and cloned?",
+   "a": "After XmaJI/XbaI digestion, the biotinylated cut-off ends were removed with streptavidin beads and the 32-bp tags stayed in the supernatant. The tags were gel purified (12% PAGE), ligated into concatemers, and cloned into XbaI-linearized pZErO-1.",
+   "kw": [
+    "pZErO-1",
+    "concatemers"
+   ],
+   "info": "Concatemerization: 10 min at 16°C, then vector added at 1/60 molar ratio, overnight at 16°C. Electroporated into DH10B cells and selected on zeocin plates (50 ug/ml).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Sequencing and insert masking",
+   "q": "How were tags extracted from the sequence reads?",
+   "a": "With in-house algorithms that masked the vector (at least 12 bp recognition) and the 13-bp linker (at most 2 mismatches), allowed at most 2 mismatches at the XbaI site, and kept tags of 17-24 bp.",
+   "kw": [
+    "tag extraction"
+   ],
+   "info": "Clones were sequenced with a forward primer.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Mapping to mouse genome",
+   "q": "What mapping criterion did they use and how was it chosen?",
+   "a": "In a pilot, they mapped 20-mers from 1,000 full-length cDNAs to the mouse genome (UCSC Feb 2002) with BLAST. A continuous match of at least 18 bases was specific enough (89%) to hit the true locus.",
+   "kw": [
+    "BLAST",
+    "mapping"
+   ],
+   "info": "Tags were compared with the FANTOM-2 TU set mapped to UCSC mm3 and with LocusLink mRNAs (NCBI, 2003/06/30). Each tag was matched to the nearest 5' end, and a negative distance means the tag is upstream.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Rationale of method",
+   "q": "Why map TSPs at all?",
+   "a": "The DNA upstream of TSPs usually contains most of the regulatory elements that control gene expression. Mapping TSPs, including those of rarely expressed mRNAs, points to where the promoters are.",
+   "kw": [
+    "TSP",
+    "promoter"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Rationale of method",
+   "q": "Why use MmeI rather than GsuI?",
+   "a": "MmeI cuts 20/18 bp away from its recognition site and gives 20-nt tags. If the genome were random, a 20-nt sequence would occur once every 1.1 x 10^12 nt, whereas GsuI gives 16-nt tags that would occur once every 4 x 10^9 nt, which is too short for unique mapping.",
+   "kw": [
+    "MmeI",
+    "GsuI",
+    "class II restriction enzyme"
+   ],
+   "info": "",
+   "concl": "Tags of 20 nt are long enough to map to unique places in a mammalian genome."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Effectiveness of mapping",
+   "q": "How many tags were sequenced and how many mapped?",
+   "a": "60,922 tags in total, of which 35,631 (58.5%) mapped. Mapping rates per library were 52.7% (whole brain), 60.8% (cortex), 65.4% (hippocampus) and 59.8% (cerebellum).",
+   "kw": [
+    "mapping rate"
+   ],
+   "info": "Tag counts per library: whole brain 21,070, cortex 18,264, hippocampus 9,172, cerebellum 12,416.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Effectiveness of mapping",
+   "q": "Why did so many tags fail to map?",
+   "a": "Some mapped to multiple sites. Others failed the strict mapping criteria, which were set to keep false-positive matches below a theoretical 3.65%. The high GC content of CAGE tags (60-70% on average) lowered sequencing quality and read length, which caused part of the failures.",
+   "kw": [
+    "GC content"
+   ],
+   "info": "The authors say protocols were being developed to improve sequencing performance.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Effectiveness of mapping",
+   "q": "How many tags mapped to a single locus?",
+   "a": "25,342 tags mapped to a single site, which is 71.1% of mapped tags overall. This ranged from 64.7% (cortex) to 84.2% (cerebellum).",
+   "kw": [
+    "unique tags"
+   ],
+   "info": "On average there were 19.7 genomic sites per mapped tag (700,353 redundant sites, including repeats).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Effectiveness of mapping",
+   "q": "What were the tags that mapped to many loci?",
+   "a": "Mostly retrotransposon elements or pseudogenes. The most highly expressed redundant tag in brain hit a repeat element found at more than 400 loci, and a GAPD tag mapped to 76 loci because GAPD has many pseudogenes.",
+   "kw": [
+    "repeats",
+    "pseudogenes",
+    "GAPD"
+   ],
+   "info": "The authors speculate the repeat tag may be related to a repeat tag that is overexpressed in rat hippocampus SAGE libraries.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Effectiveness of mapping",
+   "q": "Are tags that map to multiple loci more common than expected by chance?",
+   "a": "Yes. A random 20-mer has about a 1 in 400 chance of appearing in the genome, but 9.5% of all nonredundant tags mapped to 2 or more loci.",
+   "kw": [
+    "multimapping"
+   ],
+   "info": "These tags may mark repeats at TSPs, sequence motifs preferred at TSPs, or conserved regulatory elements in the 5' UTR.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Distribution of CAGE tags",
+   "q": "Which references were the tags compared with?",
+   "a": "The FANTOM-2 set, the largest collection of mouse full-length cDNAs, and LocusLink representative mRNA sequences (RefSeq). Only uniquely mapped tags were used.",
+   "kw": [
+    "FANTOM-2",
+    "RefSeq",
+    "LocusLink"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Distribution of CAGE tags",
+   "q": "How many tags mapped upstream of FANTOM-2 5' ends?",
+   "a": "44% of tags (11,148 of 25,342) mapped at least 100 nt upstream of the FANTOM-2 sequence. Since 67% of FANTOM-2 clones are true full length and about half of the artifacts are 5' truncated, they estimate that 11-27% of CAGE tags extend the known TSP by more than 100 nt.",
+   "kw": [
+    "far upstream",
+    "FANTOM-2"
+   ],
+   "info": "The derivation of the 11-27% range is only briefly explained in the paper.",
+   "concl": "CAGE defines the 5' ends of mRNAs more accurately than existing full-length cDNA collections."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Distribution of CAGE tags",
+   "q": "How many tags pointed to new TSPs far from known transcripts?",
+   "a": "More than 2,630 tags mapped at least 10 kb upstream of FANTOM-2 or RefSeq mRNAs. These mark new TSPs and possible new promoter elements.",
+   "kw": [
+    "novel TSPs"
+   ],
+   "info": "The authors argue that traditional full-length cDNA cloning is suboptimal because long cDNAs are hard to clone and sequence, whereas short CAGE tags are promising for gene discovery.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Distribution of CAGE tags",
+   "q": "How precisely did tags match known FANTOM-2 TSPs?",
+   "a": "Only 10.8% of tags mapped within 100 nt upstream of a known FANTOM-2 TSP, and only 4% within 10 nt. The authors read this as large variability in TSPs.",
+   "kw": [
+    "TSP variability"
+   ],
+   "info": "More tags would be needed to tune TSP positions finely.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Distribution of CAGE tags",
+   "q": "What fraction of tags mapped inside known transcripts (vs FANTOM-2)?",
+   "a": "29.9% mapped downstream of the described TSP but before the second exon, suggesting shorter TSPs. 2.6% mapped in the annotated first intron, and 12.7% mapped far downstream in the annotated cDNAs.",
+   "kw": [
+    "intronic TSP",
+    "internal tags"
+   ],
+   "info": "Intronic tags suggest new promoters in currently annotated introns, probably with alternative splicing. Far-downstream tags may be real TSPs or background false positives; separating the two needs statistics on larger datasets, including tag clusters.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Distribution of CAGE tags",
+   "q": "How did the picture change when tags were compared with RefSeq?",
+   "a": "Far-upstream tags fell to 23%, 17.4% of tags extended RefSeq by 10-100 nt, and 36.7% mapped far downstream of the annotated first exon.",
+   "kw": [
+    "RefSeq"
+   ],
+   "info": "RefSeq entries are the longest possible in silico assemblies of ungapped ESTs, built using more than 550,000 5' ESTs, and may include unrepresentative long assemblies. Internal TSPs that occur naturally may also be missing from the final RefSeq sequences.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Distribution of CAGE tags",
+   "q": "How did tissue complexity relate to far-upstream and far-downstream tags?",
+   "a": "Against FANTOM-2, far-downstream counts were similar in all tissues, while far-upstream counts were highest in whole brain and lowest in cerebellum (made of about 10 main cell types). Against RefSeq the pattern flipped: cerebellum had the most far-upstream and the fewest far-downstream tags.",
+   "kw": [
+    "tissue complexity",
+    "cerebellum"
+   ],
+   "info": "Assumed order of complexity: whole brain, then cortex and hippocampus, then cerebellum. A detailed comparison of the two datasets was beyond the scope of the paper.",
+   "concl": "Tissue complexity may be reflected in the complexity of promoter usage."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Validation",
+   "q": "How did they check that far-upstream tags are real TSPs?",
+   "a": "By RT-PCR of 32 tags mapping 150-300 nt upstream of FANTOM-2 5' ends. 19 amplified: 7 gave the exact expected product and the rest gave apparently spliced forms.",
+   "kw": [
+    "RT-PCR"
+   ],
+   "info": "Data not shown. Failures could come from poor RT-PCR conditions, CAGE tag artifacts, or FANTOM-2 exons not being transcribed in nervous tissue.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Validation",
+   "q": "Can CAGE detect minor TSPs?",
+   "a": "Yes. The Na+/K+ ATPase beta-1 polypeptide gene has two TSPs about 350 bp apart: 3 tags matched the upstream TSP and 17 the downstream one, each agreeing with independent full-length cDNA clones. For cystatin C, tags matched multiple TSPs supported by 9 full-length cDNAs and 5' end clusters from 223 ESTs.",
+   "kw": [
+    "alternative TSP",
+    "cystatin C",
+    "ATPase beta-1"
+   ],
+   "info": "The ATPase TSPs were also supported by 23 ESTs from the authors' full-length libraries, and the shorter TSP by a Mammalian Gene Collection cDNA.",
+   "concl": "Aligning CAGE tags with the genome, cDNAs, ESTs and predicted exons shows the complexity of alternative promoter usage."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Expression analysis",
+   "q": "Did CAGE tag counts reflect known expression?",
+   "a": "Yes. Ferritin heavy chain was the second or third most highly expressed gene in all libraries. Known brain-enriched genes such as calmodulin, prostaglandin D synthase, myelin basic protein, cystatin C and tubulin alpha 1 were among the top 90, and six of them were also highly frequent in a hippocampus SAGE library.",
+   "kw": [
+    "expression profiling",
+    "SAGE comparison"
+   ],
+   "info": "The expression analysis is preliminary, and the authors say more tags are needed.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Expression analysis",
+   "q": "Which genes showed tissue-specific expression?",
+   "a": "In cerebellum, Purkinje cell protein 2 (L7) and zebrin 2 were overrepresented. Some top-90 tags from other libraries, such as beta-3 (a bHLH protein), A930039A15 and seven unannotated tags, were absent from the cerebellum top 90.",
+   "kw": [
+    "Pcp2 (L7)",
+    "zebrin 2"
+   ],
+   "info": "The authors note that cerebellum has lower complexity and a different specialization.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Different promoter usage",
+   "q": "How was alternative promoter usage analysed, and what is the bias?",
+   "a": "They looked among the top 30 mRNAs and only counted TSPs with at least three exactly overlapping tags, because the tags were not clustered. This favours mRNAs that start at exactly the same point, usually TATA-box genes, so genes with broad TSPs are underrepresented.",
+   "kw": [
+    "tag clustering",
+    "TATA-box"
+   ],
+   "info": "Many of the top 30 are housekeeping genes, which are not expected to use multiple promoters much.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Different promoter usage",
+   "q": "What was the carboxypeptidase E example?",
+   "a": "In cerebellum, 6 of 10 tags centred on position 63611701 (chromosome 8, minus strand). Cerebellum gave only one tag at the main TSP used by the other three tissues, which together had 50 tags there.",
+   "kw": [
+    "carboxypeptidase E",
+    "tissue-specific TSP"
+   ],
+   "info": "The paper prints the main TSP coordinate as 6361176 +/- 3 nt, which looks truncated (probably 63611761 or similar). Fig. 2B aligns predicted promoter elements up to 1,200 nt upstream of the two main TSPs.",
+   "concl": "CAGE detects tissue-specific alternative TSPs."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Different promoter usage",
+   "q": "What was the Purkinje cell protein 2 example?",
+   "a": "Cerebellum had one unique TSP (chromosome 11, plus strand, 79108451 +/- 1; 13 tags). The whole brain library had three tags 54 bp away (79108397), probably from a different TSP under a different promoter element.",
+   "kw": [
+    "Pcp2",
+    "alternative promoter"
+   ],
+   "info": "",
+   "concl": "CAGE tags are useful for finding and mapping alternative promoter elements."
+  },
+  {
+   "type": "qa",
+   "section": "Perspectives",
+   "q": "What future applications do the authors propose?",
+   "a": "Using CAGE tags to design primers for cloning very rare mRNAs by long RT-PCR, and correlating differential TSP usage with the presence or absence of transcription factors to build a matrix of promoter activity across conditions for large-scale gene network analysis. They also suggest SNP analysis in promoters and PCR collection of promoters next to TSPs.",
+   "kw": [
+    "gene networks",
+    "promoter SNPs"
+   ],
+   "info": "Cloning rare mRNAs had been held back by unreliable TSP predictions and not knowing which tissue expresses them.",
+   "concl": "CAGE found 2,630 tags more than 10 kb from known transcripts and more upstream versions of 11-27% of known genes."
+  },
+  {
+   "type": "qa",
+   "section": "Perspectives",
+   "q": "What are the main limitations of this first CAGE study?",
+   "a": "The number of tags was small (about 61,000), only 52.7-65.8% mapped uniquely, the high GC content hurt sequencing, tags were not clustered, and some internal or far-downstream tags may be false. Validation was limited to 32 tags by RT-PCR, with 19 amplified.",
+   "kw": [
+    "limitations"
+   ],
+   "info": "The authors repeatedly say more tags and statistical analysis of tag clusters are needed.",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Results and discussion - Distribution of CAGE tags",
+   "text": "How many of the internal and far-downstream CAGE tags (12.7% vs FANTOM-2, 36.7% vs RefSeq) are real TSPs and how many are background? The authors say tag clustering on larger datasets is needed to tell."
+  },
+  {
+   "type": "note",
+   "section": "Results and discussion - Effectiveness of mapping",
+   "text": "Do multimapping tags (9.5% of nonredundant tags) mark repeat-derived TSPs, preferred TSP motifs or conserved 5' UTR elements? Worth checking in later FANTOM work."
+  },
+  {
+   "type": "note",
+   "section": "Results and discussion - Distribution of CAGE tags",
+   "text": "Is tissue complexity really reflected in promoter usage complexity? The far-upstream vs far-downstream pattern flips between FANTOM-2 and RefSeq, so the conclusion depends on the annotation used."
+  }
+ ]
+}

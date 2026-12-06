@@ -1,0 +1,539 @@
+{
+ "id": "Fulco_2019",
+ "title": "Activity-by-contact model of enhancer-promoter regulation from thousands of CRISPR perturbations",
+ "link": "https://doi.org/10.1038/s41588-019-0538-0",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/regulatiory_genomics/Fulco_2019_NatGenet_activity-by-contact_model.pdf",
+ "added": "2026-12-06",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What gap does this paper address?",
+   "a": "We still do not know how enhancers regulate specific genes, and there are no general rules to predict enhancer-gene connections across cell types.",
+   "kw": [
+    "enhancer-gene connections"
+   ],
+   "info": "Enhancers harbour thousands of genetic variants influencing risk for common diseases, so target-gene assignment matters for interpreting noncoding variants.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What two things did the authors develop?",
+   "a": "An experimental approach, CRISPRi-FlowFISH, to perturb enhancers in the genome, and a simple activity-by-contact (ABC) model to predict enhancer-gene connections.",
+   "kw": [
+    "CRISPRi-FlowFISH",
+    "ABC model"
+   ],
+   "info": "They applied CRISPRi-FlowFISH to test more than 3,500 potential enhancer-gene connections for 30 genes.",
+   "concl": "The ABC model substantially outperformed previous methods at predicting connections in the CRISPR dataset."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is the practical output of the ABC model?",
+   "a": "Genome-wide maps of enhancer-gene connections in a given cell type, built from chromatin state measurements.",
+   "kw": [
+    "chromatin state"
+   ],
+   "info": "",
+   "concl": "Together the two approaches give a systematic way to map and predict which enhancers regulate which genes."
+  },
+  {
+   "type": "qa",
+   "section": "Results - CRISPRi-FlowFISH method",
+   "q": "What are the four steps of CRISPRi-FlowFISH?",
+   "a": "Deliver KRAB-dCas9 plus a gRNA library (about 1 gRNA per cell), label single cells by RNA FISH for the gene of interest, sort by FACS into six bins by RNA abundance, and sequence gRNAs in each bin to infer each gRNA's effect on expression.",
+   "kw": [
+    "KRAB-dCas9",
+    "RNA FISH",
+    "FACS"
+   ],
+   "info": "It combines CRISPR interference, RNA FISH and flow cytometry to perturb hundreds of noncoding elements in parallel.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - CRISPRi-FlowFISH method",
+   "q": "What is the spatial resolution of KRAB-dCas9 repression?",
+   "a": "KRAB-dCas9 represses promoters and enhancers and affects elements within about 200-500 bp of the gRNA.",
+   "kw": [
+    "CRISPRi"
+   ],
+   "info": "Based on previously published work; discussed in Supplementary Note 1.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - CRISPRi-FlowFISH method",
+   "q": "How is significance of an element called?",
+   "a": "By averaging the effect of all gRNAs within each candidate element and comparing that to hundreds of negative control gRNAs in the same screen.",
+   "kw": [],
+   "info": "This gives both quantitative effect sizes and statistical significance per element rather than per gRNA.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - screen design",
+   "q": "What cells and how many pairs were tested?",
+   "a": "K562 human erythroleukemia cells, testing 4,662 candidate regulatory element-gene pairs in CRISPRi-FlowFISH.",
+   "kw": [
+    "K562"
+   ],
+   "info": "Screens for 30 genes in five genomic regions spanning 1.1-4.0 Mb.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - screen design",
+   "q": "Which candidate elements were targeted?",
+   "a": "All DNase I hypersensitive (DHS) elements in K562 cells within 450 kb of any of the genes, 108-277 elements per gene, 884 unique elements in total.",
+   "kw": [
+    "DHS"
+   ],
+   "info": "The 30 genes included erythroid lineage-specific ones (for example GATA1) and ubiquitously expressed ones (for example RAB7A), chosen for FlowFISH probesets meeting specificity and power criteria.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - screen design",
+   "q": "How reproducible and accurate are the measurements?",
+   "a": "Replicate screens gave highly correlated effect sizes (Pearson R = 0.94) and FlowFISH effects agreed with RT-qPCR (Pearson R = 0.81).",
+   "kw": [
+    "RT-qPCR"
+   ],
+   "info": "The screens also recovered the three previously identified elements for GATA1.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - dataset composition",
+   "q": "What is a DE-G pair versus a DP-G pair?",
+   "a": "A distal element-gene (DE-G) pair has the targeted element more than 500 bp from a TSS; a distal promoter-gene (DP-G) pair has it less than 500 bp from a TSS.",
+   "kw": [
+    "DE-G",
+    "TSS"
+   ],
+   "info": "The combined dataset (this study plus 429 pairs from previous K562 CRISPR experiments) had 3,863 DE-G and 1,228 DP-G pairs. The paper focuses on DE-G pairs; DP-G pairs are analysed separately in Supplementary Note 2.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - regulatory maps",
+   "q": "How complex are the enhancer-gene connections observed?",
+   "a": "Individual enhancers regulated up to five genes, individual genes were regulated by up to 14 distal elements, and some enhancers skipped over proximal genes to regulate more distant ones.",
+   "kw": [],
+   "info": "Of 884 tested distal elements, 883 regulated 0-1 genes in the histogram; most elements regulate no tested gene.",
+   "concl": "Enhancer-gene connections are not simply nearest-neighbour."
+  },
+  {
+   "type": "qa",
+   "section": "Results - regulatory maps",
+   "q": "How many pairs were significant and what were the effect sizes?",
+   "a": "141 of 3,863 DE-G pairs had a significant effect at FDR < 0.05; perturbation decreased expression in 77% of cases and increased it in 23% (109 versus 32), with absolute effect sizes of 3-93% (median 22%).",
+   "kw": [
+    "FDR"
+   ],
+   "info": "",
+   "concl": "Most enhancer effects are quantitatively modest."
+  },
+  {
+   "type": "qa",
+   "section": "Results - benchmarking",
+   "q": "How were positives and negatives defined for the precision-recall analysis?",
+   "a": "Positives were the 109 DE-G pairs where perturbation significantly decreased expression; negatives were the 3,754 pairs with no detected decrease despite more than 80% power to detect 25% effects.",
+   "kw": [
+    "precision-recall"
+   ],
+   "info": "Repressive (increase) effects are analysed separately in Supplementary Note 3.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - benchmarking",
+   "q": "How well do distance-based rules predict target genes?",
+   "a": "84% of regulatory DEs lie within 100 kb of their target promoter, but only 13% of DEs within 100 kb of an expressed promoter are regulatory (13% precision, 84% recall); assigning each DE to the closest expressed gene gives 47% precision and 37% recall.",
+   "kw": [
+    "genomic distance"
+   ],
+   "info": "",
+   "concl": "Distance alone is a poor predictor of which gene an enhancer regulates."
+  },
+  {
+   "type": "qa",
+   "section": "Results - benchmarking",
+   "q": "How well do 3D genome features alone perform?",
+   "a": "Assigning DEs by Hi-C loops gave 29% precision and 4% recall; assigning each DE to every promoter in the same contact domain gave 7% precision and 72% recall.",
+   "kw": [
+    "Hi-C",
+    "contact domain"
+   ],
+   "info": "Machine learning approaches such as TargetFinder and JEME, based on correlation of chromatin marks with expression across cell types, were similarly unsuccessful.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - ABC model",
+   "q": "What is the biochemical idea behind the ABC model?",
+   "a": "An element's quantitative effect on a gene depends on its strength as an enhancer (Activity) weighted by how often it contacts the gene's promoter (Contact), and its relative contribution is its effect divided by the total effect of all elements.",
+   "kw": [
+    "activity-by-contact"
+   ],
+   "info": "",
+   "concl": "ABC score for element E and gene G = (A_E x C_E,G) divided by the sum of A_e x C_e,G over all elements e within 5 Mb of G."
+  },
+  {
+   "type": "qa",
+   "section": "Results - ABC model",
+   "q": "How were Activity and Contact estimated operationally?",
+   "a": "Activity as the geometric mean of DHS and H3K27ac ChIP-seq read counts at the element, and Contact as the KR-normalized Hi-C contact frequency between the element and the gene promoter at 5-kb resolution.",
+   "kw": [
+    "H3K27ac",
+    "KR normalization"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - ABC model performance",
+   "q": "How well did the ABC score predict the CRISPR data?",
+   "a": "The ABC score correlated with measured relative effects (Spearman rho = -0.63 for regulatory DE-G pairs), and at a threshold giving 70% recall the predictions had 59% precision; AUPRC was 0.65 versus 0.39 for genomic distance.",
+   "kw": [
+    "AUPRC"
+   ],
+   "info": "ABC also beat either component alone: AUPRC 0.22 for Activity and 0.29 for Contact.",
+   "concl": "Combining activity and contact is essential; neither alone suffices."
+  },
+  {
+   "type": "qa",
+   "section": "Results - generalization",
+   "q": "Can the ABC model work without cell-type-specific Hi-C?",
+   "a": "Yes. Using K562 Hi-C, the average of Hi-C from ten human cell types, or a simple distance function (Contact approximately proportional to 1/Distance) gave similar performance (AUPRC = 0.65, 0.66 and 0.64).",
+   "kw": [
+    "Hi-C"
+   ],
+   "info": "Hi-C contact frequencies correlate well across cell types and are largely determined by one-dimensional genomic distance.",
+   "concl": "Minimum inputs are a chromatin accessibility measure (DHS or ATAC-seq) and an enhancer activity measure (ideally H3K27ac ChIP-seq)."
+  },
+  {
+   "type": "qa",
+   "section": "Results - generalization",
+   "q": "How did ABC perform in other cell types?",
+   "a": "On 997 measured DE-G pairs in five additional human and mouse cell types, ABC scores correlated with effects (Spearman rho = -0.30) and gave 70% precision at 70% recall, AUPRC = 0.73.",
+   "kw": [],
+   "info": "Cell types were GM12878, LNCaP, NCCIT, primary human hepatocytes and mouse ES cells.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - generalization",
+   "q": "How cell-type-specific are the predictions?",
+   "a": "Highly: using ABC scores computed from K562 epigenetic data to predict DE-G pairs measured in other human cell types dropped the AUPRC from 0.73 to 0.11.",
+   "kw": [],
+   "info": "",
+   "concl": "Cell-type-matched epigenomic data are necessary."
+  },
+  {
+   "type": "qa",
+   "section": "Results - disease variants",
+   "q": "How well did ABC connect disease-associated enhancers to their genes?",
+   "a": "For 16 DE-G pairs involving enhancers with noncoding variants known to influence human traits, ABC at the 70% recall threshold correctly linked the element to its target gene in 13 of 16 cases (81% recall) versus 56% for the closest expressed gene.",
+   "kw": [
+    "GWAS",
+    "eQTL"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - disease variants",
+   "q": "What is the SORT1 example?",
+   "a": "The variant rs12740374 (NC_000001.10:g.109817590G>T), associated with coronary artery disease and plasma LDL cholesterol, is a liver eQTL for SORT1, and ABC maps in liver tissue correctly connected this enhancer to SORT1.",
+   "kw": [
+    "SORT1",
+    "rs12740374"
+   ],
+   "info": "CRISPR edits in the corresponding element affect SORT1 expression in primary hepatocytes; the locus shown is chr1:109714926-109989926.",
+   "concl": "ABC can help interpret noncoding disease variants."
+  },
+  {
+   "type": "qa",
+   "section": "Results - failure modes",
+   "q": "Where does the ABC model fail?",
+   "a": "It performs much better for tissue-specific than for ubiquitously expressed genes (AUPRC 0.73 versus 0.18).",
+   "kw": [],
+   "info": "",
+   "concl": "ABC applies well to tissue-specific genes, which are 97% of all genes."
+  },
+  {
+   "type": "qa",
+   "section": "Results - failure modes",
+   "q": "How many enhancers do ubiquitous versus tissue-specific genes have?",
+   "a": "Among 32 genes with complete data for all nearby DEs, the 24 tissue-specific genes had on average 2.5 distal enhancers each, while ubiquitously expressed genes had only 0.4 (three enhancers across eight genes; rank-sum P = 0.007).",
+   "kw": [],
+   "info": "Ubiquitously expressed genes appear largely insensitive to distal enhancer perturbation, for reasons that remain unexplored.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - failure modes",
+   "q": "Which non-enhancer mechanisms were found in the CRISPR data?",
+   "a": "Effects of distal CTCF sites that may act by altering 3D contacts (eight significant pairs) and likely indirect effects, where an enhancer regulates one gene that in turn affects a second nearby gene in trans (15 pairs).",
+   "kw": [
+    "CTCF",
+    "trans effects"
+   ],
+   "info": "Removing these raised AUPRC from 0.64 to 0.67 for all genes and to 0.76 for tissue-specific genes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - gRNA design",
+   "q": "How were gRNAs selected?",
+   "a": "All potential off-target sites in the human genome (up to five mismatches) were evaluated and only gRNAs with specificity score > 50 and without homopolymer runs of more than seven As, Gs or Cs or four Ts were kept.",
+   "kw": [
+    "specificity score"
+   ],
+   "info": "Each element was targeted with many independent gRNAs (median 55).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - gene selection",
+   "q": "What filters selected genes for the screens?",
+   "a": "Genes expressed at more than 20 reads per kilobase per million in K562, probesets with more than twofold signal versus unstained cells, maximum unscaled knockdown of 20-gRNA windows within 500 bp of the TSS above 50%, and more than 80% power to detect a 25% effect in at least 80% of elements.",
+   "kw": [
+    "PrimeFlow"
+   ],
+   "info": "These filters left 30 genes. Probesets with staining signal above 3 failed less often (22%) than those with signal between 2 and 3 (44%).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - screens",
+   "q": "What were the key screen parameters?",
+   "a": "gRNA libraries per locus were transduced at a multiplicity of infection of about 0.3 into K562 cells carrying a doxycycline-inducible KRAB-dCas9, induced with 1 ug/ml doxycycline for 48 h, with 30 million cells per screen.",
+   "kw": [
+    "MOI",
+    "doxycycline"
+   ],
+   "info": "The dox-inducible system limits indirect effects from constitutive KRAB-dCas9 expression. Libraries were from CustomArray (now GenScript) and contained nontargeting gRNAs in the same pool.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - RNA FISH",
+   "q": "How was the FISH staining done and normalized?",
+   "a": "The PrimeFlow RNA Assay Kit was used with 10 million cells per reaction (three per screen); the gene of interest was stained with Alexa Fluor 647 and a housekeeping control gene with Alexa Fluor 488.",
+   "kw": [
+    "PrimeFlow",
+    "RPL13A"
+   ],
+   "info": "RPL13A was the control gene for most screens, but ACTB was used for BAX, BCAT2, FTL, FUT1, NUCB1 and PPP1R15A because they lie within 700 kb of RPL13A.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - sorting",
+   "q": "How were cells sorted into bins?",
+   "a": "30 million cells per screen were sorted on an Astrios EQ sorter into six bins of 10% of cells each, at percentiles 0-10, 10-20, 35-45, 55-65, 80-90 and 90-100 of compensated AF647 signal.",
+   "kw": [
+    "FACS"
+   ],
+   "info": "Colour compensation in Summit v6.3.1 subtracted part of each cell's AF647 signal based on its AF488 signal, so that mean AF488 in the top and bottom 25% of AF647 cells agreed within 10%, with compensation reduced if more than 5% of cells had zero AF647.",
+   "concl": "Normalizing to a control gene corrects for per-cell staining efficiency."
+  },
+  {
+   "type": "qa",
+   "section": "Methods - analysis",
+   "q": "How was each gRNA's effect size estimated?",
+   "a": "By maximum likelihood: normalized bin counts were fitted with the L-BFGS method in the R stats4 package to the log-normal distribution most likely to produce the observed bin counts, and the mean of that fit was divided by the mean of fits across all negative control gRNAs.",
+   "kw": [
+    "maximum likelihood",
+    "L-BFGS"
+   ],
+   "info": "Counts were normalized per bin by total reads and summed across PCR replicates.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - analysis",
+   "q": "Why and how were effect sizes rescaled?",
+   "a": "Because some FlowFISH signal is nonspecific probe binding, effects were scaled linearly within each screen so that the strongest 20-gRNA window within 500 bp of the target TSS has an effect size of 85%.",
+   "kw": [],
+   "info": "The 85% assumption comes from previous reports of 80-90% CRISPRi knockdown across a panel of genes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - analysis",
+   "q": "What statistical test identified regulatory elements?",
+   "a": "A two-sided t-test comparing the mean effect size of gRNAs in each candidate element to scrambled control gRNAs in the same cell population, with Benjamini-Hochberg FDR applied per gene and a threshold of 0.05.",
+   "kw": [
+    "Benjamini-Hochberg"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - analysis",
+   "q": "Which element-gene pairs were excluded?",
+   "a": "Pairs with less than 80% power to detect a 25% effect, elements overlapping the gene's promoter, and elements inside the gene body or within 2 kb of the gene's 3' end.",
+   "kw": [],
+   "info": "Elements in the gene body are excluded because KRAB-dCas9 recruitment there directly interferes with transcription; such elements are still used for other genes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - ABC candidate elements",
+   "q": "How were candidate elements defined in K562?",
+   "a": "ENCODE DNase-seq peaks from both replicates were concatenated, each 150-bp peak extended by 175 bp to 500 bp, blacklisted regions removed, and 500-bp regions centred on every gene TSS added, with overlaps merged.",
+   "kw": [
+    "ENCODE",
+    "blacklist"
+   ],
+   "info": "This gave 162,181 candidate regions in K562 with average length 576 bp.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - ABC candidate elements",
+   "q": "How were elements defined in the other cell types?",
+   "a": "Peaks were called with MACS2 on the first DNase-seq or ATAC-seq replicate at P < 0.1, blacklisted regions removed, the 150,000 peaks with the highest read counts kept and resized to 500 bp around the summit, plus 500-bp TSS regions.",
+   "kw": [
+    "MACS2",
+    "ATAC-seq"
+   ],
+   "info": "Cell types: GM12878, NCCIT, LNCaP, liver tissue and mESCs. The 150,000 cutoff approximately matches the number of K562 candidate elements.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - ABC candidate elements",
+   "q": "How are elements classified?",
+   "a": "Promoter elements are within 500 bp of any annotated TSS, genic elements lie within an annotated gene body, intergenic elements are all others; genic and intergenic elements together are called distal elements (DE).",
+   "kw": [
+    "distal element"
+   ],
+   "info": "For experimentally studied elements the classification was manually confirmed with CAGE and PRO-seq data, and adjusted in 11 cases.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Activity",
+   "q": "Why use the geometric mean of DHS and H3K27ac?",
+   "a": "Because strong enhancers are expected to have strong signals for both; elements with only DHS may be CTCF-bound topological elements, and elements with only H3K27ac may just be near strong enhancers due to spreading of the acetylation signal.",
+   "kw": [
+    "H3K27ac",
+    "DNase-seq"
+   ],
+   "info": "DNase peaks were extended by 175 bp because H3K27ac signal is strongest on the nucleosomes flanking the nucleosome-free DHS peak. Epigenetic signals are quantile-normalized to allow comparison across cell types.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Activity",
+   "q": "Does Activity depend on the gene being considered?",
+   "a": "No. Activity is the same for a given element across all genes, so the model assumes no biochemical specificity between an enhancer and particular promoters.",
+   "kw": [],
+   "info": "",
+   "concl": "This is a deliberate simplifying assumption of the ABC model."
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Contact",
+   "q": "How was the Hi-C matrix processed?",
+   "a": "KR-normalized 5-kb maps were used; rows/columns with KR normalization factors below 0.1 were linearly interpolated from neighbours instead of KR-normalized, and each diagonal entry was replaced by the maximum of its four neighbouring entries.",
+   "kw": [
+    "Hi-C",
+    "KR normalization"
+   ],
+   "info": "Diagonal bins are unreliable because they include self-ligating circles and re-ligated adjacent fragments and depend on the number of restriction sites in the bin.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Contact",
+   "q": "How is the Contact value for one E-G pair obtained?",
+   "a": "The Hi-C row containing the gene TSS is rescaled so its maximum is 100, Contact is read at the bin containing the midpoint of the element, and a pseudocount equal to the expected contact at 1 Mb (or at distance d if d > 1 Mb) is added, with values capped at 100.",
+   "kw": [
+    "pseudocount"
+   ],
+   "info": "The pseudocount ensures no E-G pair has zero contact frequency.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - ABC score",
+   "q": "What goes into the denominator of the ABC score?",
+   "a": "The sum of Activity times Contact over all elements within 5 Mb of the gene's promoter, including the gene's own promoter as an element.",
+   "kw": [],
+   "info": "Promoters are included because they can act as enhancers for other genes and are often bound by activating transcription factors. Performance was not sensitive to the 5-Mb window.",
+   "concl": "The normalization assumes each element contributes independently and additively."
+  },
+  {
+   "type": "qa",
+   "section": "Methods - resources",
+   "q": "Which genome builds, code and data are used?",
+   "a": "Human coordinates are hg19 and mouse coordinates mm9; ABC code is at github.com/broadinstitute/ABC-Enhancer-Gene-Prediction, predictions and raw FlowFISH counts at osf.io/uhnb4, and sequencing data at GEO accession GSE118912.",
+   "kw": [
+    "hg19",
+    "mm9",
+    "GSE118912"
+   ],
+   "info": "Genome-wide ABC predictions are provided for K562, mESC, GM12878, NCCIT, LNCaP and hepatocytes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What general properties of enhancer-gene connections emerged?",
+   "a": "Enhancers often regulate more than one gene, most enhancers with detectable effects lie within 100 kb of their target promoter, and enhancers have a wide range of quantitative effects, including many small ones.",
+   "kw": [],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What biochemical principle do the authors propose?",
+   "a": "That enhancer specificity for particular genes may often be set by quantitative factors, namely enhancer activity and enhancer-promoter contact frequency, rather than by qualitative transcription factor combination logic.",
+   "kw": [
+    "enhancer specificity"
+   ],
+   "info": "They note the model is a first-order one, leaving room for higher-order effects such as nonlinear combinations of multiple enhancers.",
+   "concl": "Quantitative, not qualitative, matching may explain much enhancer-gene specificity."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why is the ABC model practically useful?",
+   "a": "Because it makes genome-wide, cell-type-specific predictions from readily obtained epigenomic datasets, it can map enhancer-gene connections even in cell types where direct CRISPR manipulation is problematic.",
+   "kw": [],
+   "info": "Suggested future directions: mapping promoter-promoter regulation, functions of CTCF sites, and combinatorial effects of multiple enhancers.",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Results - failure modes",
+   "text": "Why are ubiquitously expressed genes so insensitive to distal enhancer perturbation (0.4 enhancers per gene)? The paper explicitly leaves this unexplained; worth checking whether core promoter strength explains it."
+  },
+  {
+   "type": "note",
+   "section": "Methods - ABC score",
+   "text": "The additivity assumption in the denominator (each element contributes independently) is acknowledged as a simplification. Would be worth seeing how ABC behaves at loci with redundant or hierarchical enhancer clusters."
+  },
+  {
+   "type": "note",
+   "section": "Results - generalization",
+   "text": "Contact approximated by 1/distance performed nearly as well as real Hi-C (AUPRC 0.64 versus 0.65). Relevant if applying ABC to species without Hi-C data, e.g. Astyanax."
+  }
+ ]
+}

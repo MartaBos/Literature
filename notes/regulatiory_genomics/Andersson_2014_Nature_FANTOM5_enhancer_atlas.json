@@ -1,0 +1,539 @@
+{
+ "id": "Andersson_2014",
+ "title": "An atlas of active enhancers across human cell types and tissues",
+ "link": "https://doi.org/10.1038/nature12787",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/regulatiory_genomics/Andersson_2014_Nature_FANTOM5_enhancer_atlas.pdf",
+ "added": "2026-12-06",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What resource does this paper deliver?",
+   "a": "An atlas of active, in vivo transcribed enhancers built from the FANTOM5 CAGE panel covering most human tissues and cell types.",
+   "kw": [
+    "FANTOM5",
+    "CAGE",
+    "enhancer atlas"
+   ],
+   "info": "Online at fantom.gsc.riken.jp/5 and enhancer.binf.ku.dk.",
+   "concl": "Enhancers resemble CpG-poor mRNA promoters but make bidirectional, exosome-sensitive, short unspliced RNAs whose production tracks enhancer activity."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is enhancer redundancy said to explain?",
+   "a": "Redundant enhancers explain the strength of gene expression rather than its expression pattern.",
+   "kw": [
+    "redundancy"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is the classical definition of an enhancer?",
+   "a": "A remote element that increases transcription independently of its orientation, position and distance to a promoter.",
+   "kw": [
+    "enhancer"
+   ],
+   "info": "They were only recently found to initiate RNAPII transcription, producing eRNAs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What gap motivated the study?",
+   "a": "Enhancer locations can be mapped by chromatin marks, TF ChIP and DNase I hypersensitive sites, but there had been no systematic analysis of enhancer usage across the many cell types and tissues of the human body.",
+   "kw": [
+    "DHS",
+    "ChIP-seq"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What samples underlie the atlas?",
+   "a": "FANTOM5 CAGE from 432 primary cell, 135 tissue and 241 cell line human samples (808 libraries), from which 43,011 enhancer candidates were identified.",
+   "kw": [
+    "CAGE"
+   ],
+   "info": "CAGE maps 5' ends of capped RNAs; it works on small primary cell populations.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - CAGE and enhancer definition",
+   "q": "How were enhancers defined from CAGE data?",
+   "a": "Divergent CAGE tag clusters separated by at most 400 bp were merged into bidirectional loci; expression was summed in 200 bp windows flanking each locus midpoint, and loci had to be bidirectionally transcribed in at least one sample.",
+   "kw": [
+    "bidirectional loci",
+    "directionality score"
+   ],
+   "info": "1,261,036 divergent tag-cluster pairs gave 200,171 bidirectional loci, filtered to 78,555 bidirectionally transcribed loci; after requiring |D| < 0.8 (D = (F-R)/(F+R)) and distance from TSSs and exons of coding and noncoding genes, 43,011 putative enhancers remained.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - CAGE and enhancer definition",
+   "q": "What is the difference between the permissive and the robust enhancer set?",
+   "a": "The permissive set is all 43,011 enhancers; the robust set is the 38,554 enhancers significantly expressed above genomic background in at least one primary cell or tissue sample.",
+   "kw": [
+    "permissive set",
+    "robust set"
+   ],
+   "info": "Significance: P < 0.001 against 98,942 random 401 bp genomic regions, Benjamini-Hochberg FDR < 0.05. Expression was TPM- and RLE-normalized (edgeR).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - computational tools",
+   "q": "Which main tools and analyses were used?",
+   "a": "HOMER v3 for de novo and known motif enrichment, TopHat 1.4.1 plus Cufflinks 1.3.0 for RNA-seq assembly, Bowtie and MACS/MACS2 for ChIP-seq and DHS, correlation tests for enhancer-TSS links, and linear regression with lasso shrinkage (glmnet) for multi-enhancer models.",
+   "kw": [
+    "HOMER",
+    "Cufflinks",
+    "glmnet"
+   ],
+   "info": "Genome hg19; BEDTools for genomic intersections; analyses and plots in R.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - validations",
+   "q": "How was enhancer activity validated experimentally?",
+   "a": "In vitro with firefly/Renilla luciferase reporters in HeLa-S3 and HepG2, with enhancers cloned upstream of an EF1a basal promoter in a modified pGL4.10 vector; in vivo by Tol2-mediated transgenesis in zebrafish embryos scored at 48 hpf with more than 200 eggs per construct.",
+   "kw": [
+    "luciferase",
+    "Tol2",
+    "zebrafish"
+   ],
+   "info": "The vector carries a synthetic polyA signal/transcriptional pause site between promoter and insert to limit read-through; zebrafish constructs used a gata2 promoter and YFP reporter in pDB896.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Bidirectional capped RNAs identify active enhancers",
+   "q": "What CAGE pattern is seen at chromatin-defined enhancers?",
+   "a": "A bimodal CAGE signal flanking the central P300 peak, i.e. divergent transcription out of the enhancer.",
+   "kw": [
+    "P300",
+    "H3K27ac",
+    "H3K4me1"
+   ],
+   "info": "Forward and reverse initiation events were on average 180 bp apart and corresponded to nucleosome boundaries; the same was seen in other cell lines.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Bidirectional capped RNAs identify active enhancers",
+   "q": "Does transcription distinguish active from repressed enhancers?",
+   "a": "Yes: active HeLa-S3 enhancers had 231-fold more CAGE tags than polycomb-repressed enhancers, and ENCODE enhancers with reporter activity had higher CAGE than inactive ones (P < 4 x 10^-22, Mann-Whitney U).",
+   "kw": [
+    "polycomb",
+    "H3K27me3"
+   ],
+   "info": "A lenient CAGE expression threshold raised the validation rate of ENCODE-predicted enhancers from 27% to 57%.",
+   "concl": "Transcription is a marker of active enhancer usage."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Bidirectional capped RNAs identify active enhancers",
+   "q": "How do enhancers and mRNA promoters differ in directionality?",
+   "a": "mRNA promoters give capped RNA strongly biased to the sense strand, whereas enhancers give similar amounts of capped RNA in both directions.",
+   "kw": [
+    "directionality"
+   ],
+   "info": "Compared across 22,486 RefSeq TSSs and 10,138 HeLa enhancers, within 300 bp.",
+   "concl": "Balanced bidirectional capped RNA is the signature of an active enhancer."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Bidirectional capped RNAs identify active enhancers",
+   "q": "What are the candidate enhancers depleted of?",
+   "a": "CpG islands and repeats, with neural stem cells as the exception for repeats.",
+   "kw": [
+    "CpG islands"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Bidirectional capped RNAs identify active enhancers",
+   "q": "What were the reporter validation rates for transcribed versus untranscribed candidates?",
+   "a": "67.4-73.9% of CAGE-defined enhancers were active in HeLa reporter assays, versus only 20-33.3% of untranscribed candidate regulatory regions.",
+   "kw": [
+    "reporter assay"
+   ],
+   "info": "184 assays: 46 strong, 41 moderate, 36 low CAGE enhancers versus 15 DHSs, 26 ENCODE strong enhancers and 20 chromatin-defined enhancers; same trend in HepG2; promoter-less constructs showed read-through is negligible.",
+   "concl": "Transcribed enhancers validate far better than enhancers called only from histone marks or DHSs."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Bidirectional capped RNAs identify active enhancers",
+   "q": "Did ENCODE chromatin state change the validation rate?",
+   "a": "No. 25% of HeLa CAGE enhancers overlapped the ENCODE strong enhancer state and 62% the TSS state, but validation rates did not differ substantially between these classes.",
+   "kw": [
+    "ChromHMM",
+    "Segway"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Initiation and fate of enhancer RNAs versus mRNAs",
+   "q": "How long and how spliced are enhancer RNAs?",
+   "a": "About 95% are unspliced with a median length of 346 nt, compared with 19% unspliced and median 1,256 nt for mRNAs.",
+   "kw": [
+    "eRNA",
+    "RNA-seq"
+   ],
+   "info": "Most enhancer RNAs are nuclear (over 80%) and non-polyadenylated (about 90%).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Initiation and fate of enhancer RNAs versus mRNAs",
+   "q": "Are enhancers a source of alternative promoters for known genes?",
+   "a": "Apparently not: only 9 of 4,208 detected enhancers produced RNA overlapping exons of protein-coding genes, and 1 overlapped a large intergenic noncoding RNA.",
+   "kw": [
+    "lincRNA"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Initiation and fate of enhancer RNAs versus mRNAs",
+   "q": "What RNA processing motifs are found downstream of enhancer TSSs?",
+   "a": "None above genomic background: unlike mRNA TSSs, which are enriched for 5' splice sites and depleted of polyadenylation signals, enhancers show neither, resembling antisense PROMPTs.",
+   "kw": [
+    "PROMPT",
+    "5' splice site",
+    "AATAAA"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Initiation and fate of enhancer RNAs versus mRNAs",
+   "q": "What suggests that initiation at enhancers and promoters is mechanistically similar?",
+   "a": "TSS-associated small RNAs (TSSa-RNAs) occur just downstream of enhancer TSSs as they do at mRNA TSSs, and enhancer TSSs show the same position-specific sequence patterns and de novo motifs as non-CGI promoters.",
+   "kw": [
+    "TSSa-RNA",
+    "INR",
+    "TATA"
+   ],
+   "info": "DNase I cleavage patterns revealed INR- and TATA-like elements at enhancer CAGE peaks.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Initiation and fate of enhancer RNAs versus mRNAs",
+   "q": "What happened to enhancer RNAs after exosome depletion?",
+   "a": "siRNA knockdown of the exosome co-factor SKIV2L2 (MTR4) gave a median 3.14-fold increase in capped enhancer RNA but only a negligible increase at mRNA TSSs; the rise was significantly larger than at PROMPTs (P < 4.6 x 10^-67).",
+   "kw": [
+    "exosome",
+    "SKIV2L2",
+    "MTR4"
+   ],
+   "info": "Expression in control and depleted cells was proportional, so essentially all identified enhancers produce exosome-sensitive RNA. Detectable bidirectional CAGE peaks increased 1.7-fold after depletion, and the new candidates had similar but weaker chromatin marks.",
+   "concl": "Enhancer RNAs are degraded in both directions; at promoters only the antisense RNA is degraded."
+  },
+  {
+   "type": "qa",
+   "section": "Results - CAGE identifies cell-specific enhancer usage",
+   "q": "Which cells were profiled to test cell-type specificity?",
+   "a": "Five primary blood cell types (CD19+ B, CD4+ T, CD8+ T, CD56+ NK, CD14+ monocytes) with H3K27ac and H3K4me1 ChIP-seq, DNA methylation and triplicate CAGE, compared with Roadmap DHS data.",
+   "kw": [
+    "blood cells"
+   ],
+   "info": "6,609 blood-expressed enhancers were defined from the permissive set.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - CAGE identifies cell-specific enhancer usage",
+   "q": "How much do CAGE enhancers, histone marks and DHSs agree?",
+   "a": "71% of CAGE enhancers had proximal H3K4me1/H3K27ac peaks and 87% a DHS in the same cell type, but only 4% of promoter-distal DHSs and 11% of H3K4me1/H3K27ac loci overlapped CAGE enhancers.",
+   "kw": [
+    "DHS"
+   ],
+   "info": "Only 24% of promoter- and exon-distal DHSs carried both histone marks; untranscribed loci had weaker ChIP-seq signal.",
+   "concl": "Only a minority of promoter-distal DHSs or marked loci are transcribed, active enhancers."
+  },
+  {
+   "type": "qa",
+   "section": "Results - CAGE identifies cell-specific enhancer usage",
+   "q": "Does cell-type-specific CAGE match cell-type-specific chromatin?",
+   "a": "Yes: CAGE, DNase I hypersensitivity, H3K4me1 and H3K27ac correlated, and cell-type-specific enhancer expression corresponded to cell-type-specific histone marks and DNA demethylation.",
+   "kw": [
+    "DNA methylation"
+   ],
+   "info": "Cell-type-specific enhancers were defined by pairwise log2 fold change > 1.5 versus the other four cell types; reporters tested in THP-1, Jurkat and DAUDI.",
+   "concl": "Bidirectional CAGE pairs robustly predict cell-type-specific enhancer activity."
+  },
+  {
+   "type": "qa",
+   "section": "Results - An atlas of transcribed enhancers across human cells",
+   "q": "What did clustering tissue samples by enhancer expression reveal?",
+   "a": "Functionally related samples grouped together; fetal and adult tissues often clustered together, but two large fetal-specific clusters appeared, one brain-specific and one of diverse tissues.",
+   "kw": [
+    "hierarchical clustering",
+    "fetal brain"
+   ],
+   "info": "The fetal brain cluster involves enhancers near NEUROG2, SCRT2, POU3F2 and MEF2C, whose gene expression correlates with enhancer RNA abundance.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - An atlas of transcribed enhancers across human cells",
+   "q": "What did the zebrafish transgenesis test show?",
+   "a": "Of five conserved human CAGE enhancers tested, 3 of 5 drove tissue-specific activity matching the human tissue expression; none of three control fragments without CAGE signal activated the gata2 promoter.",
+   "kw": [
+    "Tol2",
+    "zebrafish"
+   ],
+   "info": "CRE1 (about 230 kb upstream of MEF2C) drove brain and neural tube expression; CRE2 (5 kb upstream of POU3F2) the floor plate; CRE3 (10 kb upstream of SOX7) the vasculature. The authors note the sample size is too small to estimate validation rates reliably.",
+   "concl": "Enhancer usage profiles correspond between human CAGE and zebrafish in vivo activity."
+  },
+  {
+   "type": "qa",
+   "section": "Results - An atlas of transcribed enhancers across human cells",
+   "q": "What are facets in this paper?",
+   "a": "Mutually exclusive groups of samples with similar function or morphology: 362 primary cell samples in 69 cell type facets and 138 tissue/whole blood samples in 41 organ/tissue facets, built from Cell Ontology and UBERON terms.",
+   "kw": [
+    "facets",
+    "UBERON"
+   ],
+   "info": "A few ambiguous samples were left out, so facet sample numbers are slightly below the totals.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - An atlas of transcribed enhancers across human cells",
+   "q": "Are most enhancers restricted to one facet?",
+   "a": "No, the majority of enhancers detected in a facet are not restricted to it. Facets with a higher fraction of specific enhancers include immune cells, neurons, neural stem cells, hepatocytes, and the brain, blood, liver and testis organ facets.",
+   "kw": [
+    "expression specificity"
+   ],
+   "info": "Specificity score = 1 - entropy(X)/log2(N), ranging from 0 (ubiquitous) to 1 (exclusive to one facet).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - An atlas of transcribed enhancers across human cells",
+   "q": "Are enhancers more or less restricted than mRNAs?",
+   "a": "Enhancers are detected in a much smaller subset of samples than mRNA transcripts, consistent with the generally higher specificity of ncRNAs.",
+   "kw": [
+    "specificity"
+   ],
+   "info": "Facets with many detected enhancers also tend to have a higher fraction of facet-specific enhancers.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - An atlas of transcribed enhancers across human cells",
+   "q": "How does the number of detected enhancers compare with detected genes?",
+   "a": "The number of expressed gene transcripts (over 1 TPM) is 19-34 fold larger than the number of detected enhancers at the cut-offs used, although the two numbers are correlated.",
+   "kw": [
+    "TPM"
+   ],
+   "info": "High enhancer/gene ratios: blood and immune cells, testis, thymus, spleen. Low ratios: smooth and skeletal muscle, skin, bone and epithelia-related cells. SKIV2L2 mRNA level did not correlate with the number of enhancers detected, so differential exosome activity does not obviously explain this.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - An atlas of transcribed enhancers across human cells",
+   "q": "Which motifs are enriched in facet-specific enhancers?",
+   "a": "Motifs of known key regulators: ETS, C/EBP and NF-kB in monocyte enhancers, RFX and SOX in neurons, HNF1 and HNF4a in hepatocytes. The AP1 motif is enriched across all facets.",
+   "kw": [
+    "HOMER",
+    "AP1"
+   ],
+   "info": "The authors link the general AP1 enrichment to a possible role of AP1 in maintaining open chromatin.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Expression clustering reveals ubiquitous enhancers",
+   "q": "What are u-enhancers?",
+   "a": "Ubiquitous enhancers expressed in the large majority of facets: 200 (or 201) defined by primary cell facets and 247 by tissue facets, with 106 shared between the two sets.",
+   "kw": [
+    "u-enhancers"
+   ],
+   "info": "Found by complete linkage hierarchical clustering of facet expression matrices (Euclidean distance, gputools R package) and cutting each tree into 5 sub-clusters.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Expression clustering reveals ubiquitous enhancers",
+   "q": "How do u-enhancers differ from other enhancers?",
+   "a": "They are 8 times more likely to overlap CpG islands, twice as conserved, have higher H3K4me3 signal, and are strongly enriched for P300, cohesin peaks and RNAPII ChIA-PET signal.",
+   "kw": [
+    "CpG island",
+    "cohesin",
+    "ChIA-PET"
+   ],
+   "info": "Cohesin sites were the intersection of STAG1 and RAD21 ChIP peaks in MCF7 cells.",
+   "concl": "U-enhancers are a small but distinct class, probably with specific regulatory functions used by nearly every human cell."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Expression clustering reveals ubiquitous enhancers",
+   "q": "Could u-enhancers simply be unannotated mRNA promoters?",
+   "a": "Unlikely. Their RNAs are longer than other enhancer RNAs (median 530 nt, P < 1.5 x 10^-8) but still mostly unspliced (about 78%), significantly shorter than mRNAs (P < 4.2 x 10^-18), share no exons with known genes and are exosome-sensitive.",
+   "kw": [
+    "u-enhancers"
+   ],
+   "info": "All comparisons by Mann-Whitney U test.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Linking enhancer usage with TSS expression",
+   "q": "How were enhancers linked to target genes?",
+   "a": "By Pearson correlation of expression across samples for all intrachromosomal enhancer-promoter pairs within 500 kb (470,315 pairs), requiring Benjamini-Hochberg FDR at most 1e-5.",
+   "kw": [
+    "expression correlation"
+   ],
+   "info": "40% of TSS-associated enhancers were linked to the nearest TSS and 64% of enhancers had at least one correlated TSS within 500 kb. On average a RefSeq TSS was associated with 4.9 enhancers and an enhancer with 2.4 TSSs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Linking enhancer usage with TSS expression",
+   "q": "How many predicted links were supported by chromatin interaction data?",
+   "a": "10,260 associations (15.3%) were supported by RNAPII ChIA-PET data, and the supported fraction rose with the correlation threshold.",
+   "kw": [
+    "ChIA-PET"
+   ],
+   "info": "At the same correlation threshold, 20.6% of CAGE-based associations were supported versus 4.3% of DNase-correlation-based associations, a 4.8-fold difference.",
+   "concl": "Transcription predicts regulatory targets better than chromatin accessibility does."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Linking enhancer usage with TSS expression",
+   "q": "What example locus illustrates enhancer-gene correlation?",
+   "a": "At the beta-globin locus, CAGE expression of four locus control region hypersensitive sites correlates with the known targets HBG2 and HBD (Pearson's r between 0.88 and 0.98), and to some extent HBG1.",
+   "kw": [
+    "beta-globin",
+    "LCR"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Linking enhancer usage with TSS expression",
+   "q": "How many enhancers are needed to explain a gene's expression?",
+   "a": "In models of 2,206 RefSeq TSSs (built from the ten closest enhancers within 500 kb), lasso shrinkage showed that usually only one to three enhancers are needed, and proximal enhancers are generally more predictive than distal ones.",
+   "kw": [
+    "linear regression",
+    "lasso"
+   ],
+   "info": "Models were fitted for 25,144 expressed TSSs with at least ten enhancers within 500 kb; the 2,206 with R2 of at least 0.5 (11,386 enhancers in total) were analysed further, using a 'proportional contribution' measure (simple r2 divided by model R2).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Linking enhancer usage with TSS expression",
+   "q": "What is the effect of having several highly correlated enhancers at a locus?",
+   "a": "The number of highly correlated (redundant) enhancers near a TSS increased with the maximal expression of that TSS across libraries.",
+   "kw": [
+    "redundant enhancers"
+   ],
+   "info": "Redundant enhancers were those ranked second or later by proportional contribution with contribution above 0.2 and Pearson's r above 0.7 with another enhancer in the model.",
+   "concl": "These enhancers are redundant for expression pattern but additive for expression strength."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Linking enhancer usage with TSS expression",
+   "q": "What about genomic clusters of closely spaced enhancers?",
+   "a": "815 genomic clusters (midpoints less than 2 kb apart, region at least 2 kb with more than 2 enhancers) were identified, and 24% (198) showed expression redundancy with average pairwise r of at least 0.75.",
+   "kw": [
+    "enhancer clusters"
+   ],
+   "info": "These clusters are associated with TSSs of immune and defence response genes, which have on average eightfold higher expression than other enhancer-associated genes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Disease-associated SNPs are enriched in enhancers",
+   "q": "How was the GWAS SNP enrichment tested?",
+   "a": "The NHGRI GWAS catalogue (7,899 SNP-trait associations) was extended to 190,356 autosomal associations via proxy SNPs in strong linkage disequilibrium (r2 > 0.8, SNAP tool), then overlapped with robust enhancers, promoters, exons and random regions (Fisher's exact test P < 0.01).",
+   "kw": [
+    "GWAS",
+    "SNAP",
+    "linkage disequilibrium"
+   ],
+   "info": "Only traits with more than three overlapping SNPs were tested; enhancers were taken as centre plus or minus 200 bp.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Disease-associated SNPs are enriched in enhancers",
+   "q": "What was found about disease SNPs and enhancers?",
+   "a": "Disease-associated SNPs were over-represented in regulatory regions more than in exons, and for many traits the relevant enhancers were active in pathologically relevant cell types.",
+   "kw": [
+    "regulatory SNPs"
+   ],
+   "info": "Examples: Graves' disease SNPs in thyroid-expressed enhancers; chronic lymphocytic leukaemia SNPs in lymphocyte enhancers. Two disease-associated regulatory SNPs within enhancers were validated as proof of concept.",
+   "concl": "The atlas can narrow search windows for functional non-coding variants in human genetics."
+  },
+  {
+   "type": "qa",
+   "section": "Conclusions",
+   "q": "Why are many chromatin-defined enhancers not transcribed?",
+   "a": "The authors argue many are not regulatory active in that cellular state: they may be active in other cells of the same lineage or pre-marked for fast activation upon stimulation.",
+   "kw": [
+    "poised enhancers"
+   ],
+   "info": "Caveat they raise: because enhancer RNAs are unstable, some chromatin-defined sites may be active but fall below CAGE detection limits.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Conclusions",
+   "q": "Do enhancers and promoters really differ in motif composition?",
+   "a": "The FANTOM5 data do not support that. The apparent differences reflect local G+C content, since transcribed enhancers carry low G+C content motifs like non-CGI promoters.",
+   "kw": [
+    "G+C content",
+    "non-CGI promoters"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Conclusions",
+   "q": "What three features distinguish enhancers from mRNA promoters?",
+   "a": "Enhancer RNAs are exosome-sensitive in both directions whereas sense mRNAs are stable; enhancer RNAs are short, unspliced, nuclear and non-polyadenylated; and enhancers have downstream polyadenylation and 5' splice motif frequencies at genomic background, like antisense PROMPTs.",
+   "kw": [
+    "exosome",
+    "PROMPT"
+   ],
+   "info": "",
+   "concl": "Initiation is shared between enhancers and promoters; the difference lies in RNA fate and downstream processing signals."
+  },
+  {
+   "type": "note",
+   "section": "Results - An atlas of transcribed enhancers across human cells",
+   "text": "Blood, immune cells, testis, thymus and spleen have unusually high enhancer-to-gene ratios while muscle, skin, bone and epithelia have low ones; the paper does not explain why, and SKIV2L2 expression does not account for it."
+  },
+  {
+   "type": "note",
+   "section": "Results - Linking enhancer usage with TSS expression",
+   "text": "Worth going back to: how enhancer-TSS links were scored (correlation plus ChIA-PET support) if planning a similar enhancer-target analysis in cavefish or zebrafish, where no comparable CAGE panel exists."
+  }
+ ]
+}

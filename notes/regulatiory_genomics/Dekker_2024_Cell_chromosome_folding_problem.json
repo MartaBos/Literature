@@ -1,0 +1,659 @@
+{
+ "id": "Dekker_2024",
+ "title": "The chromosome folding problem and how cells solve it",
+ "link": "https://doi.org/10.1016/j.cell.2024.10.026",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/regulatiory_genomics/Dekker_2024_Cell_chromosome_folding_problem.pdf",
+ "added": "2026-12-06",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is the main claim of this review?",
+   "a": "The folded state of chromosomes comes from the combined action of a few conserved mechanisms: homotypic affinity-driven compartmentalization, loop extrusion by molecular motors, topological features (supercoiling, entanglements) and tethering of loci to sub-nuclear structures.",
+   "kw": [
+    "chromosome folding",
+    "loop extrusion",
+    "compartmentalization"
+   ],
+   "info": "The very different chromosome conformations seen through the cell cycle and across the tree of life are explained by regulating and implementing these same basic mechanisms in different ways.",
+   "concl": "A small set of universal, deeply conserved mechanisms folds chromosomes in all organisms."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What do the authors propose was the first function of chromosome folding?",
+   "a": "Mediating genome replication, compaction and segregation. The folding mechanisms were later co-opted for other roles, including long-range gene regulation.",
+   "kw": [
+    "co-option",
+    "segregation"
+   ],
+   "info": "This is the authors' evolutionary proposal, not something tested directly in the review.",
+   "concl": "Gene regulation is a secondary, co-opted function of chromosome folding."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why did chromosomes from different organisms seem to have nothing in common 50 years ago?",
+   "a": "Chromosomes looked very different between kingdoms, between tissues (for example Drosophila polytene chromosomes) and between cell cycle stages (X-shaped mitotic chromosomes compared with interphase chromosomes that are invisible by light microscopy).",
+   "kw": [
+    "polytene chromosomes",
+    "mitotic chromosomes"
+   ],
+   "info": "Chromosomes could be linear or circular, packed in phage capsids, loosely packed in bacterial nucleoids, wrapped around nucleosomes, supercoiled or arranged in loops. Progress needed new technologies and input from physics and computational biology.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction - the need to fold chromosomes",
+   "q": "How long is the genome compared with the space it has to fit in?",
+   "a": "The E. coli genome is about 1.7 mm long in a cell about 2 µm wide. The human genome is about 2 m long in a nucleus 5 to 10 µm in diameter.",
+   "kw": [
+    "genome compaction"
+   ],
+   "info": "DNA is thin (2 nm, or 11 nm for the chromatin fiber), so by volume the genome fits comfortably. The real problem is organization, not volume.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction - the need to fold chromosomes",
+   "q": "How big would an unconstrained human chromosome 1 be?",
+   "a": "If chromatin were an ideal random-walk chain with a persistence length of about 70 nm (3 to 5 kb), one copy of chromosome 1 would have a radius of gyration of about 8 µm, or a diameter of about 16 µm. That is larger than the whole nucleus.",
+   "kw": [
+    "random walk",
+    "persistence length",
+    "radius of gyration"
+   ],
+   "info": "Calculation in the paper: Rg = sqrt(250,000/3) x 70/sqrt(6) nm, about 8 µm.",
+   "concl": "Extensive compaction is needed to fit all 46 chromosomes."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction - the need to fold chromosomes",
+   "q": "Without active folding, how often would distant loci come into contact?",
+   "a": "Loci up to tens of kb apart would meet often enough in most cells, but long-range contacts would be rare: about 6% of the time for loci 0.5 Mb apart.",
+   "kw": [
+    "contact frequency"
+   ],
+   "info": "Without active, controlled folding it is also hard to see how interactions could be specific.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction - the need to fold chromosomes",
+   "q": "Why does replication make active chromosome folding necessary?",
+   "a": "Replication produces sister DNAs that are topologically intertwined. To segregate them, cells have to compact each sister into a short, rigid body and topologically unlink them at the same time.",
+   "kw": [
+    "sister chromatids",
+    "decatenation"
+   ],
+   "info": "Delbruck recognized this problem in the 1950s. The authors call it the most intuitive case for active folding.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction - the chromosome folding problem",
+   "q": "What is the chromosome folding problem?",
+   "a": "By analogy with protein folding, it asks how the linear epigenome (cis-regulatory elements, histone modification states, euchromatin and heterochromatin) relates to the 3D folding of chromosomes. The authors extend this to ask how biophysical forces and folding machines act on the linear epigenome to fold and refold chromosomes dynamically at different length and time scales.",
+   "kw": [
+    "linear epigenome",
+    "chromosome folding problem"
+   ],
+   "info": "It differs from protein folding because active processes fold chromosomes, sometimes largely independently of the epigenome (as in mitosis). Conformations also vary a lot between cells, and folding can change within minutes, for example when cells enter or exit mitosis.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Breakthroughs in determining chromosome folding",
+   "q": "What were the early physical models of interphase chromosomes?",
+   "a": "A random-walk polymer, a confined or tethered polymer (worm-like chain), and later random-walk chains folded into megabase-sized loops.",
+   "kw": [
+    "random walk",
+    "worm-like chain",
+    "FISH"
+   ],
+   "info": "These models came from FISH data showing how the spatial distance between loci grows with genomic separation. Later models added topological effects, fractal globules, active polymers and loop extrusion.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Breakthroughs in determining chromosome folding",
+   "q": "Which four developments changed the study of chromosome folding over the last two decades?",
+   "a": "(1) Complete genome sequences for thousands of species. (2) Genomic methods that map folding onto sequence: 3C-based methods (3C, 4C, 5C, Hi-C, Micro-C, ChIA-PET, HiChIP, PLAC-seq) and others (DamID, TSA-seq, GAM, SPRITE). (3) Imaging methods that trace thousands of loci in single cells (chromatin tracing, OligoSTORM, ORCA) and live-cell tracking. (4) Polymer physics models.",
+   "kw": [
+    "Hi-C",
+    "Micro-C",
+    "chromatin tracing"
+   ],
+   "info": "Genomic maps now reach sub-kilobase resolution and can be made in single cells. Since 2013 Hi-C has also been used routinely to scaffold genome assemblies.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Four mechanisms - compartmentalization",
+   "q": "What are A and B compartments?",
+   "a": "Two types of chromatin that preferentially interact with their own type, first seen in low-resolution Hi-C. A compartments have the hallmarks of euchromatin and B compartments the hallmarks of heterochromatin.",
+   "kw": [
+    "A/B compartments",
+    "Hi-C"
+   ],
+   "info": "These interactions happen in cis and in trans. Microscopy (heterochromatin at the periphery), DamID of lamina-associated regions and replication timing (early compared with late) had already shown this segregation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Four mechanisms - compartmentalization",
+   "q": "What are sub-compartments?",
+   "a": "Subdivisions of A and B seen in higher-resolution Hi-C. They differ in chromatin composition, such as histone modification patterns, and can be as small as several kb.",
+   "kw": [
+    "sub-compartments",
+    "histone modifications"
+   ],
+   "info": "There are more sub-compartment types than previously expected, and not every type is present in every cell type.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Four mechanisms - compartmentalization",
+   "q": "What drives compartmentalization at the molecular level?",
+   "a": "Homotypic affinities between loci. Modified histones can contribute (H3K9me3 chromatin fibers form condensates in vitro), and so can bridging factors such as HP1, which binds H3K9me3, and polycomb complexes at H3K27me3.",
+   "kw": [
+    "HP1",
+    "H3K9me3",
+    "polycomb"
+   ],
+   "info": "Surprisingly, loss of HP1 has little effect on compartments, so other factors still need to be identified. Compartmentalization is mostly absent in organisms without nucleosomal DNA (dinoflagellates, some archaea), which may point to a key role for histones.",
+   "concl": "The molecular mediators of compartmentalization are still largely unknown."
+  },
+  {
+   "type": "qa",
+   "section": "Four mechanisms - compartmentalization",
+   "q": "In physical terms, what kind of process is compartmentalization?",
+   "a": "Microphase separation: a block copolymer made of A and B monomers forms spatially separated domains whose sizes depend on the block sizes in the sequence.",
+   "kw": [
+    "microphase separation",
+    "block copolymer"
+   ],
+   "info": "Models with homotypic affinities reproduce Hi-C compartment patterns.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Four mechanisms - compartmentalization",
+   "q": "What did inverted rod photoreceptor nuclei reveal about compartmentalization?",
+   "a": "Rod nuclei lose heterochromatin attachment to the periphery, so heterochromatin moves to the center and euchromatin to the periphery. They are still perfectly compartmentalized, which shows that compartmentalization comes from interactions within chromatin, not from anchoring to the lamina.",
+   "kw": [
+    "inverted nucleus",
+    "rod photoreceptors"
+   ],
+   "info": "Polymer models showed that heterochromatin B-B affinities drive compartmentalization and that A-A affinities are much weaker.",
+   "concl": "Heterochromatin-heterochromatin affinity is the main driver of compartmentalization."
+  },
+  {
+   "type": "qa",
+   "section": "Four mechanisms - compartmentalization",
+   "q": "What is liquid chromatin Hi-C and what did it show?",
+   "a": "Chromatin is fragmented in situ and the dissociation of interactions over time is measured by Hi-C. Compartments persisted with fragments of 10 to 20 kb. Fragments under 6 kb dissociated within tens of minutes, and heterochromatic loci dissociated more slowly than euchromatic loci.",
+   "kw": [
+    "liquid chromatin Hi-C"
+   ],
+   "info": "This confirmed the model prediction that heterochromatic, H3K9me3-marked loci have higher affinity and contribute most to compartmentalization.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Four mechanisms - compartmentalization",
+   "q": "Do euchromatic or active regions also have homotypic affinities?",
+   "a": "Yes, but weakly. H3K27ac regions show enriched contacts in Micro-C, in Hi-C averaged over thousands of regions and most clearly in region-capture Micro-C. The need for averaging or very deep sequencing suggests these contacts are rare.",
+   "kw": [
+    "H3K27ac",
+    "microcompartments",
+    "BRD4"
+   ],
+   "info": "Brd2/3/4 can cluster H3K27ac chromatin. The oncogenic BRD4-NUT fusion spreads H3K27ac into clustered megadomains. Enhancers and promoters can form small microcompartments.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Four mechanisms - compartmentalization",
+   "q": "How is compartmentalization different from loop extrusion?",
+   "a": "Compartmentalization is affinity-driven and acts both in cis and in trans. It produces stochastic assemblies that differ from cell to cell, with limited specificity for which exact sequences meet. Loop extrusion acts strictly in cis.",
+   "kw": [
+    "cis",
+    "trans",
+    "stochastic"
+   ],
+   "info": "The authors say this limited specificity matters when thinking about possible functions of compartments.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Four mechanisms - loops and extrusion",
+   "q": "What is loop extrusion and which complexes perform it?",
+   "a": "SMC complexes load onto DNA and actively reel it into growing loops until they dissociate, are unloaded or are blocked. In vertebrates, cohesin is the interphase extruder and condensins are the mitotic extruders. CTCF is the main extrusion barrier.",
+   "kw": [
+    "SMC",
+    "cohesin",
+    "condensin"
+   ],
+   "info": "SMCs are ring-shaped, flexible complexes: cohesin, condensin, SMC5/6, their bacterial counterparts and possibly DNA repair complexes. Wood and Tonegawa proposed extrusion-like ideas early, and Alipour and Marko first modeled extrusion for mitotic compaction in 2012.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Four mechanisms - loops and extrusion",
+   "q": "How does loop extrusion explain TADs?",
+   "a": "In polymer models, extrusion blocked at boundaries naturally produces TADs and the stripes and dots seen in Hi-C maps. CTCF and cohesin depletion experiments gave the outcomes the models predicted.",
+   "kw": [
+    "TAD",
+    "CTCF",
+    "stripes"
+   ],
+   "info": "Single-molecule experiments later showed directly that SMCs are loop-extruding motors.",
+   "concl": "The same extrusion mechanism in different regimes can produce interphase organization or mitotic compaction."
+  },
+  {
+   "type": "qa",
+   "section": "Four mechanisms - loops and extrusion",
+   "q": "How fast is loop extrusion and how strong are the motors?",
+   "a": "Extrusion runs at about 1 to 3 kb/s, both in vitro on naked DNA and in live cells. Stall forces are low: 0.1 to 1 pN is enough to stop it.",
+   "kw": [
+    "extrusion speed",
+    "stall force",
+    "ATP"
+   ],
+   "info": "Extrusion is ATP-dependent. Some SMCs extrude one-sided and some two-sided, and two-sided extrusion may come from rapid switching of one-sided activity. Time-resolved Hi-C in bacteria (B. subtilis) measured about 1 kb/s in vivo before such measurements existed in eukaryotes. How SMCs generate force is still unknown.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Four mechanisms - loops and extrusion",
+   "q": "What blocks cohesin and what can condensin bypass?",
+   "a": "Cohesin is blocked by RNA polymerase (transcription), CTCF and MCM proteins. CTCF and MCM block it through specific protein-protein interactions. Condensins can bypass each other and obstacles much larger than themselves, at least in vitro.",
+   "kw": [
+    "CTCF",
+    "MCM",
+    "RNA polymerase"
+   ],
+   "info": "CTCF is the strongest known barrier and stops extrusion through a specific peptide. Single CTCF sites are permeable, and loops between two CTCF sites are rare and transient.",
+   "concl": "Extrusion contact patterns are transient, so the process of extrusion, more than a fixed loop pattern, may be what matters functionally."
+  },
+  {
+   "type": "qa",
+   "section": "Four mechanisms - loops and extrusion",
+   "q": "What fraction of chromatin is in extruded loops at any moment in interphase?",
+   "a": "About 50%, according to live-cell data cited in this section. Cohesin depletion increases distances between all loci in chromatin tracing.",
+   "kw": [
+    "cohesin depletion",
+    "chromatin tracing"
+   ],
+   "info": "A later section of the same paper gives about 60% for interphase. The two figures come from slightly different sources.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Four mechanisms - loops and extrusion",
+   "q": "What are the rules of engagement for SMCs?",
+   "a": "They are the rules for what happens when two extruders meet: they block each other (likely cohesins), one triggers unloading of the other (condensin unloading cohesin) or they bypass each other and form overlapping Z-loops (single-molecule experiments, bacteria).",
+   "kw": [
+    "rules of engagement",
+    "Z-loop"
+   ],
+   "info": "Interactions with cohesive cohesins also vary: yeast cohesins stop at sites of sister cohesion, whereas animal condensins bypass them in mitosis.",
+   "concl": "How these encounters are resolved largely determines the conformation of whole chromosomes."
+  },
+  {
+   "type": "qa",
+   "section": "Four mechanisms - loops and extrusion",
+   "q": "How can the genome and epigenome control loop extrusion?",
+   "a": "Through methylation-dependent CTCF binding, targeted loading (ParS sites in bacteria, likely active enhancers in animals but not promoters), domains of localized extrusion activity (suggested in silkworm) and unloading sites (3' ends of active genes in human and mouse).",
+   "kw": [
+    "cohesin loading",
+    "WAPL",
+    "enhancers"
+   ],
+   "info": "Extrusion is active in both euchromatin and heterochromatin, but heterochromatin resists CTCF binding and so has no boundaries. Extrusion may also help spread epigenetic marks, for example gamma-H2AX domains bounded by CTCF after double-strand breaks.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Four mechanisms - nuclear landmarks",
+   "q": "What are LADs and what tethers them?",
+   "a": "Lamin-associated domains are large heterochromatic domains attached to the nuclear periphery. They are enriched in H3K9me2/3 and are usually silent and compacted. Lamins may not be the only tether; the lamin B receptor also plays a role.",
+   "kw": [
+    "LADs",
+    "lamin B receptor",
+    "nuclear speckles"
+   ],
+   "info": "Loci can also be tethered to nucleoli and speckles (CTCF has been proposed for this), and in bacteria to the cell wall (ParS in C. crescentus at one pole). The functional relevance of tethering in interphase is largely unknown, and inverted rod nuclei show little dramatic effect on gene expression.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Four mechanisms - topological constraints",
+   "q": "What happens to a chromosome when topoisomerase II activity is low?",
+   "a": "Polymer theory predicts (1) very slow mixing between chromosomes after mitosis, which produces chromosome territories, and (2) slow equilibration within each chromosome, which produces a long-lived, unknotted, hierarchically organized fractal (crumpled) globule.",
+   "kw": [
+    "topoisomerase II",
+    "fractal globule",
+    "chromosome territories"
+   ],
+   "info": "Topoisomerase II is essential for chromosome individualization and was argued to be essential for fast mitotic compaction.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Four mechanisms - topological constraints",
+   "q": "How does Hi-C contact scaling distinguish a fractal globule from a random walk?",
+   "a": "In a fractal globule, contact probability falls as P(s) ~ s^-alpha with alpha about 1 to 1.1. In an unconstrained random walk, alpha is about 1.5, followed by a plateau. Human interphase chromosomes fit a fractal globule below about 10 Mb, while yeast chromosome arms (up to 0.8 Mb) fit a random walk.",
+   "kw": [
+    "P(s)",
+    "contact scaling"
+   ],
+   "info": "Multi-contact 3C and simulations show that mammalian chromosomes are largely unknotted. It is open whether this state has functions or is just a memory of the unentangled telophase state.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Four mechanisms - topological constraints",
+   "q": "How do mitotic and interphase chromosomes differ in topology, and how do cells switch between them?",
+   "a": "Mitotic chromosomes are highly self-entangled, while interphase chromosomes are relatively free of knots. A two-stage mitotic exit was proposed: first, decompaction that keeps mitotic loops biases topoisomerase II toward disentangling; second, chromosomes expand with little topoisomerase II activity, forming territories and fractal globules in G1.",
+   "kw": [
+    "self-entanglement",
+    "mitotic exit"
+   ],
+   "info": "Loop extrusion can bias topoisomerase II toward unknotting. With topoisomerase II present, extrusion also compacts each sister chromatid while unlinking the sisters (decatenation).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Physical state of chromosomes",
+   "q": "What scaling exponents describe interphase chromosomes from Hi-C and microscopy?",
+   "a": "In animal cells, P(s) ~ s^-alpha with alpha about 1 to 1.2, and spatial distance R(s) ~ s^v with v about 0.25 to 0.3, for s about 0.5 to 10 Mb. Both fit a fractal globule. Yeast gives alpha about 1.5 and v about 0.5, which fits a random walk.",
+   "kw": [
+    "R(s)",
+    "fractal globule"
+   ],
+   "info": "The fractal globule is clearest after cohesin depletion in synchronized cells, where P(s) ~ s^-1.1 from 10 kb to 10 Mb.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Physical state of chromosomes",
+   "q": "Why is there a conflict between live-cell dynamics and the fractal globule model?",
+   "a": "Locus tracking gives MSD ~ t^mu with mu = 0.35 to 0.5. Most animal-cell studies report mu = 0.5, typical of an unconstrained Rouse polymer, whereas a fractal globule should give mu = 0.2 to 0.4.",
+   "kw": [
+    "MSD",
+    "Rouse model"
+   ],
+   "info": "Some mammalian studies found mu = 0.2, suggesting a near-gel state. Live-cell measurements depend strongly on experimental details and correction for localization error.",
+   "concl": "A physical model of interphase chromosomes that unifies Hi-C, microscopy, dynamics and mechanics is still missing."
+  },
+  {
+   "type": "qa",
+   "section": "Physical state of chromosomes",
+   "q": "How long do chromosomal regions take to explore their conformations in mammalian cells?",
+   "a": "About 40 min for a 0.5 Mb region. Two loci 150 apart (the paper writes Mb) came within 100 to 200 nm in about 5 min, and a 2 Mb region did not equilibrate in 40 min. CTCF sites 0.5 Mb apart form a stable interaction only about once per day, and this requires cohesin.",
+   "kw": [
+    "chromosome dynamics",
+    "live-cell imaging"
+   ],
+   "info": "The '150 Mb' figure may be a typo for kb; the paper does not clarify. Global chromatin moves only about 1 µm during a 24-h interphase, and locus positions are largely randomized after division.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Physical state of chromosomes",
+   "q": "What have mechanical studies shown about mitotic and interphase chromosomes?",
+   "a": "Isolated mitotic chromosomes can stretch to more than five times their length and behave like crosslinked gels (through histone methylation, HP1alpha, condensins and entanglements). In pull-release experiments in live human cells, interphase chromosomes behaved as almost unconstrained Rouse polymers, with loci moving micrometers in minutes.",
+   "kw": [
+    "chromosome mechanics",
+    "HP1alpha"
+   ],
+   "info": "Higher histone methylation stiffens chromatin and higher acetylation softens it. The nature of mitotic crosslinks (topological, SMC or non-SMC) is not yet known.",
+   "concl": "Interphase chromosomes, unlike mitotic ones, are not gel-like."
+  },
+  {
+   "type": "qa",
+   "section": "Combined action of folding mechanisms",
+   "q": "How do loop extrusion and compartmentalization interact?",
+   "a": "Extrusion crosses between sub-compartment domains and mixes them, which weakens compartmentalization. When cohesin is acutely depleted with degrons, compartments become stronger, smaller compartment domains appear and the compartment pattern matches the epigenome better.",
+   "kw": [
+    "cohesin degron",
+    "interplay"
+   ],
+   "info": "Simulations suggest that the active process of extrusion itself, not only the loops, weakens compartments. The stronger compartmentalization after cohesin loss partly depends on topoisomerase II.",
+   "concl": "Chromosome folding is not just the sum of each mechanism acting alone."
+  },
+  {
+   "type": "qa",
+   "section": "Combined action of folding mechanisms",
+   "q": "Which Hi-C features come from the cohesin traffic pattern?",
+   "a": "TADs bounded by CTCF sites, transient loops between convergent CTCF sites, stripes or flares, and some enhancer-promoter contacts. The pattern is set by loading at enhancers, blocking at CTCF and unloading downstream of active genes.",
+   "kw": [
+    "cohesin traffic",
+    "convergent CTCF"
+   ],
+   "info": "Lamina tethering does not drive compartmentalization itself, but it determines which B domains contact which across chromosomes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Same mechanisms, different folded states",
+   "q": "How do mitotic chromosomes form?",
+   "a": "Condensin II makes large loops of 400 kb to 1 Mb in prophase, and condensin I splits them into loops of about 100 kb in prometaphase. This gives a nested, consecutive loop array that becomes an irregular helix (which needs condensin II), with no positioned loops.",
+   "kw": [
+    "condensin I",
+    "condensin II",
+    "mitotic chromosome"
+   ],
+   "info": "Chromatin also condenses through global loss of histone acetylation. Hi-C shows no or very weak A/B compartments in mitosis.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Same mechanisms, different folded states",
+   "q": "Why does cohesin give sparse loops while condensin II compacts the whole chromosome?",
+   "a": "Both extrude at about 1 to 2 kb/s, but cohesin stays on chromatin only 5 to 20 min, whereas condensin II rarely or never dissociates in mitosis. So only about 60% of DNA is in loops in interphase, but almost all of it is by prometaphase.",
+   "kw": [
+    "residence time",
+    "cohesin",
+    "condensin II"
+   ],
+   "info": "Cohesin is blocked directionally at CTCF and makes positioned loops. Condensins are not blocked by CTCF and do not bypass each other in vivo, which gives consecutive loops. Exceptions exist: condensin II folds interphase chromosomes in Drosophila, condensin I in C. elegans, and cohesin extrudes in mitosis in budding yeast.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Same mechanisms, different folded states",
+   "q": "Why are compartments lost in mitosis even though histone marks remain?",
+   "a": "Two non-exclusive explanations are given. First, bridging factors may be inactivated: HP1 cannot bind H3K9me3 when the neighbouring H3S10 is phosphorylated. Second, condensin loop arrays may override compartmentalization, because some compartmentalization appears when condensins are depleted in prometaphase.",
+   "kw": [
+    "H3S10P",
+    "HP1"
+   ],
+   "info": "Tethering structures (lamina, nucleoli, speckles) are also disassembled in mitosis. Topoisomerase IIa activity is high, which drives self-entanglement.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Same mechanisms, different folded states",
+   "q": "How can cells set the length of mitotic chromosomes?",
+   "a": "Through condensin recruitment. More condensins make smaller loops and long, narrow chromatids; fewer make larger loops and short, wide chromatids. Mouse mitotic loops are about 1 Mb compared with about 400 kb in human cells.",
+   "kw": [
+    "condensin recruitment",
+    "H1.8",
+    "Xenopus"
+   ],
+   "info": "Mouse chromosomes are all acrocentric with longer arms, so bigger loops may keep them short enough to segregate. In Xenopus, early embryos have small loops and long chromosomes, while later stages have larger loops. Depleting H1.8 in egg extracts increased condensin loading, made chromosomes longer and loops smaller.",
+   "concl": "Regulating recruitment of extruders alone can scale chromosome dimensions."
+  },
+  {
+   "type": "qa",
+   "section": "Same mechanisms, different folded states",
+   "q": "How do mitosis and meiosis differ in sister chromatid arrangement?",
+   "a": "In mitotic prometaphase, sisters are connected by cohesin inside their loops, away from condensin at the loop bases. In meiotic prophase, sisters are cohesed at the loop bases. The proposed difference is whether extruders can bypass cohesive cohesins.",
+   "kw": [
+    "cohesive cohesin",
+    "meiosis"
+   ],
+   "info": "In meiotic prophase I, transcription continues and some compartmentalization remains. Mitotic cohesin cannot bypass cohesive cohesin, which fits this model. In early mitotic prophase, sisters are also briefly connected at loop bases.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Same mechanisms, different folded states",
+   "q": "How do bacteria fold their chromosomes with the same mechanisms?",
+   "a": "In B. subtilis, SMCs load at ParS sites near the origin and extrude bidirectionally, aligning the two chromosome arms. In E. coli, SMC-like complexes extrude within each arm. Supercoiling plays a much larger role than in eukaryotic interphase.",
+   "kw": [
+    "ParS",
+    "supercoiling",
+    "CIDs"
+   ],
+   "info": "Bypassing between SMCs may prevent traffic jams between complexes loaded at the nine native ParS sites. TAD-like chromosomal interaction domains (CIDs) can form without SMCs, as plectoneme arrays separated by highly expressed genes. HU and H-NS act as bridging factors.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Same mechanisms, different folded states",
+   "q": "What did Hi-C across 24 eukaryotic species show?",
+   "a": "Two architecture types: Rabl-like (clustered centromeres and telomeres, aligned arms) and territorial. Whether condensin II is present or absent decides which type forms.",
+   "kw": [
+    "condensin II",
+    "Rabl",
+    "tree of life"
+   ],
+   "info": "Proposed model: condensin II compacts chromosomes along their length in mitosis, which leads to territories in the next G1 and prevents centromere and telomere clustering. Crenarchaea lost condensin and use coalescin, an SMC-like complex involved in compartmentalization.",
+   "concl": "Turning one extruder on or off can change genome-wide architecture."
+  },
+  {
+   "type": "qa",
+   "section": "Same mechanisms, different folded states",
+   "q": "Why are dinoflagellates interesting for chromosome folding?",
+   "a": "Their genomes reach hundreds of Gb and most of the DNA is not wrapped around nucleosomes. Their chromosomes stay condensed throughout the cell cycle and appear liquid crystalline. Hi-C shows TAD- or CID-like domains, each containing a pair of divergently transcribed gene arrays.",
+   "kw": [
+    "dinoflagellates",
+    "liquid crystalline"
+   ],
+   "info": "They have condensin- and cohesin-like complexes, but entirely new folding mechanisms may have evolved in this lineage.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Structure-function relationships",
+   "q": "Why has it been hard to show consistent genome-wide effects of folding on gene expression?",
+   "a": "The authors argue that the primary function of folding is managing long DNA (replication, compaction, segregation, decompaction), not gene regulation. Regulatory roles were co-opted later and may be ad hoc, so they need not be consistent or conserved.",
+   "kw": [
+    "structure-function"
+   ],
+   "info": "Replication timing correlates strongly with compartments, and disrupting replication timing changes compartmentalization. Self-entanglement contributes to the rigidity of mitotic chromosomes, which may help them resist spindle forces.",
+   "concl": "Folding mechanisms are conserved because of genome maintenance, not gene regulation."
+  },
+  {
+   "type": "qa",
+   "section": "Structure-function relationships",
+   "q": "What evidence supports the enhancer-promoter looping model?",
+   "a": "In 3C, the mouse beta-globin LCR contacts its target gene only in cells that express it and switches contacts during development. Forcibly tethering the LCR to the gene is enough to activate it.",
+   "kw": [
+    "beta-globin LCR",
+    "3C",
+    "enhancer-promoter looping"
+   ],
+   "info": "Many more enhancer-promoter contacts were found by 5C, Capture-C and ChIA-PET. The alternative tracking models do not need physical contact.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Structure-function relationships",
+   "q": "Which observations argue against simple activation by contact?",
+   "a": "Imaging shows that enhancer-promoter distances correlate poorly with activation. A small 2- to 3-fold increase in contact frequency within a TAD gives much larger activation. Even in close proximity, enhancers and promoters are about 300 nm apart.",
+   "kw": [
+    "condensates",
+    "multi-state promoter"
+   ],
+   "info": "Proposed resolutions: transcriptional condensates hundreds of nm wide may bridge the elements, and multi-state promoter models, in which repeated transient contacts accumulate changes, give a sigmoidal response. Functional communication may need 5 to 10 nm separation, while 3C and microscopy detect proximity of 100 to 300 nm.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Structure-function relationships",
+   "q": "Why does acute cohesin depletion barely affect transcription?",
+   "a": "Most promoters are regulated by enhancers less than 50 kb away. At that distance, random chromatin motion and affinity-driven contacts are enough. Cohesin-mediated extrusion only matters for enhancers more than 50 kb away.",
+   "kw": [
+    "cohesin",
+    "50 kb",
+    "enhancers"
+   ],
+   "info": "Loss of cohesin in postmitotic cells still has large effects on physiology, for example on neuronal maturation and on dendritic cell differentiation and activation.",
+   "concl": "Cohesin is needed for long-range (over 50 kb) but not short-range enhancer-promoter communication."
+  },
+  {
+   "type": "qa",
+   "section": "Structure-function relationships",
+   "q": "How does CTCF make long-range regulation specific?",
+   "a": "CTCF sites between an enhancer and a gene block extrusion in an orientation-dependent way and create domain boundaries. Clusters of CTCF sites block strongly, while single sites are permeable and allow some activation.",
+   "kw": [
+    "CTCF",
+    "Hox",
+    "protocadherin"
+   ],
+   "info": "Examples: progressive CTCF boundary shifts in mouse Hox clusters, and stochastic CTCF binding at protocadherin promoters. In disease, boundary deletions near TAL1 and LMO2 occur in T-ALL, and CTCF-site hypermethylation activates FGF8 in gastrointestinal stromal tumors.",
+   "concl": "Extrusion enables long-range enhancer-promoter contacts, and CTCF blocking provides specificity."
+  },
+  {
+   "type": "qa",
+   "section": "Structure-function relationships",
+   "q": "What is the evidence that loop extrusion drives IgH V(D)J recombination?",
+   "a": "Recombination depends on cohesin. CTCF sites in the locus are convergently oriented. Inverting parts of the locus or deleting or inserting CTCF sites changes segment choice. Pax5 represses WAPL in B cells, which lengthens cohesin residence and loops so that the most distal segments can be reached.",
+   "kw": [
+    "V(D)J",
+    "WAPL",
+    "Pax5"
+   ],
+   "info": "The paper states 13 V, 4 D and 113 J segments spread over about 2.5 Mb. These numbers are given as written in the paper and the V and J counts look possibly swapped. Wood and Tonegawa proposed a tracking or extrusion mechanism in 1983 because all segments have the same orientation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Structure-function relationships",
+   "q": "How could compartmentalization support epigenetic memory?",
+   "a": "In polymer models, dense, spatially segregated heterochromatin combined with a limited amount of reader-writer methyltransferase stops marks from spreading uncontrollably or being lost. This preserves the pattern of marks for up to hundreds of cell divisions.",
+   "kw": [
+    "epigenetic memory",
+    "H3K9me3",
+    "reader-writer"
+   ],
+   "info": "The memory would be stored as spatial folding in interphase and as the mark pattern through mitosis. This is a hypothesis to be tested by perturbing folding.",
+   "concl": "One function of compartmentalization may be maintaining epigenetic mark patterns."
+  },
+  {
+   "type": "qa",
+   "section": "Future perspective",
+   "q": "Which open questions do the authors highlight?",
+   "a": "The molecular mediators and functions of compartmentalization, how nanometer-scale extrusion and its interplay with other mechanisms produce micrometer-scale conformations, how extrusion is regulated (expression, recruitment, post-translational modifications) and the rules of engagement between complexes.",
+   "kw": [
+    "open questions"
+   ],
+   "info": "Studies across the tree of life could show either new uses of the same mechanisms or entirely new folding mechanisms in divergent species.",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Structure-function relationships",
+   "text": "If short-range (under 50 kb) enhancer-promoter contacts do not need cohesin, how much do cavefish regulatory changes at long-range enhancers depend on CTCF and cohesin? It would be worth checking TAD boundary conservation between Astyanax and zebrafish."
+  },
+  {
+   "type": "note",
+   "section": "Same mechanisms, different folded states",
+   "text": "Condensin II presence or absence sets Rabl compared with territorial architecture. Which type do teleosts such as zebrafish and Astyanax show?"
+  },
+  {
+   "type": "note",
+   "section": "Physical state of chromosomes",
+   "text": "Why are the fractal globule scaling from Hi-C and microscopy and the Rouse-like MSD from live tracking inconsistent? Go back to the Grosse-Holz review."
+  }
+ ]
+}

@@ -1,0 +1,551 @@
+{
+ "id": "Mandic_2026",
+ "title": "The role of long-range transcriptional regulation in interpretation of non-coding variants associated with human disease",
+ "link": "https://doi.org/10.64898/2026.06.15.731051",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/regulatiory_genomics/Mandic_2026_bioRxiv_long-range_regulation_noncoding_variants.pdf",
+ "added": "2026-12-06",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What problem does this paper address?",
+   "a": "GWAS find SNP-trait associations, but it is hard to find the gene that a non-coding SNP affects, especially when that gene is far away in the genome.",
+   "kw": [
+    "GWAS",
+    "non-coding variants"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is targPred?",
+   "a": "targPred is a new method that uses genomic regulatory blocks (GRBs) to link a SNP or locus to a target gene in the same GRB. It is also a web service built on enhancer-promoter association.",
+   "kw": [
+    "targPred",
+    "GRB"
+   ],
+   "info": "Web resource: http://targpred.irb.hr/. Code: https://github.com/mlkr-rbi/targPred.",
+   "concl": "Many disease traits, such as cancer and psychiatric disease, tend to be under long-range regulation. A childhood obesity locus is linked to the distal BDNF gene."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is long-range regulation (LRR)?",
+   "a": "LRR is regulation of a gene by non-coding elements far from it in the primary sequence, up to 1 Mb or more. It works through 3D DNA folding and chromatin looping, which bring the elements close to the promoter and act through intermediary proteins and transcription factors.",
+   "kw": [
+    "long-range regulation",
+    "chromatin looping"
+   ],
+   "info": "In this paper, all regulatory elements are called enhancers, whether they activate or repress the gene.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why do TADs matter for disease?",
+   "a": "TADs are regions with the most mutual physical contacts, found by chromatin capture methods. When TADs are disrupted, new and unpredictable enhancer-promoter interactions arise, and genes are wrongly activated or silenced.",
+   "kw": [
+    "TAD"
+   ],
+   "info": "This can cause neurological, psychiatric, developmental or oncogenic disorders.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What are genomic regulatory blocks (GRBs)?",
+   "a": "GRBs are regions with a high density of evolutionarily conserved non-coding segments. Their synteny, spatial arrangement and enhancer-promoter relationships are conserved. They hold key developmental genes and complex regulatory landscapes that can span several megabases.",
+   "kw": [
+    "GRB",
+    "CNE",
+    "synteny"
+   ],
+   "info": "GRBs evolved separately in the invertebrate and vertebrate lineages. They generally match individual TADs well, which suggests a shared mechanism of evolutionary conservation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is the difference between target genes and bystander genes in a GRB?",
+   "a": "Target genes are the developmentally important genes that the conserved long-range enhancers precisely control. Bystander genes sit in the same GRB but are, by and large, unresponsive to these elements.",
+   "kw": [
+    "target gene",
+    "bystander gene"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why is assigning the nearest gene to a GWAS SNP a problem?",
+   "a": "More than 90% of GWAS SNPs are non-coding, and they often sit in regulatory regions far from a coding gene. Choosing the nearest gene gives no mechanistic insight and ignores pleiotropic and epistatic effects.",
+   "kw": [
+    "nearest gene"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is the ABC model?",
+   "a": "The Activity-by-Contact model scores an element's contribution to a gene as its activity (DNase/ATAC and H3K27ac ChIP-seq signal) multiplied by its Hi-C contact frequency with the gene's promoter. It was trained and validated with CRISPRi-FlowFISH perturbation screens.",
+   "kw": [
+    "ABC",
+    "Hi-C",
+    "CRISPRi-FlowFISH"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What other SNP-to-gene (S2G) tools exist besides ABC?",
+   "a": "Open Targets L2G uses gradient-boosted machine learning on fine-mapped GWAS, distance, QTL colocalisation and chromatin interactions. GeneHancer integrates eRNA co-expression, eQTLs and promoter-capture Hi-C. cS2G linearly combines several S2G strategies and more than doubles recall at fixed high precision.",
+   "kw": [
+    "L2G",
+    "GeneHancer",
+    "cS2G"
+   ],
+   "info": "ABC and L2G are trained on curated gold-standard loci, which are limited in size and biased toward well-studied traits.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What gap in existing S2G methods does targPred try to fill?",
+   "a": "Most existing frameworks are locus-centric and trained within a single species' regulatory landscape. They underrepresent long-range architecture and the evolutionary conservation of regulatory wiring.",
+   "kw": [
+    "evolutionary conservation"
+   ],
+   "info": "",
+   "concl": "A GRB-based approach uses evolutionarily stable GRBs and focuses on long-range interactions."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What advantage does a GRB-based approach have over contact-based methods?",
+   "a": "Finding GRBs needs only data on evolutionary conservation, so the data are cheaper to obtain. The resulting regulatory information depends less on tissue and cell type.",
+   "kw": [
+    "GRB"
+   ],
+   "info": "The approach was used before for type 2 diabetes and obesity, and for neuropsychiatric disorders (Baresic et al.). This paper extends it to all traits in the GWAS catalog. Enhancer-promoter associations come from FANTOM5 transcriptional activity profiles.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - overview",
+   "q": "How much GWAS data did they run through targPred?",
+   "a": "They analysed 280,711 variants across 11,921 traits, which gave 757,253 autosomal and X-chromosome SNP-trait associations.",
+   "kw": [
+    "GWAS catalog"
+   ],
+   "info": "A GWAS locus is defined as the region in linkage disequilibrium around the tagging SNP.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - overview",
+   "q": "What fraction of loci fall in GRBs, and for how many does targPred suggest new genes?",
+   "a": "38% of loci lie within a GRB, and for these targPred reports the GRB target gene as an alternative. It gives novel candidate genes (not GWAS reported or mapped) for 158,611 locus-trait pairs, which is 56% of all pairs in GRBs.",
+   "kw": [
+    "novel target genes"
+   ],
+   "info": "The Discussion says this corresponds to 37,051 unique GWAS loci.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - GRB target genes are more responsive to LRR",
+   "q": "How many GRB loci overlap a known enhancer, and how was enhancer-gene association measured?",
+   "a": "67% of GRB loci overlap a known enhancer. For each enhancer-gene pair they computed empirical p-values (empP) with a permutation test on FANTOM5 CAGE signals across 309 biosamples.",
+   "kw": [
+    "empP",
+    "CAGE",
+    "FANTOM5"
+   ],
+   "info": "The test captures both enhancing and repressive effects. BH-adjusted p < 0.05 counts as consistent with a functional enhancer-promoter interaction.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - GRB target genes are more responsive to LRR",
+   "q": "Do GRB target genes have more associated enhancers than bystander genes?",
+   "a": "Yes, on average they have more locus-associated enhancers. The difference is significant in the less than 10^4, 10^5 and 10^6 bp distance bins (Wilcoxon rank-sum, p < 0.05).",
+   "kw": [
+    "target gene",
+    "Wilcoxon"
+   ],
+   "info": "Fig 1C, genes with significant associations per bin (up to 10^4, 10^5, 10^6, 6.5x10^6 bp): bystanders 739, 1726, 2352, 400; targets 442, 632, 791, 151.",
+   "concl": "Target genes have a more complex regulatory landscape that spans a larger genomic range."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Using the targPred resource",
+   "q": "What tabs does the targPred web resource have?",
+   "a": "'All SNPs' has the 757,253 SNP-trait associations. 'All Loci' has 174,376 GWAS loci. 'Locus Summary' shows, for GRB loci that overlap enhancers, two-sided distribution plots of log TPM per enhancer-gene pair with their empP values.",
+   "kw": [
+    "targPred",
+    "web tool"
+   ],
+   "info": "Users can browse by mapped trait, filter for loci inside or outside GRBs, and search for overlapping genes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Using the targPred resource",
+   "q": "What new association did they show for major depressive disorder?",
+   "a": "Locus chr5:141,208,305-141,210,753 (SNP rs166040) lies in a GRB whose target gene is RELL2 (C5orf16). RELL2 expression rises significantly in tissues where the eRNA is detected. The enhancer is 192,900 bp from the gene.",
+   "kw": [
+    "RELL2",
+    "major depressive disorder"
+   ],
+   "info": "RELL2 induces apoptosis via MAPK14/p38 and is linked to the IL-6/JAK/STAT3 and Toll-like receptor pathways, which connect to inflammation and depression. In GTEx it is most expressed in brain tissues, spleen and testes.",
+   "concl": "The authors consider this a novel association."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Traits under LRR",
+   "q": "How did they test which traits are under LRR?",
+   "a": "For each trait, they compared the genomic distances of significant enhancer-gene pairs (empP < 0.001) inside versus outside GRBs, using a Wilcoxon rank-sum test.",
+   "kw": [
+    "LRR",
+    "Wilcoxon"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Traits under LRR",
+   "q": "How many traits showed LRR?",
+   "a": "1,607 disease traits had at least one GRB locus with an enhancer-gene pair. Of these, 779 had significantly longer enhancer-gene distances inside GRBs than outside (BH-adjusted p < 0.05).",
+   "kw": [
+    "LRR traits"
+   ],
+   "info": "Top traits in Fig 4A include urinary bladder cancer, Clostridium difficile infection and oral lichen planus.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Traits under LRR",
+   "q": "Which broad categories of disease traits are under LRR?",
+   "a": "Cancer, immune, asthma, metabolic, psychiatric and other, assigned with EFO/MONDO ontology terms.",
+   "kw": [
+    "EFO",
+    "MONDO"
+   ],
+   "info": "C. difficile infection and oral lichen planus fell into 'other', but the authors argue they relate to the immune and cancer categories. A distinct group of psychiatric disorders, including substance-related, cognitive and mental disorders, is under LRR.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Traits under LRR",
+   "q": "Are GWAS loci of psychiatric disorders enriched in GRBs?",
+   "a": "Yes. A genome permutation test (10,000 shuffled GRB sets) showed significant enrichment (p < 0.05) for schizophrenia, autism spectrum disorder, major depressive disorder, and a combined study of 8 psychiatric disorders.",
+   "kw": [
+    "permutation test",
+    "enrichment"
+   ],
+   "info": "Enrichment for schizophrenia and autism had been shown before, and here it was reproduced with different GWAS datasets.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Comparing SNP-gene assignment methods",
+   "q": "What ground-truth datasets did they use to validate targPred?",
+   "a": "Disease-associated coding variants from ClinVar, whose gene assignments are precise, and the experimentally validated S2G associations of Alsheikh et al.",
+   "kw": [
+    "ClinVar",
+    "Alsheikh"
+   ],
+   "info": "The authors note that both sets are limited in size and in how well they represent phenotype complexity. Comparisons with GeneHancer, ABC and cS2G used only enhancers within GRBs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Comparing SNP-gene assignment methods",
+   "q": "How did targPred perform against ClinVar?",
+   "a": "There were 432 variants where a gene had both a ClinVar coding variant and a non-coding targPred variant in the same GRB for the same trait. targPred supported the gene for 201 of them, and 102 of these were not reported in the GWAS catalog.",
+   "kw": [
+    "ClinVar"
+   ],
+   "info": "Venn diagram: GWAS only 231, both 99, GRB only 102.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Comparing SNP-gene assignment methods",
+   "q": "What is the atrial fibrillation example?",
+   "a": "Two variants (rs55754224, rs6829664) are intronic in CAMK2D, which GWAS assigned as the target. targPred predicts ANK2 instead, which ClinVar links to atrial fibrillation, long QT syndrome and cardiac arrhythmia.",
+   "kw": [
+    "ANK2",
+    "CAMK2D"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Comparing SNP-gene assignment methods",
+   "q": "How did targPred compare with the Alsheikh validated set?",
+   "a": "Most validated links were supported by both GRB and GWAS assignments, with only a few unique to targPred. For example, rs1859962 (prostate carcinoma) was assigned to the lncRNA CASC17 by GWAS, but to SOX9, over 1 Mb away, by targPred and Alsheikh.",
+   "kw": [
+    "SOX9",
+    "CASC17"
+   ],
+   "info": "Venn diagram: GWAS only 36, both 30, GRB only 4.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Comparing SNP-gene assignment methods",
+   "q": "How did they compare targPred with ABC, GeneHancer and cS2G?",
+   "a": "They grouped each pair into three categories: 0 = neither empP-significant nor a GRB target gene; 1 = one of the two; 2 = both. Then they compared each tool's scores across the categories.",
+   "kw": [
+    "ABC",
+    "GeneHancer",
+    "cS2G"
+   ],
+   "info": "Thresholds: ABC score > 0.015, GeneHancer score > 250 (because its score distribution is discontinuous).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Comparing SNP-gene assignment methods",
+   "q": "What did the comparison with other tools show?",
+   "a": "All three tools gave higher scores to category 2 pairs. The increase was significant for ABC and cS2G but not for GeneHancer. targPred also found many significant LRR enhancer-gene pairs that the other tools missed.",
+   "kw": [
+    "category 2"
+   ],
+   "info": "",
+   "concl": "Agreement with the other tools supports targPred, and it adds long-range links they miss."
+  },
+  {
+   "type": "qa",
+   "section": "Results - BDNF under long-range regulation in childhood obesity",
+   "q": "What is the childhood obesity example?",
+   "a": "Two childhood obesity loci (rs7940756, rs10835310) overlap the GRB chr11:27,604,430-29,063,089. GWAS assigned them to the nearest genes METTL15 and LINC02758, but targPred proposes BDNF as the target.",
+   "kw": [
+    "BDNF",
+    "childhood obesity",
+    "METTL15"
+   ],
+   "info": "BDNF was already implicated in adult obesity, T2D and metabolic syndrome traits. Obesity and metabolic syndrome SNPs are enriched in GRBs (Supp. Fig S2).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - BDNF under long-range regulation in childhood obesity",
+   "q": "What evidence supports BDNF over METTL15?",
+   "a": "The METTL15 locus contains four enhancers (Enh1-4). BDNF and KIF18A respond to them, while METTL15 looks ubiquitously expressed and unresponsive. Hi-C shows that the enhancer region contacts the BDNF promoter and forms a regulatory hub.",
+   "kw": [
+    "Hi-C",
+    "regulatory hub",
+    "KIF18A"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - BDNF under long-range regulation in childhood obesity",
+   "q": "How does the LINC02758 locus connect to BDNF?",
+   "a": "The locus contains one enhancer (Enh5) and no nearby genes. BDNF responds significantly to Enh5 across about 1 Mb, and Hi-C shows a contact between the two regions.",
+   "kw": [
+    "Enh5",
+    "LINC02758"
+   ],
+   "info": "ABC reports no enhancers in this locus. cS2G links the other locus to METTL15 and KIF18A. GeneHancer links Enh5 to METTL15 and KIF18A, with low confidence.",
+   "concl": "targPred can find S2G links that recent methods miss."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why does restricting to GRBs help statistically?",
+   "a": "Testing only enhancer-gene pairs in regions known to harbour distal regulatory elements adds many long-range SNP-gene links while avoiding the multiple comparison problem and the resulting p-value inflation.",
+   "kw": [
+    "multiple testing"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Are targPred associations proof of SNP-gene links?",
+   "a": "No. The authors stress that the associations are not proof, but a cheap way to guide further in vitro or diagnostic tests.",
+   "kw": [],
+   "info": "",
+   "concl": "This is a limitation stated by the authors."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What do the two validation sets show together?",
+   "a": "The overlap is much higher in the Alsheikh set. Long-range links already described in the literature are often correct in the GWAS catalog. Where no literature exists, knowledge such as ClinVar coding variants is underused but is often captured by targPred.",
+   "kw": [
+    "validation"
+   ],
+   "info": "Novel S2G assignments still have to be judged locus by locus (the SOX9 case is an example).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Which trait groups do the authors conclude are prone to LRR?",
+   "a": "A whole range of psychiatric disorders, plus cancer, immune disorders, asthma (3 of 8 asthma ontology terms) and metabolic disorders.",
+   "kw": [
+    "psychiatric disorders"
+   ],
+   "info": "",
+   "concl": "The authors argue targPred should be a necessary step when interpreting GWAS SNP-trait-gene associations."
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Transcriptional level enhancer-promoter associations",
+   "q": "How were the FANTOM5 samples prepared?",
+   "a": "Of 1,046 FANTOM5 biosamples (time series excluded), technical and donor replicates were merged by median TPM, which left 309 samples.",
+   "kw": [
+    "FANTOM5",
+    "TPM"
+   ],
+   "info": "Replicates were found by removing 'donorX' or 'poolX' from sample names.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Transcriptional level enhancer-promoter associations",
+   "q": "How is empP calculated?",
+   "a": "For each enhancer, genes within ±6.4 Mb (the maximal GRB size) are tested. Samples are split into E+ (enhancer CAGE > 0) and E0 (= 0). T is the median promoter expression in E+ minus that in E0, and the labels are permuted 10,000 times for a two-tailed test.",
+   "kw": [
+    "empP",
+    "permutation"
+   ],
+   "info": "empP = (r+1)/(iter+1), where r is the number of permutations with |Tperm| >= |Tobs|. The pseudocount keeps empP > 0. The method is modified from Baresic et al. to include repression.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - GWAS data processing",
+   "q": "How were the GWAS data filtered and the loci defined?",
+   "a": "They used the GWAS catalog freeze of 17.02.2026 in R v4.3.3. They kept only European-ancestry studies and dropped SNP-SNP interactions, multi-SNP haplotypes and SNPs without an rsID. LD blocks were computed with PLINK v2.0 on 1000 Genomes phase 3 EUR (GRCh37), with a 500 kb window and r2 0.6.",
+   "kw": [
+    "PLINK",
+    "LD",
+    "1000 Genomes"
+   ],
+   "info": "PLINK uses the exact cubic Hill equation solution. Reported and mapped genes were combined as 'GWAS genes'. Multi-trait studies were split by trait.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Colocalisation of GWAS loci with GRBs",
+   "q": "Where did the GRBs and target genes come from?",
+   "a": "From Tan 2017 (PhD thesis), using human-dog pairwise GRBs based on CNEs with 98% identity over a 50 nt window. A locus counted as inside a GRB if it overlapped by any nucleotide.",
+   "kw": [
+    "CNE",
+    "human-dog"
+   ],
+   "info": "Target genes have longer CpG islands, more and more widely spaced alternative TSSs, and specific TF binding site combinations. All other genes in a GRB are bystanders.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - targPred web tool",
+   "q": "What software was the web tool built with?",
+   "a": "R Shiny v1.9.1 with an SQLite database (RSQLite v2.3.7) and DT v0.23 tables. Genomic neighbourhood plots use Gviz v1.40.1 (9 tracks) and the two-sided plots use beanplot v1.3.1.",
+   "kw": [
+    "R Shiny",
+    "Gviz",
+    "beanplot"
+   ],
+   "info": "The tracks are ideogram, genome axis, GRB, CNE density, Homer neural directionality index, loci, SNP, eRNA and genes. Significance in the beanplots uses Bonferroni-adjusted empP over all pairs in a GRB.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Ground-truth SNP-gene associations",
+   "q": "How was the ClinVar ground truth built?",
+   "a": "ClinVar VCFs (freeze 09.03.2026) were filtered to remove unspecified diseases. Disease terms were cross-mapped to the EFO terms used in GWAS, using MONDO for synonyms.",
+   "kw": [
+    "ClinVar",
+    "EFO",
+    "MONDO"
+   ],
+   "info": "For Alsheikh, only SNP-trait pairs found in GWAS and overlapping GRBs were used.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Enhancer-gene predictive methods",
+   "q": "Where did the comparison datasets come from?",
+   "a": "Genome-wide ABC scores across 131 biosamples (Nasser 2021), GeneHancer scores obtained by email request, and cS2G SNP-trait-gene scores from Zenodo (record 7754032). All were filtered to GRB-overlapping enhancers.",
+   "kw": [
+    "ABC",
+    "GeneHancer",
+    "cS2G"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Traits under LRR",
+   "q": "Why did they use raw empP < 0.001 for the LRR trait analysis?",
+   "a": "Multiple-testing correction is done per GRB, which is not possible for pairs outside GRBs. They therefore used uncorrected p-values with a stricter threshold.",
+   "kw": [
+    "empP"
+   ],
+   "info": "Distance differences were tested with Wilcoxon and BH-corrected. 'Overnutrition' and 'diabetic eye disease' were placed in the metabolic class by hand (shown in italics in Fig 4A).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Locus enrichment in GRBs",
+   "q": "How was locus enrichment in GRBs tested?",
+   "a": "GRBs were shuffled 10,000 times with bedtools v2.30, without overlapping each other or the original GRBs. Locus overlaps gave a null distribution and an empirical p-value. Only studies with at least 30 SNPs were used.",
+   "kw": [
+    "bedtools",
+    "shuffling"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Childhood obesity loci example",
+   "q": "What Hi-C data were used for the BDNF example?",
+   "a": "Hi-C from fully differentiated human fibroblasts at 10 kb resolution, lifted over from hg38 to hg19 with rtracklayer v1.54 and plotted with plotgardener v1.0.",
+   "kw": [
+    "Hi-C",
+    "fibroblasts"
+   ],
+   "info": "The Hi-C comes from fibroblasts, not from a tissue relevant to obesity.",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Methods - Childhood obesity loci example",
+   "text": "The BDNF-Enh5 contact is shown in fibroblast Hi-C. Would it hold in brain or hypothalamus, and has it been tested functionally?"
+  },
+  {
+   "type": "note",
+   "section": "Methods - Colocalisation of GWAS loci with GRBs",
+   "text": "The GRBs come from human-dog CNEs. Could the same approach (CNE-defined GRBs plus CAGE enhancer activity) be used for cavefish or zebrafish QTL and GWAS-like loci?"
+  },
+  {
+   "type": "note",
+   "section": "Methods - GWAS data processing",
+   "text": "Only European-ancestry studies with GRCh37 LD were used. How well do the predictions carry over to other ancestries?"
+  }
+ ]
+}

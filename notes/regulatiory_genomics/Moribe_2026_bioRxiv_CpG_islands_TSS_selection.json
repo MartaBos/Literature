@@ -1,0 +1,647 @@
+{
+ "id": "Moribe_2026",
+ "title": "Modular control of CpG islands by chromatin-opening transcription factors specifies transcription start sites",
+ "link": "https://doi.org/10.64898/2026.05.04.722487",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/regulatiory_genomics/Moribe_2026_bioRxiv_CpG_islands_TSS_selection.pdf",
+ "added": "2026-12-06",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What are CpG islands (CGIs) and why do they matter?",
+   "a": "CGIs are the dominant class of promoters in vertebrate genomes, yet the mechanisms behind their transcription initiation remain unclear.",
+   "kw": [
+    "CpG island",
+    "promoter"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What two approaches did the authors combine?",
+   "a": "Deep learning (a CNN predicting CGI accessibility from sequence) and acute degron-based perturbation of twelve transcription factors.",
+   "kw": [
+    "deep learning",
+    "dTAG"
+   ],
+   "info": "",
+   "concl": "Chromatin-opening TFs are the primary determinants of initiation site selection and thereby govern promoter output."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What happens when the dominant chromatin-opening TF is lost?",
+   "a": "Transcription initiation is redirected to an adjacent secondary TF position, which partially buffers gene expression.",
+   "kw": [
+    "TSS shift"
+   ],
+   "info": "The dominant TF defines a nucleosome-free region and specifies where transcription begins by binding closest to the TSS.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "How does the principle extend to TATA-box promoters and enhancers?",
+   "a": "Chromatin-opening TFs unmask the TATA box for focused initiation, and the same logic explains initiation at enhancers.",
+   "kw": [
+    "TATA box",
+    "enhancer"
+   ],
+   "info": "",
+   "concl": "This points to a common sequence grammar for transcription across promoters and enhancers, supporting a minimalist and evolvable architecture of cis-regulatory regions."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What defines a CpG island?",
+   "a": "High CpG density and low DNA methylation; CGIs are the evolutionarily ancient class of promoters.",
+   "kw": [
+    "CpG density"
+   ],
+   "info": "They kept high CpG content by staying hypomethylated in the germline, while the rest of the methylated genome lost CpGs through methylation-dependent C-to-T transitions.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which protein families read CpG methylation state?",
+   "a": "Methyl-CpG-binding-domain (MBD) proteins bind methylated CpGs, while CXXC proteins recognise unmethylated CpGs and mediate deposition of H3K4me3.",
+   "kw": [
+    "MBD",
+    "CXXC",
+    "H3K4me3"
+   ],
+   "info": "Only a subset of CGIs becomes DNA-methylated and silenced in development, enabling imprinting or X-inactivation; aberrant CGI hypermethylation is frequent in cancer.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What was the prevailing view of CGI accessibility before this paper?",
+   "a": "That CGIs are constitutively accessible unless they become DNA-methylated, because GC-rich sequences intrinsically repel nucleosomes and recruit remodelers in vitro.",
+   "kw": [
+    "accessibility"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How do CGI promoters differ from TATA-box promoters in TSS usage?",
+   "a": "CGI promoters show variable and dispersed transcription start sites, whereas TATA-box promoters have sharply defined TSSs, from yeast to humans.",
+   "kw": [
+    "TSS",
+    "TATA box"
+   ],
+   "info": "The TATA box is bound by TATA-binding protein (TBP) and supports precise, focused initiation. Most CGI promoters lack a canonical TATA box.",
+   "concl": "This raises the question of how start site selection and transcriptional output are controlled at CGIs."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why has dissecting CGI regulatory logic been hard?",
+   "a": "Biased nucleotide composition limits comparative sequence discovery, CGI activation was thought to depend on multiple redundant and essential regulators, and CGI transcription is poorly reconstituted in vitro.",
+   "kw": [],
+   "info": "In vitro assays have relied predominantly on TATA-box rather than CGI promoters.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What kinds of genes do CGI promoters typically drive?",
+   "a": "Ancient genes conserved between vertebrates and invertebrates, functioning in early developmental programs and central metabolic processes, including essential housekeeping genes.",
+   "kw": [
+    "housekeeping genes"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - deep learning nominates TFs",
+   "q": "What accessibility data and cell type were used as a starting point?",
+   "a": "A genome-wide DNase I hypersensitivity map previously generated in mouse embryonic stem cells (mESCs), restricted to unmethylated promoters (82.3%).",
+   "kw": [
+    "DNase-seq",
+    "mESC"
+   ],
+   "info": "CGIs were generally accessible, but accessibility varied widely and was higher at transcriptionally active promoters (active n = 7,244 vs inactive n = 2,041).",
+   "concl": "CGIs may be dynamically regulated rather than constitutively accessible."
+  },
+  {
+   "type": "qa",
+   "section": "Results - deep learning nominates TFs",
+   "q": "How well did the CNN predict CGI accessibility from sequence?",
+   "a": "The convolutional neural network predicted CGI accessibility with a correlation of R = 0.72 on held-out data.",
+   "kw": [
+    "CNN"
+   ],
+   "info": "Sequence attribution (DeepLIFT) plus motif discovery (TF-MoDISco) identified motifs driving the predicted accessibility.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - deep learning nominates TFs",
+   "q": "Which motifs did the CNN nominate?",
+   "a": "KLF/SP, NFY, ETS, CREB/ATF, NRF1, THAP11/ZNF143 and BANP motifs, all from TFs previously implicated in promoter regulation.",
+   "kw": [
+    "BANP",
+    "NRF1",
+    "NFY"
+   ],
+   "info": "The BANP motif was consistent with the authors' earlier finding that BANP maintains accessibility at a subset of unmethylated CGIs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - deep learning nominates TFs",
+   "q": "What did the orthogonal motif enrichment analysis add?",
+   "a": "monaLisa enrichment in transcriptionally active CGIs recovered similar motifs and additionally revealed MYC, YY1 and ZFX motifs.",
+   "kw": [
+    "monaLisa",
+    "MYC",
+    "YY1"
+   ],
+   "info": "Twelve candidate TFs expressed in mESCs were taken forward, spanning a wide range of predicted contributions to accessibility.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - CGIs selectively targeted by TFs",
+   "q": "Why did the authors use degron tagging instead of knockouts?",
+   "a": "Most of the candidate TFs are essential for cell viability, so stable deletions are not suitable; CRISPR-Cas9 knock-in of a degron plus epitope tag allows rapid, reversible dTAG-induced degradation.",
+   "kw": [
+    "dTAG",
+    "degron"
+   ],
+   "info": "Degradation beyond 24 h frequently impaired proliferation or viability, consistent with essentiality in mESCs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - CGIs selectively targeted by TFs",
+   "q": "How was TF redundancy handled in the cell line design?",
+   "a": "c-MYC/n-MYC and SP1/SP3 were co-tagged as pairs in the same cell lines; among roughly 20 CREB/ATF (CRE) binders, ATF1 was chosen for its high expression in mESCs.",
+   "kw": [
+    "redundancy"
+   ],
+   "info": "NRF1 was difficult to tag because of multiple isoforms, so two ectopic degron-tagged isoforms were expressed from a chromosomal landing site and the endogenous Nrf1 alleles were deleted.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - CGIs selectively targeted by TFs",
+   "q": "What fraction of genomic motif instances were actually bound?",
+   "a": "Only a small fraction: from 0.3% for NFYA up to 9.6% for SP1.",
+   "kw": [
+    "ChIP-seq"
+   ],
+   "info": "Binding was nonetheless motif-specific, as cognate motifs were present in the majority of strongly bound peaks for every TF.",
+   "concl": "Experimental validation of binding sites is essential; motif presence alone is a poor predictor."
+  },
+  {
+   "type": "qa",
+   "section": "Results - CGIs selectively targeted by TFs",
+   "q": "How enriched was TF binding at CGIs?",
+   "a": "On average 66% of binding peaks fell in CGIs, but each TF occupied only a limited subset of all CGIs.",
+   "kw": [],
+   "info": "The epitope tag (V5 or 3x FLAG) inserted alongside the degron avoided the need for ChIP-grade antibodies for each TF.",
+   "concl": "Individual TFs target distinct sets of CGIs in a motif-dependent manner, conferring regulatory specificity."
+  },
+  {
+   "type": "qa",
+   "section": "Results - CGI accessibility driven by TFs",
+   "q": "Which TFs were classified as chromatin-opening?",
+   "a": "GABPA, NFYA, SP1/3, NRF1, BANP and THAP11; the non-chromatin-opening group was c-MYC/n-MYC, YY1 and ZFX.",
+   "kw": [
+    "chromatin-opening TF"
+   ],
+   "info": "Classification came from ATAC-seq after 4 h of 500 nM dTAG13; the magnitude of accessibility change correlated with binding strength.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - CGI accessibility driven by TFs",
+   "q": "Why were NRF1 and ATF1 outliers?",
+   "a": "Degron tagging itself already reduced accessibility at NRF1 sites before degradation (compromised tagged protein and/or incomplete isoform coverage), and ATF1 degradation caused no detectable accessibility change, probably due to redundancy among other CRE binders.",
+   "kw": [
+    "NRF1",
+    "ATF1"
+   ],
+   "info": "This limits the ability to measure the full effect of NRF1 in this system.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - CGI accessibility driven by TFs",
+   "q": "Are chromatin-opening TFs sufficient to re-establish accessibility?",
+   "a": "Yes. After 4 h degradation of GABPA or BANP, dTAG washout and 16 h recovery restored accessibility to baseline at their target sites.",
+   "kw": [
+    "washout"
+   ],
+   "info": "Motifs with significant accessibility change upon dTAG were analysed (GABPA n = 891, BANP n = 99).",
+   "concl": "Open chromatin at CGIs is not a default state but a continuous, TF-driven process."
+  },
+  {
+   "type": "qa",
+   "section": "Results - CGI activation is TF-specific",
+   "q": "When was RNA-seq collected after degradation, and why?",
+   "a": "Eight hours after inducing degradation, to capture primary transcriptional changes while minimising secondary effects.",
+   "kw": [
+    "RNA-seq"
+   ],
+   "info": "ATAC-seq and NET-CAGE used 4 h of dTAG13 treatment instead.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - CGI activation is TF-specific",
+   "q": "How many genes responded transcriptionally across all perturbations?",
+   "a": "6,935 genes were differentially expressed, nearly two-thirds of all expressed genes, mainly downregulated at bound promoters.",
+   "kw": [],
+   "info": "Differential cutoffs throughout: FDR < 0.05 and absolute log2 fold change > 0.5.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - CGI activation is TF-specific",
+   "q": "Is chromatin-opening ability required for transcriptional activation?",
+   "a": "No. Non-chromatin-opening TFs (c-MYC, YY1, ZFX) caused downregulation of bound genes despite largely unchanged accessibility, while for chromatin-opening TFs accessibility and expression changes were concordant.",
+   "kw": [],
+   "info": "",
+   "concl": "The ability to open chromatin is not necessarily required for a TF to activate transcription, pointing to mechanistic differences between the two classes."
+  },
+  {
+   "type": "qa",
+   "section": "Results - CGI activation is TF-specific",
+   "q": "How often did a promoter depend on just one TF?",
+   "a": "43% of promoters bound uniquely by one TF responded to its degradation; among multiply-bound promoters, 42% responded to degradation of only one binding TF and only 10% responded to more than one.",
+   "kw": [],
+   "info": "About one-third of bound genes showed no significant response to any TF degradation (e.g. cluster 11 in Fig. 2c).",
+   "concl": "This challenges the view that CGI transcription is driven by additive activity of many TFs."
+  },
+  {
+   "type": "qa",
+   "section": "Results - CGI activation is TF-specific",
+   "q": "How did co-bound promoters behave compared to uniquely bound ones?",
+   "a": "CGI promoters co-bound by multiple TFs showed weaker transcriptional responses than those bound uniquely by a single TF.",
+   "kw": [],
+   "info": "MYC was the exception, with comparable effects at unique and shared promoters despite higher baseline activity of shared promoters, consistent with MYC globally amplifying expression via elongation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - modular control of initiation",
+   "q": "What is NET-CAGE and what was it used for here?",
+   "a": "NET-CAGE captures nascent 5'-capped RNAs to map TSSs genome-wide at base-pair resolution; it was applied to mESCs before and after TF degradation.",
+   "kw": [
+    "NET-CAGE"
+   ],
+   "info": "95% of reads overlapped FANTOM-annotated TSSs; a single dominant TSS was assigned per active promoter (n = 12,631).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - modular control of initiation",
+   "q": "How wide are TSS distributions at TATA-box versus TATA-less promoters?",
+   "a": "TATA-box promoters (TATA at -35 to -21 bp) had sharply defined initiation under 10 bp wide, while TATA-less promoters were around 50 bp broad.",
+   "kw": [],
+   "info": "Extended Data gives medians of 7 bp for TATA-box promoters (n = 346) and 52 bp for TATA-less promoters (n = 12,285).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - modular control of initiation",
+   "q": "Where do the two TF classes bind relative to the dominant TSS?",
+   "a": "Chromatin-opening TFs sit immediately upstream of dominant TSSs, colocalising with accessible chromatin, whereas c-MYC, YY1 and ZFX binding sites are enriched downstream of the dominant TSS.",
+   "kw": [],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - modular control of initiation",
+   "q": "What happens to the TSS landscape after degrading a chromatin-opening TF?",
+   "a": "The dominant TSS peak drops and an initially weaker alternative upstream TSS goes up; such 5' shifts occurred at over 1,800 promoters, with non-chromatin-opening TFs accounting for only 4.2% of them.",
+   "kw": [
+    "TSS shift"
+   ],
+   "info": "Example: at the Cd2bp2 promoter (co-bound by GABPA and BANP), GABPA degradation reduced the dominant TSS and increased a peak near the upstream BANP site; BANP degradation reduced that secondary peak. YY1 degradation instead produced downstream shifts (typically +1 to +50 bp) at a small fraction of promoters.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - modular control of initiation",
+   "q": "Where does initiation relocate to after loss of a chromatin-opening TF?",
+   "a": "To binding sites for other chromatin-opening TFs; this pattern held for all chromatin-opening TFs tested.",
+   "kw": [],
+   "info": "9,634 differentially expressed TSSs were identified at promoters, i.e. over three-quarters of expressed genes responded to at least one perturbation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - modular control of initiation",
+   "q": "Which TF among several bound ones matters most?",
+   "a": "TSS shifts occurred preferentially when the degraded TF was the one most proximal to the dominant TSS, and degradation of this TSS-proximal TF had stronger effects on initiation output.",
+   "kw": [
+    "positional effect"
+   ],
+   "info": "Promoter counts most proximal vs not most proximal: GABPA 1,016/989, NFYA 537/845, SP1/3 1,006/1,246, NRF1 621/757, BANP 137/190, THAP11 175/434.",
+   "concl": "The most gene-proximal chromatin-opening TF dominates promoter output, explaining single-TF dependence at multiply bound promoters."
+  },
+  {
+   "type": "qa",
+   "section": "Results - modular control of initiation",
+   "q": "What is the functional consequence of a TSS switch?",
+   "a": "Promoters that switched TSS had a smaller decrease in total RNA-seq signal than expected from the reduction at the initially dominant TSS, so shifts partially buffer the impact of TF loss.",
+   "kw": [
+    "buffering"
+   ],
+   "info": "ATAC-seq comparison showed a spatially confined loss of accessibility around downregulated TSSs.",
+   "concl": "Local accessibility can be a prerequisite for transcription initiation; CGI promoters are hierarchical but locally redundant."
+  },
+  {
+   "type": "qa",
+   "section": "Results - gene-proximal TFs specify initiation",
+   "q": "How did they test the model in cis?",
+   "a": "They built variants of endogenous CGI promoters with defined motif insertions or deletions, coupled them to a luciferase coding sequence and integrated them into a fixed chromosomal landing site by recombination-mediated cassette exchange (RMCE).",
+   "kw": [
+    "RMCE"
+   ],
+   "info": "Each construct carried a promoter-unique barcode so that locus-specific CAGE reads could be assigned to the correct variant; SMF was run in parallel to map nucleosomes and TF binding.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - gene-proximal TFs specify initiation",
+   "q": "What did the Lman2 promoter variants show?",
+   "a": "The integrated wild-type promoter recapitulated endogenous initiation at the gene-proximal GABPA motifs; mutating GABPA motifs shifted the TSS upstream to NFYA motifs with loss of SMF accessibility over the original TSS.",
+   "kw": [
+    "Lman2",
+    "GABPA"
+   ],
+   "info": "This mirrored the endogenous response to GABPA degradation, showing TSS positioning is promoter-autonomous.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - gene-proximal TFs specify initiation",
+   "q": "Can the TSS be forcibly moved downstream?",
+   "a": "Yes. Inserting BANP motifs closer to the gene redirected the dominant TSS downstream and displaced the +1 nucleosome, creating a nucleosome-free region at the new TSS.",
+   "kw": [
+    "BANP",
+    "+1 nucleosome"
+   ],
+   "info": "",
+   "concl": "The most gene-proximal chromatin-opening TF defines the dominant start site, and this is programmable in cis."
+  },
+  {
+   "type": "qa",
+   "section": "Results - gene-proximal TFs specify initiation",
+   "q": "What did the Rps21 promoter reveal about the two TF classes?",
+   "a": "Deleting the GABPA motif caused full nucleosome occupancy over the initial TSS and near-complete loss of initiation, whereas deleting the MYC motif did not alter nucleosome occupancy and only partially reduced TSS activity.",
+   "kw": [
+    "Rps21",
+    "MYC"
+   ],
+   "info": "",
+   "concl": "Chromatin-opening TFs establish accessible chromatin and specify TSS position; other TFs boost output without dictating nucleosome organisation."
+  },
+  {
+   "type": "qa",
+   "section": "Results - TFs license TATA box",
+   "q": "How common are TATA boxes in CGI promoters?",
+   "a": "TATA boxes are uncommon at mammalian promoters, but TATA-box promoters overlap CGIs at a frequency comparable to TATA-less promoters (81% vs 82% overlap with CGIs).",
+   "kw": [
+    "TATA box"
+   ],
+   "info": "TATA-containing CGI promoters include strong promoters used in transgenic constructs such as Gapdh, Ef1a and Actb.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - TFs license TATA box",
+   "q": "What did scrambling or adding a TATA box do?",
+   "a": "Scrambling the TATA box in the integrated Npm1 promoter kept chromatin accessible but made initiation dispersed, while inserting a TATA box into the TATA-less Lman2 promoter converted dispersed initiation into a sharp peak.",
+   "kw": [
+    "Npm1",
+    "Lman2"
+   ],
+   "info": "",
+   "concl": "CGI promoters can support both sharp and broad initiation depending on the presence of a TATA box."
+  },
+  {
+   "type": "qa",
+   "section": "Results - TFs license TATA box",
+   "q": "What happens when the BANP motif next to the Npm1 TATA box is mutated?",
+   "a": "TSS signal at the TATA box strongly dropped and initiation shifted to an upstream NRF1 site; SMF showed the +1 nucleosome repositioned over the TATA box.",
+   "kw": [
+    "BANP",
+    "NRF1"
+   ],
+   "info": "BANP degradation at the endogenous Npm1 promoter reproduced this: reduced dominant TSS and increased upstream initiation near the NRF1 site.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - TFs license TATA box",
+   "q": "Is there a distance constraint on TATA box usage?",
+   "a": "Yes. Placing the TATA box at increasing distances downstream of the BANP motif (20 bp steps) showed that efficient usage requires the TATA box to lie within the BANP-created nucleosome-free region; more distal positions were nucleosome-occupied and failed to support focused initiation.",
+   "kw": [
+    "nucleosome-free region"
+   ],
+   "info": "Genome-wide, many TATA-box promoters were bound by chromatin-opening TFs immediately upstream of the TATA box, and their degradation caused downregulation and TSS shifts.",
+   "concl": "Chromatin-opening TFs unmask the TATA box from nucleosome occlusion and license its usage in their vicinity."
+  },
+  {
+   "type": "qa",
+   "section": "Results - enhancer RNA initiation",
+   "q": "How many transcribed candidate enhancers were detected, and how do they compare to promoters?",
+   "a": "2,640 candidate transcribed enhancers; relative to promoter TSSs they showed lower expression and reduced accessibility, and only 17% of active enhancers overlapped CGIs.",
+   "kw": [
+    "eRNA",
+    "enhancer"
+   ],
+   "info": "eRNAs are short non-coding transcripts of about 300 nt, often bidirectional, despite their short half-life detectable by NET-CAGE.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - enhancer RNA initiation",
+   "q": "Is de novo binding of a chromatin-opening TF sufficient to start transcription at distal sites?",
+   "a": "Yes. Using NRF1's methylation sensitivity, global DNA demethylation with a DNMT1 inhibitor let NRF1 bind new distal sites, and TSS signal increased in proportion to the gain in NRF1 binding at 2,201 distal regions lacking prior enhancer activity.",
+   "kw": [
+    "NRF1",
+    "DNMT1 inhibitor"
+   ],
+   "info": "Treatment was 500 nM GSK-3484862 for 72 hours.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - enhancer RNA initiation",
+   "q": "What did the mScarlet3 reporter experiment show?",
+   "a": "Inserting a promoterless mScarlet3 coding sequence next to a distal GABPA-bound site produced robust fluorescent protein, and expression was strongly GABPA-dependent at both protein and RNA level.",
+   "kw": [
+    "mScarlet3",
+    "GABPA"
+   ],
+   "info": "Pre-existing protein was photobleached 1 h after dTAG addition and newly made mScarlet3 quantified 12 h after degradation.",
+   "concl": "TF-dependent distal initiation can confer functional promoter activity if a coding sequence is placed nearby."
+  },
+  {
+   "type": "qa",
+   "section": "Methods - cell lines",
+   "q": "What degron system and cell line were used?",
+   "a": "The dTAG system with an FKBP12(F36V) degron plus V5 or 3x FLAG epitope tag knocked in by CRISPR-Cas9 (Alt-R, IDT) into mESCs (HA36 line); degradation used 500 nM dTAG13.",
+   "kw": [
+    "FKBP12(F36V)",
+    "mESC"
+   ],
+   "info": "Degron tags were C-terminal except for ATF1 (N-terminal). For SP1 and ATF1 only one allele was tagged and the other deleted; both deleted alleles appear nonfunctional. BANP degron cells came from an earlier study.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - genomics assays",
+   "q": "Which genomics assays were performed and with how many replicates?",
+   "a": "ChIP-seq, ATAC-seq, total RNA-seq and NET-CAGE, each in two independent replicates per condition, all sequenced on Illumina NovaSeq 2x56 bp paired-end.",
+   "kw": [],
+   "info": "Single-molecule footprinting was done in two to four replicates and sequenced on MiSeq (600 bp paired-end).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - single-molecule footprinting",
+   "q": "How does the SMF readout work here?",
+   "a": "Nuclei are treated with the GpC methyltransferase M.CviPI, DNA is bisulfite-converted and amplicons sequenced; GpC methylation reports accessibility and is plotted as 100 minus methylation percent.",
+   "kw": [
+    "SMF",
+    "M.CviPI"
+   ],
+   "info": "To separate endogenous CpG from exogenous GpC methylation at GCG sites, only GCGs with <20% CpG methylation in untreated samples were kept; Cs with coverage <10 were excluded.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - CNN",
+   "q": "What was the CNN architecture and training setup?",
+   "a": "Four 1D convolutional layers (512, 512, 512, 256 filters; kernels 12, 3, 5, 3) with ReLU and max-pooling (pool size 2), then two dense layers (512 and 256 units, dropout 0.4) and a linear output predicting DHS values.",
+   "kw": [
+    "Basset",
+    "DeepSTARR"
+   ],
+   "info": "Design based on Basset and adapted with DeepSTARR hyperparameters; Keras via kerasR v2.2.5.0 with TensorFlow v2.0.0, Adam optimizer, MSE loss, batch size 64, early stopping with patience 15. Input was 150 bp non-overlapping CGI windows, one-hot encoded, both strands. Chromosome 19 was held out for testing, chromosome 18 for hyperparameter tuning.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - CNN",
+   "q": "How was the trained model interpreted?",
+   "a": "shap.DeepExplainer (a DeepLIFT implementation) gave nucleotide-level contribution scores, with 100 dinucleotide-shuffled versions per window as background, then TF-MoDISco Lite clustered the patterns.",
+   "kw": [
+    "DeepLIFT",
+    "TF-MoDISco"
+   ],
+   "info": "TF-MoDISco used sliding window 15 bp, flanks 5 bp, seqlet FDR cutoff 0.15; only metaclusters with more than 300 seqlets and significant similarity to a HOCOMOCO motif (q < 0.01) were kept.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - computational",
+   "q": "Which main tools and versions handled the sequencing data?",
+   "a": "QuasR v1.48.1 (with Bowtie) for ChIP-seq and ATAC-seq alignment to mm10, HISAT2 via QuasR for RNA-seq, STAR v2.7.9 plus CAGEr v2.14.0 for NET-CAGE, MACS2 v2.2.7 for peaks, HOMER for de novo motifs and edgeR v4.2.0 for fold changes.",
+   "kw": [
+    "QuasR",
+    "CAGEr",
+    "MACS2"
+   ],
+   "info": "Other tools: cutadapt v1.18 (ATAC trimming), Trimmomatic 0.32 (SMF), monaLisa v1.14.1, ChIPseeker, ComplexHeatmap, IGV v2.16.0, deepTools bamCoverage.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - computational",
+   "q": "How were TSSs and promoters defined from NET-CAGE?",
+   "a": "CAGEr distclu (maxDist = 100, keepSingletonsAbove = 5) gave TSS clusters, aggregated into 30,869 consensus clusters (30,785 after blacklist filtering); promoters with mean tpm > 5 gave 12,631 non-redundant active promoters.",
+   "kw": [
+    "CAGEr"
+   ],
+   "info": "Distal TSSs at least 1,000 bp from any gene TSS gave 11,137 regions; those with enhancer chromatin signatures (ChromHMM E4/E8 plus H3K27ac) and tpm > 5 gave the 2,640 candidate enhancers.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - computational",
+   "q": "How were TSS shifts called?",
+   "a": "With the CAGEr scoreShift function comparing cumulative TSS signal distributions between control and dTAG, using thresholds shifting score >= 0.2 and Kolmogorov-Smirnov adjusted P <= 0.01.",
+   "kw": [
+    "scoreShift"
+   ],
+   "info": "Only promoters whose dominant TSS position actually moved were used for shift-magnitude heatmaps. The most proximal TF was defined as the nearest bound chromatin-opening TF motif within -800 to 0 bp of the NET-CAGE TSS.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What is the main model the authors propose?",
+   "a": "At individual promoters transcription is dominated by a single chromatin-opening TF positioned closest to the dominant TSS, which evicts nucleosomes and specifies the initiation site; removing it shifts initiation to an adjacent chromatin-opening TF.",
+   "kw": [],
+   "info": "TF contributions are shaped by motif position relative to other TFs, arguing against a purely additive model and for a hierarchical architecture.",
+   "concl": "CGI transcription is tightly regulated by a defined set of TFs that continuously open chromatin, not inherently permissive."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What limitation do the authors state about TF interactions?",
+   "a": "Their findings do not exclude higher-order TF dependencies, which would require direct testing such as combinatorial degradation of multiple TFs.",
+   "kw": [],
+   "info": "The Rps21 result (GABPA ablation nearly abolishes transcription and accessibility, MYC ablation only partially reduces transcription) suggests MYC-mediated activation depends on chromatin-opening TFs being present.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What role does the TATA box play in this model?",
+   "a": "It is an auxiliary element that reinforces robust and precise TSS usage, while chromatin-opening TFs can by themselves be sufficient to define transcription initiation.",
+   "kw": [
+    "TATA box"
+   ],
+   "info": "The authors speculate that initiation, including pre-initiation complex loading, mainly requires open chromatin plus cofactors recruited by activating TFs, and that TF-mediated opening may also guide use of Inr and DPE elements.",
+   "concl": "Mammalian promoters have a minimalist architecture."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What evolutionary implication do the authors draw?",
+   "a": "Because promoters may need only binding sites for chromatin-opening TFs, CGI promoters could retain robust activity despite high mutation rate and rapid sequence evolution, and new initiation sites could emerge from small sequence changes.",
+   "kw": [
+    "evolvability"
+   ],
+   "info": "",
+   "concl": "The modular sequence grammar may support regulatory plasticity and rapid evolvability of cis-regulatory landscapes."
+  },
+  {
+   "type": "note",
+   "section": "Results - modular control of initiation",
+   "text": "About one-third of TF-bound CGI promoters showed no transcriptional response to any of the twelve degradations. Are these driven by TFs outside the tested set, or buffered by TSS shifts that the RNA-seq cannot resolve?"
+  },
+  {
+   "type": "note",
+   "section": "Discussion",
+   "text": "Worth testing in fish: do zebrafish or Astyanax CGI-like promoters show the same most-proximal-TF rule, and could TSS shifts buffer the effect of cave-derived noncoding variants near chromatin-opening TF motifs?"
+  },
+  {
+   "type": "note",
+   "section": "Methods - cell lines",
+   "text": "The NRF1 result is caveated because the degron tag itself reduced accessibility at NRF1 sites before degradation; keep this in mind before citing NRF1 effect sizes from this paper."
+  }
+ ]
+}

@@ -1,0 +1,417 @@
+{
+ "id": "Parry_2010",
+ "title": "The TCT motif, a key component of an RNA polymerase II transcription system for the translational machinery",
+ "link": "https://doi.org/10.1101/gad.1951110",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/regulatiory_genomics/Parry_2010_GenesDev_TCT_motif.pdf",
+ "added": "2026-12-06",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is the TCT motif?",
+   "a": "A core promoter element, also called the polypyrimidine initiator, that spans the transcription start site of nearly all ribosomal protein (RP) genes in Drosophila and mammals. Transcription of RP gene promoters requires it.",
+   "kw": [
+    "TCT motif",
+    "polypyrimidine initiator",
+    "ribosomal protein genes"
+   ],
+   "info": "The name comes from the pyrimidines around the C+1 start site.",
+   "concl": "The TCT motif is a new transcriptional element that is distinct from the Inr."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "How does the TCT motif relate to the Inr?",
+   "a": "The TCT motif looks like the Inr (initiator), but TFIID does not recognise it and it cannot replace an Inr. A single T-to-A substitution turns it into a working Inr.",
+   "kw": [
+    "Inr",
+    "TFIID"
+   ],
+   "info": "",
+   "concl": "There is a specialised TCT-based transcription system for making ribosomal proteins."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is the core promoter?",
+   "a": "The stretch of DNA that directs the start of transcription. In focused (narrow peak) promoters it usually spans about -40 to +40 relative to the +1 start site.",
+   "kw": [
+    "core promoter",
+    "focused promoter"
+   ],
+   "info": "Focused promoters start transcription at one site or in a narrow cluster of sites.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which core promoter elements were already known?",
+   "a": "The TATA box, BRE, Inr (initiator), MTE and DPE. Core promoters are modular, and none of these elements is universal.",
+   "kw": [
+    "TATA box",
+    "DPE",
+    "MTE"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why does it matter which elements a core promoter contains?",
+   "a": "Different element combinations give different transcriptional properties. For example, the activator Caudal prefers DPE-containing promoters over TATA-containing ones, and BREu together with TATA weakens Caudal activation even more.",
+   "kw": [
+    "Caudal",
+    "BREu"
+   ],
+   "info": "The basal factors that transcribe TATA-dependent promoters cannot transcribe DPE-dependent ones. TBP, NC2 and Mot1 act differently on TATA-dependent and DPE-dependent promoters. The factors used at TATA can also change when cells differentiate.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What gap did the authors want to fill?",
+   "a": "Many core promoters seem to lack the well-characterised motifs. The authors wanted to find new core promoter elements, and this led them to the conserved sequence at the start sites of Drosophila RP genes.",
+   "kw": [],
+   "info": "Earlier work had found this sequence in mammalian RP promoters and called it the polypyrimidine initiator.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How is the TCT motif different from the 5'-TOP?",
+   "a": "The TCT motif spans -2 to +6 relative to +1. It overlaps with the DNA encoding the 5'-TOP but works separately from it. The 5'-TOP is a polypyrimidine stretch at the 5' end of RP mRNAs that regulates translation.",
+   "kw": [
+    "5'-TOP"
+   ],
+   "info": "The 5'-TOP is an oligopyrimidine sequence of about 5 to 15 nt.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - RP gene core promoters and the TCT motif",
+   "q": "How did they search for new core promoter elements?",
+   "a": "They screened Drosophila melanogaster core promoter sequences, using known start sites, for promoters that seemed to lack BRE, TATA, Inr, MTE and DPE. They then tested 50 candidates by in vitro transcription of -50 to +50 constructs.",
+   "kw": [
+    "in vitro transcription"
+   ],
+   "info": "Start sites came from Ohler et al. 2002 and Machibase (Ahsan et al. 2009).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - RP gene core promoters and the TCT motif",
+   "q": "Which RP promoters were active in the screen, and how did they show RNA polymerase II transcribes them?",
+   "a": "The RpLP1 and RpS15 core promoters were active. Transcription was sensitive to 4 ug/mL alpha-amanitin, which points to RNA polymerase II.",
+   "kw": [
+    "alpha-amanitin",
+    "RpLP1",
+    "RpS15"
+   ],
+   "info": "With alpha-amanitin, relative activity fell to 1 for RpLP1 and 2 for RpS15 (wild type set to 100). Transcripts were detected by primer extension.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - RP gene core promoters and the TCT motif",
+   "q": "What was already known about the polypyrimidine initiator in mammals?",
+   "a": "Its consensus in mammalian RP promoters is YYC+1TYTTYYY. Mutations in the mouse rpS16 promoter moved the start site and raised or lowered transcription efficiency.",
+   "kw": [
+    "rpS16"
+   ],
+   "info": "Those studies did not show whether it was a subclass of the canonical Inr or a separate element.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - RP gene core promoters and the TCT motif",
+   "q": "Which Drosophila RP genes did they analyse, and what consensus did they find?",
+   "a": "They used 52 Drosophila RP genes whose high-confidence start sites matched in two datasets. Aligning these on C+1 gave the consensus YYC+1TTTYY, which looks like a stricter subset of the mammalian polypyrimidine initiator.",
+   "kw": [
+    "sequence logo"
+   ],
+   "info": "Start-site datasets: Ahsan et al. 2009 and Ni et al. 2010. RP genes came from the RPG database (Nakao et al. 2004). The sequence logo was made with WebLogo (Crooks et al. 2004).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - RP gene core promoters and the TCT motif",
+   "q": "Which positions are invariant in Drosophila RP promoters?",
+   "a": "C+1, T+2 and T+4 are the same in all 52 Drosophila RP gene promoters.",
+   "kw": [],
+   "info": "The TCT motif also seems present at the predicted start sites of most other RP genes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - RP gene core promoters and the TCT motif",
+   "q": "Do any Drosophila RP genes lack a TCT motif?",
+   "a": "Possibly sta and sop. Their start sites are surrounded by CCATTT, which resembles the Inr consensus TCA+1KTY, especially at the key CA. These two may use an Inr instead of a TCT.",
+   "kw": [
+    "sta",
+    "sop"
+   ],
+   "info": "This is the authors' inference from sequence alone. They did not test it.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - RP gene core promoters and the TCT motif",
+   "q": "Is the TCT motif found in human RP genes?",
+   "a": "Yes. The human consensus is YC+1TYTYY, and 48 of 50 human RP genes match it at 6 or 7 of 7 positions, either exactly at the predicted +1 or after shifting the start site by 1 or 2 nt.",
+   "kw": [
+    "human",
+    "conservation"
+   ],
+   "info": "",
+   "concl": "TCT function seems conserved from Drosophila to humans."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - RP gene core promoters and the TCT motif",
+   "q": "Is the TCT motif found in genes that do not encode RPs?",
+   "a": "Yes. A Machibase screen of well-represented start sites found TCT at genes for translation initiation and elongation factors (Ef2b, eIF-5A, Int6/eIF3-S6, eIF3-S8), a tRNA synthetase (Aats-tyr) and a polyA-binding protein (pAbp).",
+   "kw": [
+    "Machibase",
+    "translation factors"
+   ],
+   "info": "Screen criteria: start sites with more than 400 tags, a match of 7 or 8 out of 8 to the TCT consensus, and C at +1.",
+   "concl": "The link between the TCT motif and translation goes beyond RPs."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - TCT sequences are required for transcription",
+   "q": "How did they test whether TCT sequences are needed for transcription?",
+   "a": "They scanned triple-nucleotide substitutions from -4 to +11 across three RP promoters (RpLP1, RpS15, RpS12), replacing each triplet with GGG.",
+   "kw": [
+    "scanning mutagenesis",
+    "RpS12"
+   ],
+   "info": "They avoided adenines so they would not accidentally create an Inr, which needs A+1. Because +6 to +8 is naturally CGG (RpLP1) and CGT (RpS15), they also made TTT versions at +6+7+8.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - TCT sequences are required for transcription",
+   "q": "Which mutations hurt transcription most?",
+   "a": "Mutating +3 to +5 caused the biggest loss (RpLP1 4%, RpS15 1% of wild type). Mutating -1 to +2 caused a 3- to 11-fold drop (RpLP1 20%, RpS15 9%).",
+   "kw": [],
+   "info": "Other RpLP1 values: -4-3-2 68, +6+7+8 GGG 96, TTT 84, +9+10+11 40. Other RpS15 values: 99, 41, 64, 24. The drop for -1+2 was smaller than expected, perhaps because the remaining flanking nucleotides still contribute.",
+   "concl": "The central 6 nt of the TCT motif (YCTTTY) matter most for transcription."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - TCT sequences are required for transcription",
+   "q": "Does the +9 to +11 region matter?",
+   "a": "Not consistently. Mutating it lowered transcription moderately in RpLP1 and RpS15 but not in RpS12.",
+   "kw": [],
+   "info": "The RpS12 data are in Supplemental Fig. S1.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - TFIID does not bind the TCT promoter",
+   "q": "Why might the TCT motif have been an Inr variant?",
+   "a": "Its core, YCTTTY, closely resembles the Inr consensus (TCAKTY in Drosophila, YYANWYY in humans).",
+   "kw": [
+    "Inr consensus"
+   ],
+   "info": "Inr transcription usually starts at A+1 and TCT transcription at C+1. However, initiation at the C of an Inr (TC+1AKTY) has also been seen.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - TFIID does not bind the TCT promoter",
+   "q": "How did they test whether TFIID binds the TCT motif?",
+   "a": "With DNase I footprinting of purified TFIID on wild-type RpLP1 and a +3+4+5 GGG mutant. The TATA-dependent hbP2 and DPE-dependent E74B core promoters were positive controls.",
+   "kw": [
+    "DNase I footprinting",
+    "TFIID",
+    "hbP2"
+   ],
+   "info": "RpLP1, hbP2 and E74B have similar transcriptional activity in vitro, so the comparison is fair.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - TFIID does not bind the TCT promoter",
+   "q": "What did the TFIID footprinting show?",
+   "a": "Purified TFIID bound the wild-type RpLP1 core promoter little or not at all, while hbP2 and E74B showed clear protection and hypersensitivity. There was only a faint hypersensitive site at about +3 in wild-type RpLP1.",
+   "kw": [],
+   "info": "",
+   "concl": "The TCT motif is not a functionally related variant of the Inr."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Single nucleotide decides TCT vs Inr",
+   "q": "Can the TCT motif replace the Inr in a TATA-dependent promoter?",
+   "a": "No. Replacing the AdML Inr and its flanks (CTCACTCT) with the RpLP1 TCT (CTCTTTCC) cut activity about 10-fold, to 9% of wild type. This is similar to the mInr mutant (GTGACA) at 11%.",
+   "kw": [
+    "AdML",
+    "TATA-dependent"
+   ],
+   "info": "AdML is the adenovirus major late core promoter.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Single nucleotide decides TCT vs Inr",
+   "q": "What did the single T-to-A substitution do in AdML?",
+   "a": "Changing TCT to TCA (CTCATTCC, whose central 6 nt TCATTC match the Inr consensus) restored activity to 130% of wild-type AdML.",
+   "kw": [
+    "T-to-A substitution",
+    "A+1"
+   ],
+   "info": "The key difference between the two motifs is the A+1 of the Inr.",
+   "concl": "A single nucleotide decides whether the sequence works as a TCT motif or as an Inr."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Single nucleotide decides TCT vs Inr",
+   "q": "Can the TCT motif replace the Inr in DPE-dependent promoters?",
+   "a": "No. In E74B, TCT in place of the Inr gave about a 25-fold drop (4% of wild type), similar to mInr (2%). The TCA version restored activity to 55%.",
+   "kw": [
+    "E74B",
+    "DPE-dependent",
+    "Antp P2"
+   ],
+   "info": "The Antennapedia P2 promoter gave essentially the same results (Supplemental Fig. S3).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Single nucleotide decides TCT vs Inr",
+   "q": "What happens when TCT is changed to TCA inside RP promoters?",
+   "a": "The start site moves downstream and activity rises about twofold (RpLP1 230%, RpS15 180% of wild type).",
+   "kw": [
+    "start site shift"
+   ],
+   "info": "A C-to-A change (TCC to TCA) in the mouse rpS16 promoter caused a similar downstream shift.",
+   "concl": "The T-to-A change seems to switch RP promoters from a TCT-based system to an Inr-based one."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Single nucleotide decides TCT vs Inr",
+   "q": "What did TFIID footprinting show for the swapped promoters?",
+   "a": "TFIID bound the Inr-containing AdML and E74B promoters. Putting TCT in place of the Inr almost abolished binding, even with a TATA box or DPE present. Changing TCT to TCA restored binding and increased TFIID binding to RpLP1.",
+   "kw": [
+    "TFIID binding"
+   ],
+   "info": "Reactions had 0, 30, 60, 90 and 0 ng TFIID for AdML/E74B, and 0, 15, 30, 45 and 0 ng for RpLP1.",
+   "concl": "The TCT-to-TCA change turns a sequence TFIID does not bind into an Inr that TFIID recognises."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - TCT-based RNA polymerase II system",
+   "q": "What do the authors propose overall?",
+   "a": "A TCT-based RNA polymerase II transcription system for RP genes and other translation-related genes that is separate from the widely used Inr-based system.",
+   "kw": [
+    "TCT-based system"
+   ],
+   "info": "Unlike the Inr, the TCT motif is not a TFIID recognition site and does not drive transcription together with TATA or DPE.",
+   "concl": "The TCT motif is a core promoter element that is functionally distinct from the Inr."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - TCT-based RNA polymerase II system",
+   "q": "Why do the same RP gene 5' sequences have a dual function?",
+   "a": "The polypyrimidine sequences at the 5' end of RP genes serve two roles: the TCT motif for transcription and the 5'-TOP for translational regulation of the mRNA.",
+   "kw": [
+    "5'-TOP"
+   ],
+   "info": "The TCT motif overlaps with the 5'-TOP DNA and extends upstream of it.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - TCT-based RNA polymerase II system",
+   "q": "How common is the TCT motif, and in which organisms?",
+   "a": "It appears to be in RP gene promoters from Drosophila to humans but not in Saccharomyces cerevisiae, so it may be used mainly in metazoans. In Drosophila it is in perhaps about 120 core promoters, which makes it a rare motif.",
+   "kw": [
+    "metazoans",
+    "yeast"
+   ],
+   "info": "The yeast absence and the count of about 120 are stated without detailed supporting data in the main text.",
+   "concl": "There may be other rare but important core promoter elements still to find."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - TCT-based RNA polymerase II system",
+   "q": "What other example shows a core promoter element controlling a gene network?",
+   "a": "The DPE, which many Drosophila homeotic genes use. Caudal is a DPE-specific activator.",
+   "kw": [
+    "DPE",
+    "homeotic genes",
+    "Caudal"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - TCT-based RNA polymerase II system",
+   "q": "How does the TCT system fit into protein synthesis more broadly?",
+   "a": "It complements the specialised RNA polymerase I and III systems that make rRNAs and tRNAs. Cells need high RP expression and must coordinate the relative amounts of each RP.",
+   "kw": [
+    "Pol I",
+    "Pol III"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - In vitro transcription",
+   "q": "How were the promoter constructs built?",
+   "a": "Double-stranded oligonucleotides covering -50 to +50 (relative to C+1 of the TCT or A+1 of the Inr) were inserted into the PstI and XbaI sites of pUC119. The exception was AdML, which covered -33 to +10.",
+   "kw": [
+    "pUC119"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - In vitro transcription",
+   "q": "How was in vitro transcription done and measured?",
+   "a": "They used 250 ng supercoiled template with Drosophila high-salt nuclear extracts, then primer extension with the M13 reverse-sequencing primer and quantification on a Typhoon PhosphorImager.",
+   "kw": [
+    "primer extension",
+    "nuclear extract"
+   ],
+   "info": "Each experiment was done at least twice, usually three or more times.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - DNase I footprinting",
+   "q": "How were TFIID and the footprinting probes prepared?",
+   "a": "Probes were PCR products made with unlabelled M13 universal primer and 5'-32P-labelled M13 reverse primer, then purified on a 5% native polyacrylamide gel. TFIID was purified to near homogeneity from S2 cells with Flag-tagged TBP by DNA affinity and then anti-Flag immunoaffinity chromatography.",
+   "kw": [
+    "Flag-TBP",
+    "S2 cells"
+   ],
+   "info": "Footprinting followed Burke and Kadonaga 1996.",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Results and discussion - TCT-based RNA polymerase II system",
+   "text": "If TFIID does not bind the TCT motif, which factor recognises it? The paper does not identify the TCT-specific basal machinery."
+  },
+  {
+   "type": "note",
+   "section": "Results and discussion - TCT-based RNA polymerase II system",
+   "text": "Check whether RP and translation-factor genes in zebrafish and cavefish have TCT motifs at their CAGE-defined start sites, and whether they form a separate promoter class in TSS data."
+  },
+  {
+   "type": "note",
+   "section": "Results and discussion - RP gene core promoters and the TCT motif",
+   "text": "All the functional tests are in vitro with Drosophila extracts. How much do the TCT motif and the TCT-to-TCA switch matter in vivo?"
+  }
+ ]
+}

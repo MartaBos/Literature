@@ -1,0 +1,418 @@
+{
+ "id": "Haberle_2015",
+ "title": "CAGEr: precise TSS data retrieval and high-resolution promoterome mining for integrative analyses",
+ "link": "https://doi.org/10.1093/nar/gkv054",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/regulatiory_genomics/Haberle_2015_NAR_CAGEr.pdf",
+ "added": "2026-12-06",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is CAGE and what does it give you?",
+   "a": "Cap analysis of gene expression (CAGE) is a high-throughput transcriptome method that gives a single base-pair resolution map of transcription start sites (TSS) and how much each TSS is used.",
+   "kw": [
+    "CAGE",
+    "TSS"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What gap does CAGEr address?",
+   "a": "Published CAGE data are underused in promoter analysis because there were no tools to handle them efficiently and integrate them with other genome data. CAGEr is an R package that combines CAGE processing, promoterome mining and new methods for differential TSS usage in one toolbox.",
+   "kw": [
+    "CAGEr",
+    "Bioconductor"
+   ],
+   "info": "It also gives access from within R to TSS collections from most published CAGE datasets and to the FANTOM5 resource.",
+   "concl": "CAGEr is the first comprehensive CAGE toolbox on a common analysis platform (R/Bioconductor)."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is an RNAPII promoter and how did CAGE change the view of a TSS?",
+   "a": "RNAPII promoters are discrete loci where the machinery that starts transcription binds and is positioned, initiating at individual nucleotides (TSSs). Oligo-capping and genome-wide CAGE showed that transcription can start at multiple closely spaced TSSs within one promoter, which challenges the idea of one precisely defined TSS per gene.",
+   "kw": [
+    "RNAPII",
+    "promoter"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How does CAGE work in principle?",
+   "a": "CAGE captures the 5' end of transcribed, capped mRNAs. Short fragments from the very 5' end (CAGE tags) are sequenced and mapped to the genome to infer exact TSS positions, and the number of tags per TSS measures how often that TSS is used.",
+   "kw": [
+    "CAGE tags"
+   ],
+   "info": "So CAGE gives two kinds of information: a genome-wide single-bp TSS map and the relative transcript levels from each TSS.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What has CAGE been used for so far?",
+   "a": "Studying promoter architecture, 5' end-centred expression profiling, finding distinct promoter classes by TSS distribution, identifying key TFs at promoters, reconstructing regulatory networks of differentiation and cell identity, and building an atlas of active enhancers across the human body.",
+   "kw": [
+    "promoter architecture",
+    "enhancer atlas"
+   ],
+   "info": "The promoter classes differ in sequence features, associated gene function and mode of regulation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What processing methods existed for CAGE before CAGEr?",
+   "a": "Removal of the protocol-specific G nucleotide addition bias, TSS calling, clustering either by fixed distance between TSSs or by density of initiation events, normalization and noise modelling, measures of promoter width and shape, and analysis of differential TSS usage within promoters.",
+   "kw": [],
+   "info": "Some programs (for example CAGExploreR, RECLU) addressed specific questions, but none combined a full workflow with easy access to CAGE TSS collections.",
+   "concl": "Because of this, CAGE data were used less than they deserve, and less precise annotation was used instead."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is a 'shifting' promoter?",
+   "a": "A new concept for variability in which TSSs are chosen within the same promoter in different contexts. The TSS usage moves to a different position within the promoter between samples.",
+   "kw": [
+    "promoter shifting"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - The CAGEr package",
+   "q": "Where is CAGEr distributed, and what does the workflow start from?",
+   "a": "CAGEr is an R package in Bioconductor, with source also at promshift.genereg.net. It starts from sequenced and mapped CAGE tags (quality filtering, G-bias removal) or from already called single-bp TSSs supplied by the user or taken from public resources.",
+   "kw": [
+    "R",
+    "Bioconductor"
+   ],
+   "info": "A detailed user guide (vignette) with example code comes with the package and is given in Supplementary Methods.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Mouse testis data",
+   "q": "Which samples were used to demonstrate CAGEr?",
+   "a": "A previously unanalysed FANTOM5 time course of eight mouse testis CAGE samples: embryonic days 13, 15 and 17, neonate days 0, 10, 20 and 30, and adult.",
+   "kw": [
+    "mouse testis",
+    "FANTOM5"
+   ],
+   "info": "Input was tab-separated files of CAGE TSSs with tag counts mapped to mm9, downloaded from the FANTOM5 web resource.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Mouse testis data",
+   "q": "Which other datasets were used to characterise the promoters?",
+   "a": "BioCap data for non-methylated regions in mouse testis (GEO GSM1064678), CpG island coordinates for mm9 from UCSC, the JASPAR TATA-box PWM, and RefSeq mm9 annotation from UCSC.",
+   "kw": [
+    "BioCap",
+    "JASPAR",
+    "TATA-box"
+   ],
+   "info": "The TATA-box was scored from -35 to -22 bp upstream of the dominant TSS. Each RefSeq gene was linked to the closest CAGE TSS cluster within -1000 to +500 bp of the annotated TSS.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - R data packages",
+   "q": "Which CAGE data packages did they build?",
+   "a": "FANTOM3and4CAGE (Bioconductor; human and mouse tissues and time courses), ENCODEprojectCAGE (human cell lines plus the modENCODE Drosophila embryo set), and ZebrafishDevelopmentalCAGE (12 zebrafish developmental stages).",
+   "kw": [
+    "FANTOM3and4CAGE",
+    "ENCODEprojectCAGE",
+    "ZebrafishDevelopmentalCAGE"
+   ],
+   "info": "ENCODE only provided raw mapped tags, coverage and peaks, which do not use single-bp TSS resolution. The authors reprocessed the tags with CAGEr, removed the G bias and derived single-bp TSSs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - CAGEr workflow overview",
+   "q": "What input formats does CAGEr accept?",
+   "a": "Three: (i) BAM files of CAGE tags mapped to a reference genome, (ii) tab-separated tables of TSS positions with tag counts per sample, and (iii) direct import of public data from FANTOM5 or the accompanying R data packages.",
+   "kw": [
+    "BAM",
+    "CTSS"
+   ],
+   "info": "CTSS stands for CAGE-detected TSS. TC stands for tag/TSS cluster.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - CAGEr workflow overview",
+   "q": "What is the G nucleotide addition bias and how does CAGEr correct it?",
+   "a": "During cDNA preparation, reverse transcriptase often adds an extra G to the 5' end of the tag without a template, and this can only be corrected after mapping. CAGEr either removes the first nucleotide when it is a G that does not match the genome, or applies a systematic probability-based correction algorithm.",
+   "kw": [
+    "G addition bias",
+    "reverse transcriptase"
+   ],
+   "info": "After correction, precise TSSs and tag counts are called. They can be exported as strand-specific single-nucleotide tracks for genome browsers and compared between samples with correlation plots.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Tag count normalization",
+   "q": "Which normalization methods does CAGEr support?",
+   "a": "Simple tags per million (tpm), and power-law normalization that transforms tag counts in all samples to match a common reference power-law distribution. It can also skip normalization, so raw counts can be used later at promoter level with DESeq or edgeR.",
+   "kw": [
+    "tpm",
+    "power-law",
+    "DESeq"
+   ],
+   "info": "Power-law normalization is based on the observation that the reverse cumulative distribution of tags per TSS follows a power law very closely.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Tag count normalization",
+   "q": "How are the power-law normalization parameters chosen?",
+   "a": "A power law is fitted to each sample's reverse cumulative within a chosen tag-count range. The reference slope alpha is the median of the sample slopes, and T is the power of 10 closest to the median sequencing depth (typically 1 million).",
+   "kw": [
+    "reverse cumulative",
+    "alpha"
+   ],
+   "info": "For the testis samples the fitted slopes ranged from 1.16 (E15, E17) to 1.50 (N20), giving a reference alpha = 1.27 and T = 1e+06.",
+   "concl": "After normalization all eight samples follow the same reference distribution over several orders of magnitude."
+  },
+  {
+   "type": "qa",
+   "section": "Results - TSS clustering and promoterome construction",
+   "q": "How were tag clusters first defined, and what is wrong with that approach?",
+   "a": "TCs were first defined by grouping overlapping CAGE tags, which clusters TSSs less than one tag length apart. This distance-based method sets an arbitrary cut-off and may not reflect how the data actually cluster.",
+   "kw": [
+    "distclu",
+    "tag cluster"
+   ],
+   "info": "Combined with multiple-level clustering, it was still useful for roughly reconstructing gene promoters.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - TSS clustering and promoterome construction",
+   "q": "What clustering methods does CAGEr offer?",
+   "a": "distclu (distance between neighbouring TSSs; semi data-driven; non-overlapping clusters), paraclu (density of initiation events; data-driven; overlapping, nested clusters that can be merged), and custom (user-defined genomic windows, for example around annotated TSSs).",
+   "kw": [
+    "distclu",
+    "paraclu"
+   ],
+   "info": "Paraclu finds segments that maximize initiation events per nucleotide across all density values, which captures the hierarchical organization of initiation. Each cluster reports the dominant (most used) TSS, the signal at that TSS and the total cluster signal.",
+   "concl": "The clusters form a context-specific promoterome that is a more precise alternative to annotation."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Promoter width",
+   "q": "What are sharp and broad promoters?",
+   "a": "Sharp (peaked, focused) promoters start most transcription at one clearly dominant TSS. Broad (dispersed) promoters have several commonly used TSSs spread over a wider region.",
+   "kw": [
+    "sharp promoter",
+    "broad promoter"
+   ],
+   "info": "This distinction is conserved across Metazoa and correlates with sequence, chromatin and gene function. Wide use of sharp promoters may mean that transcription is directed by a factor bound at a fixed distance from the TSS, which constrains where RNAPII is positioned.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Promoter width",
+   "q": "What is interquantile width?",
+   "a": "The distance between the positions of two quantiles (qlow and qup) of the cumulative CAGE signal along the cluster, for example the 10th and 90th percentiles. Only the central part containing (qup - qlow) x 100% of tags counts, which makes width robust to expression level.",
+   "kw": [
+    "interquantile width"
+   ],
+   "info": "CAGEr exports interquantile width as transcript-like browser tracks.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Promoter width",
+   "q": "Why not just use the full cluster width?",
+   "a": "In adult mouse testis, full width depended strongly on expression level and sequencing depth. Highly expressed promoters did not show the expected bimodal distribution and looked mostly broad. Interquantile width showed that many of them are actually sharp.",
+   "kw": [
+    "sequencing depth"
+   ],
+   "info": "Promoters were split by expression into 5-50, 50-500 and 500 or more tpm.",
+   "concl": "Interquantile width accounts for local noise and puts promoters with different expression levels on the same scale, which makes sharp and broad promoters easier to separate."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Promoter width",
+   "q": "How do sharp and broad promoters differ in sequence and methylation features?",
+   "a": "Sharp promoters had much higher TATA-box matches (two-tailed Wilcoxon P < 2.2 x 10^-16). Broad promoters overlapped CpG islands and non-methylated islands more often.",
+   "kw": [
+    "TATA-box",
+    "CpG island",
+    "NMI"
+   ],
+   "info": "From Figure 3d, roughly 45% of sharp vs 68% of broad promoters overlap CGIs, and roughly 62% vs 82% overlap NMIs. These are read from the bar plot; the text gives no exact numbers.",
+   "concl": "The width distribution in a sample hints at the main mode of regulation in that context."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Expression profiling",
+   "q": "How is expression profiling done at the promoter level?",
+   "a": "TSS clusters from individual samples are combined into one set of consensus clusters. Promoters are then grouped into expression classes with k-means or self-organizing maps (SOM) and shown as beanplots.",
+   "kw": [
+    "consensus clusters",
+    "SOM",
+    "k-means"
+   ],
+   "info": "Consensus clusters give more robust promoter boundaries and capture all initiation linked to one gene. In a SOM, neighbouring clusters are more similar than distant ones.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Expression profiling",
+   "q": "What did the SOM on the testis time course show?",
+   "a": "A 2 x 4 SOM clearly separated promoters specific to adult testis from promoters active only in earlier stages. Clusters were enriched for different GO terms, for example spermatogenesis, fertilization and sperm motility in the adult-specific clusters.",
+   "kw": [
+    "GO enrichment",
+    "spermatogenesis"
+   ],
+   "info": "Cluster sizes ranged from 337 (1_1) to 6419 (1_3) promoters. Early-stage clusters were enriched for development, signalling, cell adhesion and migration.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Expression profiling",
+   "q": "Do individual TSSs follow the expression of their promoter?",
+   "a": "Not always. Clustering at the level of single TSSs gave similar profiles overall, but TSSs within one promoter can have expression patterns that differ from the whole promoter. This suggests the relative use of TSSs changes over the time course.",
+   "kw": [
+    "TSS-level profiling"
+   ],
+   "info": "Example: the constitutively expressed Rrp1 promoter contains TSSs with distinct expression dynamics.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Differential TSS usage and promoter shifting",
+   "q": "How is the shifting score calculated?",
+   "a": "The cumulative CAGE signals along the same consensus promoter are compared in two samples (or groups). The score is the maximum of (F1 - F2) divided by max(F1), where F1 is the sample with lower signal.",
+   "kw": [
+    "shifting score"
+   ],
+   "info": "It reads as the fraction of initiation in the lower-expressed sample that is shifted upstream or downstream of the region used in the higher-expressed sample. A score of 0.4 means at least 40% of transcription in one sample happens outside the region used in the other.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Differential TSS usage and promoter shifting",
+   "q": "How is the statistical significance of differential TSS usage tested?",
+   "a": "With a Kolmogorov-Smirnov test on the two cumulatives after scaling them to 0-1. The maximum difference D between the empirical distribution functions is the K-S statistic, and it gives a P-value for whether both signals come from the same distribution.",
+   "kw": [
+    "Kolmogorov-Smirnov test"
+   ],
+   "info": "A significant P-value also catches more complex changes than clear shifts, such as partial TSS gain or loss that narrows or broadens a promoter.",
+   "concl": "Combining the shifting score with the K-S P-value separates different types of differential TSS usage."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Differential TSS usage and promoter shifting",
+   "q": "What did the shifting analysis find in mouse testis?",
+   "a": "Extensive promoter shifting, mainly between early embryonic and adult testis, with hundreds of differentially used promoters (K-S, FDR <= 0.01). The switch happened between neonate days 10 and 20.",
+   "kw": [
+    "FDR",
+    "testis development"
+   ],
+   "info": "In the heatmap, up to about 600 promoters differ per pairwise comparison. Example: Klhdc2, E13 vs adult, shifting score 0.75, P < 2.2 x 10^-16.",
+   "concl": "The switch coincides with activation of many spermatogenesis genes, which suggests major changes in the regulatory environment that might drive promoter shifting."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Resources of precise TSS data",
+   "q": "Which TSS resources can be accessed from CAGEr, and how many samples do they have?",
+   "a": "FANTOM5 online (988 human, 395 mouse), FANTOM3 and 4 package (100 human, 83 mouse), ENCODE package (132 human cell lines, 1 fruit fly embryo), and the zebrafish development package (12 stages).",
+   "kw": [
+    "FANTOM5",
+    "ENCODE"
+   ],
+   "info": "FANTOM5 is too large for a data package, so CAGEr queries and retrieves selected samples directly from the FANTOM5 web resource.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Resources of precise TSS data",
+   "q": "How do CAGE TSSs compare with RefSeq-annotated TSSs?",
+   "a": "CAGE TSSs have higher resolution and often differ substantially from annotated TSSs, and they add information on promoter width. Broad promoters had wider non-methylated regions, and non-methylation increased with promoter width.",
+   "kw": [
+    "RefSeq",
+    "annotation"
+   ],
+   "info": "Figure 6a shows the distance from annotated RefSeq TSS to the dominant CAGE TSS in adult testis, mostly within a few hundred bp. The text gives no summary number.",
+   "concl": "The authors recommend using precise, context-specific CAGE TSSs instead of RefSeq and similar annotation wherever possible."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Resources of precise TSS data",
+   "q": "What sequence pattern appears only when you centre on CAGE TSSs?",
+   "a": "A 10 bp periodicity in WW dinucleotides (AA/AT/TA/TT) starting about 50 bp downstream of the dominant TSS in broad promoters. It indicates an intra-nucleosomal positioning signal and is missed when RefSeq TSSs are used.",
+   "kw": [
+    "WW periodicity",
+    "nucleosome positioning"
+   ],
+   "info": "Sharp promoters show a strong WW peak upstream of the TSS, consistent with the TATA-box.",
+   "concl": "Precise TSSs reveal spatial constraints and subtle sequence patterns in promoters."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Is promoter width a fixed property of a locus?",
+   "a": "No. The authors' earlier zebrafish work showed promoter width depends on the regulatory context, with a global change in the architecture of ubiquitously expressed promoters during the maternal-to-zygotic transition.",
+   "kw": [
+    "maternal-to-zygotic transition",
+    "zebrafish"
+   ],
+   "info": "Interquantile width has also been used to show different sequence signatures and nucleosome positioning of sharp vs broad promoters in many human and mouse cell types, and differential use of these promoter types in zebrafish development.",
+   "concl": "Promoter width must be assessed in a context-specific way."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Where did the shifting score approach come from?",
+   "a": "From the authors' earlier study that used it to separate two independent transcription initiation codes overlapping on thousands of core promoters, which give different readouts from the same promoter during the zebrafish maternal-to-zygotic transition.",
+   "kw": [
+    "initiation codes"
+   ],
+   "info": "CAGEr implements that approach and adds a test for statistical significance (K-S).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why do precise TSSs matter for integrative analyses?",
+   "a": "They are needed to study spatial constraints between transcription initiation and sequence motifs or epigenetic marks in core promoters. They are especially important with high-resolution data such as bisulphite sequencing or SNPs.",
+   "kw": [
+    "bisulphite sequencing",
+    "SNP"
+   ],
+   "info": "The authors also mention uses in designing constructs for transgenesis.",
+   "concl": "CAGEr with its data packages makes most public CAGE data accessible and integrable, which can improve the resolution of any TSS-centred analysis."
+  },
+  {
+   "type": "note",
+   "section": "Results - Differential TSS usage and promoter shifting",
+   "text": "Which sequence or chromatin features drive the TSS switch between neonate days 10 and 20 in testis? The paper only suggests that changes in the regulatory environment during spermatogenesis might drive it and does not test this."
+  },
+  {
+   "type": "note",
+   "section": "Results - Promoter width",
+   "text": "The sharp/broad cut-off on interquantile width is shown only as a dashed line in Figure 3b, with no value in the text, and the quantiles are user-chosen. Check the vignette for defaults before applying this to cavefish or zebrafish CAGE data."
+  },
+  {
+   "type": "note",
+   "section": "Discussion",
+   "text": "Could CAGEr shifting analysis be applied to cave vs surface Astyanax tissues to look for context-specific TSS choice in the same promoters?"
+  }
+ ]
+}

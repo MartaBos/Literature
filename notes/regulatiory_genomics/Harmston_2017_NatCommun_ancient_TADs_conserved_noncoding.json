@@ -1,0 +1,527 @@
+{
+ "id": "Harmston_2017",
+ "title": "Topologically associating domains are ancient features that coincide with Metazoan clusters of extreme noncoding conservation",
+ "link": "https://doi.org/10.1038/s41467-017-00524-5",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/regulatiory_genomics/Harmston_2017_NatCommun_ancient_TADs_conserved_noncoding.pdf",
+ "added": "2026-12-06",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What question does this paper address?",
+   "a": "How clusters of conserved noncoding elements (CNEs) around developmental genes, called genomic regulatory blocks (GRBs), relate to the 3D conformation of these loci, in particular to topologically associating domains (TADs).",
+   "kw": [
+    "GRB",
+    "TAD",
+    "CNE"
+   ],
+   "info": "They compared GRBs and TADs in human and Drosophila.",
+   "concl": "Clusters of CNEs strongly coincide with TADs and predict the boundaries of hundreds of TADs in human and Drosophila."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What do the authors conclude about TADs that carry extreme noncoding conservation?",
+   "a": "They have distinct properties compared to TADs without extreme noncoding conservation, and their close match with CNE clusters suggests these TADs are ancient.",
+   "kw": [
+    "GRB-TADs"
+   ],
+   "info": "",
+   "concl": "There is a regulatory architecture conserved over hundreds of millions of years."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What are CNEs and why are they puzzling?",
+   "a": "Conserved noncoding elements are noncoding sequences with extreme conservation over many base pairs, in some cases higher than protein-coding regions. Many act as developmental enhancers, but no known source of selective pressure explains how extremely conserved they are.",
+   "kw": [
+    "CNE",
+    "enhancers"
+   ],
+   "info": "In enhancer assays, CNEs drive reporter expression that matches the expression of nearby developmental regulators. Different CNEs drive expression in different spatiotemporal domains.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is a genomic regulatory block (GRB)?",
+   "a": "A syntenic cluster of CNEs around a key developmental gene, thought to be an ensemble of regulatory elements that regulate that gene.",
+   "kw": [
+    "GRB",
+    "synteny"
+   ],
+   "info": "Synteny is kept because regulatory elements must stay in cis with the gene under long-range regulation. Here, synteny means conserved collinear arrangement of genes and other conserved sequences between two genomes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is the difference between target and bystander genes in a GRB?",
+   "a": "The target gene (or genes, for gene clusters) is under developmental long-range regulation by the CNEs. Bystander genes sit in the same GRB but are not detectably regulated by these elements.",
+   "kw": [
+    "target gene",
+    "bystander gene"
+   ],
+   "info": "Target and bystander genes differ in promoter structure, patterns of epigenetic modification and range of biological functions.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What are TADs and what was known about them before this study?",
+   "a": "TADs are regions of the genome that preferentially self-interact in Hi-C. Regulatory elements and genes interact mostly within the same TAD, so TAD boundaries may restrict enhancer influence.",
+   "kw": [
+    "TAD",
+    "Hi-C"
+   ],
+   "info": "In mammals, TAD boundaries are largely invariant across cell types and between species. TADs match replication domains and Polycomb-repressed domains, and their boundaries coincide with conserved CTCF binding. Human, mouse and Drosophila chromosomes are segmented into TADs along their whole length. In C. elegans, TAD occurrence varies, and plants mostly lack TADs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What are A and B compartments?",
+   "a": "At larger scales, Hi-C shows that TADs are organised into two major compartments: A (open chromatin) and B (closed chromatin), each tending to self-associate in the nucleus.",
+   "kw": [
+    "compartments"
+   ],
+   "info": "TADs can switch compartment depending on the activity of their genes, which led to the idea that TADs are the regulatory units of the genome.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Identification of GRBs",
+   "q": "How did they operationally define CNEs and GRBs?",
+   "a": "A CNE is a noncoding element with high percentage identity over a defined number of base pairs between two species. A GRB is a discrete genomic region with a high density of syntenic CNEs.",
+   "kw": [
+    "CNE density",
+    "Ancora"
+   ],
+   "info": "Putative GRBs can be seen by plotting CNE density in a sliding window, as in the Ancora browser.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Identification of GRBs",
+   "q": "Which species comparisons were used to call human GRBs, and how many were found?",
+   "a": "Human vs chicken (320 Mya): 819 GRBs at 70%/50 bp, 672 at 80%/50 bp and 468 at 90%/50 bp. Human vs opossum (160 Mya): 1,160 GRBs at 80%/50 bp. Human vs spotted gar (430 Mya): 719 GRBs at 70%/30 bp.",
+   "kw": [
+    "hg19-galGal4",
+    "hg19-monDom5",
+    "hg19-lepOcu1"
+   ],
+   "info": "Regardless of threshold, the CNE densities and GRB predictions between human and chicken were highly concordant.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Identification of GRBs",
+   "q": "Are GRB boundaries stable across species and thresholds?",
+   "a": "Yes. Of 554 hg19-galGal4 GRBs that overlapped individual hg19-monDom5 GRBs, 276 (50%) had boundaries differing by less than 150 kb.",
+   "kw": [
+    "MEIS1"
+   ],
+   "info": "At the MEIS1 locus, GRB boundaries are highly consistent regardless of the species or threshold used.",
+   "concl": "The span of several GRBs does not depend on the evolutionary distance used to identify them."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Identification of GRBs",
+   "q": "What are the two main problems with predicting GRB spans from CNE density?",
+   "a": "First, adjacent GRBs that are very close and syntenic in the compared species cannot be separated, so long predictions may contain several GRBs. Second, CNE density along a GRB is not uniform, so a single GRB can be split into two or more regions, especially among small predictions.",
+   "kw": [
+    "limitations"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Identification of GRBs",
+   "q": "Which GRB set did they use for the human-centric comparisons, and why?",
+   "a": "Human-chicken GRBs from CNEs with 70% identity over 50 bp, because this set gave the best compromise between GRB coverage and separation of adjacent GRBs.",
+   "kw": [
+    "hg19-galGal4"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - GRB boundaries coincide with TAD boundaries",
+   "q": "How did they visualise the GRB-TAD relationship?",
+   "a": "With heatmaps of the Hi-C directionality index centred on GRBs and ordered by GRB size. Abrupt transitions in directionality at GRB edges formed a funnel shape, showing that TAD boundaries closely follow GRB boundaries in both human and Drosophila.",
+   "kw": [
+    "directionality index",
+    "funnel plot"
+   ],
+   "info": "The directionality index measures upstream vs downstream interaction bias: red means downstream and blue means upstream. One TAD is typically a red region followed by a blue region of similar size. Human windows were 8 Mb (5 kb bins), and Drosophila windows were 2 Mb (1 kb bins).",
+   "concl": "The largest GRB predictions showed several directionality changes, consistent with them containing several closely spaced GRBs."
+  },
+  {
+   "type": "qa",
+   "section": "Results - GRB boundaries coincide with TAD boundaries",
+   "q": "How close were GRB boundaries to TAD boundaries in human?",
+   "a": "Both edges of 235 GRBs (29%) were within 120 kb of the nearest TAD boundary in H1-ESCs (p < 1e-5). Many GRBs lay within or overlapped only a single TAD.",
+   "kw": [
+    "H1-ESC",
+    "HOMER"
+   ],
+   "info": "This held across five cell lineages (H1, mesendoderm, mesenchymal stem cells, neural progenitors, trophoblast-like) and with both TAD callers. It was also seen in high-resolution GM12878 Hi-C.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - GRB boundaries coincide with TAD boundaries",
+   "q": "How was the GRB-TAD relationship tested in Drosophila?",
+   "a": "With 317 GRBs called between D. melanogaster and D. mojavensis (dm3-droMoj3, 63 Mya) using CNEs with 96% identity over 50 bp. Most lay within or overlapped one TAD, and GRB boundaries were close to TAD boundaries.",
+   "kw": [
+    "Drosophila",
+    "dm3-droMoj3"
+   ],
+   "info": "",
+   "concl": "The GRB-TAD correspondence is robust to cell lineage, species and TAD-calling method."
+  },
+  {
+   "type": "qa",
+   "section": "Results - GRB boundaries coincide with TAD boundaries",
+   "q": "Could the GRB-TAD match just reflect clusters of active enhancers?",
+   "a": "Probably not. Neither GRB nor TAD spans coincide with the distribution of H3K27ac or H3K4me1, and histone marks were previously shown to lack power to predict TAD extent.",
+   "kw": [
+    "H3K27ac",
+    "H3K4me1"
+   ],
+   "info": "",
+   "concl": "The potential enhancer activity of CNEs is not enough to explain the pattern."
+  },
+  {
+   "type": "qa",
+   "section": "Results - GRB boundaries coincide with TAD boundaries",
+   "q": "Which human loci illustrate the GRB-TAD match?",
+   "a": "The MEIS1 GRB (chr2:65270920-68723490) contains all reporter-validated MEIS1 enhancers and predicts the span of Hi-C interactions. RUNX2 with its bystander SUPT3H, and IRX3/5/6 with the bystander FTO, show similar matches.",
+   "kw": [
+    "MEIS1",
+    "IRX3",
+    "FTO"
+   ],
+   "info": "The IRX3/5/6 TAD contains FTO, whose intronic elements regulate IRX genes. In the RUNX2 region, the figure spells the bystander gene as SUP3TH, while the text uses SUPT3H.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - GRB boundaries coincide with TAD boundaries",
+   "q": "Where did the GRB method fail to match TADs at a locus?",
+   "a": "It called TOX3 and SALL1 as one GRB, but a TAD boundary in the middle matches the boundary between their regulatory domains found in enhancer screens.",
+   "kw": [
+    "TOX3",
+    "SALL1",
+    "HoxD"
+   ],
+   "info": "At HoxD, the regulatory landscape was previously shown to be better predicted by synteny than by topology, and here the span of interactions resembles the CNE distribution.",
+   "concl": "Hi-C can split adjacent GRBs that CNE density alone cannot separate."
+  },
+  {
+   "type": "qa",
+   "section": "Results - GRB boundaries coincide with TAD boundaries",
+   "q": "Does the relationship hold across phyla even though CNE sequences differ?",
+   "a": "Yes. CNEs show little sequence similarity between phyla, yet Drosophila loci (hth, pros, CG34114, the Antennapedia complex) show the same CNE-topology match as their vertebrate homologues (MEIS1/MEIS2, PROX1, HOX, SOX1/2/3).",
+   "kw": [
+    "hth",
+    "Antp",
+    "sea urchin"
+   ],
+   "info": "In the sea urchin Strongylocentrotus purpuratus, the span of 4C promoter contacts at the Six loci correlates with lineage-specific CNE density. Evidence for echinoderms is limited.",
+   "concl": "The common ancestor of these groups lived about 560 Mya."
+  },
+  {
+   "type": "qa",
+   "section": "Results - TADs associated with GRBs exhibit distinct genomic features",
+   "q": "How were GRB-TADs and non-GRB-TADs defined?",
+   "a": "In human, TADs with more than 80% overlap with a single GRB were GRB-TADs and TADs with less than 20% overlap were non-GRB-TADs. In Drosophila the cutoffs were more than 60% and less than 25%.",
+   "kw": [
+    "GRB-TADs",
+    "non-GRB-TADs"
+   ],
+   "info": "TADs overlapping more than one GRB, or with intermediate overlap, were excluded. The thresholds came from the genome-wide distribution of overlap percentages.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - TADs associated with GRBs exhibit distinct genomic features",
+   "q": "How do transposable elements behave around GRBs?",
+   "a": "GRBs sharply mark regions depleted of SINEs, with strong increases in SINE density in the flanks. GRB-TADs have fewer SINEs than all TADs and non-GRB-TADs.",
+   "kw": [
+    "SINEs",
+    "transposons"
+   ],
+   "info": "Other retrotransposon types showed no strong depletion.",
+   "concl": "SINE density changes at TAD boundaries mark transitions between TADs under strong negative selection against insertions and TADs without this constraint."
+  },
+  {
+   "type": "qa",
+   "section": "Results - TADs associated with GRBs exhibit distinct genomic features",
+   "q": "What chromatin states do Drosophila GRBs have?",
+   "a": "Using the five chromatin colours of Filion et al. in Kc167 cells, GRBs are mostly silent (black) or Polycomb-repressed (blue), with some regulated euchromatin (red) and clear depletion of heterochromatin (green). GRB edges are enriched for constitutively active (yellow) chromatin.",
+   "kw": [
+    "Polycomb",
+    "chromatin colours",
+    "Kc167"
+   ],
+   "info": "The yellow enrichment at edges is analogous to housekeeping genes at TAD boundaries. Target genes are repressed by Polycomb in most tissues and marked red when active.",
+   "concl": "GRB-TADs are coherent regions of regulated chromatin, often flanked by constitutively active chromatin."
+  },
+  {
+   "type": "qa",
+   "section": "Results - TADs associated with GRBs exhibit distinct genomic features",
+   "q": "How is CTCF distributed relative to GRBs?",
+   "a": "In mouse, CTCF binding is depleted inside mouse-chicken GRBs and enriched at their boundaries. The enrichment is stronger at the edges of overlapping TADs than at the GRB edges themselves.",
+   "kw": [
+    "CTCF"
+   ],
+   "info": "This is expected because all CNEs lie inside the TAD, so the CNE-based GRB estimate is slightly shorter than the TAD and always falls inside it. This explains the one-sided offset from the CTCF signal.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - TADs associated with GRBs exhibit distinct genomic features",
+   "q": "Are CTCF sites at GRB boundaries constitutive or cell type-specific?",
+   "a": "At GRB and TAD boundaries they are enriched for constitutive sites (p = 4e-11) and depleted for cell type-specific sites (p = 1e-8). GRB-TAD boundaries are enriched for constitutive binding (p = 0.02), but non-GRB-TAD boundaries are not (p = 0.11).",
+   "kw": [
+    "constitutive CTCF",
+    "binomial test"
+   ],
+   "info": "",
+   "concl": "GRB-TAD boundaries may be more consistent across cell types, which supports the idea that CTCF insulates developmental regulator domains from noncognate enhancers."
+  },
+  {
+   "type": "qa",
+   "section": "Results - TADs associated with GRBs exhibit distinct genomic features",
+   "q": "How do GRB-TADs differ in size and gene density?",
+   "a": "In human H1, GRB-TADs are longer (median 620 vs 460 kb with HOMER, 920 vs 680 kb with HMM_calls, p < 1e-6) but have fewer genes (median 2.63 vs 8.33 with HOMER, 2.65 vs 8.33 with HMM_calls).",
+   "kw": [
+    "gene deserts",
+    "TAD width"
+   ],
+   "info": "The same pattern holds in Drosophila. In the main text the figure panel references for gene density (4g) and strength (4f) are swapped relative to the Fig. 4 legend. The legend reports the gene values as gene density in genes per Mb.",
+   "concl": "These regulatory domains seem to be larger to fit the many elements needed to regulate target genes."
+  },
+  {
+   "type": "qa",
+   "section": "Results - TADs associated with GRBs exhibit distinct genomic features",
+   "q": "Are GRB-TADs stronger TADs?",
+   "a": "Yes. GRB-TADs are the strongest TADs: median strength 90.88 vs 75.81 with HOMER and 91.77 vs 77.68 with HMM_calls (p < 1e-6, permutation test), in both human and Drosophila.",
+   "kw": [
+    "TAD strength"
+   ],
+   "info": "Strength is the sum of absolute directionality indexes within a TAD normalised to its length in kb.",
+   "concl": "GRB-TADs self-interact more and are more insulated from neighbouring regions."
+  },
+  {
+   "type": "qa",
+   "section": "Results - TADs associated with GRBs exhibit distinct genomic features",
+   "q": "How do GRB-TADs relate to A/B compartments?",
+   "a": "In all lineages they are preferentially in compartment B. They are also more likely than non-GRB-TADs to switch compartment in at least one of the five lineages (p = 1.35e-6, Fisher's exact test).",
+   "kw": [
+    "compartment B",
+    "compartment switching"
+   ],
+   "info": "At ZEB2 (high in MS), OTX2 (ME, NP) and SOX2 (NP) GRBs, compartment changes matched the expression of the target gene, but bystander genes showed little or no change.",
+   "concl": "This further supports GRB-TADs as the regulatory domains of developmental genes."
+  },
+  {
+   "type": "qa",
+   "section": "Results - TADs associated with GRBs exhibit distinct genomic features",
+   "q": "Why do some non-GRB-TADs still look like GRB-TADs?",
+   "a": "Some loci have human-chicken CNEs that were not clustered well, and others lack human-chicken CNEs but are conserved in closer comparisons. For example, CNTNAP4 is conserved with dog, mouse and partly spotted gar, which suggests lineage-specific loss and gain of CNEs.",
+   "kw": [
+    "CNTNAP4",
+    "regulatory turnover"
+   ],
+   "info": "Non-GRB-TADs that switched compartment and showed conservation in closer species (for example NECTIN3 and protocadherin alpha/beta clusters) were enriched for cell-cell adhesion genes.",
+   "concl": "These may be loci with recent regulatory innovation or high turnover of regulatory elements."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Sizes of GRBs and TADs scale with genome size",
+   "q": "Do GRB and TAD sizes scale with genome size?",
+   "a": "Yes. TADs and GRBs were larger in species with larger genomes.",
+   "kw": [
+    "genome size"
+   ],
+   "info": "The comparison covered opossum, human, mouse, chicken, spotted gar and Drosophila.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Sizes of GRBs and TADs scale with genome size",
+   "q": "What did the stringent set of 17 GRBs show?",
+   "a": "These 17 human GRBs had both edges within 120 kb of the same TADs regardless of species. Their orthologous GRBs were 24% of the human size in spotted gar (genome ratio 28%), 37% in chicken (33%) and 103% in opossum (113%).",
+   "kw": [
+    "PBX1",
+    "OTX1",
+    "LMO4"
+   ],
+   "info": "The set includes MEIS1, IRX3, PBX1, OTX1 and LMO4. Orthologous GRBs were built from the locations of homologous CNEs in each species.",
+   "concl": "These domains expanded at a rate comparable to genome growth, so CNE locations in one species can predict GRBs and TADs in another."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Sizes of GRBs and TADs scale with genome size",
+   "q": "Are there other modes of regulatory domain evolution?",
+   "a": "Yes. Some loci keep one GRB boundary conserved while the other expands (HLX). Others have a core conserved with gar that is expanded in dog and opossum comparisons (CNTNAP4).",
+   "kw": [
+    "HLX"
+   ],
+   "info": "",
+   "concl": "Multiple mechanisms are involved: lineage-specific TAD expansion, recruitment of neighbouring TADs, and turnover of regulatory elements inside domains and at their edges."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "How old is this regulatory architecture, according to the authors?",
+   "a": "The GRB-TAD association in human and Drosophila suggests that the basic 3D structure of these loci goes back at least to the ancestor of chordates and arthropods.",
+   "kw": [
+    "microsynteny",
+    "WGD"
+   ],
+   "info": "RUNX2-SUPT3H synteny is conserved between human and sponges, and the Iroquois-Sowah GRB is conserved across bilaterians except tetrapods.",
+   "concl": "Regulatory domains around developmental gene paralogues from whole-genome duplications are likely ancestral rather than convergent, and may date to the origin of Metazoa."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What does combining the GRB and TAD concepts add?",
+   "a": "The GRB model explains which gene in a domain is under long-range regulation (the target), and TAD data give more precise boundaries, separate adjacent GRBs and show stability across cell types.",
+   "kw": [
+    "regulatory domain model"
+   ],
+   "info": "",
+   "concl": "A TAD rich in extreme noncoding conservation mainly corresponds to the regulatory domain of its target gene, not of all genes inside it."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why might GRB-TADs be so well insulated?",
+   "a": "Several mechanisms may contribute: constitutive CTCF at boundaries, strong internal interactions, Polycomb-repressed chromatin that mixes little with other chromatin, and active euchromatin at the edges that may act as a barrier.",
+   "kw": [
+    "insulation",
+    "Polycomb/H3K27me3"
+   ],
+   "info": "Active chromatin inside TADs has been suggested to disrupt TAD packaging, giving less compact or fragmented TADs.",
+   "concl": "This restricted structure probably arose early in Metazoa under strong selection against ectopic regulation."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What practical use do the authors propose for CNE clusters?",
+   "a": "Because GRBs are defined by sequence conservation alone, clusters of CNEs between distant species could be used to infer regulatory domains and predict topological organisation in species that lack Hi-C data.",
+   "kw": [
+    "Hi-C proxy"
+   ],
+   "info": "The authors acknowledge that GRB estimation has limits in precision and coverage.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why might retrotransposon insertions be selected against in GRB-TADs?",
+   "a": "Retrotransposons can create new cis-regulatory elements that may disturb interactions within a regulatory domain and cause ectopic expression, which is harmful in most cases.",
+   "kw": [
+    "negative selection"
+   ],
+   "info": "TADs expand and shrink with the genome, so the 3D organisation tolerates gain and loss of DNA between CNEs even though repeat insertions are disfavoured.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Does this explain why CNEs are so extremely conserved?",
+   "a": "No. It is tempting to think CNEs directly shape TAD folding, but there is no sequence evidence for this, and current folding models cannot account for that level of selective pressure.",
+   "kw": [
+    "extreme conservation"
+   ],
+   "info": "",
+   "concl": "GRB-TADs are functionally distinct, ancient 3D structures that are the regulatory domains of key developmental genes, but the origin of extreme conservation remains open."
+  },
+  {
+   "type": "qa",
+   "section": "Methods - CNE identification",
+   "q": "How were CNEs identified?",
+   "a": "From pairwise BLASTZ net whole-genome alignments, scanning both nets for regions of high identity. Exonic and repeat-overlapping elements were removed, and elements mapping to more than four locations (BLAT) were discarded in vertebrates.",
+   "kw": [
+    "BLASTZ",
+    "BLAT"
+   ],
+   "info": "CNE density was smoothed in sliding windows of 300 kb for vertebrates and 50 kb for Drosophila. More distant comparisons need less stringent thresholds.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - GRB identification",
+   "q": "How were GRBs called from CNE density?",
+   "a": "An unsupervised two-state HMM (depmixS4) split the density into high and low regions, with the best of 10 runs chosen by AIC. CNEs in enriched regions were then recursively split where gaps exceeded a quantile of the gap distribution: 0.98 for monDom5 and galGal4, 0.93 for lepOcu1 and 0.97 for droMoj3.",
+   "kw": [
+    "HMM",
+    "AIC",
+    "depmixS4"
+   ],
+   "info": "Regions were split by chromosome of origin. Gene-free regions within 300 kb (human/mouse) or 50 kb (Drosophila) were merged, and regions without a protein-coding gene or with fewer than 10 CNEs were discarded. The HMM alone tended to merge GRBs, and distance clustering alone was sensitive to isolated CNEs, so the two were combined.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Hi-C processing",
+   "q": "Which Hi-C data and TAD callers were used?",
+   "a": "Human data from GSE52457 (H1, MS, ME, NP, trophoblast-like) were iteratively aligned with bowtie to hg19, binned at 20 kb with a 40 kb window, and TADs were called with HOMER and the Dixon et al. HMM_calls pipeline.",
+   "kw": [
+    "HOMER",
+    "HMM_calls",
+    "bowtie"
+   ],
+   "info": "Other datasets: mouse ESC (GSE35156), Drosophila embryo (GSM849422; HOMER, 10 kb bins, 20 kb window, heterochromatic arms removed) and high-resolution GM12878 (GSE63525; domains overlapping at least 60% were collapsed). chrM and chrY reads were removed.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Hi-C processing",
+   "q": "How were compartments assigned?",
+   "a": "By PCA of the Hi-C matrix using the first principal component. A TAD was A or B if at least 60% of its positions were positive or negative, respectively.",
+   "kw": [
+    "PCA"
+   ],
+   "info": "Genes were classified the same way using a 5 kb window around the promoter. Differences in TAD width, gene density and strength were tested with 1 million label permutations.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - CTCF analysis",
+   "q": "How was CTCF binding classified?",
+   "a": "Mouse ENCODE CTCF ChIP-seq from 17 cell lines and tissues was aligned with bowtie to mm9 and peaks were called with MACS2. Peaks were resized to 400 bp and merged into a consensus set. Peaks in 1-2 samples were called specific, peaks in 16-17 samples constitutive, and the rest intermediate.",
+   "kw": [
+    "MACS2",
+    "ENCODE"
+   ],
+   "info": "Peaks within 10 kb of boundaries were assigned to them, and two-sided binomial tests were used. Results were stable for thresholds from 10 to 120 kb. GRBs here were mm9-galGal4 at 70%/50 bp.",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Discussion",
+   "text": "Are CNEs directly involved in folding TADs, and could TAD structure explain the extreme conservation of CNEs? The paper leaves this open."
+  },
+  {
+   "type": "note",
+   "section": "Discussion",
+   "text": "Could CNE clusters (for example cavefish vs zebrafish or other teleosts) be used to predict TADs and regulatory domains in species without Hi-C, as the authors suggest?"
+  },
+  {
+   "type": "note",
+   "section": "Results - TADs associated with GRBs exhibit distinct genomic features",
+   "text": "Non-GRB-TADs with lineage-restricted conservation (CNTNAP4, protocadherins, NECTIN3) may be recent regulatory innovation or high-turnover regions. These are worth revisiting."
+  }
+ ]
+}

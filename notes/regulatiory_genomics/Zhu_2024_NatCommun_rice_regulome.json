@@ -1,0 +1,561 @@
+{
+ "id": "Zhu_2024",
+ "title": "Comprehensive mapping and modelling of the rice regulome landscape unveils the regulatory architecture underlying complex traits",
+ "link": "https://doi.org/10.1038/s41467-024-50787-y",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/regulatiory_genomics/Zhu_2024_NatCommun_rice_regulome.pdf",
+ "added": "2026-12-06",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What did this paper build for rice?",
+   "a": "A regulome atlas: chromatin accessibility in 23 tissues from three rice varieties. It contains 117,176 unique open chromatin regions (OCRs), which cover about 15% of the rice genome.",
+   "kw": [
+    "regulome",
+    "ATAC-seq",
+    "Oryza sativa"
+   ],
+   "info": "The authors say 15% is notably higher than earlier reports in plants.",
+   "concl": "The atlas is meant as a foundational resource for rice functional genomics and precision molecular breeding."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What were the main outputs besides the OCR map?",
+   "a": "59,075 OCR-to-gene links predicted using matched RNA-seq, with enhancers making up 69.54% of them. A new role of OsbZIP06 in seed germination found through GWAS re-analysis. Deep learning models that predict tissue-specific accessibility and cross-variety regulatory differences from sequence.",
+   "kw": [
+    "OCR-to-gene links",
+    "OsbZIP06",
+    "deep learning"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What gap does the paper address?",
+   "a": "Regulome profiling in rice has focused on a few specific tissues and has not covered developmental stages and tissues across the whole plant. Links between regulatory regions and their target genes are also limited.",
+   "kw": [
+    "regulome"
+   ],
+   "info": "Many functional trait variants lie in noncoding regions, for example qSH1, DROT1 and FZP. That makes them hard to interpret without a multi-tissue epigenome map.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What controls gene regulatory networks (GRNs), according to the authors?",
+   "a": "GRNs are largely set by cis-regulatory DNA sequences, such as promoters and enhancers, which are bound by specific transcription factors.",
+   "kw": [
+    "GRN",
+    "cis-regulatory elements"
+   ],
+   "info": "Decoding the regulatory code and linking elements to target genes is seen as key for rewiring GRNs to improve crops.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Reference atlas of chromatin accessibility",
+   "q": "What is UMI-ATAC-seq?",
+   "a": "A modified ATAC-seq protocol from the authors' lab. It adds unique molecular identifiers to regular ATAC-seq for more accurate quantification and footprinting.",
+   "kw": [
+    "UMI-ATAC-seq",
+    "UMI"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Reference atlas of chromatin accessibility",
+   "q": "Which varieties and tissues were sampled?",
+   "a": "Three varieties: Nipponbare (NIP, japonica), Minghui 63 (MH63, indica type II) and Zhenshan 97 (ZS97, indica type I). They sampled 23 tissues or organs across the life cycle, for example callus, radicle, plumule, leaf, root, SAM stages, young panicle at four stages, lemma, palea, pistil, stamen and seed. Each experiment had at least two biological replicates.",
+   "kw": [
+    "Nipponbare",
+    "Minghui 63",
+    "Zhenshan 97"
+   ],
+   "info": "There was no data for SAM3 in NIP, or for Seed1 and Stem in ZS97.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Reference atlas of chromatin accessibility",
+   "q": "How many datasets were there, and how many OCRs per experiment?",
+   "a": "145 ATAC-seq datasets at about 30.7 M reads on average. Each experiment had on average 40,676 reproducible OCRs (range 28,991 to 49,737) at IDR < 0.05.",
+   "kw": [
+    "IDR"
+   ],
+   "info": "The pipeline followed ENCODE standards. The signal-to-noise ratio was significantly higher than for published plant ATAC-seq in the ChIP-Hub database.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Reference atlas of chromatin accessibility",
+   "q": "Where in the genome are the OCRs located?",
+   "a": "Mostly in proximal regions upstream of the TSS (promoter-like) or in distal intergenic regions (enhancer-like). Intragenic OCRs were only about 15.7%, and most of those were intronic.",
+   "kw": [
+    "promoter",
+    "enhancer"
+   ],
+   "info": "Distal means the OCR summit is more than 1 kb from the closest TSS, and proximal means 1 kb or less. The 1 kb cutoff was chosen from the bimodal distance distribution.",
+   "concl": "Most OCRs come from noncoding parts of the genome."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Reference atlas of chromatin accessibility",
+   "q": "What fraction of the genome is open chromatin, and is that estimate saturated?",
+   "a": "About 15% in each variety (NIP 15.9%, MH63 15.7%, ZS97 15.2%). The cumulative OCR curve across tissues appeared to reach saturation.",
+   "kw": [
+    "saturation"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Reference atlas of chromatin accessibility",
+   "q": "How did they check that the OCRs are functional regulatory regions?",
+   "a": "OCRs were significantly enriched for TF binding sites, from ChIP-seq of 56 TFs and predicted motifs of 458 TFs in ChIP-Hub. They were also more evolutionarily constrained (higher PhastCons scores) than the flanking regions.",
+   "kw": [
+    "TFBS",
+    "PhastCons",
+    "CNS"
+   ],
+   "info": "This supports earlier findings that conserved noncoding sequences predict OCRs in plants.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Reference atlas of chromatin accessibility",
+   "q": "What did the global clustering of samples show?",
+   "a": "In a t-SNE of all 145 samples, quantified on the 117,176 merged OCRs in NIP coordinates, dimensions 1 and 2 separated indica from japonica, and dimensions 2 and 3 separated tissue types.",
+   "kw": [
+    "t-SNE"
+   ],
+   "info": "NIP vegetative and reproductive tissues formed separate clusters. Young panicles and callus clustered together regardless of variety.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Reference atlas of chromatin accessibility",
+   "q": "Are distal or proximal OCRs more tissue-specific?",
+   "a": "Distal OCRs had significantly higher tissue-specificity scores than proximal OCRs (Jensen-Shannon divergence, Mann-Whitney U test).",
+   "kw": [
+    "Jensen-Shannon divergence",
+    "tissue specificity"
+   ],
+   "info": "Boxplot sizes: intragenic n = 14,239, proximal n = 29,524, distal n = 57,153.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Linking OCRs to target genes",
+   "q": "How did they link OCRs to target genes?",
+   "a": "They correlated OCR accessibility with gene expression across all samples, using matched RNA-seq. Only OCRs within 20 kb upstream or downstream of the TSS were tested, and links needed |R| >= 0.4 and P < 0.05.",
+   "kw": [
+    "OCR-to-gene links",
+    "Pearson correlation"
+   ],
+   "info": "The 40 kb window was chosen because rice TADs are estimated at 35 to 45 kb from Hi-C data.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Linking OCRs to target genes",
+   "q": "How many links were found?",
+   "a": "59,075 unique links involving 38,437 OCRs (32.8% of all OCRs) and 18,781 genes (48.1% of annotated genes).",
+   "kw": [],
+   "info": "Links were more frequent for proximal OCRs, and proximal links had higher correlations.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Linking OCRs to target genes",
+   "q": "Were the OCR-to-gene links supported by eQTL data?",
+   "a": "Yes. They overlapped significantly with published rice eQTL-gene pairs (chi-squared P < 1.55e-06). Links that colocalized with eQTLs also had higher correlation coefficients (Wilcoxon P = 4.11e-38).",
+   "kw": [
+    "eQTL"
+   ],
+   "info": "Known examples were recovered. An enhancer about 12 kb upstream of qSH1 (seed shattering) correlated with qSH1 expression (R = 0.47). The IPA1 enhancer correlated with IPA1 expression (R = 0.84). OsLG1 upstream regions overlapped a panicle shape QTL.",
+   "concl": "The predicted links point to OCRs of important genes that could be targeted by genome editing."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Tissue-specific and stage-specific regulatory grammar",
+   "q": "How were highly tissue-specific OCRs defined, and how many were there?",
+   "a": "They used JSD > 0.08, which gave 6,686 OCRs (about 7% of all OCRs): 2,322 promoters and 4,364 enhancers. Joint clustering with target gene expression gave 20 clusters, each with roughly 200 to 500 links.",
+   "kw": [
+    "JSD",
+    "tissue-specific OCRs"
+   ],
+   "info": "The young panicle used a cutoff of JSD > 0.1. Cluster examples: C5 (palea and lemma) contains GW8, a grain weight gene, and is enriched for pollen-pistil interaction GO terms. C19 (meristem-like tissues) contains RFL and is enriched for flower and shoot system development.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Tissue-specific and stage-specific regulatory grammar",
+   "q": "How do tissue-specific OCRs differ in genomic location from constitutive ones?",
+   "a": "28.9% of tissue-specific OCRs came from distal intergenic regions, compared with 12.3% of constitutive OCRs. About 85% of constitutive OCRs were in proximal promoter regions.",
+   "kw": [
+    "constitutive OCRs"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Tissue-specific and stage-specific regulatory grammar",
+   "q": "How did they find which TFs drive tissue-specific OCRs?",
+   "a": "With GimmeMotifs on the top 2,500 OCRs per tissue, ranked by specificity measurement (SPM) score. Many inferred links matched known biology, for example OsIDS1 in panicle, OsbZIP72 in plumule, and MFO1 and MADS63 in seed and pistil.",
+   "kw": [
+    "GimmeMotifs",
+    "SPM"
+   ],
+   "info": "At the TF family level, TCP motifs were preferentially enriched in stem, stamen and panicle neck node, which fits the role of TCP genes in cell proliferation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Tissue-specific and stage-specific regulatory grammar",
+   "q": "What did footprinting across young panicle stages show?",
+   "a": "Across four panicle stages (<1 mm, 1-2 mm, 3-5 mm, 5-10 mm), they used 9,244 dynamic OCRs. They correlated each TF's footprint score with its expression. The most enriched regulators mostly had positive correlations, suggesting activators. DL (OsYABBY), OsSPL9 and OsSPL14 were representative positive regulators.",
+   "kw": [
+    "TF footprinting",
+    "DL",
+    "OsSPL9"
+   ],
+   "info": "Correlation of footprint score with expression: DL R = 0.64, OsSPL9 R = 0.66. A subset of TFs had negative correlations, suggesting repressors.",
+   "concl": "The authors say the roles of these TFs in panicle development still need experimental validation."
+  },
+  {
+   "type": "qa",
+   "section": "Results - GWAS variants in tissue-specific regulatory DNA",
+   "q": "Which GWAS data did they compile?",
+   "a": "4,831 significant (P < 1e-5) lead-SNP associations for 209 quantitative traits. These came from meta-analysis studies and the NGDC GWAS Atlas and were grouped into seven trait categories.",
+   "kw": [
+    "GWAS",
+    "lead SNP"
+   ],
+   "info": "The categories are morphological characteristics, physiological features, yield components, grain quality, resistance, coloration and others. Morphological traits were the largest group at 46.1%.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - GWAS variants in tissue-specific regulatory DNA",
+   "q": "How many GWAS lead SNPs fall in OCRs?",
+   "a": "24.5% are either inside a noncoding OCR (21.1%) or in LD with SNPs in a neighbouring OCR (3.4%). Most lead SNPs are intergenic: 37.62% distal intergenic and 23.33% in promoters within 1 kb.",
+   "kw": [
+    "linkage disequilibrium"
+   ],
+   "info": "OCRs had a higher GWAS SNP density than coding sequences (CDS) across P-value thresholds.",
+   "concl": "Regulatory variants are important for phenotype."
+  },
+  {
+   "type": "qa",
+   "section": "Results - GWAS variants in tissue-specific regulatory DNA",
+   "q": "Are OCRs that contain GWAS SNPs more tissue-specific?",
+   "a": "Yes. For grain width and leaf blade width, OCRs with GWAS SNPs had higher tissue-specificity scores than OCRs without (P = 1.72e-34 and P = 1.95e-94).",
+   "kw": [
+    "tissue specificity"
+   ],
+   "info": "Examples: a panicle-number lead SNP sits in a young-panicle-specific OCR linked to GW7 (R = 0.59). A leaf blade width SNP sits in a SAM/panicle-specific OCR linked to NAL1 (R = 0.72). The SNP IDs in the text (vg0724671055, vg0431427332) differ from those in the figure legend (vg0724670482, vg0431203743), so it is unclear which are correct.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Tissue-specific regulatory variants explain trait associations",
+   "q": "How did they test which tissues are relevant for each trait?",
+   "a": "They used CHEERS, an enrichment method for GWAS SNPs in tissue-specific OCRs. About 78% of traits (163 of 209) showed enrichment in at least one tissue.",
+   "kw": [
+    "CHEERS",
+    "SNP enrichment"
+   ],
+   "info": "Only NIP tissue data were used. P-values came from a Kolmogorov-Smirnov test.",
+   "concl": "Enrichment largely matched known tissue function, so the regulatory atlas can point to the tissue where a trait variant acts."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Tissue-specific regulatory variants explain trait associations",
+   "q": "Can you give examples of trait-tissue matches?",
+   "a": "Plant height variants were enriched in stem-related tissues. Grain traits were enriched in seed, lemma, pistil and stamen OCRs. Spikelet traits were enriched in SAM1, pistil and panicle. Root length variants were enriched in root.",
+   "kw": [
+    "OsHAK12"
+   ],
+   "info": "A root length SNP (P < 3.98e-8) lies in a root-specific enhancer of OsHAK12, a gene involved in K+ uptake in roots.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Tissue-specific regulatory variants explain trait associations",
+   "q": "How did they find OsbZIP06 for seed germination?",
+   "a": "Germination percentage SNPs were most enriched in plumule-specific OCRs. A lead SNP (vg0131729028, A/G, P < 8.4e-8) sits in an intronic OCR of OsbZIP06, which forms a positive link with the gene (R = 0.82) and is specific to plumule and radicle.",
+   "kw": [
+    "OsbZIP06",
+    "seed germination"
+   ],
+   "info": "The minor G allele is at 0.3% in the XI (indica) population, 0% in GJ, and 65.8% in Aus (data from RiceVarMap 2.0).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Tissue-specific regulatory variants explain trait associations",
+   "q": "How was the OsbZIP06 function validated?",
+   "a": "Two CRISPR/Cas9 frameshift mutants, with edits mainly in the first exon, germinated faster than wild type. Overexpression lines germinated more slowly.",
+   "kw": [
+    "CRISPR/Cas9",
+    "overexpression"
+   ],
+   "info": "This suggests OsbZIP06 is a negative regulator of germination. Note that they validated the gene itself, not the noncoding SNP or the intronic OCR.",
+   "concl": "Combining GWAS with the chromatin atlas helps identify candidate genes and annotate noncoding variants."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Tissue-specific regulatory variants explain trait associations",
+   "q": "Are proximal or distal OCRs more enriched for GWAS SNPs?",
+   "a": "Proximal OCRs (<3 kb from TSS, 60,006 OCRs) were more enriched than distal OCRs (>3 kb, 35,691 OCRs), with P = 1.9e-09. 370 results were significant only for proximal, 257 only for distal, and 137 for both.",
+   "kw": [
+    "proximal OCRs"
+   ],
+   "info": "This analysis uses a 3 kb cutoff, while the earlier atlas sections used 1 kb.",
+   "concl": "The GWAS enrichment is mainly driven by OCRs close to the TSS."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Deep learning models of chromatin accessibility",
+   "q": "Which deep learning model did they use, and how accurate was it?",
+   "a": "An optimized Basenji framework, with one model per variety. Mean AUROC was 0.931 (NIP), 0.921 (MH63) and 0.928 (ZS97). Pearson correlation between predicted and observed accessibility was about 0.81.",
+   "kw": [
+    "Basenji",
+    "AUROC"
+   ],
+   "info": "Prediction was best in regions <1 kb upstream. The authors read this as promoters carrying more sequence-encoded regulatory information. Predicted signals reproduced the tissue clustering, for example the root-specific RCc3.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Deep learning models of chromatin accessibility",
+   "q": "Do models trained on one variety work on the others?",
+   "a": "Yes. Cross-variety predictions reached Pearson R of about 0.8. The ZS97 model predicted weak accessibility at the MH63 GSE9 promoter, which carries a 9 bp deletion and SNPs, and strong accessibility in NIP and ZS97, matching the observed data.",
+   "kw": [
+    "GSE9",
+    "cross-variety prediction"
+   ],
+   "info": "",
+   "concl": "Rice varieties share a common regulatory grammar."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Deep learning models of chromatin accessibility",
+   "q": "How many OCRs are shared across the three cultivars?",
+   "a": "About 60% (60,764 of 95,697) are shared by all three. The two indica varieties, MH63 and ZS97, share more OCRs with each other than with NIP.",
+   "kw": [
+    "orthologous OCRs"
+   ],
+   "info": "This used 22 matched tissues and each variety's own reference genome.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Deep learning models of chromatin accessibility",
+   "q": "What are balanced and unbalanced OCR triads?",
+   "a": "1:1:1 orthologous OCRs across the three varieties are placed in seven categories by relative accessibility: balanced, or dominant or suppressed in one cultivar. The unbalanced fraction ranged from 3.2% in plumule to 24.8% in AM1.",
+   "kw": [
+    "triads",
+    "ternary plot"
+   ],
+   "info": "Promoters were mostly balanced, while enhancers were often unbalanced. Unbalanced OCRs had higher SNP density (P = 1.78e-91; 19,793 balanced vs 8,385 unbalanced).",
+   "concl": "Using the NIP model on each variety's sequence explained about 50% of the accessibility differences between orthologous OCRs."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Genetic changes underlying cis-regulatory divergence",
+   "q": "How did they link variants to cis-regulatory divergence?",
+   "a": "They scored allele effects with the deep learning models. Unbalanced OCRs had larger absolute effect scores, and large-effect loci were enriched for eQTLs. Links with large correlation differences between MH63 and ZS97 were enriched for differential cis-eQTLs (odds ratio 1.81, P < 1.83e-28).",
+   "kw": [
+    "variant effect",
+    "cis-eQTL"
+   ],
+   "info": "OCRs with large differences in OCR-to-gene correlation between varieties also had higher SNP density.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Genetic changes underlying cis-regulatory divergence",
+   "q": "What is the GNP1 example?",
+   "a": "A promoter SNP (vg0336150781, G/A) of GNP1, a gene for grain number and plant height. With the G allele in NIP, the OCR correlates with GNP1 expression (R = 0.59). With the A allele in MH63 and ZS97 there is no correlation (R = 0.01 and 0.17). The model predicts that G to A reduces accessibility in Panicle2.",
+   "kw": [
+    "GNP1",
+    "OsSPL10",
+    "SBP"
+   ],
+   "info": "The SNP overlaps an OsSPL10 footprint with the SBP-family GTAC motif. eGWAS also showed that the SNP affects GNP1 expression.",
+   "concl": "Mutations can control expression by changing TF binding and therefore chromatin accessibility."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Genetic changes underlying cis-regulatory divergence",
+   "q": "How common are small structural variants in OCRs?",
+   "a": "26.6% of OCRs carried small alterations: deletions 10.1%, duplications 10.6%, inversions 5.9%. 73.4% had none. Accessibility of these OCRs tracked nearby gene expression in a cultivar-specific way.",
+   "kw": [
+    "structural variants",
+    "transposable elements"
+   ],
+   "info": "The paper calls 26.6% 'nearly one third'. 12,313 SV-associated links formed 6 clusters. In one example, an OCR near Oshsp18.0-CII is deleted in MH63 and ZS97 (R = 0.83). These OCRs overlapped TEs significantly, and their genes were enriched for 'response' functions.",
+   "concl": "TEs may help modify regulatory sequences and fine-tune expression networks."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why is 15% open chromatin notable?",
+   "a": "Earlier reports were about 4% in Arabidopsis and about 4% in maize. The authors attribute the higher coverage to sampling depth across many tissues.",
+   "kw": [
+    "Arabidopsis",
+    "maize"
+   ],
+   "info": "They call for more comparative analyses to find species-specific regulatory features.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why do fewer than half of the genes have a strong OCR link?",
+   "a": "Regulation is dynamic and context-dependent and includes long-range and indirect mechanisms, which linear correlation models cannot capture. Housekeeping and some tissue-specific genes also vary too little in expression across tissues to correlate.",
+   "kw": [
+    "linear model limits"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What limitations do the authors list?",
+   "a": "Only normal conditions were sampled, with no stress, mutants or other environments. The OCR-gene links have not been validated experimentally. The analysis relies mainly on the NIP reference genome, so sequences missing from NIP are excluded. The data are bulk, not single-cell.",
+   "kw": [
+    "limitations",
+    "single-cell"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Plant materials and sequencing",
+   "q": "How were plants grown and libraries made?",
+   "a": "Plants were field-grown in Wuhan in summer 2020. ATAC-seq used UMI-ATAC-seq. RNA was extracted with TRIzol, libraries were made with the MGIEasy kit, and sequencing was on the MGISEQ-2000.",
+   "kw": [
+    "MGISEQ-2000"
+   ],
+   "info": "Data are in NCBI BioProject PRJNA940508 and the CART database. Code is on GitHub (compbioNJU/CART).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - ATAC-seq and RNA-seq processing",
+   "q": "What was the ATAC-seq pipeline?",
+   "a": "Trimmomatic v0.36 for trimming, then Bowtie2 (--sensitive) alignment to the Nipponbare v7.0 reference. Organelle reads were removed and only properly paired reads with MAPQ > 30 were kept. Picard MarkDuplicates removed duplicates. MACS2 v2.1.0 called peaks with -g 3.0e8 --nomodel --keep-dup 1 -B --SPMR --call-summits.",
+   "kw": [
+    "Bowtie2",
+    "MACS2",
+    "Picard"
+   ],
+   "info": "The shift was set from cross-correlation (phantompeakqualtools). The workflow followed ChIP-Hub and cisDynet. RNA-seq used STAR v2.7.1a and RSEM v1.2.22, with TPM normalization.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Linking OCRs to target genes",
+   "q": "How was significance of the OCR-gene correlation tested?",
+   "a": "They used 66 tissue samples with both ATAC-seq and RNA-seq and kept 29,571 genes whose summed TPM was > 1.5. Observed correlations were compared with 10,000 random pseudo-peak sets from other chromosomes, using a Z-test (TeachDemos R package).",
+   "kw": [
+    "permutation",
+    "Z-test"
+   ],
+   "info": "The thresholds were |R| >= 0.4 and P < 0.05. Variety-specific links used only that variety's samples.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Motifs, footprinting and ChIP-seq",
+   "q": "Which tools did they use for motifs and footprints?",
+   "a": "GimmeMotifs maelstrom (--filter-cutoff 0.4) with JASPAR PWMs, combining Lasso, Bayesian ridge and boosted-tree results. MEME SEA (constitutive OCRs as background) and FIMO, both at P < 1e-5. Footprinting used TOBIAS v0.13.1 (ATACCorrect, FootprintScores, BINDetect).",
+   "kw": [
+    "TOBIAS",
+    "MEME",
+    "JASPAR"
+   ],
+   "info": "ChIP-seq overlap enrichment used the BEDTools v2.29.1 fisher function.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Cross-variety comparison and deep learning",
+   "q": "How were orthologous OCRs defined?",
+   "a": "The authors made whole-genome alignments between NIP, MH63 and ZS97, filtered by reciprocal best. MH63 and ZS97 OCRs were then mapped to NIP coordinates with bnMapper.py (bx-python). OCRs with at least 50% overlap counted as conserved.",
+   "kw": [
+    "bnMapper",
+    "reciprocal best"
+   ],
+   "info": "Quantification used CPM normalized by OCR length.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Cross-variety comparison and deep learning",
+   "q": "How was the Basenji model set up?",
+   "a": "Chromosome 1 was used as the test set and chromosome 2 for validation. The best parameters were -l 32768 -c 2048 -w 128, and training ran on an NVIDIA GTX 3090. Variant effects came from basenji_sat_bed.py, as the difference between reference and mutated signal.",
+   "kw": [
+    "Basenji",
+    "in silico mutagenesis"
+   ],
+   "info": "For orthologous OCR prediction, each OCR centre was extended by 16,384 bp on each side, giving 32,768 bp. basenji_predict_bed.py was modified to accept FASTA input.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Structural variants and GWAS",
+   "q": "How were SVs and the GWAS processed?",
+   "a": "SVs (DEL, DUP, INV) came from the Rice SNP-Seek database, and INDELs were called from leaf ATAC-seq with BWA-MEM and GATK. GWAS was run per cohort with GCTA (mixed linear model). There were four cohorts: 529, 1,275 Chinese, 176 Japanese and 3K accessions. Thresholds were set from GEC, and SNPs with MAF < 5% were removed.",
+   "kw": [
+    "GCTA",
+    "PLINK",
+    "GEC"
+   ],
+   "info": "Lead SNPs came from two-round PLINK v1.9 clumping (r2 0.6 then 0.1, 1000 kb). LD proxies had r2 > 0.8. For CHEERS, the lowest 10% of peaks by coverage were dropped, leaving 86,011 peaks.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Transgenics and germination",
+   "q": "How were the OsbZIP06 lines made?",
+   "a": "The overexpression construct had OsbZIP06 cDNA in pCAMBIA1301 with the maize Ubiquitin promoter and a C-terminal 3xFLAG tag, transformed into ZhongHua11. CRISPR-Cas9 mutant T1 seeds were bought from Biogle GeneTech.",
+   "kw": [
+    "ZhongHua11",
+    "pCAMBIA1301"
+   ],
+   "info": "Germination assays followed a previously described protocol in the ZH11 background. The number of seeds and replicates is not given in the main text; it is in Supplementary Data 12.",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Results - Tissue-specific regulatory variants explain trait associations",
+   "text": "Does the noncoding SNP vg0131729028 itself change OsbZIP06 intronic OCR accessibility or expression? Only the coding region was knocked out, so the regulatory variant was not tested directly."
+  },
+  {
+   "type": "note",
+   "section": "Results - Genetic changes underlying cis-regulatory divergence",
+   "text": "Mutation-embedded OCRs overlap TEs. It would be worth checking whether similar TE-derived OCR gain or loss drives regulatory divergence between cave and surface Astyanax populations."
+  },
+  {
+   "type": "note",
+   "section": "Discussion",
+   "text": "Is the 15% genome coverage partly due to bulk multi-tissue merging and peak-calling choices rather than biology? Comparing with the Arabidopsis and maize numbers (about 4%) would need the same pipeline and sampling depth."
+  }
+ ]
+}

@@ -1,0 +1,574 @@
+{
+ "id": "Peleke_2024",
+ "title": "Deep learning the cis-regulatory code for gene expression in selected model plants",
+ "link": "https://doi.org/10.1038/s41467-024-47744-0",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/regulatiory_genomics/Peleke_2024_NatCommun_plant_cis-regulatory_code_deep_learning.pdf",
+ "added": "2026-12-06",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What was the main aim of the study?",
+   "a": "To link the sequences of non-coding regulatory elements to gene expression. They trained interpretable deep learning models that predict gene expression from the flanking regions of genes in Arabidopsis thaliana, Solanum lycopersicum, Sorghum bicolor and Zea mays.",
+   "kw": [
+    "deep learning",
+    "cis-regulatory code"
+   ],
+   "info": "Models reached over 80% accuracy and allowed predictive feature selection, which highlighted the importance of UTR regions.",
+   "concl": "Gene flanking sequences alone predict whether a plant gene is lowly or highly expressed with over 80% accuracy."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "Which applications of the models did they show?",
+   "a": "Cross-species prediction, linking genetic variation to expression changes across fourteen tomato genomes, and predicting genotype-specific expression of functional gene groups in S. lycopersicum versus its wild, drought-resistant relative S. pennellii.",
+   "kw": [
+    "Solanum pennellii",
+    "genetic variation"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What are cis-regulatory elements (CREs)?",
+   "a": "Short DNA sequence motifs in the proximal genomic region of a gene that are recognised by transcription factors and control transcription.",
+   "kw": [
+    "CRE",
+    "transcription factor"
+   ],
+   "info": "On the transcript level, RNA processing (intron splicing, mRNA capping, poly(A) tailing) also controls turnover. The interdependent protein-nucleic acid interactions make up the gene regulatory network (GRN).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why are experimental methods like ChIP-seq not enough to find CREs?",
+   "a": "In ChIP-seq, chromatin structure and protein-protein interactions can prevent TFs from binding, which limits CRE identification. In vitro microarray binding assays are more specific but are mostly limited to well-characterised model species.",
+   "kw": [
+    "ChIP-seq"
+   ],
+   "info": "Linking binding studies to specific expression patterns would require more experiments. The authors call experimental methods reductionistic by default and argue for a holistic approach such as deep learning.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which earlier deep learning models did they build on?",
+   "a": "Enformer, which combines convolutional and multi-head attention layers for human sequences, and a CNN from Washburn et al. 2019 that modelled maize gene expression as a binary classification task.",
+   "kw": [
+    "Enformer",
+    "CNN"
+   ],
+   "info": "Washburn et al. pointed out that models can overfit to gene family-specific features.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What gap does the paper address?",
+   "a": "Genome-scale identification and annotation of cis-regulatory sequence features across multiple plant species was still uncharted. The authors wanted to identify regulatory sequences systematically, annotate their effect on expression and test how conserved they are across four plant species.",
+   "kw": [],
+   "info": "CNNs scan the raw sequences and act as automated motif extractors.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Data resource",
+   "q": "Which genomes and expression data did they use?",
+   "a": "Genome assemblies and annotations of A. thaliana, S. lycopersicum, S. bicolor and Z. mays from Ensembl Plants v52. Expression profiles came from public short-read RNA-seq of leaf and root tissue grown under equal conditions.",
+   "kw": [
+    "Ensembl Plants",
+    "RNA-seq"
+   ],
+   "info": "SRA BioProjects include PRJEB32665, SRP010775, PRJNA171684, PRJEB22168, PRJNA237342, PRJNA640858, PRJNA217523 and PRJNA271595.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Data resource",
+   "q": "How were genes labelled as low, medium or high expression?",
+   "a": "By the lower and upper quartiles of the log-transformed max TPM (logMaxTPM) distribution: below the 25th percentile is low, between the 25th and 75th is medium, above the 75th is high.",
+   "kw": [
+    "logMaxTPM",
+    "quartiles"
+   ],
+   "info": "Leaf thresholds for A. thaliana, S. lycopersicum, S. bicolor and Z. mays were 0.199, 0.000, 0.153 and 0.113 for the lower quartile and 1.621, 1.051, 1.389 and 1.465 for the upper quartile.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Data resource",
+   "q": "What sequence input did the model get for each gene?",
+   "a": "Two 1.5 kb regions: 1000 nt promoter plus 500 nt of the 5' end (5'UTR) at the TSS, and 500 nt of the 3' end (3'UTR) plus 1000 nt terminator at the TTS. The two regions were one-hot encoded and joined by a 20 nt padding of Ns, giving 3000 nt per gene.",
+   "kw": [
+    "one-hot encoding",
+    "TSS",
+    "TTS"
+   ],
+   "info": "Sequences on the negative strand were reverse complemented.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Model architecture and training strategy",
+   "q": "What did the CNN architecture look like?",
+   "a": "Three convolutional blocks, each with two convolutional layers followed by max pooling and dropout. These were followed by two fully connected layers separated by dropout and a single sigmoid output unit.",
+   "kw": [
+    "CNN",
+    "1D convolution"
+   ],
+   "info": "Based on the Washburn et al. architecture, but with 1D instead of 2D convolution and pooling layers, as in Enformer and BPNet.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Model architecture and training strategy",
+   "q": "Why did they train a binary classifier and not a regression model?",
+   "a": "Using more classes or training a regression model gave considerably lower accuracies. So they trained only on low (below the lower quartile) versus high (above the upper quartile) genes.",
+   "kw": [
+    "binary classification"
+   ],
+   "info": "Medium genes were left out of training.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Model architecture and training strategy",
+   "q": "How did they avoid overestimating performance because of gene families?",
+   "a": "They used chromosome-level cross-validation, with one chromosome held out for validation in each round. Validation genes with homologues on the training chromosomes were removed.",
+   "kw": [
+    "cross-validation",
+    "homology filtering"
+   ],
+   "info": "Homology came from all-vs-all protein BLAST (BLAST 2.9.0+) with e-value < 0.001 and bit score > 50. Splitting by chromosome also keeps chromatin accessibility of the validation set similar.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Model architecture and training strategy",
+   "q": "How sensitive was performance to input length?",
+   "a": "Performance stayed similar for promoter and terminator lengths between 500 and 3000 nt. A species-specific drop appeared only when UTR sequences were shorter than 300 nt.",
+   "kw": [
+    "input length",
+    "UTR"
+   ],
+   "info": "1000 nt promoter or terminator plus 500 nt UTR was chosen to balance performance, interpretability and compute time. It captures more than half of annotated UTRs. Median UTR length ranged from 135 nt (A. thaliana 5'UTR) to 378 nt (S. bicolor 3'UTR).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Model performance",
+   "q": "How accurate were the single-species reference (SSR) models?",
+   "a": "Leaf and root accuracies were: A. thaliana 85.59% and 86.93% (auROC 0.92 and 0.94), S. lycopersicum 83.55% and 84.81% (0.89 and 0.90), S. bicolor 79.70% and 85.42% (0.85 and 0.88), Z. mays 81.16% and 83.94% (0.87 and 0.90).",
+   "kw": [
+    "SSR",
+    "accuracy",
+    "auROC"
+   ],
+   "info": "Training set size did not directly track performance, so it is probably not a major limit. Leaf SSR models trained on several comparable A. thaliana RNA-seq experiments cross-evaluated well, which supports reproducibility.",
+   "concl": "A simple CNN learns how much flanking sequence determines expression. The authors consider this likely an underestimate of the true value."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Model performance",
+   "q": "What are the MSR models and how did they perform?",
+   "a": "Multi-species reference models were trained leave-one-species-out: trained on three species and tested on the fourth. They performed similarly to the species-specific SSR models.",
+   "kw": [
+    "MSR",
+    "leave-one-out"
+   ],
+   "info": "",
+   "concl": "The predictive sequence features are conserved across species."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Model performance",
+   "q": "What did the shuffled-sequence controls show?",
+   "a": "Shuffled sequences that kept nucleotide composition gave close to random accuracy in all species. This shows that localised sequence features, not base composition, drive the predictions.",
+   "kw": [
+    "shuffled-sequence control"
+   ],
+   "info": "A further control, SSRU (species-specific references with homologous sequences), is shown in Fig. 2.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Model performance",
+   "q": "Did the models capture tissue-specific expression?",
+   "a": "No. Performance on tissue-specific genes was significantly lower than on a comparable random set of genes.",
+   "kw": [
+    "tissue specificity"
+   ],
+   "info": "The authors interpret this as tissue-specific regulation being orthogonal to the general regulatory signature the model learns.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Model performance",
+   "q": "Did accuracy differ between functional categories?",
+   "a": "Yes. Lowly expressed processes were predicted worse, for example meiotic recombination (bin 13.3, acc 0.68), than highly expressed ones such as the TCA cycle (bin 2.3, acc 0.87). Average accuracy correlated with average expression at Spearman rho = 0.76, p < 2.2e-16.",
+   "kw": [
+    "MapMan",
+    "Mercator4"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Model performance",
+   "q": "How well did models predict species they were not trained on?",
+   "a": "The best cross-species accuracy was the S. bicolor SSR model on Z. mays (80.55% leaf, 81.68% root). The worst were S. lycopersicum leaf on S. bicolor (66.62%) and S. bicolor root on S. lycopersicum (54.06%).",
+   "kw": [
+    "cross-species prediction"
+   ],
+   "info": "Cross-prediction is higher between more closely related species.",
+   "concl": "Expression is shaped by two kinds of features: species-specific ones and conserved ones. SSR models learn both and generalise poorly, while MSR models capture the conserved ones and generalise well."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Predictive sequence features",
+   "q": "How did they interpret the trained models?",
+   "a": "With DeepLIFT, which backpropagates neuron importance to give nucleotide-resolution importance scores. Positive scores point to high expression, negative to low, and zero means irrelevant. Averaging scores across sequences gives saliency maps.",
+   "kw": [
+    "DeepLIFT",
+    "saliency map"
+   ],
+   "info": "Hypothetical and actual importance scores were computed for all validation sets across all chromosomes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Predictive sequence features",
+   "q": "Which regions were most important for prediction?",
+   "a": "In all species, the regions next to the TSS and TTS that contain the 5'UTR and 3'UTR. Scores were mostly positive, which points to features linked with expression rather than deleterious ones.",
+   "kw": [
+    "UTR",
+    "TSS",
+    "TTS"
+   ],
+   "info": "S. lycopersicum had much higher saliency upstream of the TSS than the other species. Z. mays and S. bicolor had low saliency downstream of the TTS. Shortening UTR inputs below 500 nt changed the saliency maps and lowered performance.",
+   "concl": "The UTRs carry most of the expression-predictive signal."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Predictive sequence features",
+   "q": "What is TF-MoDISco and what are EPMs?",
+   "a": "TF-MoDISco groups seqlets, which are subsequences with similar sequence and matching importance scores, into contribution weight matrices (CWMs). The authors call these CWMs expression-predictive motifs (EPMs).",
+   "kw": [
+    "TF-MoDISco",
+    "EPM",
+    "CWM"
+   ],
+   "info": "A CWM resembles a PWM but contains importance scores linked to the predicted expression class, not nucleotide frequencies. EPMs were enriched in the 5'UTR and 3'UTR, and each had a preferred positional range.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - EPM conservation",
+   "q": "How many EPMs did they find and how were they split?",
+   "a": "260 EPMs in total (520 with reverse complements). Leaf EPMs were divided into metacluster p0 (149 EPMs, linked to high expression) and p1 (111 EPMs, linked to low expression).",
+   "kw": [
+    "metacluster"
+   ],
+   "info": "Leaf SSR models gave 39 (A. thaliana), 26 (S. bicolor), 30 (S. lycopersicum) and 36 (Z. mays) EPMs. Leaf MSR models gave 30, 35, 37 and 27. For every gene, a positive summed importance score matched a high-expression prediction, and a negative sum matched low.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - EPM conservation",
+   "q": "What is an example of an EPM matching a known TF binding site?",
+   "a": "Two CT hexamer repeats downstream of the TSS of A. thaliana AT1G01650 (predicted high, summed importance 3.856) match epmArth-S019-p0m06 (CTCTCT). This EPM is 99% similar (p = 0.0002) to the binding site of A. thaliana BPC5 in JASPAR2022 (MA1403.1).",
+   "kw": [
+    "BPC5",
+    "JASPAR",
+    "GA/CT repeat"
+   ],
+   "info": "BPC5 binds GA/CT-repeat motifs and belongs to the BASIC PENTACYSTEINE (BBR/BPC) family. Naming scheme: species (Arth), model (S or M), condition (0 = standard leaf), p0 or p1 (high or low), motif number, then seqlet count, information content and consensus.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - EPM conservation",
+   "q": "How were EPMs clustered across species?",
+   "a": "Hierarchical clustering of the 520 leaf EPMs with the Smith-Waterman algorithm (R package motifStack) gave 17 multi-species clusters. These contained 494 of the 520 EPMs, with cluster sizes from 8 to 80, and left 26 EPMs unassigned.",
+   "kw": [
+    "Smith-Waterman",
+    "motifStack"
+   ],
+   "info": "Clusters are named by IUPAC consensus with the minimum repeat number as a prefix. For example, 2CT+ means at least two CT dimers. The text later refers to 18 clusters, so the exact number is unclear. Leaf and root EPMs from A. thaliana and Z. mays fall into the same clusters.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - EPM conservation",
+   "q": "How many EPM clusters matched known TF binding sites?",
+   "a": "15 clusters had at least one EPM significantly similar to a JASPAR TFBS (p < 0.001, e-value < 0.01). There were 26 distinct TFBS with at least 95% similarity (Pearson correlation) in twelve clusters.",
+   "kw": [
+    "TFBS",
+    "JASPAR"
+   ],
+   "info": "Of these TFBS, eleven matched only SSR leaf EPMs, seven only MSR EPMs and nine both, so SSR models found slightly more putative TFBS. The text names both JASPAR2020 and JASPAR2022.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - EPM conservation",
+   "q": "What do EPMs that do not match TF binding sites look like?",
+   "a": "Some resemble structural gene elements. For example, the 5W+ cluster contains U- and A-rich polyadenylation-site signals (such as AAUAAA, matched by epmArth-S030-p0m14) and U hexanucleotide repeats that act as RNA Polymerase III terminators.",
+   "kw": [
+    "polyadenylation signal",
+    "5W+"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - 2CWY+ cluster",
+   "q": "What is special about the 2CWY+ cluster?",
+   "a": "All four leaf MSR models found it. It always predicts low expression (summed importance -0.2 to -0.3) and sits strictly at the TSS and just downstream, and sometimes at the TTS and just upstream.",
+   "kw": [
+    "2CWY+",
+    "AGL42"
+   ],
+   "info": "All fifteen 2CWY+ EPMs showed conserved position-dependent effects, and they were also found in A. thaliana and Z. mays root models. EPMs such as CATCAT match the CAYCAT binding site of AGL42 (FYF), a MIKC MADS-box TF related to SOC1 that is involved in flowering and floral senescence or abscission.",
+   "concl": "Conserved sequence, position and effect point to an evolutionarily conserved regulatory function."
+  },
+  {
+   "type": "qa",
+   "section": "Results - 2GCB+ and 2CT+ clusters",
+   "q": "Can the same motif predict both high and low expression?",
+   "a": "Yes, depending on position. Eight of fourteen 2GCB+ EPMs inside the upstream transcript boundaries predict high expression (summed importance 0.31 to 0.46). Six S. bicolor and Z. mays 2GCB+ EPMs upstream of the TSS or in the 3'UTR predict low expression (-0.19 to -0.26).",
+   "kw": [
+    "2GCB+",
+    "GCC box",
+    "ERF/DREB"
+   ],
+   "info": "2GCB+ resembles GCC-box binding sites of ERF/DREB TFs (MA1820.1). 2CT+ EPMs (A. thaliana and S. lycopersicum only) predict low expression upstream of the TSS and high expression downstream of it.",
+   "concl": "Both the sequence and the position of an EPM determine its predictive effect."
+  },
+  {
+   "type": "qa",
+   "section": "Results - EPM predictive power",
+   "q": "How well does the presence of a single EPM predict expression in A. thaliana?",
+   "a": "High-expression EPMs from the SSR model were enriched in their own class (enrichment 1.186 to 2.931). They were found in 76% (epmArth-S007-p0m03, 4CNN) to 94% (epmArth-S013-p0m06, 2CT+) of highly expressed genes, giving a true positive rate above 80%.",
+   "kw": [
+    "enrichment",
+    "BLAMM"
+   ],
+   "info": "Enrichment is the log2 fold change in odds, a modified version of the Smet et al. formula. EPMs were mapped within their preferred ranges with BLAMM (e-value 0.0001). MSR EPMs had lower enrichment and occurred in 68 to 88% of highly expressed genes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - EPM predictive power",
+   "q": "Do low-expression EPMs work in the same way?",
+   "a": "No. They were mostly not enriched (enrichment about -0.573 to -1.202), and each appeared in less than half of the low-expression genes. They also occur in highly expressed genes.",
+   "kw": [
+    "metacluster p1"
+   ],
+   "info": "The authors suggest that low-expression prediction depends on context, such as combinations of motifs or features that are still unknown.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Tomato structural variants",
+   "q": "How did they test the effect of genetic variation on predictions?",
+   "a": "They used the leaf MSR model, with S. lycopersicum as the held-out species, to predict expression for 15 Solanum genotypes with nanopore-based structural variant (SV) data from Alonge et al. 2020. Genotypes included S. pimpinellifolium, var. cerasiforme, processing, fresh and vintage tomatoes, and the ITAG reference.",
+   "kw": [
+    "structural variants",
+    "Solanum"
+   ],
+   "info": "The paper refers to both 14 and 15 genotypes (14 accessions plus the reference). A tree of predicted expression only partly matched the SV-based phylogeny. For example, vintage and fresh tomatoes formed one joint clade.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Tomato structural variants",
+   "q": "How many genes overlapped between predicted and observed variation?",
+   "a": "314 genes had SVs, observed log-fold expression changes from Alonge et al., and differences in predicted expression across genotypes (variance of predicted probability > 0.005). The overlap was significant (Fisher exact test < 0.0001).",
+   "kw": [
+    "differential expression"
+   ],
+   "info": "The Methods instead report 385 such genes with mutated EPMs (Fisher < 0.00001), which is inconsistent with the 314 in Results.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - Tomato structural variants",
+   "q": "Are EPMs less conserved in genes with variable predicted expression?",
+   "a": "Yes. Genes with homogeneous predicted expression (n = 27,993) had more conserved EPMs, while genes with differential predicted expression (n = 2053) had more mutated EPMs.",
+   "kw": [
+    "EPM conservation"
+   ],
+   "info": "An EPM counted as conserved if present in all genotypes and as mutated if absent in at least one. Percentages came from random pools of 100 genes bootstrapped 1000 times.",
+   "concl": "Gain or loss of EPMs across genotypes helps explain differences in predicted expression."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Tomato structural variants",
+   "q": "What happens in Solyc02g087170.4?",
+   "a": "A shared 178 bp indel 38 bp downstream of the TSS in five genotypes, all predicted high (about 0.6 vs 0.35), disrupts epmSoly-M006-p0m02. The same indel moves epmSoly-M032-p0m15 into its preferred range, 226 bp downstream of the TSS in the 5'UTR.",
+   "kw": [
+    "indel",
+    "preferred range"
+   ],
+   "info": "The gene encodes a putative phosphatidylinositol glycan class N protein. It is also written Solyc02g08170.4 in places.",
+   "concl": "Predictions depend on EPMs being in their preferred range, and different EPMs are weighted differently."
+  },
+  {
+   "type": "qa",
+   "section": "Results - Tomato structural variants",
+   "q": "What happens in Solyc02g080300.3?",
+   "a": "In three genotypes predicted high (PAS014479, BGV006775, BGV006865), two point mutations in the first intron create a match to epmSoly-M009-p0m04, 233 bp downstream of the TSS. A nearby 10 bp indel does not disrupt the EPM.",
+   "kw": [
+    "point mutation",
+    "first intron"
+   ],
+   "info": "The gene encodes a glycosyl hydrolase (beta-glucosidase 45-related).",
+   "concl": "The CNN is sensitive to both point mutations and indels."
+  },
+  {
+   "type": "qa",
+   "section": "Results - S. lycopersicum vs S. pennellii",
+   "q": "How well did the MSR model predict two tomato species it was not trained on?",
+   "a": "Trained on A. thaliana, Z. mays and S. bicolor, it reached about 78% accuracy for S. lycopersicum and 83% for S. pennellii. Shuffled controls gave 51% and 58%.",
+   "kw": [
+    "MSR",
+    "TPR",
+    "TNR"
+   ],
+   "info": "S. lycopersicum had TPR 0.9 and TNR 0.72, and S. pennellii had TPR 0.86 and TNR 0.81, so positive predictions were more reliable.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - S. lycopersicum vs S. pennellii",
+   "q": "Did predicted differences in functional categories match observed ones?",
+   "a": "90 MapMan categories had significantly different predicted expression between the species (Wilcoxon rank-sum, FDR < 0.05). Observed and predicted differences correlated moderately but significantly (Spearman rho = 0.12, p = 2.078e-11).",
+   "kw": [
+    "MapMan",
+    "Mercator4",
+    "Wilcoxon"
+   ],
+   "info": "Almost all significant categories were up in S. pennellii, including phytohormone action, response to external stimuli, chromatin structure, lipid metabolism, and protein and RNA biosynthesis. The model overestimated some categories (chromatin structure, ubiquitin ligases, some TF families). The only category significantly down in S. pennellii was not assigned. The Fig. 6c regression gives PCC 0.56.",
+   "concl": "The MSR model captures differential expression of functional gene sets between closely related species."
+  },
+  {
+   "type": "qa",
+   "section": "Results - S. lycopersicum vs S. pennellii",
+   "q": "How did the model do on the polyamine pathway?",
+   "a": "In S. lycopersicum, 19 of 40 pathway genes were observed as highly expressed. 10 were correctly predicted high with no false positives (precision 1). All three low-labelled genes were predicted low, with nine false negatives (precision 0.6).",
+   "kw": [
+    "polyamine biosynthesis",
+    "isozymes"
+   ],
+   "info": "Every reaction had at least one isozyme predicted high except ARG, PAO1 and PAO5, which were not observed as highly expressed either. S. pennellii gave a precision of 1 for high and 0.5 for low. Orthologs differed, for example ARG, AIH, SPDS, PAO5, SSAT and ODC.",
+   "concl": "The model identifies active pathways and the isozymes most likely to be expressed."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "How does this approach differ from other cistrome annotation studies?",
+   "a": "It identifies genome-wide features linked to overall mRNA level and turnover, not stimulus or tissue responses. It captures DNA-level and probably mRNA-level features such as polyadenylation signals, not only TF binding sites.",
+   "kw": [
+    "cistrome",
+    "mRNA turnover"
+   ],
+   "info": "The training strategy avoids features shared by all genes, such as start or stop codons. The downside is that there is no clear ground truth for turnover-related elements.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "Why do many EPMs not match known CREs?",
+   "a": "The authors give three reasons: reference databases are incomplete, model regularisation means EPMs often capture only part of a CRE (for example, palindromic repeats), and some EPMs are intron-, transposon- or UTR-associated features that CRE databases leave out.",
+   "kw": [],
+   "info": "Three of the seventeen complete EPM clusters did not match described CREs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What are the main limitations of the models?",
+   "a": "They only see proximal sequences (3 kb), unlike Enformer, which scans over 100 kb. So they miss distal CREs, including tissue-, development- and stress-specific regulation, and they did not capture tissue-specific expression.",
+   "kw": [
+    "limitations",
+    "distal CREs"
+   ],
+   "info": "A random forest trained on quantitative gene features (UTR length, GC content) performed well in the SSR setting but not in the MSR setting.",
+   "concl": "The core cis-regulatory landscape that sets expression level in plants seems relatively simple and highly conserved."
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What applications do the authors propose?",
+   "a": "High-throughput cistrome annotation of newly sequenced genomes, predicting the effects of genetic variation, prioritising candidate genes in GWAS, and choosing functional enzyme homologues in reconstructed metabolic pathways.",
+   "kw": [
+    "GWAS",
+    "variant effect"
+   ],
+   "info": "They also suggest studying transposable element insertions in Brassicaceae linked to the C3 to C4 transition.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Data processing",
+   "q": "Which tools and versions were used for the RNA-seq processing?",
+   "a": "fasterq-dump 2.11.3 to download from SRA, sickle 1.33 for trimming, Kallisto 0.46.2 for mapping to reference cDNA and tximport in R to get gene-level TPM. Isoforms were aggregated to one TPM per gene.",
+   "kw": [
+    "Kallisto",
+    "sickle",
+    "tximport"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - CNN training",
+   "q": "What were the key training settings?",
+   "a": "TensorFlow-Keras Sequential API, ReLU activations, dropout 0.25, sigmoid output and binary cross-entropy loss. The Adam optimiser used learning rate 0.001 for up to 100 epochs, with EarlyStopping (patience 10), ModelCheckpoint (lowest validation loss) and ReduceLROnPlateau (patience 5).",
+   "kw": [
+    "TensorFlow-Keras",
+    "Adam"
+   ],
+   "info": "The majority class was randomly down-sampled to balance classes, so accuracy is reported. F1 scores are in Supplementary Data 2 and 3. Code is at github.com/NAMlab/DeepCRE.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - EPM characterisation",
+   "q": "How were EPMs characterised and mapped?",
+   "a": "PWMs from TF-MoDISco were analysed with the R JASPAR2022 package and compared with the JASPAR plants database. They were clustered with motifStack (Smith-Waterman) and mapped to preferred ranges with BLAMM (e-value 0.0001).",
+   "kw": [
+    "BLAMM",
+    "JASPAR2022"
+   ],
+   "info": "Preferred ranges used the lower and upper quartiles of seqlet positions. A region was only used if more than one tenth of an EPM's seqlets fell in it. Tomato gene alignments used MAFFT. Analyses used R 4.2.2.",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Discussion",
+   "text": "How many predictive EPMs act at the RNA level (turnover, polyadenylation) rather than as TF binding sites? The authors say this distinction still needs experimental work."
+  },
+  {
+   "type": "note",
+   "section": "Results - EPM predictive power",
+   "text": "Low-expression EPMs are poor predictors on their own. What motif combinations or sequence context does the CNN use to call low expression?"
+  },
+  {
+   "type": "note",
+   "section": "Discussion",
+   "text": "Worth trying this approach (proximal flanks, homology-aware chromosome splits, DeepLIFT plus TF-MoDISco) in fish, such as zebrafish and cavefish versus surface Astyanax, to link cave-specific variants to expression changes."
+  }
+ ]
+}

@@ -1,0 +1,481 @@
+{
+ "id": "Harbers_2005",
+ "title": "Tag-based approaches for transcriptome research and genome annotation",
+ "link": "https://doi.org/10.1038/nmeth768",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/regulatiory_genomics/Harbers_2005_NatMethods_tag-based_transcriptome_approaches.pdf",
+ "added": "2026-12-06",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is this review about?",
+   "a": "It reviews recent methods that use short sequencing tags for expression profiling, gene discovery and genome annotation. The tags come from the 5' end of mRNAs, from both ends of mRNAs, or from genomic regions.",
+   "kw": [
+    "sequencing tags",
+    "SAGE"
+   ],
+   "info": "The authors are from K.K. Dnaform and the RIKEN Genome Science Laboratory, where CAGE was developed. They declare competing financial interests.",
+   "concl": "5' end-specific tags identify transcripts together with their transcriptional start sites, so they may become one of the most important approaches for gene network studies and systems biology."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "Why did transcriptome research need new methods once whole genomes were sequenced?",
+   "a": "Genomic research had moved toward annotating functional elements and transcribed regions. That needs profiling methods that are not biased by known sequence information and that can also identify promoter regions.",
+   "kw": [
+    "genome annotation",
+    "promoter"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is the aim of transcriptome research?",
+   "a": "To characterize all transcripts present in a given cell or tissue at a given time, together with the mechanisms that drive their expression.",
+   "kw": [
+    "transcriptome"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What was the problem with earlier clone-collection approaches?",
+   "a": "They collected one 'representative clone' per gene. That approach did not capture the dynamics of transcriptional regulation, alternative promoter usage or splicing.",
+   "kw": [
+    "clone collections",
+    "alternative promoters"
+   ],
+   "info": "This limits how such clones and annotations can be used, for example in microarray design or in functional clone collections (ORFeomics). Because different cDNA isoforms can have the same annotation, different microarray platforms gave conflicting results for the same transcript.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What does tiling array data suggest about the transcriptome?",
+   "a": "That genetic information is used in a much more complex way than expected. Transcriptomes are probably an interlaced network of overlapping transcripts, and regions once thought to be 'junk' are actively transcribed.",
+   "kw": [
+    "tiling arrays",
+    "overlapping transcripts"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why do TSS have to be mapped experimentally?",
+   "a": "The endpoints of transcripts cannot be predicted computationally. They can only be found with 'open architecture' experimental systems that do not depend on existing sequence information, which may be incomplete or misannotated.",
+   "kw": [
+    "TSS",
+    "open architecture"
+   ],
+   "info": "TSS mapping leads to promoter identification and to higher-level interpretation of expression data and signaling pathways. Alternative promoters can control expression of the same gene differently.",
+   "concl": "Profiling methods are needed that identify known and unknown transcripts together with their TSS."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which tag-based methods does the review cover, and in which groups?",
+   "a": "5' end-specific mRNA tags: CAGE, TEC-RED and 5' SAGE. Ditags from both mRNA ends: GIS. Tags from genomic regions: digital karyotyping, DACS and STAGE. SAGE and its variants are used for quantitative expression analysis.",
+   "kw": [
+    "CAGE",
+    "GIS",
+    "DACS"
+   ],
+   "info": "Table 1 lists tag lengths: SAGE about 14 bp, LongSAGE about 20 bp, SuperSAGE about 26 bp, 3' SAGE about 20 bp, CAGE about 20 bp, TEC-RED about 14 bp, 5' SAGE about 20 bp, GIS about 36 bp, GSC about 36 or 40 bp, STAGE about 17 bp, DACS about 20 bp, digital karyotyping about 20 bp.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why are these called 'digital methodologies'?",
+   "a": "Short tags allow transcripts or genomic regions to be identified unambiguously and counted. This makes them one of the few approaches that can give genome-wide datasets.",
+   "kw": [
+    "digital methodologies"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Quantitative analysis of gene expression - SAGE",
+   "q": "What made SAGE so successful?",
+   "a": "It gives absolute expression values without any probe design, which proved very useful for characterizing biological samples.",
+   "kw": [
+    "SAGE"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Quantitative analysis of gene expression - SAGE",
+   "q": "How does SAGE produce its tags?",
+   "a": "cDNA is cut with an anchoring enzyme (commonly NlaIII), and a linker carrying a class IIs restriction site is ligated to the cut end. The class IIs enzyme cuts outside its recognition site, which releases a short tag at a position set by the anchoring site.",
+   "kw": [
+    "NlaIII",
+    "class IIs enzyme",
+    "anchoring enzyme"
+   ],
+   "info": "Class IIs enzymes that cut about 14 to 20 bp away from their binding site are the most useful. Tagging enzymes: BsmFI for SAGE, MmeI for LongSAGE, EcoP15I for SuperSAGE. The 3'-most fragments are captured with biotin from the oligo(dT) primer. Tags are joined into ditags, PCR-amplified, recut with the anchoring enzyme to remove the linkers, concatenated, cloned and sequenced.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Quantitative analysis of gene expression - SAGE",
+   "q": "How do SAGE ditags differ from paired-end ditags?",
+   "a": "SAGE ditags usually join tags from two different mRNAs. Paired-end ditags (GIS) join the 5' and 3' ends of the same cDNA.",
+   "kw": [
+    "ditags",
+    "PET"
+   ],
+   "info": "Because the anchoring site is used in concatenation, SAGE concatemers are linker-free, and the anchoring-enzyme sites mark the borders between tags.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Quantitative analysis of gene expression - SAGE",
+   "q": "What is MPSS and why is it less widely used than SAGE?",
+   "a": "Massively parallel signature sequencing uses 3' end-related tags sequenced on the surface of microbeads. It is a proprietary technology that needs fairly sophisticated instruments, which limits its general use.",
+   "kw": [
+    "MPSS"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Quantitative analysis of gene expression - SAGE",
+   "q": "Why were LongSAGE and SuperSAGE developed?",
+   "a": "Their longer tags (about 20 and 26 bp) can be mapped unambiguously to genomic sequence. This turned SAGE into a tool for gene discovery and genome annotation as well as expression profiling.",
+   "kw": [
+    "LongSAGE",
+    "SuperSAGE"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Quantitative analysis of gene expression - SAGE",
+   "q": "How are SAGE tags assigned to transcripts?",
+   "a": "Virtual reference tags are made by scanning public mRNA sequences for the 3'-most anchoring site and taking the sequence downstream of it. Experimental tags are then matched to these virtual tags.",
+   "kw": [
+    "virtual tags",
+    "SAGEmap"
+   ],
+   "info": "Comparing samples requires statistical analysis of tag frequencies to understand noise and to assign expression levels.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Quantitative analysis of gene expression - SAGE",
+   "q": "Should tags be mapped to the genome with loose or stringent criteria?",
+   "a": "Loose mapping is acceptable only when tags can be confirmed by other experiments. For high-throughput studies only stringent mapping gives satisfying results, even if some information is lost.",
+   "kw": [
+    "tag mapping"
+   ],
+   "info": "Repetitive elements in 3' UTRs can make 3' tags map to several locations. Mapping conditions should always be tested.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Quantitative analysis of gene expression - SAGE",
+   "q": "What are orphan tags and where do they come from?",
+   "a": "They are tags that cannot be interpreted. They can come from internal priming, incomplete digestion by the anchoring enzyme, alternative polyadenylation or, rarely, splicing near the 3' end.",
+   "kw": [
+    "orphan tags"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Quantitative analysis of gene expression - SAGE",
+   "q": "How do SNPs limit SAGE?",
+   "a": "SNPs, which occur every 100 to 300 bp in the human genome, can produce wrong tag sequences or destroy the anchoring site. SAGE also cannot detect transcripts that lack an anchoring-enzyme site.",
+   "kw": [
+    "SNP"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods based on 5' end-specific tags",
+   "q": "Why are 5' end tags needed in addition to SAGE?",
+   "a": "SAGE and other 3' end-related methods cannot directly identify regulatory regions. Identifying promoters and TSS requires cloning 5' end tags.",
+   "kw": [
+    "promoter",
+    "TSS"
+   ],
+   "info": "CAGE and TEC-RED (for C. elegans) were the first such methods. Similar methods were later named 5' SAGE.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods based on 5' end-specific tags",
+   "q": "How are 5' end tags generally made?",
+   "a": "Full-length cDNAs are first enriched, and an adaptor carrying a class IIs site is attached. The cDNA is cut with MmeI (or BpmI for TEC-RED), giving 20 bp (or 14 bp) tags that are concatenated for sequencing.",
+   "kw": [
+    "MmeI",
+    "BpmI"
+   ],
+   "info": "5' tags are very G/C rich, so sequencing may need additives such as betaine. Unlike SAGE, these methods do not depend on an anchoring site; they depend on selecting true 5' ends.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods based on 5' end-specific tags",
+   "q": "What full-length rate can 5' tag methods reach?",
+   "a": "With high-quality RNA under optimal conditions, more than 90%, judged by aligning tags to the coding regions of full-length cDNAs.",
+   "kw": [
+    "full-length rate"
+   ],
+   "info": "Tags that cannot be classified can be checked by RACE to confirm that they mark true TSS.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods based on 5' end-specific tags",
+   "q": "Why use random priming instead of oligo(dT) for 5' tags?",
+   "a": "Poly(A)- mRNA may make up about 43% of the transcriptional output of the human genome, and oligo(dT) priming would miss it.",
+   "kw": [
+    "random priming",
+    "poly(A)- RNA"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods based on 5' end-specific tags",
+   "q": "How are CAGE tags mapped, and what mapping rate is reached?",
+   "a": "TSS cannot be predicted, so reference information has to come from experiments and tags are mapped to the genome. For mouse and human CAGE tags, BLAST with a stringent strategy mapped 65 to 70% of tags.",
+   "kw": [
+    "BLAST",
+    "mapping rate"
+   ],
+   "info": "Full-length cDNA sequences can be used as references, but they cover the transcriptome incompletely and are not representative.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods based on 5' end-specific tags",
+   "q": "What is a CAGE tag cluster?",
+   "a": "A group of CAGE tags that map to the same genomic region and share at least one base pair. Clusters are needed because TSS vary naturally, so tags for one TSS spread over a short region.",
+   "kw": [
+    "tag cluster",
+    "CAGE"
+   ],
+   "info": "Tag clusters are not the same as genes or transcriptional units: with alternative promoter usage, one gene can have many clusters. This differs from SAGE, which uses one virtual tag per transcript.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods based on 5' end-specific tags",
+   "q": "Which databases hold 5' tag data?",
+   "a": "The 5' SAGE database holds statistics on human 5' SAGE tags and TSS. DDBJ designed a data format for depositing CAGE tags, and a CAGE genome browser was announced.",
+   "kw": [
+    "DDBJ",
+    "5' SAGE database"
+   ],
+   "info": "Table 2 also lists SAGE Genie, Sagenet, GEO, NCBI SAGEmap, the FANTOM mouse cDNA database, UCSC, Ensembl, and promoter databases (Transfac, TRRD, TraFaC, Jaspar, TFSEARCH).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Box 1 - Full-length cDNA cloning",
+   "q": "How does Cap-trapping select full-length cDNAs?",
+   "a": "The diol group of the cap is chemically biotinylated, and mRNA-cDNA hybrids are captured on streptavidin beads. RNase I destroys single-stranded RNA, including rRNA and tRNA, and full-length cDNAs are released by RNA hydrolysis.",
+   "kw": [
+    "Cap-trapper",
+    "RNase I",
+    "biotinylation"
+   ],
+   "info": "The RNA in mRNA-cDNA hybrids is protected from RNase I. Removing rRNA and tRNA this way means CAGE does not need oligo(dT) enrichment.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Box 1 - Full-length cDNA cloning",
+   "q": "What is the drawback of Cap-trapping for 5' tags?",
+   "a": "Template-free extension during first-strand synthesis means that about 70% of CAGE tags have a nonspecific G in the first position.",
+   "kw": [
+    "extra G"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Box 1 - Full-length cDNA cloning",
+   "q": "How does oligo-capping work?",
+   "a": "Bacterial alkaline phosphatase dephosphorylates uncapped RNAs, and tobacco acid pyrophosphatase removes the cap from capped mRNAs. Only full-length RNAs keep a 5' phosphate, so RNA ligase attaches an oligonucleotide to them alone.",
+   "kw": [
+    "oligo-capping",
+    "TAP"
+   ],
+   "info": "It avoids the extra G. It depends heavily on enzyme quality, and RNA ligase may introduce sequence preferences.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Box 1 - Full-length cDNA cloning",
+   "q": "What do TEC-RED and SMART rely on?",
+   "a": "TEC-RED relies on SL1 or SL2 sequences that are trans-spliced in vivo onto about 70% of C. elegans mRNAs. SMART adds three Gs at the 5' end, which shortens the informative part of the tag and makes it unfavorable for 5' tags.",
+   "kw": [
+    "TEC-RED",
+    "SL1/SL2",
+    "SMART"
+   ],
+   "info": "Less common options are cap-binding protein, an anti-cap antibody, or attaching an oligo to the cap.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods based on 5' end-specific tags - CAGE protocol",
+   "q": "What are the steps of making a CAGE library?",
+   "a": "Cap-trapper selection from total RNA (random or oligo(dT) primed), then RNA hydrolysis. Linker I with an MmeI site is ligated, the second strand is synthesized, MmeI cuts and releases the tag, and linker II is ligated. Tags are PCR-amplified, cut with cloning enzymes, joined into 500 to 800 bp concatemers and cloned.",
+   "kw": [
+    "CAGE",
+    "MmeI",
+    "linkers"
+   ],
+   "info": "Using two linkers to mark both ends of a tag helps mapping, because MmeI does not always cut 18/20 bp from its site. It often cuts at 19/21 bp and, more rarely, at longer or shorter distances.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Promoter analysis, gene networks and systems biology",
+   "q": "How do the authors see CAGE being used in systems biology?",
+   "a": "As the core technology for gene network analysis: 5' tags could link transcription levels, regulatory elements and transcription factors.",
+   "kw": [
+    "gene networks",
+    "systems biology"
+   ],
+   "info": "Earlier network attempts used microarray data from Caulobacter crescentus and Saccharomyces cerevisiae. For perturbation time-course experiments they propose parallel full-length selection in 96-well plates, followed by pooling for tag cloning.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Promoter analysis, gene networks and systems biology",
+   "q": "How many CAGE tags per sample are realistic, and how many tag clusters do they give?",
+   "a": "Because sequencing is expensive, just over 100,000 tags per sample, compared with the 50,000 commonly used for SAGE libraries. 100,000 CAGE tags give on average 15,000 to 25,000 tag clusters; in one example, 1,000,000 tags from HepG2 cells gave 79,000 clusters.",
+   "kw": [
+    "sequencing depth",
+    "tag clusters"
+   ],
+   "info": "This depth should cover genes expressed at high and medium levels and, to some extent, rare transcripts. The HepG2 number is a personal communication, not published data.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Data integration",
+   "q": "What is TPM?",
+   "a": "Transcripts per million: the number of tags for a specific transcript normalized per one million sequence tags. It was defined as a standard unit for expression values based on CAGE tags from a common reference sample.",
+   "kw": [
+    "TPM",
+    "GEO"
+   ],
+   "info": "The other integration approach mentioned is GEO, a repository for heterogeneous high-throughput expression data that includes SAGE data.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Data integration",
+   "q": "Why can CAGE expression levels differ from SAGE or microarray levels?",
+   "a": "5' tags pick up additional variants that come from alternative promoter usage. Grouping all 5' tags for one transcriptional unit therefore gives different values than SAGE or microarrays.",
+   "kw": [
+    "alternative promoter usage",
+    "splice variants"
+   ],
+   "info": "All probes and tags are too short to cover every splice variant, which is a general problem for expression analysis. Mapping tags to the genome and linking them to transcriptional units gave the best agreement between methods at the time.",
+   "concl": "Having several 5' tags per transcriptional unit shows which TSS a gene uses, and this can be used to annotate genes and genomic regions further."
+  },
+  {
+   "type": "qa",
+   "section": "Annotation of genomes",
+   "q": "What is GIS, or paired-end ditags (PETs)?",
+   "a": "A method that joins the 5' end tag and the 3' end tag of the same cDNA into one ditag. This avoids the problem of matching tags between separate 5' SAGE and 3' SAGE libraries.",
+   "kw": [
+    "GIS",
+    "PET"
+   ],
+   "info": "Protocol: an oligo(dT) primer with a GsuI site and methyl-dC incorporation, Cap-trapper selection, linker I with an MmeI site, GsuI digestion to remove poly(A) (methylation-sensitive, so it does not cut the hemimethylated cDNA), linker II with a second MmeI site, cloning, MmeI digestion, blunting (each half becomes 18 bp), self-ligation, PCR and concatenation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Annotation of genomes",
+   "q": "What are the limitations of GIS?",
+   "a": "It needs special vectors because standard vectors contain several MmeI sites. The 18 bp half-tags map less well than 20 bp CAGE tags. Both halves had to map to the same chromosome, so trans-spliced transcripts could not be found directly.",
+   "kw": [
+    "MmeI",
+    "mapping"
+   ],
+   "info": "Parental cDNA libraries and the daughter GIS libraries should use vectors with different selection markers, so that full-length clones are not carried over. New class IIs enzymes that give longer tags would help: fewer tags fit in each read, but more of them would be usable.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Annotation of genomes",
+   "q": "Which is better for expression profiling, GIS or CAGE?",
+   "a": "The authors consider 3' end tags of questionable value for expression profiling. GIS ditags are longer and so lower sequencing efficiency and raise cost, and the extra steps may bias against long fragments.",
+   "kw": [
+    "CAGE",
+    "GIS"
+   ],
+   "info": "CAGE can also measure capped poly(A)- RNAs. Cells may contain up to three times more 5'-capped RNA than poly(A)+ RNA. GIS needs full-length cDNA synthesis, but it gives useful cloning tools. A subtraction variant, gene scanning CAGE (GSC), increases discovery of unknown transcripts (unpublished).",
+   "concl": "CAGE and 5' SAGE suit expression profiling, promoter analysis and network studies. GIS suits gene discovery and genome annotation."
+  },
+  {
+   "type": "qa",
+   "section": "Annotation of genomes",
+   "q": "What are digital karyotyping, DACS and STAGE?",
+   "a": "Digital karyotyping isolates tags from loci defined by a mapping enzyme to detect gross chromosomal changes. DACS maps DNase I hypersensitive sites linked to cis-regulatory sequences. STAGE identifies direct in vivo transcription factor binding sites.",
+   "kw": [
+    "DACS",
+    "STAGE",
+    "digital karyotyping"
+   ],
+   "info": "Many DACS tags mark TSS.",
+   "concl": "Combining CAGE or 5' SAGE tags with DACS and STAGE tags could directly confirm active promoters and the TF binding sites behind them, moving from expression profiling to describing the 'cause of transcription'."
+  },
+  {
+   "type": "qa",
+   "section": "Outlook",
+   "q": "Why do the authors push for a shift to 5' end-based expression profiling?",
+   "a": "It links expression to TSS and promoter elements. Many database entries do not reflect true 5' ends (RefSeq in part has artificial 5' ends from in silico longest transcript clusters), so many new 5' tags must be collected.",
+   "kw": [
+    "RefSeq",
+    "5' end profiling"
+   ],
+   "info": "With enough 5' tags, 5' end-specific 'information-rich microarrays' would become feasible.",
+   "concl": "Tag-based methods identify transcribed regions, TSS and regulatory regions with a rate and precision the authors say no other method matches, and they are far from reaching their full potential."
+  },
+  {
+   "type": "note",
+   "section": "Methods based on 5' end-specific tags",
+   "text": "How is the extra non-templated G on about 70% of CAGE tags handled during mapping and TSS calling? The review only mentions oligo-capping as a way to avoid it."
+  },
+  {
+   "type": "note",
+   "section": "Annotation of genomes",
+   "text": "Idea worth returning to: combine CAGE TSS with DNase hypersensitivity and TF binding data to link active promoters to their regulators. This is relevant for cavefish and zebrafish regulatory genomics."
+  },
+  {
+   "type": "note",
+   "section": "Promoter analysis, gene networks and systems biology",
+   "text": "Is about 100,000 tags per sample really enough to detect alternative promoter usage for lowly expressed genes? The authors only say rare transcripts are covered 'to a certain extent'."
+  }
+ ]
+}

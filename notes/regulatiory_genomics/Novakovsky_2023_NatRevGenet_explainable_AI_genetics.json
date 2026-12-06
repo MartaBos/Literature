@@ -1,0 +1,603 @@
+{
+ "id": "Novakovsky_2023",
+ "title": "Obtaining genetics insights from deep learning via explainable artificial intelligence",
+ "link": "https://doi.org/10.1038/s41576-022-00532-2",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/regulatiory_genomics/Novakovsky_2023_NatRevGenet_explainable_AI_genetics.pdf",
+ "added": "2026-12-06",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What problem does this review address?",
+   "a": "Deep learning models are now the state of the art for functional predictions in genomics, but it is often unknown what these predictions are based on. For genomics researchers, this missing explanation is often worth more than the predictions themselves.",
+   "kw": [
+    "deep learning",
+    "black box"
+   ],
+   "info": "This is a Nature Reviews Genetics review (vol 24, February 2023, pages 125-137), published online 3 October 2022. Novakovsky and Dexter are equal first authors. Libbrecht, Wasserman and Mostafavi jointly supervised the work.",
+   "concl": "Explainable AI (xAI) can turn deep learning models into a source of mechanistic insight into genetic processes."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is explainable AI (xAI)?",
+   "a": "A field that develops model interpretation techniques to show the basis on which complex models such as deep neural networks make their predictions.",
+   "kw": [
+    "xAI"
+   ],
+   "info": "For each approach, the review explains how it works and its assumptions and limitations for typical high-throughput biological datasets.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What kinds of patterns could a deep learning model learn when it predicts cell-type-specific regulatory DNA?",
+   "a": "Sequence composition (for example GC content), presence or absence of TF binding motifs, local chromatin accessibility, biophysical DNA properties such as bendability, positional differences (features at the edges or middle of a region), positive or negative interactions between features, and attributes beyond current knowledge.",
+   "kw": [
+    "GC content",
+    "TF motifs",
+    "DNA bendability"
+   ],
+   "info": "These models learn millions of parameters but do not explain how a given prediction was made.",
+   "concl": "The challenge of interpreting a complex dataset becomes a challenge of interpreting a complex model, and probing the model is limited only by computation cost."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is post-hoc interpretation?",
+   "a": "A class of xAI algorithms that work on an already trained model. They identify relevant combinations of input features and quantify how much each feature, or combination of features, matters for the model's performance.",
+   "kw": [
+    "post-hoc interpretation"
+   ],
+   "info": "The authors present it as a systematic way to generate hypotheses and to help prioritise experiments.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is the difference between local and global interpretation?",
+   "a": "Local interpretation finds the important features for a model's prediction on a single input, for example one DNA sequence. Global interpretation looks across all inputs to find the feature combinations that drive the model's overall performance.",
+   "kw": [
+    "local interpretation",
+    "global interpretation"
+   ],
+   "info": "At the time of writing there was no general framework for aggregating local interpretations into a global one.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which four interpretation approaches does the review use to organise the field?",
+   "a": "Model-based interpretation, mathematical propagation of influence, identification of interactions between features, and use of prior knowledge to build transparent models.",
+   "kw": [
+    "model-based",
+    "propagation",
+    "transparent models"
+   ],
+   "info": "Examples come from regulatory genomics, but the authors say the concepts generalise. Insights depend heavily on experimental design, dataset properties and model accuracy.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Deep learning in regulatory genomics",
+   "q": "What are sequence-to-activity models?",
+   "a": "Neural network models that take a putative regulatory DNA sequence, usually 100 to 10,000 bp, as input and predict a cell- or context-specific property of its activity.",
+   "kw": [
+    "sequence-to-activity models"
+   ],
+   "info": "Example targets: TF binding measured by ChIP-seq, chromatin accessibility, RNA binding, gene expression, splicing, and 3D chromatin organisation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Deep learning in regulatory genomics",
+   "q": "How is DNA sequence fed into a neural network?",
+   "a": "By one-hot encoding. Each base becomes a length-4 vector with a 1 at the position for that base and 0 elsewhere, so a sequence of length L becomes a 4 x L binary matrix with 4L input nodes.",
+   "kw": [
+    "one-hot encoding"
+   ],
+   "info": "From Box 2. An internal node computes sigma(w1x1 + ... + wnxn + b), where w are weights, b is the bias and sigma is the activation function. Training adjusts the weights and biases so that the outputs agree with the training labels.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Deep learning in regulatory genomics",
+   "q": "What makes a neural network deep and non-linear?",
+   "a": "Deep neural networks have hidden layers between input and output, and they use nonlinear activation functions such as ReLU in at least some layers. With only linear activations, a DNN would still be equivalent to linear regression.",
+   "kw": [
+    "DNN",
+    "ReLU",
+    "hidden nodes"
+   ],
+   "info": "A single-layer network can be mathematically equivalent to linear or logistic regression, depending on the activation function. Pooling takes the max or average of nearby elements of an activation map to reduce later parameters. Flattening combines activation maps into one vector for the fully connected layers. Mean squared error is the usual objective for continuous outputs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Deep learning in regulatory genomics",
+   "q": "How do CNNs and RNNs differ for DNA sequence?",
+   "a": "CNNs have early convolutional nodes (filters) that scan the input as pattern detectors, usually for 3 to 20 bp patterns, followed by fully connected layers. RNNs arrange nodes in a chain along the DNA, and each node takes one base and passes a value to the next node.",
+   "kw": [
+    "CNN",
+    "RNN",
+    "convolutional filters"
+   ],
+   "info": "Both architectures came from computer vision and natural language processing. They are often combined, with convolutional layers placed before a recurrent layer (for example DanQ). There is no consensus on how to design the best architecture, so researchers try several.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Deep learning in regulatory genomics",
+   "q": "Can one network predict several tasks at once?",
+   "a": "Yes. A network can have multiple output nodes, for example to predict binding of several TFs at once, or of the same TF across several cell types.",
+   "kw": [
+    "multi-task"
+   ],
+   "info": "From Box 2.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Deep learning in regulatory genomics",
+   "q": "Why are DNN models hard to interpret?",
+   "a": "There are three challenges. Models have tens of millions of free parameters, so interpretation means searching a huge combinatorial space of features. Local interpretations must be generalised into a global understanding. And interpretation methods cannot be evaluated systematically.",
+   "kw": [
+    "combinatorial search space"
+   ],
+   "info": "Evaluation is hard because there are no benchmark datasets where the true important features are known in advance, and because whether a method's assumptions hold depends on the dataset and the biology. Search strategies include gradient-based, perturbation-based and game theory-based methods. No single strategy is optimal.",
+   "concl": "Almost all post-hoc methods can be understood as a feature removal recipe: remove or perturb a feature and measure the effect on performance."
+  },
+  {
+   "type": "qa",
+   "section": "Model-based interpretation",
+   "q": "What is the idea behind model-based interpretation?",
+   "a": "To look at individual components of the network and see what hidden patterns they represent and how they contribute to performance. First-layer neurons may learn TF binding motifs, and deeper layers may combine them into composite features.",
+   "kw": [
+    "hidden neurons"
+   ],
+   "info": "This is analogous to computer vision, where early layers detect edges and deeper layers detect ears, nose and mouth. It works for small networks, but modern DNNs are too large for full interpretation, so it is usually partial.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Model-based interpretation",
+   "q": "What are the two main types of model-based interpretation?",
+   "a": "Directly examining hidden neuron activity to extract relevant features, and training models with an attention mechanism, whose learned attention weights give a relevance measure for each input feature.",
+   "kw": [
+    "attention mechanism"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Model-based interpretation",
+   "q": "How can a first-layer convolutional filter be turned into a motif?",
+   "a": "Applying a convolutional weight matrix to sequence is mathematically equivalent to scanning it with a PWM. A softmax transform gives a position frequency matrix, which can be scaled and log-transformed into a standard PWM.",
+   "kw": [
+    "PWM",
+    "PFM",
+    "softmax"
+   ],
+   "info": "Unconstrained learning of weight values can cause scaling problems that make this direct conversion less effective.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Model-based interpretation",
+   "q": "What is the more common practical way to get a PWM from a filter?",
+   "a": "Collect the subsequences that activate the filter above a chosen threshold, align them, and build a PWM from the alignment. The resulting PWMs are then annotated against TF databases such as JASPAR and Cis-BP.",
+   "kw": [
+    "JASPAR",
+    "Cis-BP",
+    "maximally activating subsequences"
+   ],
+   "info": "Activating subsequences can be taken from the whole input dataset, or found by optimisation over all possible subsequences of length m.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Model-based interpretation",
+   "q": "Do learned CNN filters actually resemble known TF motifs?",
+   "a": "There is no guarantee, but they typically do. In CNNs trained on ATAC-seq from immune cells, most learned PWMs matched known motifs important for immune differentiation, such as PAX5, EBF1 and LEF1.",
+   "kw": [
+    "ATAC-seq",
+    "PAX5",
+    "EBF1"
+   ],
+   "info": "The immune cell example is Maslova et al. 2020. Other studies showed similar results.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Model-based interpretation",
+   "q": "How do you test whether a learned filter actually matters?",
+   "a": "By nullifying (ablating) each filter in turn and measuring how much the model's predictions change. Measured per input, this gives a local interpretation, and the simplest global interpretation is the average across inputs.",
+   "kw": [
+    "filter ablation"
+   ],
+   "info": "Neural networks are over-parameterised, so the mere presence of a PWM does not mean it is predictive or useful.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Model-based interpretation",
+   "q": "What are the limitations of node-based interpretation?",
+   "a": "It assumes each unit can be interpreted on its own. Because DNNs are trained to be robust to drop-out, the same pattern can be captured by several redundant neurons, so ablating one underestimates the pattern's importance. Also, one biological pattern can be split across nodes, for example a long TF motif learned by two filters.",
+   "kw": [
+    "drop-out",
+    "redundancy"
+   ],
+   "info": "Drop-out is a regularisation in which activations of random subsets of hidden units are zeroed during training.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Model-based interpretation",
+   "q": "What is an attention mechanism and why does it help interpretation?",
+   "a": "A network module that learns weights over input positions, so the model prioritises the parts likely to hold relevant information. The attention vector can be inspected directly to see which parts of the input drove the model's internal representation.",
+   "kw": [
+    "attention weights",
+    "regularization"
+   ],
+   "info": "The authors describe attention as a form of weight regularisation. Regularisation in general adds a term to the objective, for example to keep weights small or sparse, which reduces overfitting. Attention can improve both performance and interpretability, and it addresses the loss of RNN performance with longer input sequences.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Model-based interpretation",
+   "q": "Can attention weights be trusted as an explanation?",
+   "a": "Only partly. Attention weights have been shown to correlate with expected TF binding site locations and to coincide with DNase footprints. However, redundancy and multicollinearity in input features, which are common in high-throughput data, can make the weight estimates unstable.",
+   "kw": [
+    "DNase footprint",
+    "multicollinearity"
+   ],
+   "info": "Other studies explicitly caution against interpreting attention weights directly.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Mathematical propagation of influence",
+   "q": "How do propagation-based attribution methods differ from model-based ones?",
+   "a": "They work on input examples: they propagate perturbed inputs through the model and observe the effect on predictions. This makes them more model-agnostic, so they partly bypass architecture side effects such as redundant filters, and they identify features and quantify their importance at the same time.",
+   "kw": [
+    "feature attribution",
+    "model-agnostic"
+   ],
+   "info": "They are divided into forward and backward methods.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Mathematical propagation of influence",
+   "q": "What is in silico mutagenesis (ISM)?",
+   "a": "The genomic version of pixel flipping. Each position of a length-L sequence is changed to each of the three alternative bases, and the change in prediction relative to the original sequence is recorded as the attribution score. This gives a 4 x L attribution map that can be shown as a sequence logo.",
+   "kw": [
+    "ISM",
+    "attribution map",
+    "saliency map"
+   ],
+   "info": "ISM has been reported to give better results than other attribution approaches. It is usually applied to the final output but can also be applied to hidden neurons.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Mathematical propagation of influence",
+   "q": "What is the computational cost of ISM, and how can it be reduced?",
+   "a": "Single-nucleotide ISM needs on the order of 3L predictions per sequence. Cost can be cut by analysing only the most informative sequences, such as strong predictions, or by tools such as fastISM and accelerated ISM that skip redundant computation, for example by computing only within a filter's receptive field.",
+   "kw": [
+    "fastISM",
+    "accelerated ISM"
+   ],
+   "info": "Even with these tools, exhaustively testing all combinations of nucleotides is not computationally practical.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Mathematical propagation of influence",
+   "q": "What are occlusion and motif mutagenesis?",
+   "a": "Occlusion alters larger stretches of sequence instead of single bases, similar to laboratory scanning mutagenesis. Motif mutagenesis mutates known TF motif sites specifically, which is more interpretable but needs prior knowledge of the motifs.",
+   "kw": [
+    "occlusion",
+    "motif mutagenesis",
+    "CTCF"
+   ],
+   "info": "Occlusion has been used to find enhancer-gene pairs, orientation-specific CTCF sites and the boundaries of cis-regulatory elements. For motif mutagenesis, one can scan known PWMs over a sequence and then mutate high-scoring segments.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Mathematical propagation of influence",
+   "q": "How can synthetic sequences be used to probe a model?",
+   "a": "By inserting specific k-mers at specific positions into synthetic sequences and scanning them with the model. This tests the importance of motif position, spacing and flanking sequence without relying on incomplete TF binding knowledge.",
+   "kw": [
+    "k-mers",
+    "synthetic sequences",
+    "motif spacing"
+   ],
+   "info": "The background sequence context affects the results. Preserving dinucleotide composition and motif positional information in the synthetic sequences gives less biased results.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Mathematical propagation of influence",
+   "q": "How do backward (gradient-based) methods work?",
+   "a": "They approximate ISM by computing the derivative of the model at a given input with back-propagation, which estimates the effect of infinitesimally small sequence changes. The gradient is multiplied element-wise by the input to give a gradient-based attribution map.",
+   "kw": [
+    "gradient x input",
+    "back-propagation",
+    "GradCAM"
+   ],
+   "info": "They were developed because forward methods need many forward passes. GradCAM and its variants add local weighting of feature importance to improve the gradient approximation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Mathematical propagation of influence",
+   "q": "What is the saturation problem?",
+   "a": "Redundant input features can lead to underestimated importance. For example, if a regulatory sequence has several copies of the same motif, the model's sensitivity is spread across the copies, so each copy looks less important.",
+   "kw": [
+    "saturation problem"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Mathematical propagation of influence",
+   "q": "How do integrated gradients address saturation?",
+   "a": "They integrate the model's gradient along a straight path from a baseline (reference) sequence to the actual input, instead of evaluating it at one point. A baseline that lacks the binding sites avoids saturation.",
+   "kw": [
+    "integrated gradients",
+    "baseline"
+   ],
+   "info": "For genomic sequences, a mononucleotide- or dinucleotide-shuffled version of the input is a reasonable baseline. The path is l(alpha) = alpha X + (1 - alpha) X_baseline, with alpha in [0, 1].",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Mathematical propagation of influence",
+   "q": "What is enhanced integrated gradients (EIG)?",
+   "a": "A variant of integrated gradients that also considers nonlinear paths between the baseline and the sample. It was benchmarked against several baselines and used to identify A1CF as a novel regulator of the liver splicing programme.",
+   "kw": [
+    "EIG",
+    "A1CF",
+    "splicing"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Mathematical propagation of influence",
+   "q": "What is DeepLIFT and what problem does it solve?",
+   "a": "A back-propagation method that propagates the differences between input and reference at every node from output to input in a single pass. It addresses unreliable gradients caused by numerical instability and discontinuities from ReLU activations.",
+   "kw": [
+    "DeepLIFT",
+    "ReLU"
+   ],
+   "info": "It has been used to reveal key pluripotency markers and new TF motifs in epidermal differentiation. One of its rules approximates Shapley values.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Mathematical propagation of influence",
+   "q": "What are Shapley values?",
+   "a": "A concept from cooperative game theory that assigns each feature an importance proportional to its marginal contribution to a prediction. Adapted for feature attribution, they give a theoretical basis that unifies several methods, including DeepLIFT and DeepSHAP.",
+   "kw": [
+    "Shapley values",
+    "DeepSHAP"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Mathematical propagation of influence",
+   "q": "How do you get from per-sequence attribution maps to global motifs?",
+   "a": "By aggregating attribution maps across many inputs. TF-MoDISco clusters attribution maps to find globally important motifs, and it was used to find sequence features important for TERT promoter function.",
+   "kw": [
+    "TF-MoDISco",
+    "TERT"
+   ],
+   "info": "Clustering problems remain: choosing the number of clusters, defining similarity metrics and setting resolution. Some newer methods aggregate occlusion results with statistical guarantees. Koo and colleagues used one of these (global importance analysis) to find features predicting RNA-protein interactions.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Identifying interactions between features",
+   "q": "Why look for interactions between features?",
+   "a": "The power of neural networks is that they model nonlinear interactions. In gene regulation, cooperativity between TFs can explain activity beyond what each TF does alone, so interactions learned by the model may represent cooperative TF behaviour.",
+   "kw": [
+    "TF cooperativity",
+    "nonlinear interactions"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Identifying interactions between features",
+   "q": "How can interactions be found from the model itself?",
+   "a": "By examining deeper-layer neurons, which combine lower-layer features. For example, looking at sequences that activate second-layer filters identified validated interactions between RNA binding proteins in alternative polyadenylation.",
+   "kw": [
+    "second-layer filters",
+    "polyadenylation"
+   ],
+   "info": "The polyadenylation example is Bogard et al. In computer vision, optimisation methods that search random inputs for those that maximally activate a hidden neuron tend to work best.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Identifying interactions between features",
+   "q": "How does self-attention represent interactions?",
+   "a": "Self-attention, which can replace the pooling layer in a CNN, produces an L x L matrix of attention between every pair of positions. This matrix can represent cooperativity between base pairs.",
+   "kw": [
+    "self-attention",
+    "enhancer-promoter"
+   ],
+   "info": "In a model predicting gene expression from a wide region (for example 200 kb) around a TSS, it may capture enhancer-promoter interactions. In TF binding models, it may capture cooperative binding.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Identifying interactions between features",
+   "q": "How can ISM be adapted to test motif-motif interactions?",
+   "a": "By mutating one motif, both motifs, or neither, and comparing the joint effect with the sum of the single effects. A difference indicates a non-additive interaction. Motif spacing is tested by fixing one motif, for example at the centre, and sliding the second across a random sequence.",
+   "kw": [
+    "combinatorial ISM",
+    "motif spacing",
+    "SOX2"
+   ],
+   "info": "Exhaustive pairwise ISM grows quadratically with the number of features, so it is used in a targeted way. The sliding approach identified position-dependent interactions between NANOG and SOX2 during stem cell differentiation (the paper prints 'NANONG'). It can also test multimerisation of identical motifs. Repeating over many sequences reduces noise.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Identifying interactions between features",
+   "q": "What are deep feature interaction maps (DFIM)?",
+   "a": "A combined forward and backward method. The feature interaction score is the change in a target feature's attribution score when a source feature is perturbed, with all other features kept intact.",
+   "kw": [
+    "DFIM",
+    "feature interaction score"
+   ],
+   "info": "The number of passes grows linearly with the number of features, compared with quadratic growth for naive second-order ISM.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Identifying interactions between features",
+   "q": "What are integrated Hessians?",
+   "a": "An extension of integrated gradients to second-order derivatives. It gives a matrix H, where a high H(i, j) means feature i modulates the influence of feature j, indicating an interaction.",
+   "kw": [
+    "integrated Hessians"
+   ],
+   "info": "It cannot be used with activation functions that lack an informative second derivative, such as the widely used ReLU. It had not yet been systematically tested in genomics.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Using prior knowledge for transparent models",
+   "q": "What is a transparent neural network?",
+   "a": "A network whose hidden nodes are designed to correspond to biological units at a level humans can understand. This is done with prior knowledge, for example by initialising filters with known TF motifs, or by wiring nodes according to Gene Ontology or pathways.",
+   "kw": [
+    "transparent models",
+    "Gene Ontology",
+    "Reactome"
+   ],
+   "info": "Prior edges can be hard-coded as binary connections or softly encouraged through regularisation. Compared with older transparent models such as probabilistic graphical models, neural networks can learn nonlinear interactions between interpretable units and reuse computing infrastructure for large datasets.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Using prior knowledge for transparent models",
+   "q": "What did DCell show?",
+   "a": "DCell models genotype to growth rate in yeast, with gene nodes in the first layer and Gene Ontology functional groups above them. PMT1 and IRE1 were each linked to more than 200 GO subsystems, but only the ER unfolded protein response node was substantially affected in the double mutants compared with wild type, and experiments confirmed this.",
+   "kw": [
+    "DCell",
+    "PMT1",
+    "IRE1"
+   ],
+   "info": "Described as one of the first transparent neural network models in biology.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Using prior knowledge for transparent models",
+   "q": "What are other examples of transparent models?",
+   "a": "P-NET, a transparent multi-omic model that helped find new biomarkers of metastatic prostate cancer such as MDM4. Neural additive models (NAMs) trade some capacity for directly interpretable parameters and performed competitively in early genomics applications.",
+   "kw": [
+    "P-NET",
+    "MDM4",
+    "NAMs"
+   ],
+   "info": "The main drawback of NAMs is that they cannot learn interactions between features, such as nonlinear motif pairs or effects of spacing and flanking sequence. ExplaiNN (Novakovsky et al. 2022 preprint) is the genomics application cited for NAMs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Using prior knowledge for transparent models",
+   "q": "What are the limitations of transparent models?",
+   "a": "They need systematic prior information, so they do not suit poorly characterised or unassayable entities. Nodes may not stay equivalent to biological entities; for example, filters initialised with TF motifs can drift during training. Hard-coding edges also tends to reduce accuracy compared with an unconstrained model.",
+   "kw": [
+    "prior knowledge"
+   ],
+   "info": "The accuracy loss may be smaller with soft regularisation than with hard-coded edges.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Conclusion and future perspectives",
+   "q": "How should you choose between local and global interpretation?",
+   "a": "By the goal. Use global interpretation to understand a whole biological process, for example to generate testable mechanistic hypotheses. Use local interpretation to understand one prediction, for example an individual's genetic disease risk.",
+   "kw": [],
+   "info": "The methods also apply to models of phenotype, expression, multi-omics and single-cell data. Interpretation is harder where, unlike in sequence models, the direction of causality is unclear.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Conclusion and future perspectives",
+   "q": "How can spurious correlations affect interpretation?",
+   "a": "If a model is trained on small or artefact-containing data, it can reach high accuracy through non-biological shortcuts, and interpretation then gives no real biology. Interpretation can also be used to debug models, as in a medical imaging study where it revealed hidden batch effects.",
+   "kw": [
+    "shortcuts",
+    "batch effects"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Conclusion and future perspectives",
+   "q": "Why does model accuracy matter for interpretation?",
+   "a": "The quality of insight depends on prediction accuracy. A perfect model would give the true effect of a mutation in ISM, while a poor model gives spurious inferences. Caution is needed for tasks far from perfect accuracy, such as predicting gene expression or phenotype.",
+   "kw": [
+    "prediction accuracy"
+   ],
+   "info": "This is especially acute for feature interactions, because any given combination of feature values occurs in only a few training examples.",
+   "concl": "Interpret only models that predict well, and be most careful with higher-order effects."
+  },
+  {
+   "type": "qa",
+   "section": "Conclusion and future perspectives",
+   "q": "What is model un-identifiability?",
+   "a": "DNNs usually have far more parameters than training examples, so training is not guaranteed to find the best model. Parameters depend on the random choice of training examples and the initialisation, so some learned features may arise by chance.",
+   "kw": [
+    "un-identifiability",
+    "reproducibility"
+   ],
+   "info": "Model-based interpretation is the most sensitive to this, but the authors believe it affects all methods to some degree. It can be reduced by comparing multiple datasets and training initialisations, though this is sometimes too costly.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Conclusion and future perspectives",
+   "q": "What is the authors' overall conclusion?",
+   "a": "There is no consensus on which xAI approach works best. Different methods can give different insights even for the same goal, and some give biologically nonsensical results. As datasets grow, xAI will become ever more central to genomics, and best practices should emerge.",
+   "kw": [
+    "xAI"
+   ],
+   "info": "",
+   "concl": "xAI is a hypothesis generator, not ground truth. Combine several methods and validate experimentally."
+  },
+  {
+   "type": "note",
+   "section": "Identifying interactions between features",
+   "text": "Integrated Hessians could test every base-pair pair for interactions but cannot be used with ReLU networks and had not yet been tested in genomics. Worth checking whether later sequence models (Enformer-type, DeepSTARR) have used it for enhancer grammar."
+  },
+  {
+   "type": "note",
+   "section": "Conclusion and future perspectives",
+   "text": "There are no benchmark datasets with known true important features. How would you validate xAI-derived motifs or motif interactions for cavefish vs surface fish enhancers, for example with MPRA or zebrafish reporter assays?"
+  },
+  {
+   "type": "note",
+   "section": "Model-based interpretation",
+   "text": "Redundant filters and drop-out mean single-filter ablation can underestimate motif importance. Go back to Koo and Ploenzke 2021 (exponential activations) on improving motif representations in first-layer filters."
+  }
+ ]
+}

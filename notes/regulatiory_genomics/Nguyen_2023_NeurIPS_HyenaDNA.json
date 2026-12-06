@@ -1,0 +1,490 @@
+{
+ "id": "Nguyen_2023",
+ "title": "HyenaDNA: Long-Range Genomic Sequence Modeling at Single Nucleotide Resolution",
+ "link": "https://doi.org/10.52202/075280-1872",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/regulatiory_genomics/Nguyen_2023_NeurIPS_HyenaDNA.pdf",
+ "added": "2026-12-06",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is HyenaDNA?",
+   "a": "A genomic foundation model pretrained on the human reference genome with context lengths of up to 1 million tokens at single nucleotide resolution, which is up to 500x longer than previous dense attention-based models.",
+   "kw": [
+    "HyenaDNA",
+    "foundation model"
+   ],
+   "info": "It is built on Hyena, a language model based on implicit convolutions that matches attention in quality with lower time complexity. Code is at github.com/HazyResearch/hyena-dna.",
+   "concl": "Long context and single nucleotide resolution can be combined in one genomic model."
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What are the two main limitations of previous Transformer-based genomic models?",
+   "a": "Attention scales quadratically, so they used only 512 to 4k tokens of context (less than 0.001% of the human genome). They also rely on tokenizers or fixed k-mers, which loses single nucleotide resolution.",
+   "kw": [
+    "attention",
+    "k-mer tokenization"
+   ],
+   "info": "Single nucleotide resolution matters because SNPs can completely change protein function or regulatory activity.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What are the headline benchmark results?",
+   "a": "On the Nucleotide Transformer benchmarks HyenaDNA reached state of the art on 12 of 18 datasets. On the GenomicBenchmarks it beat the state of the art on 7 of 8 datasets, by +10 accuracy points on average and by up to +20 on enhancer identification.",
+   "kw": [
+    "GenomicBenchmarks",
+    "Nucleotide Transformer"
+   ],
+   "info": "Against Nucleotide Transformer it used about 1500x fewer parameters (1.6M vs 2.5B) and 3200x less pretraining data (1 vs 3202 human genomes).",
+   "concl": "A much smaller model can match or beat large Transformer genomic models."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why is DNA harder to model than protein sequences?",
+   "a": "DNA sequences are orders of magnitude longer (the human genome is 3.2B nucleotides) and contain long-range dependencies and interactions spanning more than 100k nucleotides.",
+   "kw": [
+    "long-range interactions"
+   ],
+   "info": "Protein language models have already been successful. The authors see long-context genomic models as a route to modelling whole patient genomes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why is single nucleotide resolution important in genomics, compared with natural language?",
+   "a": "Single nucleotide changes such as SNPs and mutations can strongly affect biological properties, including regulatory activity. In language, meaning is often kept when a single character or word changes.",
+   "kw": [
+    "SNP",
+    "single nucleotide resolution"
+   ],
+   "info": "",
+   "concl": "Genomic models need long-range context and single nucleotide resolution at the same time."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which two questions did the authors set out to answer?",
+   "a": "First, can a convolutional long-context model be used effectively at single nucleotide resolution? Second, what new capabilities could long-context genomic foundation models enable?",
+   "kw": [
+    "Hyena"
+   ],
+   "info": "In earlier work, a 2-layer Hyena handled 131k-token contexts on synthetic associative recall tasks. The authors hypothesised that this would carry over to real genomic sequence.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What does the full-stack recipe of HyenaDNA include?",
+   "a": "A decoder-only Hyena architecture pretrained by next nucleotide prediction, a sequence length warm-up schedule for training on ultralong sequences, and downstream adaptation through soft prompting and in-context learning.",
+   "kw": [
+    "next token prediction",
+    "soft prompting"
+   ],
+   "info": "The soft prompts inject up to 32k learnable tokens directly into the input sequence, so the pretrained model does not have to be updated.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How many downstream tasks was HyenaDNA tested on?",
+   "a": "29 diverse genomic tasks, covering both long-range ability and fine-grained resolution.",
+   "kw": [],
+   "info": "The tasks were GenomicBenchmarks (8), Nucleotide Transformer datasets (18), chromatin profile prediction (919-way multi-task), biotype embedding analysis and species classification.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Background - attention and long-context strategies",
+   "q": "Why does attention limit context length?",
+   "a": "Attention compares every pair of tokens, so its cost scales as O(L squared) in sequence length. This gives global context at high resolution but limits context size on current hardware.",
+   "kw": [
+    "self-attention",
+    "quadratic scaling"
+   ],
+   "info": "Sparse and linear attention lower the cost, but both give up expressivity in exchange.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Background - attention and long-context strategies",
+   "q": "What strategies have genomic models used to reach longer context?",
+   "a": "Tokenization (fixed k-mers or byte pair encoding that group DNA into larger units) and dilated convolutions with downsampling. Both give up single nucleotide resolution.",
+   "kw": [
+    "BPE",
+    "Enformer",
+    "dilation"
+   ],
+   "info": "Tokenization creates large new vocabularies, compared with the natural 4 nucleotides, and these are less generalizable. Enformer uses dilation and downsampling to reach 100k nucleotides for predicting gene expression tracks.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Background - attention and long-context strategies",
+   "q": "What are long convolution models, and how do H3 and Hyena relate to them?",
+   "a": "They stack long convolution layers whose filters are generated by a parametrized function, for example state-space models or implicit neural-field parametrizations. H3 and Hyena combine long convolutions with gating to match Transformer performance in O(L log2 L) time.",
+   "kw": [
+    "H3",
+    "Hyena",
+    "long convolution"
+   ],
+   "info": "These models reached state of the art on long-sequence benchmarks such as the Long Range Arena.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - HyenaDNA model",
+   "q": "What is the architecture of HyenaDNA?",
+   "a": "A decoder-only, sequence-to-sequence model built from a stack of blocks. Each block is a Hyena operator followed by a feed-forward network (MLP).",
+   "kw": [
+    "decoder-only",
+    "Hyena operator"
+   ],
+   "info": "Pretraining models had 2 to 8 layers, width 128 to 256, Hyena order N = 2 and an MLP expansion factor of 4x the width. Parameter counts ranged from 400k to 6.6M.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - HyenaDNA model",
+   "q": "How does the Hyena operator work?",
+   "a": "It combines long convolutions with data-controlled element-wise gating. Projections of the input (from dense layers plus short convolutions) act as gates around a long convolution, whose filter is produced implicitly by a small neural network that takes position as input.",
+   "kw": [
+    "implicit convolution",
+    "gating"
+   ],
+   "info": "Because the filter is generated implicitly, the parameter count does not grow linearly with sequence length. The convolution is computed with an FFT in O(L log2 L) time, and every layer has a global receptive field. The authors describe it as a drop-in replacement for attention.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - training and adaptation",
+   "q": "How is DNA tokenized in HyenaDNA?",
+   "a": "Each nucleotide is one token. The vocabulary is A, G, C, T and N (non-specific nucleotide), plus special tokens for padding, separation and unknown characters.",
+   "kw": [
+    "single-character tokenizer"
+   ],
+   "info": "This is possible because the subquadratic cost removes the need for aggregating tokenizers.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - training and adaptation",
+   "q": "What is the sequence length warm-up, and why was it needed?",
+   "a": "Training directly on very long sequences (200k+) is unstable because gradient variance increases. The warm-up starts at a sequence length of 64 and doubles it at each stage while keeping the global batch size constant.",
+   "kw": [
+    "sequence length warm-up"
+   ],
+   "info": "Each stage therefore includes more tokens per iteration, so the schedule also works as a batch size warm-up.",
+   "concl": "At 450k it cut training time by 40% and raised species classification accuracy by 7.5 points."
+  },
+  {
+   "type": "qa",
+   "section": "Methods - training and adaptation",
+   "q": "What is soft prompting, and how is it used for HyenaDNA?",
+   "a": "Learnable tokens (weights) are added to the embedded input sequence, and only these tokens are optimized on a small set of labelled examples. All pretrained model weights stay frozen.",
+   "kw": [
+    "soft prompting",
+    "tuneable tokens"
+   ],
+   "info": "The long context window makes room for many tuneable tokens, up to 32k. The authors present this as a cheap and flexible alternative to fine-tuning.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - training and adaptation",
+   "q": "What data was used for pretraining, and how was the test set defined?",
+   "a": "A single human reference genome (GRCh38) was used, with training and validation intervals taken from the Enformer paper. Chromosomes 14 and X were used only for testing, with non-overlapping sequences of length L.",
+   "kw": [
+    "GRCh38",
+    "pretraining"
+   ],
+   "info": "During training, an interval is sampled and its ends are adjusted to give a sequence of length L.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - training and adaptation",
+   "q": "What were the key pretraining hyperparameters and compute?",
+   "a": "AdamW optimizer, learning rate 1.5 to 6e-4 with cosine decay, batch size 64 to 256 and 10 to 20k global steps. The largest model (8 layers, 6.6M parameters, 1M context) was trained on 2T tokens over 4 weeks.",
+   "kw": [
+    "AdamW",
+    "PyTorch Lightning"
+   ],
+   "info": "Weight decay was 0.1 (0 for Hyena layers) and embed dropout 0.1. Gradient checkpointing reduced memory use 3x for sequences over 160k. Training used up to 8 Nvidia A100 80GB GPUs.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - training and adaptation",
+   "q": "How much compute did HyenaDNA need compared with DNABERT and Nucleotide Transformer?",
+   "a": "A HyenaDNA model reached competitive short-range performance in 80 minutes on 1 A100 (1.3 GPU-hours). DNABERT needed 12,000 GPU-hours and Nucleotide Transformer 215,000 GPU-hours.",
+   "kw": [
+    "training efficiency"
+   ],
+   "info": "DNABERT: 110M parameters on 8 x 2080 Ti for 25 days. NT: 2.5B parameters on 128 A100s for 28 days. HyenaDNA: 436K or 1.6M parameters.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - training and adaptation",
+   "q": "How did they choose which pretrained model to use for a downstream task?",
+   "a": "They used different model sizes per task to avoid overfitting. Pretraining on a sequence length 2 to 4x the downstream maximum sequence length gave the best performance.",
+   "kw": [],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - pretraining on the human genome",
+   "q": "How does longer context affect pretraining?",
+   "a": "Perplexity (next nucleotide prediction) improved as context length increased up to 1M, but at the cost of more training time and tokens. Models that are too shallow can get worse at longer sequences.",
+   "kw": [
+    "perplexity"
+   ],
+   "info": "The authors suggest context length works as a new regularization dimension. Shorter context reaches low perplexity faster, and longer context reaches the lowest perplexity overall.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - pretraining on the human genome",
+   "q": "How much faster is HyenaDNA than a Transformer at long sequence lengths?",
+   "a": "At 1M tokens HyenaDNA was 160x faster than a Transformer with FlashAttention (forward and backward pass, 2 layers, width 128, batch size 1, A100 80GB).",
+   "kw": [
+    "FlashAttention",
+    "runtime"
+   ],
+   "info": "At short sequence lengths (around 1k) the Transformer was slightly faster. HyenaDNA's advantage grows with length.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - short-range benchmarks",
+   "q": "What is GenomicBenchmarks, and what was compared on it?",
+   "a": "A set of 8 regulatory element classification datasets with sequence lengths of 200 to 500, and one up to 4,776. HyenaDNA was compared with the baseline CNN, DNABERT and a pretrained Transformer (GPT).",
+   "kw": [
+    "GenomicBenchmarks",
+    "DNABERT"
+   ],
+   "info": "The backbone was a 2-layer, width-128 HyenaDNA (436k parameters) pretrained on 1024-length sequences, with mean pooling and a linear head. Fine-tuning ran for 100 epochs with a sweep that included reverse complement augmentation. The CNN baseline had 3 conv layers.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - short-range benchmarks",
+   "q": "How did HyenaDNA perform on GenomicBenchmarks?",
+   "a": "It set a new state of the art on 7 of 8 datasets. Examples: Mouse Enhancers 85.1 (CNN 69.0), Human Enhancers Ensembl 89.2 (CNN 68.9), Human Nontata Promoters 96.6 (CNN 84.6) and Human OCR Ensembl 80.9 (CNN 68.0).",
+   "kw": [
+    "enhancer identification"
+   ],
+   "info": "The only loss was Coding vs Intergenomic, where DNABERT scored 92.5 and HyenaDNA 91.3.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - short-range benchmarks",
+   "q": "What did the ablations on GenomicBenchmarks show?",
+   "a": "Pretraining gave mild to moderate gains, likely because the benchmarks are near saturation. A 6-mer tokenizer lowered accuracy by up to 10 points on most datasets, and a bidirectional version was worse than the causal one on 7 of 8 datasets, by 3.8 points on average.",
+   "kw": [
+    "ablation",
+    "k-mer",
+    "bidirectional"
+   ],
+   "info": "The 6-mer tokenizer improved only Human Enhancers Ensembl. The bidirectional model used a circular FFT convolution with half-L padding on each side, trained from scratch. The authors note this is only one of several ways to make Hyena bidirectional.",
+   "concl": "Single nucleotide tokenization is an important part of HyenaDNA's performance."
+  },
+  {
+   "type": "qa",
+   "section": "Results - short-range benchmarks",
+   "q": "What tasks are in the Nucleotide Transformer benchmark?",
+   "a": "18 datasets with sequences of 200 to 600 nucleotides: enhancers (and enhancer types), promoters (TATA, non-TATA, all), yeast epigenetic marks (10 histone tasks) and splice sites (donor, acceptor, all).",
+   "kw": [
+    "EPDnew",
+    "histone marks",
+    "splice sites"
+   ],
+   "info": "Promoters came from EPDnew for human and mouse (249 nt upstream to 50 nt downstream of the TSS). Epigenetic marks are yeast nucleosome occupancy and modification (H3, H4, H3K4me1/2/3, H3K9ac, H3K14ac, H3K36me3, H3K79me3, H4ac). Splice sites come from over 100 organisms. The metric is MCC for enhancers and marks, and F1 for promoters and splice sites.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - short-range benchmarks",
+   "q": "How did HyenaDNA compare with Nucleotide Transformer?",
+   "a": "With 1.6M parameters and 1 genome, it beat NT (500M to 2.5B parameters, up to 3202 genomes) on 12 of 18 datasets. The gains were largest on histone marks, for example H3K4me3 61.2 vs 42.1 MCC and H4ac 63.7 vs 50.1.",
+   "kw": [
+    "Nucleotide Transformer",
+    "MCC"
+   ],
+   "info": "NT was slightly better on promoter all, promoter non-TATA, H4 and all splice site tasks (for example splice acceptor 99.0 vs 96.6). Caveat: NT did not provide its train-test splits except for enhancers, so the authors made their own 90:10 splits and generated promoter negatives following DeePromoter.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - short-range benchmarks",
+   "q": "How was HyenaDNA fine-tuned for the NT benchmarks, and how did that differ from NT?",
+   "a": "A 2-layer, width-256 model (1.6M parameters) pretrained on 1024-length sequences was used with token averaging and a new head, and all weights were fine-tuned. NT fine-tuned only newly added weights with a parameter-efficient method and kept its base weights frozen.",
+   "kw": [
+    "fine-tuning"
+   ],
+   "info": "Hyperparameters: learning rate 2e-4 to 1e-3, batch size 256 to 1024, 100 epochs. All NT models use 6-mer tokens with 1000-token sequences.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - short-range benchmarks",
+   "q": "When does pretraining matter most on the NT benchmarks?",
+   "a": "On the harder tasks. Pretraining raised histone mark scores by up to 21 MCC points (H3K4me3: 40.2 from scratch vs 61.2 pretrained), but only 0 to 1 points on promoter and splice site tasks, which were near saturation.",
+   "kw": [
+    "pretraining ablation"
+   ],
+   "info": "A pretrained GPT of the same size (1.6M) scored well below HyenaDNA on the histone tasks, for example H3K4me3 28.3.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - in-context learning",
+   "q": "Why is pure in-context learning hard for a DNA model?",
+   "a": "The vocabulary is very small, and DNA has no built-in concept of labels or descriptions following a sequence. New concepts such as class labels would need new symbols.",
+   "kw": [
+    "in-context learning"
+   ],
+   "info": "To get around this, they reused existing vocabulary letters as class labels: A and N for binary tasks, plus G for three-way tasks.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - in-context learning",
+   "q": "How were the two in-context learning variants set up?",
+   "a": "Soft prompting: 2 to 32k tuneable tokens were prepended and only those tokens were tuned for under 20 epochs. Few-shot: k (2 to 32) demonstrations per class with labels were prepended, after a brief instruction-tuning of the model on a small subset of each dataset.",
+   "kw": [
+    "soft prompting",
+    "few-shot",
+    "instruction tuning"
+   ],
+   "info": "Both used a HyenaDNA pretrained on 160k sequences, tested on 5 GenomicBenchmarks datasets, with the next-nucleotide loss. Soft prompting: learning rate 0.001, batch 16, early stopping after 2 epochs without improvement. Few-shot: learning rate 1e-4, batch 2, tuned on 2 to 256 samples.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - in-context learning",
+   "q": "What were the in-context learning results?",
+   "a": "With soft prompting, performance improved as more tuneable tokens were added and leveled off close to the fine-tuned baseline, except on Human Regulatory. Adding more k-shot demonstrations did not reliably help unless there were more tuning samples.",
+   "kw": [],
+   "info": "Few-shot accuracy generally rose with the number of tuning samples. The k-shot effect appeared only at higher tuning sample numbers.",
+   "concl": "This is presented as the first use of in-context learning in genomics, but both variants still need a brief tuning phase."
+  },
+  {
+   "type": "qa",
+   "section": "Results - chromatin profile prediction",
+   "q": "What is the DeepSEA chromatin profile task?",
+   "a": "Jointly predicting 919 binary chromatin labels (690 TF binding profiles for 160 TFs, 125 DHS and 104 histone mark profiles) for the central 200 bp of a sequence, with flanking regions giving context.",
+   "kw": [
+    "DeepSEA",
+    "DHS",
+    "TF binding"
+   ],
+   "info": "The original data are 1000 bp hg19 sequences, with 2.2M training samples and 227,512 test samples from chromosomes 8 and 9. The authors used LiftOver to move them to hg38 and extended the flanks symmetrically up to 8000 bp. About 0.5% of samples were dropped where LiftOver failed.",
+   "concl": "The motivation is to quantify the functional effects of non-coding variants."
+  },
+  {
+   "type": "qa",
+   "section": "Results - chromatin profile prediction",
+   "q": "How did HyenaDNA perform on chromatin profiles?",
+   "a": "The 7M-parameter 1k model had the best median AUROC for TF (96.4) and DHS (93.0). The 3.5M 8k model had the best histone mark score (89.3 vs BigBird 88.7), but was weaker on TF and DHS.",
+   "kw": [
+    "AUROC",
+    "BigBird"
+   ],
+   "info": "DeepSEA (40M, 1k): 95.8 / 92.3 / 85.6. BigBird (110M, 8k, BPE tokens): 96.1 / 92.1 / 88.7. HyenaDNA uses 5 to 30x fewer parameters. The 8k model had only 4 layers because of compute limits, and the authors suggest more depth might recover the short-range performance.",
+   "concl": "Histone marks benefit from longer context, while TF and DHS prediction do well at short range."
+  },
+  {
+   "type": "qa",
+   "section": "Results - biotype embeddings",
+   "q": "How did they test whether the embeddings capture biological function?",
+   "a": "They embedded human gene sequences with a frozen HyenaDNA (8 layers, width 256, 160k context), averaged over the sequence, and classified the 10 most frequent Ensembl biotypes with XGBoost. t-SNE was used for visualization.",
+   "kw": [
+    "Ensembl biotypes",
+    "XGBoost",
+    "t-SNE"
+   ],
+   "info": "Genes longer than an encoder's context were chunked and the chunk embeddings averaged. XGBoost settings: 1000 estimators, max depth 3, learning rate 0.1, softmax objective. Biotypes include protein coding, lncRNA, processed and unprocessed pseudogenes, snRNA, miRNA, snoRNA, TEC and misc RNA.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - biotype embeddings",
+   "q": "What was the biotype classification result?",
+   "a": "HyenaDNA had the highest weighted F1 (72.0), compared with Nucleotide Transformer (66.5, 500M parameters, 6k context) and DNABERT (64.6, 110M, 512 context), using only 7M parameters.",
+   "kw": [
+    "embedding quality"
+   ],
+   "info": "HyenaDNA embeddings are 256-dimensional, against 1029 for DNABERT and 1280 for NT, as stated in the paper.",
+   "concl": "Pretraining teaches HyenaDNA features related to biological function, so it can serve as a general featurizer."
+  },
+  {
+   "type": "qa",
+   "section": "Results - species classification",
+   "q": "What is the species classification task, and why does it need long context?",
+   "a": "Predicting which of 5 species (human, lemur, mouse, pig, hippo) a random DNA sequence comes from. Genomes are largely conserved (human and other primates differ by less than 10%), so a model needs many positions to detect each species' distinct mutational profile.",
+   "kw": [
+    "species classification",
+    "mutational profile"
+   ],
+   "info": "Chromosomes 1, 3, 12 and 13 of each species were held out for evaluation. Sequences running past chromosome ends were padded with N. Difficulty can be tuned through the number of species and how closely related they are.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results - species classification",
+   "q": "What were the species classification results?",
+   "a": "Accuracy rose with context: at 1k HyenaDNA scored 61.1 (Transformer 55.4) and at 32k 93.4 (Transformer 88.9). HyenaDNA reached 97.9 at 250k, 99.4 at 450k and 99.5 at 1M, lengths where Transformer training was infeasible.",
+   "kw": [],
+   "info": "Fine-tuning used a linear head, with pooling for 1k and 32k and the last token for 250k to 1M. The 450k model used the sequence length warm-up from 1k to 450k.",
+   "concl": "Ultralong context effectively solves the task."
+  },
+  {
+   "type": "qa",
+   "section": "Results - species classification",
+   "q": "How important was pretraining for species classification?",
+   "a": "More important at longer lengths. Scratch vs pretrained was 53.9 vs 61.1 at 1k, 70.7 vs 93.4 at 32k, 65.7 vs 97.9 at 250k and 71.4 vs 99.4 at 450k, a gap of 30+ points at the longest lengths.",
+   "kw": [
+    "pretraining ablation"
+   ],
+   "info": "This matches their general observation that pretraining matters more for harder tasks.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Discussion",
+   "q": "What limitations do the authors acknowledge?",
+   "a": "HyenaDNA was pretrained on only one human reference genome, which may limit generalizability and add bias. It handles DNA only, and the models are small (pretrained on up to 8 A100 GPUs).",
+   "kw": [
+    "limitations"
+   ],
+   "info": "Proposed future work: genomes from multiple humans and species, multi-modal inputs (proteins, drug molecules), larger models, model parallelism to extend context further, and generative design of synthetic regulatory elements.",
+   "concl": "Long-range models at single nucleotide resolution are promising, but only human-centric pretraining was tested."
+  },
+  {
+   "type": "note",
+   "section": "Results - species classification",
+   "text": "Would a multi-species pretrained HyenaDNA work for non-human genomes such as Astyanax or zebrafish? Pretraining was human-only, and species classification used only mammals."
+  },
+  {
+   "type": "note",
+   "section": "Results - chromatin profile prediction",
+   "text": "The 8k model gained on histone marks but lost on TF and DHS prediction. Is that because of the shallower model (4 layers) or because long context really matters only for some features? The authors only speculate."
+  },
+  {
+   "type": "note",
+   "section": "Results - short-range benchmarks",
+   "text": "The comparison with Nucleotide Transformer used self-made 90:10 splits and generated promoter negatives, and NT was fine-tuned with a parameter-efficient method while HyenaDNA was fully fine-tuned. How fair is the head-to-head?"
+  }
+ ]
+}

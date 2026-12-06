@@ -1,0 +1,594 @@
+{
+ "id": "Lajoie_2015",
+ "title": "The Hitchhiker's Guide to Hi-C Analysis: Practical guidelines",
+ "link": "https://doi.org/10.1016/j.ymeth.2014.10.031",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/regulatiory_genomics/Lajoie_2015_Methods_HiC_analysis_guide.pdf",
+ "added": "2026-12-06",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is the aim of this paper?",
+   "a": "To give practical guidelines for analysing and interpreting data from genome-wide 3C methods such as Hi-C and 3C-seq, which use deep sequencing to detect and quantify pairwise chromatin interactions across the genome.",
+   "kw": [
+    "Hi-C",
+    "3C-seq"
+   ],
+   "info": "This is a methods guide or review. It reports no new experiment. The first half covers building bias-free interaction maps. The second half covers how to find and interpret patterns in those maps.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why does the genome need to fold into a 3D structure?",
+   "a": "The human genome is over 3 billion nucleotides in 23 chromosome pairs, about 2 meters of stretched DNA, yet it works inside a nucleus of about 10 micron. It therefore cannot be a simple 1D polymer and must fold into a compact 3D structure.",
+   "kw": [
+    "3D genome"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why does spatial organisation matter for gene regulation?",
+   "a": "Enhancers can sit hundreds of kb from their promoters, and this regulation often involves physical chromatin looping between enhancer and promoter. Chromosomes also seem to fold into a hierarchy of nested domains that may restrict enhancer-promoter interactions to those within a single domain.",
+   "kw": [
+    "chromatin looping",
+    "enhancer-promoter"
+   ],
+   "info": "Spatial organisation is also linked to replication and faithful segregation in mitosis.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Comprehensive genome-wide measurement of chromatin interactions",
+   "q": "Why use 3C-based methods instead of microscopy or FISH?",
+   "a": "Microscopy and FISH have limited resolution and can measure only a few discrete contacts at once. 3C was the first molecular method to probe physical chromatin interactions in an unbiased way.",
+   "kw": [
+    "3C",
+    "FISH"
+   ],
+   "info": "Derivatives are 4C, 5C and Hi-C. All use 3C to capture interactions. They differ in how the captured products are measured: PCR in 3C, deep sequencing in Hi-C and 3C-seq.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Comprehensive genome-wide measurement of chromatin interactions",
+   "q": "What are the steps of the 3C protocol?",
+   "a": "Cells are crosslinked with formaldehyde and lysed. Chromatin is digested with a restriction enzyme (typically HindIII or EcoRI), and fragments are ligated under very dilute conditions so that intramolecular ligation is favoured. Crosslinks are then reversed, proteins degraded and DNA purified.",
+   "kw": [
+    "formaldehyde crosslinking",
+    "HindIII",
+    "proximity ligation"
+   ],
+   "info": "The resulting chimeric ligation products join DNA from two loci that were in physical 3D contact.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Comprehensive genome-wide measurement of chromatin interactions",
+   "q": "How does Hi-C differ from 3C-seq?",
+   "a": "Hi-C adds biotinylated nucleotides at ligation junctions so that junctions can be specifically purified, which avoids sequencing uninformative molecules. 3C-seq uses the classical 3C protocol, often with a more frequent cutter such as DpnII, without biotin, and sequences the ligated DNA directly.",
+   "kw": [
+    "biotin",
+    "DpnII",
+    "3C-seq"
+   ],
+   "info": "3C-seq also sequences unligated molecules, which complicates filtering and lowers the share of usable reads. In Hi-C, exonuclease treatment can remove unligated biotinylated ends.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Hi-C data resolution",
+   "q": "How large is the interaction space in a human Hi-C experiment?",
+   "a": "A 6-bp cutter gives almost 10^6 restriction fragments in the human genome, so there are on the order of 10^12 possible pairwise interactions. Reaching enough coverage for maximal resolution is therefore a major challenge.",
+   "kw": [
+    "interaction space",
+    "6-bp cutter"
+   ],
+   "info": "Grouping fragments into fixed-size bins shrinks the interaction space and increases effective coverage, at the cost of resolution.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Hi-C data resolution",
+   "q": "How should the experimental goal guide the choice of method?",
+   "a": "For large-scale structures such as compartments, a low resolution of 1 to 10 Mb is often enough, and Hi-C with a 6-bp cutter works. For small-scale interactions such as promoter-enhancer loops, use a more frequent cutter (4 bp) and a targeted method (3C, 4C or 5C).",
+   "kw": [
+    "resolution",
+    "4C",
+    "5C"
+   ],
+   "info": "",
+   "concl": "Define the biological question and scale before choosing the method."
+  },
+  {
+   "type": "qa",
+   "section": "Hi-C data resolution",
+   "q": "What sets the maximal effective resolution of a Hi-C dataset?",
+   "a": "Mainly sequencing coverage, followed by library complexity. Library complexity is the total number of unique chimeric molecules in the library, which depends on the number of cells and the quality of the library.",
+   "kw": [
+    "library complexity",
+    "coverage"
+   ],
+   "info": "A low-complexity library saturates quickly, so extra sequencing adds little new information. To estimate saturation, plot the cumulative number of unique interactions against increasing read depth.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Hi-C data resolution",
+   "q": "How many reads are needed for 40 kb resolution in human?",
+   "a": "In the authors' experience, an adequately complex human Hi-C dataset with about 100 million mapped, valid junction reads supports 40 kb resolution. Data below 40 kb may still be usable but is noisier.",
+   "kw": [
+    "40 kb",
+    "sequencing depth"
+   ],
+   "info": "Effective resolution depends on genomic distance. Short-range interactions have higher coverage and so higher effective resolution.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Computational considerations",
+   "q": "What format is raw Hi-C data in, and how is it usually sequenced?",
+   "a": "Raw data is standard FASTQ, with a read string and a phred quality string. Libraries are usually sequenced paired-end, with one read from each 5' end of the molecule. Single-end reads also work if they are long enough to cover both parts of the chimera.",
+   "kw": [
+    "FASTQ",
+    "paired-end"
+   ],
+   "info": "Storage needs depend mostly on sequencing depth and FASTQ size. Processed data is orders of magnitude smaller. Mapping and most filtering steps can be run in parallel.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Hi-C workflow",
+   "q": "What are the main steps in processing Hi-C data?",
+   "a": "1) Read mapping, 2) fragment assignment, 3) fragment filtering, 4) binning, 5) bin-level filtering and 6) balancing. Analysis and interpretation follow.",
+   "kw": [
+    "Hi-C pipeline"
+   ],
+   "info": "Figure 1 is the flow chart. Fragment filtering covers self-fragment, strand and PCR duplicate filters. Bin filtering covers a 1D row/column filter and a 2D point filter. Balancing is iterative.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Read Mapping",
+   "q": "Why are Hi-C read pairs not mapped in the aligner's paired-end mode?",
+   "a": "Paired-end mode assumes both reads come from one continuous fragment with a known insert-size distribution. In a Hi-C ligation product the two ends can be anywhere from 1 bp to hundreds of Mb apart in the linear genome. Each side is therefore mapped independently.",
+   "kw": [
+    "Bowtie",
+    "read mapping"
+   ],
+   "info": "Any standard aligner works, for example Bowtie. The goal is a unique alignment for each read. No version or parameters are given.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Read Mapping – Iterative Mapping Strategy",
+   "q": "How does iterative mapping work?",
+   "a": "Each read is first truncated to 25 bp from its 5' end and mapped. Reads that do not map uniquely are extended by 5 bp and remapped, and this repeats until the read maps uniquely or reaches full length. Only pairs where both sides align uniquely are kept.",
+   "kw": [
+    "iterative mapping"
+   ],
+   "info": "The idea is to map the shortest possible sequence before reaching the ligation junction. Molecules are sheared to about 100 to 300 bp. With 50 bp paired-end reads on a 300 bp product, the 200 internal bases are never read, so searching for the junction first would not help.",
+   "concl": "Iterative mapping avoids reads failing to map because they cross the ligation junction."
+  },
+  {
+   "type": "qa",
+   "section": "Fragment assignment",
+   "q": "How are mapped reads assigned to restriction fragments?",
+   "a": "Restriction fragments are precomputed from the genome sequence. Each read is assigned to one fragment based on its 5' mapped position. Reads should fall near a restriction site, no further away than the maximal molecule length.",
+   "kw": [
+    "restriction fragment"
+   ],
+   "info": "With shearing to 100 to 300 bp, the junction position should be normally distributed around the centre of the molecule.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Fragment assignment",
+   "q": "Should reads that map far from any restriction site be discarded?",
+   "a": "No. Reads more than the maximal molecule length from the nearest site come from non-canonical enzyme activity or non-enzymatic chromatin breakage. They have been shown to give informative Hi-C interactions, so they are kept.",
+   "kw": [],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Fragment-level filtering",
+   "q": "What are dangling ends and self-circles?",
+   "a": "Both are read pairs that fall in the same restriction fragment. Inward-pointing pairs are unligated fragments (dangling ends). Outward-pointing pairs are ligated, circularised fragments (self-circles). Both are non-informative and are removed.",
+   "kw": [
+    "dangling end",
+    "self-circle"
+   ],
+   "info": "Same-strand pairs within one fragment are called error pairs, caused by mis-mapping, a random break or an incorrect assembly (Figure 2c). Same-fragment data could still be useful for other analyses.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Fragment-level filtering",
+   "q": "How are PCR duplicates and undigested sites filtered?",
+   "a": "PCR duplicates are pairs with exactly the same paired-end sequence or exactly the same 5' alignment positions. Possible undigested restriction sites are pairs where both reads map to the same strand and lie close together, within the molecule size distribution.",
+   "kw": [
+    "PCR duplicates",
+    "strand filter"
+   ],
+   "info": "For valid pairs on different fragments, all four strand combinations should each make up about 25%. An imbalance suggests that more filtering is needed.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Binning",
+   "q": "Why is Hi-C data binned, and what bin sizes are typical?",
+   "a": "Datasets are rarely deep enough for restriction-fragment resolution, so fragments are grouped into fixed genomic bins by their midpoint. This reduces the number of possible interactions and raises the signal-to-noise ratio. Typical bin sizes are 40 kb to 1 Mb.",
+   "kw": [
+    "binning"
+   ],
+   "info": "Bin-bin counts are summed, though more robust aggregation methods could be used. One dataset can be binned at several sizes for different analyses. A dense symmetric matrix can have far more entries than there are reads, so it may not be the best storage format.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Bin-level filtering",
+   "q": "Which bins are removed before balancing, and how?",
+   "a": "Bins with very noisy or too little signal are removed. They usually lie in low-mappability or repeat-rich regions, such as around telomeres and centromeres. They are found by comparing each bin's sum with the sums of all bins, using a percentile cutoff (for example the bottom 1% of rows/columns) or the variance.",
+   "kw": [
+    "bin filtering",
+    "mappability"
+   ],
+   "info": "Single outlier bin-bin points are also removed with a percentile filter, for example the top 0.5% of points. A single point can have orders of magnitude more reads than expected.",
+   "concl": "Bins this noisy are better removed than corrected."
+  },
+  {
+   "type": "qa",
+   "section": "Balancing",
+   "q": "What are the two general approaches to correcting Hi-C bias?",
+   "a": "Explicit correction models known biases such as mappability, GC content and fragment length. Implicit correction, called balancing or iterative correction, corrects without having to know each bias.",
+   "kw": [
+    "bias correction",
+    "iterative correction",
+    "ICE"
+   ],
+   "info": "Both approaches give comparable results according to Imakaev et al. 2012.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Balancing",
+   "q": "How does matrix balancing work, and what does it assume?",
+   "a": "It is based on the Sinkhorn-Knopp algorithm and equalises the sum of every row and column. Each row is divided by its mean, then each column by its mean, and this repeats until it converges, which is guaranteed. It assumes that in an unbiased genome-wide experiment each bin should be seen about equally often.",
+   "kw": [
+    "Sinkhorn-Knopp",
+    "balancing"
+   ],
+   "info": "Inspect the matrix visually before and after correction. A successful correction leaves no obviously high rows or columns (Figure 3).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Analysis and interpretation of Hi-C data",
+   "q": "What does a value in the corrected Hi-C matrix represent?",
+   "a": "An interaction frequency between two loci. It is unscaled, so it cannot be converted directly into the fraction of cells in which the contact occurs.",
+   "kw": [
+    "interaction frequency"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Analysis and interpretation of Hi-C data",
+   "q": "Why is the population average a problem when interpreting Hi-C?",
+   "a": "Hi-C measures many cells at once, so it cannot tell whether several interactions happen together in one cell, are mutually exclusive, or something in between. A smooth matrix does not rule out structure in single cells. It only shows that any such structure is not consistent between cells.",
+   "kw": [
+    "population average",
+    "cell-to-cell variability"
+   ],
+   "info": "Figure 4 shows a toy example. A square pattern present in every subpopulation, but at a different position in each, disappears in the average, and the average shows a pattern that no subpopulation has.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Analysis and interpretation of Hi-C data",
+   "q": "What does it mean that Hi-C patterns are defined implicitly?",
+   "a": "Patterns are often defined as whatever a given method outputs, rather than by a formal description that is then searched for. For example, compartments look like a checkerboard but are called with PCA, which does not search for that pattern directly.",
+   "kw": [
+    "implicit definition"
+   ],
+   "info": "This makes methods hard to validate and compare. Overlapping patterns are also hard to separate, so most approaches analyse each pattern separately and assume the patterns are independent.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Analysis and interpretation of Hi-C data",
+   "q": "Does Hi-C measure distance between loci?",
+   "a": "No. Hi-C measures interaction frequency, not distance. A weak signal means the contact happened in a small fraction of cells, and distance can only be inferred by assuming how frequency relates to physical distance.",
+   "kw": [
+    "contact frequency vs distance"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Analysis and interpretation of Hi-C data",
+   "q": "What is ergodicity, and why can't it be assumed for Hi-C?",
+   "a": "Ergodicity means that frequency across the cell population equals frequency over time in one cell. Hi-C captures a single time point in a population, so a weak interaction does not have to be unstable: it could be stable in a few cells.",
+   "kw": [
+    "ergodicity"
+   ],
+   "info": "Figure 5 uses 4 cells. In the non-ergodic case the contact stays in one cell. In the ergodic case it moves between cells. Both give a frequency of 0.25 and look the same in Hi-C. Any ergodicity assumption should be made consciously.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Analysis and interpretation of Hi-C data",
+   "q": "Which 5 interaction patterns does the guide discuss for mammalian genomes?",
+   "a": "1) Cis/trans interaction ratio, 2) distance-dependent interaction frequency, 3) genomic compartments, 4) topological domains (TADs) and 5) point interactions.",
+   "kw": [
+    "Hi-C patterns"
+   ],
+   "info": "For each pattern the guide covers the definition, how it looks in the matrix, how it is detected and how it is interpreted. Other patterns, such as those from circular chromosomes or centromere clustering, may need tailored methods.",
+   "concl": "Keep pattern identification separate from pattern interpretation, and always check the data visually."
+  },
+  {
+   "type": "qa",
+   "section": "Cis/trans interaction ratio",
+   "q": "What is the cis/trans pattern, and what is it thought to reflect?",
+   "a": "Loci on the same chromosome (cis) interact more on average than loci on different chromosomes (trans). In the matrix this shows as high-interaction square blocks along the diagonal, one per chromosome. It probably reflects, at least partly, chromosome territories.",
+   "kw": [
+    "chromosome territories",
+    "cis/trans"
+   ],
+   "info": "It is largely constant across cell types and species, so it says little about a specific biological system.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Cis/trans interaction ratio",
+   "q": "How is the cis/trans ratio used as a quality metric?",
+   "a": "Noise such as random background ligation affects cis and trans similarly, so noisier experiments have a lower cis/trans ratio. The ratio is the sum of cis interactions divided by the sum of trans interactions. High-quality human experiments typically have values of 40 to 60.",
+   "kw": [
+    "quality control",
+    "cis/trans ratio"
+   ],
+   "info": "",
+   "concl": "A low cis/trans ratio indicates a noisy experiment."
+  },
+  {
+   "type": "qa",
+   "section": "Distance-dependent interaction frequency",
+   "q": "What is distance-dependent decay, and why does it happen?",
+   "a": "On average, cis interaction frequency falls as genomic distance increases, so the signal weakens away from the diagonal. This may result from random chromosome movement, as described by polymer physics models.",
+   "kw": [
+    "P(s)",
+    "polymer physics",
+    "ideal chain"
+   ],
+   "info": "Polymer models describe distributions of conformations, not single structures. The simplest, the ideal chain, is a 3D random walk and predicts a power-law decay with exponent -1.5. This decay matches what is observed in yeast.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Distance-dependent interaction frequency",
+   "q": "How should the decay function be calculated?",
+   "a": "Either by discrete binning (averaging interactions by genomic distance) or by fitting a continuous function. Calculate it on the original data, not log-transformed data, and plot it on a log-log plot so power laws appear linear. With binning, use logarithmic bins, for example each bin double the size of the previous one.",
+   "kw": [
+    "log-log plot",
+    "power law"
+   ],
+   "info": "The warning against fitting on log-transformed data is based on Clauset et al. 2009.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Distance-dependent interaction frequency",
+   "q": "What does the decay curve show for mitotic chromosomes?",
+   "a": "In metaphase HeLa Hi-C the slope changes at 10 Mb. Loci less than 10 Mb apart interact often, while loci further apart rarely interact. This information has been built into polymer models of mitotic chromosomes.",
+   "kw": [
+    "mitotic chromosome",
+    "HeLa"
+   ],
+   "info": "This is Figure 7, with data from Naumova et al. 2013, comparing metaphase and unsynchronized HeLa. The text refers to different decay regimes in Figure 6, but this seems to mean Figure 7, so the figure numbering in the manuscript is probably off.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Distance-dependent interaction frequency",
+   "q": "What are the limits of fitting polymer models to the decay curve?",
+   "a": "Locus-specific patterns are not captured by these models and can distort the decay curve. Even a good fit does not prove the model, because other models may produce the same decay.",
+   "kw": [
+    "model limitations"
+   ],
+   "info": "A model is valuable if it gives biological insight and testable hypotheses.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Genomic compartments",
+   "q": "What are A and B compartments, and how do they look in the matrix?",
+   "a": "They are the largest-scale position-specific pattern: a checkerboard of alternating high- and low-interaction blocks about 1 to 10 Mb in size in human. Chromosomes consist of two alternating region types, and regions of the same type interact more with each other than with the other type.",
+   "kw": [
+    "A/B compartments",
+    "checkerboard"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Genomic compartments",
+   "q": "How are compartments identified computationally?",
+   "a": "Usually with the first principal component of the interaction matrix. Each bin gets a value c(x), positive for A and negative for B, and PC1 finds the c(x) that minimises the mean squared error between the observed matrix and c(x)c(y). Alternatively, k-means can cluster the matrix rows into two groups.",
+   "kw": [
+    "PCA",
+    "PC1",
+    "k-means"
+   ],
+   "info": "The outer product of PC1 with itself gives a rank-1 reconstruction of the matrix (Figure 8). This works if the compartment signal is strong enough.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Genomic compartments",
+   "q": "What do compartments correlate with biologically?",
+   "a": "With chromatin state: DNA accessibility, gene density, replication timing, GC content and histone marks. A compartments are euchromatic and gene-dense. B compartments are gene-poor and heterochromatic.",
+   "kw": [
+    "euchromatin",
+    "heterochromatin"
+   ],
+   "info": "Compartments are highly plastic and change between cell types and conditions, following large-scale changes in gene activity. Because blocks are 1 to 10 Mb, they can be detected even with very low sampling.",
+   "concl": "Compartments probably reflect a general, highly stochastic tendency to interact, not deterministic locus-to-locus contacts, because the frequency at any single position is low."
+  },
+  {
+   "type": "qa",
+   "section": "Topological domains",
+   "q": "What are TADs?",
+   "a": "Topologically associating domains are contiguous sub-Mb regions where loci interact much more with each other than with loci outside the region. In the matrix they appear as square blocks of elevated signal along the diagonal.",
+   "kw": [
+    "TAD"
+   ],
+   "info": "TADs are hard to define because real maps contain several overlapping hierarchies of block-like structures. TAD-like structures have been seen in species from mammals to bacteria.",
+   "concl": "TADs are hypothesised to be elementary regulatory micro-environments in which promoters interact with local enhancers."
+  },
+  {
+   "type": "qa",
+   "section": "Topological domains",
+   "q": "How does the directionality index call TADs?",
+   "a": "In the method of Dixon et al. 2012, each bin gets the difference between its average upstream and average downstream interactions within some range, turned into a chi-squared statistic. This index changes sharply at TAD boundaries, and a Hidden Markov Model links boundaries into domains.",
+   "kw": [
+    "directionality index",
+    "HMM"
+   ],
+   "info": "A simpler variant uses the ratio of upstream to downstream interactions (Naumova et al. 2013).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Topological domains",
+   "q": "How does the insulation score call TADs?",
+   "a": "For each bin it averages the interactions that cross over that bin within some range, like a square sliding along the diagonal. The score is lower at TAD boundaries, so local minima are taken as boundaries and the regions between them as TADs.",
+   "kw": [
+    "insulation score"
+   ],
+   "info": "Method from Mizuguchi et al. 2014. Both callers turn the matrix into a 1D profile and output discrete, non-overlapping TADs (Figure 9).",
+   "concl": "Non-overlapping TAD calls are only a first approximation and probably a large oversimplification. These heuristics do not model the physical process that forms domains."
+  },
+  {
+   "type": "qa",
+   "section": "Topological domains",
+   "q": "What might create TADs, and what is found at their boundaries?",
+   "a": "Proposed drivers include looping interactions between loci within the TAD and supercoiled plectonemes. CTCF and cohesin binding are enriched at TAD boundaries.",
+   "kw": [
+    "CTCF",
+    "cohesin",
+    "plectonemes"
+   ],
+   "info": "",
+   "concl": "It remains unclear what physical structures TADs are and how the genome specifies them."
+  },
+  {
+   "type": "qa",
+   "section": "Point interactions",
+   "q": "What are point interactions, and how are they detected?",
+   "a": "They are local enrichments in contact probability between two small elements, for example an enhancer and a promoter of up to about 1 kb. They are detected as outliers with higher frequency than a background model, usually the distance-decay function, possibly with TADs added. Significance is then tested and corrected for multiple testing.",
+   "kw": [
+    "loops",
+    "background model",
+    "multiple testing"
+   ],
+   "info": "Without an explicit model of a point interaction, real loops are hard to separate from noise. Support from biological replicates, alternative methods, or enrichment for enhancers and promoters helps.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Point interactions",
+   "q": "Why should significant point interactions be interpreted carefully?",
+   "a": "These tests measure enrichment over the distance-based expectation, not absolute frequency. Functional contacts between nearby loci may not exceed expectation and are missed. Distant contacts can be statistically significant while still occurring in only a few cells.",
+   "kw": [
+    "absolute vs relative frequency"
+   ],
+   "info": "",
+   "concl": "Significance relative to distance is not the same as frequent or functional contact."
+  },
+  {
+   "type": "qa",
+   "section": "Structure reconstruction and polymer modeling",
+   "q": "Why is inferring 3D genome structure from Hi-C harder than inferring protein structure from NMR?",
+   "a": "Chromatin physics is poorly understood and chromatin is much less constrained than proteins. A chromosome can be 10^5 to 10^6 times longer than its smallest structures of interest. Most importantly, chromatin structure varies a lot between cells, but only the population average is observed.",
+   "kw": [
+    "3D reconstruction"
+   ],
+   "info": "The authors question whether a single consensus structure is even useful, given how stochastic genome structure is.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Structure reconstruction and polymer modeling",
+   "q": "What are consensus-structure and ensemble approaches?",
+   "a": "Consensus methods ignore variability and seek one 3D structure that best fits the matrix, mostly through multidimensional scaling, which requires assuming how frequency relates to distance. Ensemble methods build a set of structures whose average distances or contact probabilities match the data.",
+   "kw": [
+    "multidimensional scaling",
+    "ensemble models"
+   ],
+   "info": "Ensembles are closer to the real biology, but the problem is even less constrained: many ensembles could explain the same matrix, and ensembles are hard to interpret.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Genome rearrangements and genome assembly",
+   "q": "How can Hi-C help with genome assembly?",
+   "a": "Short-read assemblies of Gb-scale genomes have about 100,000 contigs that cannot be grouped or ordered from the reads alone. Hi-C gives long-range interaction data that can assign contigs to chromosomes and order them. The authors call this DNA triangulation.",
+   "kw": [
+    "DNA triangulation",
+    "scaffolding"
+   ],
+   "info": "Relevant for building chromosome-level assemblies of non-model genomes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Genome rearrangements and genome assembly",
+   "q": "Which three principles does DNA triangulation rely on?",
+   "a": "1) Loci in the same nucleus interact more than loci in different nuclei, which lets metagenome contigs be grouped by genome. 2) Loci on the same chromosome interact more than loci on different chromosomes, which supports scaffolding and haplotype phasing. 3) Loci close together on a chromosome interact more than distant ones, which lets contigs be ordered.",
+   "kw": [
+    "metagenomics",
+    "haplotype phasing",
+    "contig ordering"
+   ],
+   "info": "Phasing works because homologous chromosomes also occupy separate territories, so a read pair linking two SNPs most likely comes from one homolog. Locus-specific patterns can confuse triangulation, and pooling cell types may average them out.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Future challenges",
+   "q": "What do the authors see as the main future challenges for Hi-C analysis?",
+   "a": "Current methods are mostly heuristics tailored to single studies. The field needs rigorous theory, pattern detection based on explicit pattern definitions, convergence on a shared set of techniques, and comparative benchmarking studies.",
+   "kw": [
+    "benchmarking"
+   ],
+   "info": "Benchmarking is hard without a gold standard and would probably rely on simulations. One example given is comparing 3D structure reconstruction methods.",
+   "concl": "Standard, explicitly defined methods would make Hi-C results easier to compare and interpret."
+  },
+  {
+   "type": "note",
+   "section": "Topological domains",
+   "text": "What physical structures do TADs actually represent, and how are their boundaries specified in the genome beyond CTCF and cohesin enrichment?"
+  },
+  {
+   "type": "note",
+   "section": "Hi-C data resolution",
+   "text": "The 100 million reads for 40 kb guideline is for human. Check what depth and library complexity would be needed for a smaller fish genome (Astyanax, zebrafish) at a similar resolution."
+  },
+  {
+   "type": "note",
+   "section": "Point interactions",
+   "text": "How can point interactions be told apart from noise without an explicit model? Go back to the background models of Jin 2013, Sanyal 2012 and Ay 2014 (Fit-Hi-C)."
+  }
+ ]
+}

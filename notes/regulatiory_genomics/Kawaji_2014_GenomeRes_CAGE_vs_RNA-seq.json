@@ -1,0 +1,547 @@
+{
+ "id": "Kawaji_2014",
+ "title": "Comparison of CAGE and RNA-seq transcriptome profiling using clonally amplified and single-molecule next-generation sequencing",
+ "link": "https://doi.org/10.1101/gr.156232.113",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/regulatiory_genomics/Kawaji_2014_GenomeRes_CAGE_vs_RNA-seq.pdf",
+ "added": "2026-12-06",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What do CAGE and RNA-seq measure, and how do they differ?",
+   "a": "Both identify transcript abundance and structure. CAGE sequences from the 5' end of capped molecules, while RNA-seq sequences tags randomly distributed along the length of a transcript.",
+   "kw": [
+    "CAGE",
+    "RNA-seq"
+   ],
+   "info": "CAGE = cap analysis gene expression.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What gap does the paper address?",
+   "a": "Each transcriptome profiling platform had been shown to be reproducible on its own, but no one had systematically compared them with each other.",
+   "kw": [],
+   "info": "They compared CAGE on second- and third-generation sequencers and RNA-seq on a second-generation sequencer. All were run on a panel of RNA mixtures from two human cell lines.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is the difference between second- and third-generation sequencing library protocols?",
+   "a": "Clonally amplified (second-generation) platforms such as Illumina, SOLiD, 454 and Ion Torrent usually use PCR preamplification before clonal amplification. Third-generation single-molecule sequencers can sequence unamplified libraries.",
+   "kw": [
+    "single-molecule sequencing",
+    "PCR bias"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What did they compare the platforms on?",
+   "a": "Power to discriminate biological states, detection of differentially expressed genes, linearity of measurements, and quantification reproducibility.",
+   "kw": [],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is the main conclusion of the study?",
+   "a": "Gene expression levels are largely comparable across platforms. CAGE and RNA-seq are complementary and together can be used to improve incomplete gene models.",
+   "kw": [],
+   "info": "They also found systematic biases in both second- and third-generation platforms. These likely come from linker ligation, restriction enzyme cleavage and PCR amplification.",
+   "concl": "CAGE and RNA-seq are complementary technologies; quantification is comparable but each platform has its own systematic biases."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Why can second-generation transcriptome protocols be biased?",
+   "a": "Most rely on two PCR steps: preamplification of cDNA, and clonal amplification of templates on the flow cell or beads. Both steps can bias the identification and quantification of RNA molecules.",
+   "kw": [
+    "PCR amplification"
+   ],
+   "info": "Single-molecule sequencers make it possible to avoid PCR entirely.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What was known about RNA-seq variants before this study?",
+   "a": "For second-generation sequencing with PCR, a ligation-based method was shown to be the leading approach. On the HeliScope single-molecule sequencer, RNA-seq had fewer duplicated reads and no PCR biases.",
+   "kw": [
+    "RNA-seq"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is CAGE based on, and how has it developed over time?",
+   "a": "CAGE identifies and quantifies the 5' ends of capped RNAs using cap-trapping. It started with Sanger sequencing and was later adapted to 454 and Illumina sequencers, with barcoding added so that multiple libraries can be pooled.",
+   "kw": [
+    "cap-trapping",
+    "barcoding"
+   ],
+   "info": "CAGE TSS activities were used by ENCODE to model transcriptional output from epigenetic status.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is HeliScopeCAGE?",
+   "a": "A simplified CAGE protocol for the HeliScope single-molecule sequencer. It avoids linker ligation, PCR and enzymatic cleavage.",
+   "kw": [
+    "HeliScopeCAGE",
+    "FANTOM5"
+   ],
+   "info": "It was used extensively to build the FANTOM5 promoter-level expression atlas across mammalian cells.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Experimental design",
+   "q": "Which three sequencing-based technologies were compared?",
+   "a": "IlluminaCAGE (Illumina GA IIx, PCR preamplification before clonal amplification), HeliScopeCAGE (single-molecule, no PCR at any step), and strand-specific ligation-based RNA-seq on Illumina GA IIx.",
+   "kw": [
+    "IlluminaCAGE",
+    "HeliScopeCAGE",
+    "RNA-seq"
+   ],
+   "info": "A microarray was also profiled for comparison.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Experimental design",
+   "q": "What samples did they use?",
+   "a": "Total RNA from the THP-1 and HeLa human cell lines, mixed at THP-1:HeLa ratios of 100:0, 99:1, 95:5, 90:10, 50:50 and 0:100.",
+   "kw": [
+    "THP-1",
+    "HeLa",
+    "RNA mixtures"
+   ],
+   "info": "The asymmetric design was meant to test sensitivity to differences between profiles even when less than 1% of 'genes' are differentially expressed. Because of cost, and because barcoding was not available for RNA-seq at the time, RNA-seq was run only on 100:0, 99:1, 50:50 and 0:100.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Experimental design",
+   "q": "How deeply was each sample sequenced?",
+   "a": "Each platform was run at its minimum profiling unit: one channel or lane per sample for HeliScopeCAGE and RNA-seq, and one lane per eight multiplexed samples for IlluminaCAGE.",
+   "kw": [
+    "sequencing depth"
+   ],
+   "info": "The goal was to see what a minimal profiling run can deliver. As a result, IlluminaCAGE depth is about one-tenth that of HeliScopeCAGE and RNA-seq.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Technical reproducibility",
+   "q": "How did they define signal for CAGE and for RNA-seq?",
+   "a": "For CAGE, reads mapping within 500 bp of an annotated 5' end. For RNA-seq, reads mapping within exons of known transcripts. The fraction of ribosomal RNA reads was treated as unintended signal.",
+   "kw": [
+    "signal ratio"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Technical reproducibility",
+   "q": "What were the signal and rRNA fractions on each platform (THP-1 replicates)?",
+   "a": "IlluminaCAGE: 84.3% promoter reads (+/-0.6%) and 6.1% rRNA (+/-1.0%). HeliScopeCAGE: 78.4% promoter (+/-2.0%) and 20.0% rRNA (+/-6.4%). RNA-seq: 75.7% exon (+/-1.2%) and 12.1% rRNA (+/-12.7%).",
+   "kw": [
+    "rRNA"
+   ],
+   "info": "The promoter-hit rate varied little on every platform (SD of 2.0% or less). The rRNA rate was most variable in RNA-seq, which suggests that oligo(dT) polyA selection is less consistent than selection of capped 5' ends.",
+   "concl": "IlluminaCAGE excludes rRNA best; polyA selection in RNA-seq is the least stable step."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Technical reproducibility",
+   "q": "How well did technical replicates correlate?",
+   "a": "All platforms correlated highly between replicates at the gene level (Spearman 0.9 or higher), and even at single-bp TSS level for CAGE. The values were 0.945 for IlluminaCAGE, 0.994 for HeliScopeCAGE, 0.992 for RNA-seq and 0.912 for the microarray.",
+   "kw": [
+    "Spearman correlation"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Technical reproducibility",
+   "q": "Why did they use relative standard error instead of correlation?",
+   "a": "Correlation coefficients depend on sequencing depth, with deeper data giving higher correlation. They therefore used edgeR to estimate relative standard error (the square root of the common overdispersion), which does not depend on depth.",
+   "kw": [
+    "edgeR",
+    "overdispersion"
+   ],
+   "info": "RSE was 5.3% for HeliScopeCAGE, 8.9% for RNA-seq and 22.8% for IlluminaCAGE.",
+   "concl": "HeliScopeCAGE quantifies gene expression with the least variability, likely because of its simple PCR-free protocol."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Technical reproducibility",
+   "q": "Why is IlluminaCAGE more variable?",
+   "a": "It has extra steps: linker ligation, restriction enzyme cleavage and PCR amplification. Optimising these steps raises the signal ratio but adds variability to quantification.",
+   "kw": [
+    "IlluminaCAGE"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Technical reproducibility",
+   "q": "Does barcoding introduce bias in IlluminaCAGE?",
+   "a": "Variation across barcodes was smaller than variation across separate operational preparations, so barcode-based pooling did not hurt reproducibility.",
+   "kw": [
+    "barcoding"
+   ],
+   "info": "This was a concern because barcode bias is known in small RNA sequencing. The result agrees with earlier 454 CAGE work where pooling improved reproducibility.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Quantification of RNA mixtures",
+   "q": "How consistent was differential expression (HeLa higher than THP-1) across platforms?",
+   "a": "Of 11,924 genes detected by all technologies, 1701 were significantly up-regulated in at least one platform. Only 652 of them (about 38%) were detected in common.",
+   "kw": [
+    "differential expression"
+   ],
+   "info": "From earlier work comparing HeliScopeCAGE with microarrays, the authors attribute much of the disagreement to inaccurate gene models: TSSs and isoforms are not correct in every cell type.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Quantification of RNA mixtures",
+   "q": "Were the platforms validated against qRT-PCR?",
+   "a": "Yes. Three HeLa-enriched genes (CPS1, TM4SF1, TIMP4) were quantified consistently by CAGE, RNA-seq, microarray and qRT-PCR.",
+   "kw": [
+    "qRT-PCR",
+    "CPS1",
+    "TIMP4"
+   ],
+   "info": "Shown in Supplemental Fig. S2.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - Quantification of RNA mixtures",
+   "q": "Did hierarchical clustering of the six mixtures recover the true mixing structure?",
+   "a": "On every platform, 100% THP-1 clustered closest to the 1% HeLa mixture. Both CAGE platforms gave identical hierarchies, and the HeliScopeCAGE hierarchy was robust to resampling. The microarray put 5% HeLa closest to 10%, which does not match the true ratios.",
+   "kw": [
+    "pvclust",
+    "hierarchical clustering"
+   ],
+   "info": "Clustering used Spearman correlation on the 8000 most highly expressed genes, with approximately unbiased bootstrap probabilities from pvclust. The 5% mixture differs from the 1% mixture by only 4%. This could not be tested for RNA-seq because only 4 mixtures were run; the authors expect it to perform like HeliScopeCAGE.",
+   "concl": "Microarrays have difficulty measuring accurate distances between transcriptome profiles."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - CAGE and RNA-seq profiles",
+   "q": "Which platforms agreed best on gene expression in HeLa?",
+   "a": "HeliScopeCAGE and RNA-seq (Spearman 0.88), even though they use different sequencers and measure different parts of the RNA molecule.",
+   "kw": [
+    "Spearman correlation"
+   ],
+   "info": "Other pairs (from Fig. 3A): microarray vs RNA-seq 0.82, microarray vs HeliScopeCAGE 0.72, IlluminaCAGE vs HeliScopeCAGE 0.72, IlluminaCAGE vs RNA-seq 0.66, microarray vs IlluminaCAGE 0.52. RNA-seq was measured in RPKM.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - CAGE and RNA-seq profiles",
+   "q": "What are the main weaknesses of IlluminaCAGE and the microarray in the cross-platform comparison?",
+   "a": "IlluminaCAGE quantifies lowly expressed genes poorly because barcoding makes its sequencing shallow. The microarray saturates for highly expressed genes because detection relies on hybridisation to probes.",
+   "kw": [
+    "saturation",
+    "microarray"
+   ],
+   "info": "Microarray saturation may explain why it struggles to measure fine distances between profiles.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - CAGE and RNA-seq profiles",
+   "q": "Which genes were outliers with higher signal in CAGE than in RNA-seq?",
+   "a": "All CAGE-enriched outliers were histone genes, which have no polyA tail at their 3' end.",
+   "kw": [
+    "histone genes",
+    "polyA"
+   ],
+   "info": "This fits the protocols: CAGE captures capped total RNA regardless of polyA, while RNA-seq used polyA-selected RNA.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - CAGE and RNA-seq profiles",
+   "q": "Why were some genes higher in RNA-seq than in CAGE?",
+   "a": "Mostly because of inaccurate gene models. For example, transcription of SNAPC4 actually starts 1 to 2 kb upstream of the RefSeq/GENCODE 5' end. CAGE found a peak there, supported by ENCODE H3K27ac ChIP-seq.",
+   "kw": [
+    "SNAPC4",
+    "gene models",
+    "H3K27ac"
+   ],
+   "info": "CAGE counts reads within 500 bp of the annotated TSS, so a wrong annotated TSS causes CAGE to miss reads.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - CAGE and RNA-seq profiles",
+   "q": "What does the AHRR example show?",
+   "a": "AHRR had RNA-seq signal but no substantial CAGE or H3K27ac signal at its promoter. Its upstream gene PDCD6 is clearly transcribed, and H3K36me3 continues from PDCD6 into the AHRR gene body. This points to Pol II read-through from PDCD6 or a novel initiation site in AHRR introns, not to AHRR's own promoter.",
+   "kw": [
+    "AHRR",
+    "PDCD6",
+    "read-through"
+   ],
+   "info": "Several H3K27ac peaks were also seen in AHRR introns. Complex loci with several genes close together on the same strand are a source of gene-model errors.",
+   "concl": "Inconsistencies between CAGE and RNA-seq reflect inaccurate gene models rather than technological incompatibility, which shows the two methods are complementary."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - CAGE and RNA-seq profiles",
+   "q": "How did they test whether quantification is linear?",
+   "a": "They mixed the THP-1 and HeLa profiles computationally and compared the result with the experimental 50:50 mix. Surprisingly, a computational mix of 70% THP-1 and 30% HeLa matched the experimental 50:50 profile best on all platforms.",
+   "kw": [
+    "linearity",
+    "MA plot"
+   ],
+   "info": "Possible explanations: the cell lines differ in the complexity of quantified transcripts, or they contain different amounts of non-quantified RNA (rRNA, or RNA from regions missing from the reference, such as rearrangements in cancer lines like HeLa). The 50% profile was the average of triplicates; the computational mix combined six profiles.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - CAGE and RNA-seq profiles",
+   "q": "Which platform showed nonlinear quantification?",
+   "a": "Only the microarray, which was skewed at lowly expressed genes. It is linear over only about three orders of magnitude, while the sequencing platforms were linear across the full range of expression.",
+   "kw": [
+    "linearity",
+    "microarray"
+   ],
+   "info": "Consistent with Shen-Orr et al. 2010.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - CAGE on second- vs third-generation sequencers",
+   "q": "How do the IlluminaCAGE and HeliScopeCAGE workflows differ after cap-trapping?",
+   "a": "IlluminaCAGE uses 5' linker ligation, second-strand synthesis, EcoP15I cleavage, 3' linker ligation, PCR and bridge PCR. HeliScopeCAGE uses A-tailing, then 'fill and lock' with T and a virtual terminator, followed by direct single-molecule sequencing by synthesis.",
+   "kw": [
+    "cap-trapping",
+    "EcoP15I",
+    "fill and lock"
+   ],
+   "info": "The two CAGE profiles were largely consistent but not very precise. The text refers to Fig. 2A for this scatter plot, but it appears to be Fig. 3A. The authors look for systematic differences that depth alone cannot explain.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - CAGE on second- vs third-generation sequencers",
+   "q": "Does GC content bias quantification?",
+   "a": "Yes, for the PCR-based protocols. GC content within 500 bp of the TSS clearly affected IlluminaCAGE relative to RNA-seq but did not affect HeliScopeCAGE. Exon GC content also biased RNA-seq relative to HeliScopeCAGE.",
+   "kw": [
+    "GC bias",
+    "PCR"
+   ],
+   "info": "PCR efficiency is known to depend on GC content, and Illumina has higher error rates in GC-rich sequence.",
+   "concl": "PCR-based IlluminaCAGE and RNA-seq are reproducible but biased by GC content; PCR-free HeliScopeCAGE avoids this bias."
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - CAGE on second- vs third-generation sequencers",
+   "q": "What is EcoP15I and how does it bias IlluminaCAGE?",
+   "a": "EcoP15I is a type III restriction enzyme. It recognises a site in the 5' linker and cuts 25 to 27 bp downstream to make fixed-length tags. Native EcoP15I sites inside the RNA disrupted quantification: genes were overestimated when an internal site was on the reverse (antisense) orientation within 400 bp of the TSS.",
+   "kw": [
+    "EcoP15I",
+    "restriction enzyme"
+   ],
+   "info": "The authors suggest the internal site gives an extra chance of cleavage, which raises the chance of the tag being observed. This effect had not been examined before.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - TSS activities at single-bp resolution",
+   "q": "How consistent are the two CAGE platforms at single-bp TSS level?",
+   "a": "Less consistent than at gene level. This holds even though each platform is highly reproducible at TSS level within its own replicates.",
+   "kw": [
+    "TSS"
+   ],
+   "info": "Supplemental Fig. S5.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - TSS activities at single-bp resolution",
+   "q": "What is the extra G artifact in CAGE?",
+   "a": "Reverse transcriptase often adds a non-templated G at the cap site, with an estimated probability of about 87%. When the genome also has a G 1 bp upstream of the TSS, the artifact cannot be told apart without active correction.",
+   "kw": [
+    "reverse transcriptase",
+    "G addition"
+   ],
+   "info": "HeliScopeCAGE rarely shows this added base because of the 'fill and lock' step just before sequencing. When no G is added, HeliScopeCAGE TSSs can instead be shifted one or more bases downstream.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - TSS activities at single-bp resolution",
+   "q": "What systematic TSS biases did they find for each CAGE platform?",
+   "a": "IlluminaCAGE overestimates G-starting TSSs and underestimates C-starting TSSs. HeliScopeCAGE shifts TSSs downstream after T stretches, but this affects only 0.6% of TSSs (166 of 28,446).",
+   "kw": [
+    "T-stretch shifting",
+    "C depletion"
+   ],
+   "info": "TSS counts by starting base (Fig. 5A): T 2,851; G 15,233; C 4,334; A 6,028; upstream TTTTV 166.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - TSS activities at single-bp resolution",
+   "q": "Why might IlluminaCAGE underestimate C-starting TSSs?",
+   "a": "Possibly because of 5' linker ligation efficiency. The 5' linkers are 20% random hexamers and 80% G plus five random nucleotides, so G-starting linkers dominate and may capture C-starting TSSs less well.",
+   "kw": [
+    "linker ligation"
+   ],
+   "info": "This is a hypothesis only. The authors say they cannot exclude other explanations without further experiments, and it is not explained by the G overestimation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - TSS activities at single-bp resolution",
+   "q": "What locus examples illustrate the TSS biases?",
+   "a": "At TUBB, HeliScopeCAGE found one strong C-starting TSS, while IlluminaCAGE called a downstream G-starting TSS as dominant. RNA-seq supported the HeliScopeCAGE profile. PPP1R15B shows T-stretch shifting in HeliScopeCAGE together with C depletion and G overestimation in IlluminaCAGE.",
+   "kw": [
+    "TUBB",
+    "PPP1R15B"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - TSS activities at single-bp resolution",
+   "q": "Does smoothing over neighbouring bases help TSS-level agreement?",
+   "a": "Yes. Averaging over three bases (one up and one downstream) raised the correlation significantly, from -0.2 to 0.2.",
+   "kw": [],
+   "info": "The extracted text reads 'from 0.2 to 0.2'; the minus sign was read from the rendered page. The identified TSSs are largely the same, but the shape of each TSS differs slightly.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Results and discussion - TSS activities at single-bp resolution",
+   "q": "Do both CAGE platforms find the same TSSs?",
+   "a": "Almost all of them. Of about 90,000 TSSs with more than 10 counts in at least one profile, 0.5% (467) were found only by IlluminaCAGE. Only 0.04% (35) had no HeliScopeCAGE TSS with 3 or more counts nearby.",
+   "kw": [
+    "TSS detection"
+   ],
+   "info": "Manual inspection of the 35 showed two classes: G-starting TSSs favoured by IlluminaCAGE, and T-rich 5' ends that filterSMS may have removed as artifacts.",
+   "concl": "The CAGE platforms identify almost the same transcription initiation events, but which TSSs they favour differs by platform."
+  },
+  {
+   "type": "qa",
+   "section": "Conclusion",
+   "q": "What are the overall conclusions about the platforms?",
+   "a": "Reproducibility is high at gene and TSS level, and quantification is comparable across platforms. GC content biases IlluminaCAGE and RNA-seq, likely because of PCR, and internal EcoP15I sites bias IlluminaCAGE. PCR-free HeliScopeCAGE avoids amplification biases.",
+   "kw": [],
+   "info": "",
+   "concl": "Single-molecule HeliScopeCAGE quantifies gene expression without PCR-amplification biases."
+  },
+  {
+   "type": "qa",
+   "section": "Conclusion",
+   "q": "What is the main limitation for single-bp TSS quantification?",
+   "a": "Measuring TSS activity at single-bp resolution without systematic bias is still challenging. The causes are linker ligation efficiency, template-free G addition, and the 'fill and lock' step, although fewer than 1% of HeliScopeCAGE TSSs are affected.",
+   "kw": [
+    "TSS"
+   ],
+   "info": "Even the somewhat biased IlluminaCAGE TSS levels were used effectively by ENCODE to model transcription from epigenetic marks.",
+   "concl": "Combining CAGE and RNA-seq is key for finding unknown transcript structures and refining gene models."
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Cell culture and RNA",
+   "q": "How was RNA prepared, and how good was its quality?",
+   "a": "THP-1 cells were grown in RPMI1640 and HeLa cells in Eagle's MEM, both with 10% FBS. Total RNA was extracted with TRIzol, using glycogen as carrier and isopropanol precipitation. Bioanalyzer RIN was 9.6 for THP-1 and 9.9 for HeLa.",
+   "kw": [
+    "TRIzol",
+    "RIN"
+   ],
+   "info": "These were the same RNA extracts used in Kanamori-Katayama et al. 2011.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - IlluminaCAGE",
+   "q": "How were IlluminaCAGE reads processed?",
+   "a": "Reads were demultiplexed by barcode and trimmed. Linker artifacts were removed with TagDust, and reads matching rDNA (U13369) within 2 mismatches were removed. The rest were aligned to GRCh37 with BWA, keeping MAPQ 20 or higher, and mismatched 5' bases were trimmed.",
+   "kw": [
+    "TagDust",
+    "BWA",
+    "GRCh37"
+   ],
+   "info": "Gene expression was the read count within +/-500 bp of RefSeq 5' ends. The 500 bp threshold was chosen because the CAGE signal ratio saturates after 400 to 500 bp (Supplemental Fig. S10).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - HeliScopeCAGE",
+   "q": "How were HeliScopeCAGE reads processed?",
+   "a": "Artifacts were filtered with filterSMS (Helicos HeliSphere), keeping 20 to 70 nt reads. Reads were aligned to GRCh37 with the in-house aligner Delve, keeping MAPQ 20 or higher and identity 85% or higher. Quantification then followed the IlluminaCAGE method.",
+   "kw": [
+    "filterSMS",
+    "Delve",
+    "pHMM"
+   ],
+   "info": "Delve uses a paired hidden Markov model to map reads iteratively and estimate position-dependent error probabilities. The pure THP-1 and HeLa profiles were reused from DRA000368.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - RNA-seq",
+   "q": "How was the RNA-seq library made?",
+   "a": "PolyA+ RNA was isolated twice with Dynabeads Oligo(dT)25 from 500 ng total RNA and heat-fragmented (3.5 min at 70°C). It was then dephosphorylated and phosphorylated with T4 PNK, ligated to a preadenylated 3' DNA adaptor and a 5' RNA adaptor, reverse transcribed with PrimeScript, and amplified with Phusion for 12 PCR cycles.",
+   "kw": [
+    "polyA selection",
+    "strand-specific"
+   ],
+   "info": "Sequenced on Illumina GA II as 35-base single reads. Reads were processed with TagDust, rDNA filtering and BWA to GRCh37 (quality 20 or higher), and quantified on RefSeq exons.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Methods - Microarray and qRT-PCR",
+   "q": "How were the microarray and qRT-PCR done?",
+   "a": "500 ng total RNA was amplified with the Illumina TotalPrep kit and hybridised to Sentrix Human-6 v3 BeadChips. Data were summarised in BeadStudio 3.4 and analysed with lumi and limma, averaging probes per gene. qRT-PCR used PrimeScript with random hexamers, SYBR Premix Ex Taq II, an ABI 7900HT, and 40 cycles.",
+   "kw": [
+    "lumi",
+    "limma"
+   ],
+   "info": "The pure THP-1 and HeLa array data were reused from GSE28148. Sequencing data are in DDBJ under DRA001100.",
+   "concl": ""
+  },
+  {
+   "type": "note",
+   "section": "Results and discussion - CAGE and RNA-seq profiles",
+   "text": "Why does an experimental 50:50 THP-1:HeLa mix look like a 70:30 computational mix? The paper only suggests transcript complexity or non-quantified RNA. This matters for any mixing or deconvolution design."
+  },
+  {
+   "type": "note",
+   "section": "Results and discussion - TSS activities at single-bp resolution",
+   "text": "Is C-starting TSS depletion in IlluminaCAGE really caused by G-dominated 5' linkers? This is untested, and it matters when using Illumina-based CAGE for core-promoter shape and initiator analysis (for example in zebrafish or cavefish CAGE data)."
+  },
+  {
+   "type": "note",
+   "section": "Results and discussion - CAGE and RNA-seq profiles",
+   "text": "CAGE plus RNA-seq as a way to fix gene models (wrong annotated TSSs such as SNAPC4, read-through such as PDCD6-AHRR). This could be useful for improving the annotation of non-model genomes like Astyanax."
+  }
+ ]
+}

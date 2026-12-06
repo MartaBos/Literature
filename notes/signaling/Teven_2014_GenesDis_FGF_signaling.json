@@ -1,0 +1,592 @@
+{
+ "id": "Teven_2014",
+ "title": "Fibroblast growth factor (FGF) signaling in development and skeletal diseases",
+ "link": "https://doi.org/10.1016/j.gendis.2014.09.005",
+ "category": null,
+ "note": "",
+ "source_pdf": "papers/signaling/Teven_2014_GenesDis_FGF_signaling.pdf",
+ "added": "2026-12-06",
+ "generated_by": "claude -p (default model)",
+ "source_note": "",
+ "items": [
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What is this paper and what does it cover?",
+   "a": "A review of FGF signaling in normal and abnormal embryonic development, with a focus on skeletal development and skeletal diseases such as achondroplasia and craniosynostosis.",
+   "kw": [
+    "FGF signaling",
+    "review"
+   ],
+   "info": "The authors are from a craniofacial biology and plastic surgery lab (University of Chicago). They also discuss recent work on therapies that target FGF ligands and receptors.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "How many FGF ligands and receptors do humans have?",
+   "a": "Humans have 18 FGF ligands and four FGF receptors (FGFR1 to FGFR4).",
+   "kw": [
+    "FGF",
+    "FGFR"
+   ],
+   "info": "FGF ligands are polypeptide growth factors. They regulate proliferation, differentiation, migration, morphogenesis and patterning.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Abstract",
+   "q": "What are the three main pathways that carry the FGF signal inside the cell?",
+   "a": "The RAS/MAP kinase pathway, the PI3K/AKT pathway and the PLCgamma pathway. Each one probably controls different cell behaviours.",
+   "kw": [
+    "RAS/MAPK",
+    "PI3K/AKT",
+    "PLCgamma"
+   ],
+   "info": "",
+   "concl": "Most FGF-related therapy is aimed at age-related disorders. A better understanding of FGF biology could open up treatment both in utero and after birth."
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How conserved are FGFs, and which processes do they control?",
+   "a": "They are highly conserved and found in thousands of animal species, from nematode and zebrafish to mouse and human. They control proliferation, migration, differentiation, mitogenesis, angiogenesis, embryogenesis and wound healing.",
+   "kw": [
+    "conservation"
+   ],
+   "info": "They act by activating several signal transduction pathways.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How are the mammalian FGFs named and grouped?",
+   "a": "There are 18 mammalian FGFs, FGF1 to FGF10 and FGF16 to FGF23. They are grouped into six subfamilies based on phylogeny and sequence homology.",
+   "kw": [
+    "FGF subfamilies"
+   ],
+   "info": "All FGFs share a similar internal core and bind both heparin and FGFRs with high affinity.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is the domain structure of an FGFR?",
+   "a": "FGFRs are receptor tyrosine kinases with a heparin-binding sequence, three extracellular immunoglobulin-like domains (D1 to D3), a hydrophobic transmembrane domain and a split intracellular tyrosine kinase domain.",
+   "kw": [
+    "FGFR",
+    "Ig-like domains",
+    "tyrosine kinase"
+   ],
+   "info": "The four receptors have highly conserved sequences. They differ mainly in ligand affinity and tissue distribution.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "What is the acid box, and which receptor parts decide ligand binding?",
+   "a": "The acid box is a serine-rich, acidic sequence in the linker between D1 and D2. Together with D1 it is thought to take part in receptor autoinhibition. The D2 to D3 fragment is needed for ligand specificity and binding.",
+   "kw": [
+    "acid box",
+    "autoinhibition"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "How do four FGFR genes give rise to many receptor variants?",
+   "a": "Their extracellular domain is alternatively spliced, which produces many FGFR1 to FGFR4 variants with different affinities for ligands.",
+   "kw": [
+    "alternative splicing"
+   ],
+   "info": "Later in the review this shows up as the b and c isoforms (FGFR2b and FGFR2c) in the limb bud.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Introduction",
+   "q": "Which diseases are linked to defects in FGF signaling?",
+   "a": "Cancers from many tissues, many congenital syndromes, skeletal dysplasias, deafness and lacrimo-auriculo-dento-digital syndrome. Most are caused by gain-of-function or loss-of-function mutations in the ligands or receptors.",
+   "kw": [
+    "disease",
+    "gain-of-function"
+   ],
+   "info": "Recombinant FGFs and small-molecule FGFR kinase inhibitors have been used to treat cancer and cardiovascular disease.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "The FGF signaling system - positive regulation",
+   "q": "What happens at the receptor when FGF binds?",
+   "a": "Binding causes ligand-dependent dimerization into a complex of two FGFs, two heparan sulfate chains and two FGFRs. Each ligand binds both receptors, and the receptors touch through a patch on D2. This lets each receptor monomer transphosphorylate the other through its intrinsic tyrosine kinase domain.",
+   "kw": [
+    "dimerization",
+    "heparan sulfate",
+    "transphosphorylation"
+   ],
+   "info": "The phosphotyrosines act as docking sites for adaptor proteins that control downstream signaling.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "The FGF signaling system - positive regulation",
+   "q": "Which phosphorylation sites are known on FGFR1?",
+   "a": "At least seven: Tyr163, Tyr583, Tyr585, Tyr653, Tyr654, Tyr730 and Tyr766.",
+   "kw": [
+    "FGFR1",
+    "phosphotyrosine"
+   ],
+   "info": "Tyr766 is the docking site for PLCgamma.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "The FGF signaling system - positive regulation",
+   "q": "How is the RAS/MAPK pathway activated by FGF, and what does it control?",
+   "a": "It is the main downstream pathway. Its tyrosines are phosphorylated on the docking protein FRS2alpha, and then an FRS2 complex forms (FRS2alpha, GRB2, GAB1, SOS and the phosphatase SHP2) that activates RAS/MAPK. It controls cell proliferation and differentiation.",
+   "kw": [
+    "FRS2alpha",
+    "GRB2",
+    "SOS"
+   ],
+   "info": "MAP kinases are serine/threonine kinases. Examples of effectors are JNK, ERK and p38. The same FRS2 complex also activates PI3K/AKT. The review calls GRB2 a 'guanine nucleotide exchange factor 2', which is how the paper words it.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "The FGF signaling system - positive regulation",
+   "q": "How does the PI3K/AKT branch work, and what does it control?",
+   "a": "After the FRS2 complex forms, GAB1 connects the activated FGFR to PI3 kinase. Downstream, phosphoinositide-dependent kinase and AKT (an anti-apoptotic kinase) are activated. The branch controls cell survival and cell fate, and possibly cell polarity.",
+   "kw": [
+    "PI3K",
+    "AKT",
+    "GAB1"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "The FGF signaling system - positive regulation",
+   "q": "How does the PLCgamma branch work?",
+   "a": "PLCgamma binds phosphorylated Tyr766 of the receptor. Its activity produces IP3 and DAG. DAG, together with calcium released from the ER in response to IP3, activates PKC. The branch affects cell morphology, migration and adhesion.",
+   "kw": [
+    "PLCgamma",
+    "Tyr766",
+    "PKC"
+   ],
+   "info": "The paper says this pathway is not fully understood.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "The FGF signaling system - negative regulation",
+   "q": "How is FGF signaling switched off?",
+   "a": "Mainly through MAPK phosphatases further down the pathway: Sprouty (SPRY), MKP3 and SEF. Receptors can also be internalized after activation and then degraded or recycled.",
+   "kw": [
+    "Sprouty",
+    "MKP3",
+    "SEF"
+   ],
+   "info": "Negative regulation is conserved across species but less well understood than activation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "The FGF signaling system - negative regulation",
+   "q": "How do Sprouty, MKP3 and SEF each inhibit the pathway?",
+   "a": "SPRY binds RAF directly and blocks MAPK signaling, or competes for GRB2 so that SOS cannot activate RAS. MKP3 dephosphorylates ERK1 and ERK2. SEF inhibits ERK phosphorylation and acts at several other points in the pathway.",
+   "kw": [
+    "Sprouty",
+    "ERK"
+   ],
+   "info": "Sprouty was first found in Drosophila. FGF signaling itself activates SPRY, which may be a case of autoinhibition (negative feedback).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "FGF signaling in general embryonic development",
+   "q": "Which early developmental processes does FGF control?",
+   "a": "Cell migration during gastrulation, epithelio-mesenchymal interactions during limb morphogenesis, and later neural induction and patterning.",
+   "kw": [
+    "gastrulation",
+    "limb",
+    "neural patterning"
+   ],
+   "info": "Studies in model organisms over 25 years show this system is conserved throughout chordate evolution.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "FGF signaling in general embryonic development",
+   "q": "What role does FGF play in convergent extension during gastrulation?",
+   "a": "FGFs act both as chemoattractants and as repellents to organize cell migration. Together with Wnt, FGF activates the planar cell polarity pathway that drives convergent extension.",
+   "kw": [
+    "convergent extension",
+    "planar cell polarity",
+    "Wnt"
+   ],
+   "info": "In convergent extension, cells polarize along a common axis and intercalate, so the tissue extends along the perpendicular axis.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "FGF signaling in general embryonic development",
+   "q": "How does FGFR1 contribute to EMT in mammalian gastrulation?",
+   "a": "FGFR1 activation down-regulates E-cadherin-related adhesions and promotes migration through the primitive streak. FGFR1-/- mice die as embryos at gastrulation (recessive lethality), and their mesoderm precursors migrate slowly across the streak.",
+   "kw": [
+    "EMT",
+    "FGFR1",
+    "E-cadherin"
+   ],
+   "info": "FGF8-null mice also die as embryos because they fail to get through gastrulation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "FGF signaling in general embryonic development",
+   "q": "How does FGF influence germ layer specification?",
+   "a": "It directly promotes mesoderm formation and inhibits endoderm development. FGF2, FGF4 and FGF8 may regulate transcription factors downstream of nodal and activin that switch on and maintain mesoderm-specifying genes.",
+   "kw": [
+    "mesoderm",
+    "nodal",
+    "activin"
+   ],
+   "info": "Vegetal cells send nodal and activin signals that set mesoderm identity.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "FGF signaling in general embryonic development",
+   "q": "How does FGF promote neural induction?",
+   "a": "By blocking BMPs, which push ectoderm towards epidermis. FGF3 and FGF4 repress BMP4 and BMP7. FGF also raises Noggin levels and causes inhibitory phosphorylation of SMAD1, SMAD5 and SMAD8, which keeps them out of the nucleus.",
+   "kw": [
+    "neural induction",
+    "BMP",
+    "SMAD1/5/8"
+   ],
+   "info": "So FGF inhibits BMP both directly (expression) and indirectly (Noggin and SMAD phosphorylation).",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "FGF signaling in general embryonic development",
+   "q": "What is the role of FGF in anterior-posterior patterning of the neural plate?",
+   "a": "FGFs act as posteriorizing factors. Ectopic FGF turns anterior neural tissue into more posterior cell types and switches on posterior Hox genes. Too little FGFR1 is associated with repression of posterior Hox genes.",
+   "kw": [
+    "posteriorization",
+    "Hox genes"
+   ],
+   "info": "The isthmic organizer at the midbrain-hindbrain junction expresses FGF8, FGF17, FGF18 and FGFR1.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "FGF signaling in general embryonic development",
+   "q": "What is the FGF10 and FGF8 feedback loop in the limb bud?",
+   "a": "FGF10 from lateral plate mesoderm acts on FGFR2b in the overlying ectoderm and induces the apical ectodermal ridge (AER). The AER then secretes FGF8, which acts through FGFR2c in the mesenchyme to keep it proliferating and secreting FGF10. This keeps AER expression of FGF8 going.",
+   "kw": [
+    "AER",
+    "FGF10",
+    "FGF8"
+   ],
+   "info": "Before AER induction, FGFR1 is in the mesenchyme and FGFR2 is in both mesenchyme and ectoderm. The AER expresses FGF2, FGF4, FGF8 and FGF9, and limb mesoderm expresses FGF2 and FGF10.",
+   "concl": "A positive paracrine feedback loop between epithelium and mesenchyme drives limb outgrowth."
+  },
+  {
+   "type": "qa",
+   "section": "FGF signaling in cranial suture development",
+   "q": "Where do the cranial bones come from, and how are FGFRs expressed during skull ossification?",
+   "a": "Facial and cranial bones come from neural crest cells, and FGF induces cranial neural crest. At about 6 weeks, FGFR1 is expressed throughout the head mesenchyme and FGFR2 strongly in epidermis and pre-bone condensations. From weeks 8 to 13, during intramembranous ossification, FGFR1 and FGFR2 (and FGFR3 less strongly) are expressed in pre-bone mesenchyme and around the osteoid.",
+   "kw": [
+    "neural crest",
+    "intramembranous ossification"
+   ],
+   "info": "Mesenchymal condensations differentiate directly into osteoblasts, which lay down osteoid made mainly of type I collagen. This is based on Delezoide et al.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "FGF signaling in cranial suture development",
+   "q": "How do sutures form?",
+   "a": "As bone grows outward, the osteogenic front recruits nearby mesenchyme. By gestation week 18 the fronts of neighbouring bones are close together, and sutures form along these lines. The fronts, the mesenchyme between them, the pericranium and the dura mater work together as one complex.",
+   "kw": [
+    "osteogenic front",
+    "suture"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "FGF signaling in cranial suture development",
+   "q": "How do FGF levels decide whether a suture stays open or fuses?",
+   "a": "Low FGF levels in the suture keep osteoprogenitors proliferating and undifferentiated. High FGF levels in the differentiated region drive osteoblast differentiation. When FGF signaling is increased, whether by disease or by adding FGF experimentally, proliferation stops and the suture fuses.",
+   "kw": [
+    "FGF2",
+    "suture patency"
+   ],
+   "info": "FGF2 levels rise when a suture fuses. In Fig. 2, FGFR2 and FGFR3 mark proliferating osteoprogenitors and FGFR1 marks differentiating osteoblasts.",
+   "concl": "More signaling through FGFR1 goes with premature fusion. FGFR2 and FGFR3 signaling keep osteoprecursors proliferating."
+  },
+  {
+   "type": "qa",
+   "section": "FGF signaling in cranial suture development",
+   "q": "How does FGF2 connect osteoblasts and osteoclasts at the suture?",
+   "a": "FGF2 directly up-regulates RANKL mRNA and indirectly inhibits M-CSF production, which induces osteoclast differentiation.",
+   "kw": [
+    "RANKL",
+    "osteoclast"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "FGF signaling in cranial suture development",
+   "q": "What is the role of the dura mater in suture development?",
+   "a": "Early in suture formation, soluble signals from the dura mater are needed to induce the suture. Kim and colleagues found that dura signals control suture development before birth, while signals inside the osteogenic fronts take over after birth.",
+   "kw": [
+    "dura mater"
+   ],
+   "info": "Many of these signals are FGF ligands and receptors.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Aberrant FGF signaling during development",
+   "q": "How does the location of an FGFR mutation relate to the disease it causes?",
+   "a": "Craniosynostosis is often caused by mutations in the linker between D2 and D3. Mutations near the N-terminal junction of the transmembrane domain cause disorders such as thanatophoric dysplasia. Achondroplasia and other long-bone disorders involve the FGFR tyrosine kinase domain, which is expressed by chondrocytes in the growth plate.",
+   "kw": [
+    "genotype-phenotype",
+    "D2-D3 linker"
+   ],
+   "info": "Most familial mutations are autosomal dominant, but new mutations also arise sporadically, so genotype and phenotype vary a lot. Ligand examples: FGF3 mutations cause inner ear agenesis and microtia, and FGF6 mutations cause defective muscle regeneration.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Achondroplasia",
+   "q": "What causes achondroplasia?",
+   "a": "It is the most common skeletal dysplasia. A gain-of-function FGFR3 mutation reduces inhibition of endochondral ossification. Most patients carry G380R in the transmembrane domain, which puts a hydrophilic residue into a hydrophobic helix and alters signaling.",
+   "kw": [
+    "achondroplasia",
+    "FGFR3",
+    "G380R"
+   ],
+   "info": "Features include short stature, rhizomelic limb shortening, limited elbow extension, frontal bossing and midface deficiency. It is autosomal dominant or sporadic. Experimentally under-activating FGFR3 lengthens the vertebral column and long bones.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Achondroplasia",
+   "q": "Is there a possible therapy for achondroplasia?",
+   "a": "Lorget and colleagues used an analogue of C-natriuretic peptide (CNP), which counteracts the downstream effects of mutant FGFR3, to increase bone growth in mice.",
+   "kw": [
+    "CNP analogue"
+   ],
+   "info": "Researchers are testing whether dampening FGFR3 signaling in growth plate chondrocytes can increase bone growth.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Hypochondroplasia",
+   "q": "What is hypochondroplasia and what causes it?",
+   "a": "A milder form of achondroplasia with normal facial features and a larger head circumference. More than half of cases carry the FGFR3 missense mutation N540K in the first tyrosine kinase domain. This gain-of-function causes early fusion of growth plates in the spine and long bones.",
+   "kw": [
+    "hypochondroplasia",
+    "N540K"
+   ],
+   "info": "Missense mutations in the extracellular region give more severe phenotypes. Many different mutations can cause it, which probably explains the clinical variability. Growth hormone treatment has given mixed results.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Thanatophoric dysplasia",
+   "q": "What are the two types of thanatophoric dysplasia, and which mutations cause them?",
+   "a": "Type I has bowed femurs and a cloverleaf skull, and is most often caused by FGFR3 R248C in the extracellular domain. Type II has straight femurs, craniosynostosis and a cloverleaf skull, and is caused by K650E in the second tyrosine kinase domain. Both mutations let the receptor dimerize without ligand.",
+   "kw": [
+    "thanatophoric dysplasia",
+    "R248C",
+    "K650E"
+   ],
+   "info": "In R248C, the unpaired cysteine forms disulfide bonds that dimerize the receptor without ligand. The disease is often lethal from respiratory failure soon after birth. Almost all cases are sporadic.",
+   "concl": "The FGFR3 dysplasias show that FGFR3 signaling is critical for regulating bone growth."
+  },
+  {
+   "type": "qa",
+   "section": "Craniosynostosis",
+   "q": "What is craniosynostosis and how is it classified?",
+   "a": "It is premature fusion of the cranial sutures, first described by Otto in 1830. It is simple (one suture) or complex (two or more), primary (abnormal suture biology) or secondary (abnormal external forces), and syndromic or sporadic.",
+   "kw": [
+    "craniosynostosis"
+   ],
+   "info": "Syndromic cases are autosomal dominant, but nearly 75% of cases are sporadic. Incidence is 1 in 2500 live births.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Craniosynostosis",
+   "q": "Which sutures are most often affected in nonsyndromic craniosynostosis?",
+   "a": "Sagittal (scaphocephaly) 40 to 55%, coronal (anterior plagiocephaly) 20 to 25%, metopic (trigonocephaly) 5 to 15%, multiple sutures 5 to 15%, and lambdoid (posterior plagiocephaly) 0 to 5%.",
+   "kw": [
+    "sagittal synostosis"
+   ],
+   "info": "",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Craniosynostosis",
+   "q": "What is the usual mechanism in syndromic craniosynostosis?",
+   "a": "A gain-of-function mutation in the D2 to D3 linker of an FGFR. This can raise the receptor's affinity for its ligand, which increases signaling, drives differentiation and eventually fuses the suture.",
+   "kw": [
+    "D2-D3 linker",
+    "ligand affinity"
+   ],
+   "info": "Other genes are also involved. Table 2 summarizes the syndromes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Pfeiffer syndrome",
+   "q": "Which genes and mutations cause the three types of Pfeiffer syndrome?",
+   "a": "Type I involves FGFR1 or FGFR2. About 5% of type I cases carry FGFR1 P252R, a bulkier residue in the D2 to D3 linker that increases ligand affinity, and the other 95% are thought to be due to FGFR2 variants. Types II and III are caused by FGFR2 mutations, mostly in exons IIIa and IIIc, which create an unpaired cysteine that activates the receptor without ligand.",
+   "kw": [
+    "Pfeiffer",
+    "FGFR1 P252R",
+    "FGFR2"
+   ],
+   "info": "Features include craniosynostosis, proptosis, hypertelorism, maxillary deficiency, beaked nose, and broad deviated thumbs and great toes. FGFR1-mutant type I has a milder phenotype. Types II and III are more severe and have a worse prognosis.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Apert syndrome",
+   "q": "What causes Apert syndrome?",
+   "a": "Most cases are caused by the activating FGFR2 mutations S252W and P253R, which increase ligand affinity. P253R raises affinity for any FGF without discrimination, while S252W raises affinity only for a subset of FGFs.",
+   "kw": [
+    "Apert",
+    "S252W",
+    "P253R"
+   ],
+   "info": "Features include bilateral premature coronal fusion, developmental delay, midface hypoplasia and syndactyly of fingers and toes. The difference between the two mutations may explain some of the clinical variability.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Crouzon syndrome",
+   "q": "How does Crouzon syndrome differ from Apert syndrome, both in mechanism and clinically?",
+   "a": "Crouzon is caused by gain-of-function FGFR2 mutations that create a disulfide bond stabilizing the D3 loop, so the receptor dimerizes and activates without ligand. Patients have coronal fusion, mandibular prognathism, strabismus and proptosis, but unlike Apert patients they usually have normal cognition and normal limbs.",
+   "kw": [
+    "Crouzon",
+    "FGFR2",
+    "ligand-independent"
+   ],
+   "info": "Crouzonodermoskeletal syndrome is a variant with acanthosis nigricans. It is mainly caused by FGFR3 A391E, which also activates the receptor without ligand.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Beare-Stevenson cutis gyrata syndrome",
+   "q": "What causes Beare-Stevenson cutis gyrata syndrome?",
+   "a": "An FGFR2 Y394C mutation that creates a cysteine-cysteine disulfide bond and activates the receptor without ligand.",
+   "kw": [
+    "Beare-Stevenson",
+    "Y394C"
+   ],
+   "info": "Features include cognitive impairment, midface hypoplasia, abnormal ears, cutis gyrata, acanthosis nigricans, accessory nipples, pyloric stenosis and an anterior anus.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Jackson-Weiss syndrome",
+   "q": "Which mutations cause Jackson-Weiss syndrome?",
+   "a": "Several FGFR2 missense mutations, including C342S, C342R, Q289P and A344G. Each one leads to excessive receptor activation.",
+   "kw": [
+    "Jackson-Weiss",
+    "FGFR2"
+   ],
+   "info": "Features include mandibular prognathism, broad medially deviated toes, short first metatarsals and calcaneocuboid fusion. Table 2 lists the mechanism as ligand-dependent overactivation.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Muenke syndrome",
+   "q": "What causes Muenke syndrome?",
+   "a": "The FGFR3 mutation P250R between D2 and D3. It puts in a bulkier residue that increases ligand binding and over-activates the receptor. Patients have isolated uni- or bicoronal synostosis.",
+   "kw": [
+    "Muenke",
+    "FGFR3 P250R"
+   ],
+   "info": "It overlaps with Pfeiffer and Jackson-Weiss syndromes. Other features include megalencephaly, midface hypoplasia, sensorineural hearing loss and osteochondroma, with normal to mildly impaired intelligence.",
+   "concl": "The same mechanism (a bulkier residue in the D2 to D3 linker) is found in FGFR1 P252R (Pfeiffer) and FGFR3 P250R (Muenke)."
+  },
+  {
+   "type": "qa",
+   "section": "Nonsyndromic craniosynostosis",
+   "q": "What is known about the causes of nonsyndromic craniosynostosis?",
+   "a": "Less than for the syndromic forms. Many cases first attributed to FGFR3 turned out to be mild syndromic variants. There is recent evidence linking FGFR2 A315Y to isolated sagittal synostosis.",
+   "kw": [
+    "nonsyndromic",
+    "FGFR2 A315Y"
+   ],
+   "info": "Factors in the uterus may also contribute: physical constraint on the fetal head increased FGFR2 expression at the osteogenic fronts, in the dura and in osteoblasts.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Concluding remarks and future directions",
+   "q": "Which FGFR inhibitors have shown therapeutic potential in cancer?",
+   "a": "SU5402, PD173074 and nordihydroguaiaretic acid work against multiple myeloma cell lines with deregulated FGFR3. PD173074 arrests the cell cycle in FGFR2-mutant endometrial cancer cells. Sunitinib, which also inhibits FGFRs, is FDA-approved for renal cell carcinoma and gastrointestinal stromal tumours.",
+   "kw": [
+    "SU5402",
+    "PD173074",
+    "sunitinib"
+   ],
+   "info": "In 8p11 myeloproliferative syndrome (EMS), a translocation makes the FGFR1 kinase domain dimerize constantly. Mutating the PLCgamma1 binding site at Tyr766 reduces EMS, so disrupting the FGFR to PLCgamma1 interaction is a possible strategy.",
+   "concl": "Blocking downstream FGFR signaling, not only the receptor itself, is a possible therapeutic strategy."
+  },
+  {
+   "type": "qa",
+   "section": "Concluding remarks and future directions",
+   "q": "Which FGF ligands are being considered as therapies?",
+   "a": "FGF18 for cartilage repair in osteoarthritis, FGF1 for nerve repair, FGF1, FGF2 and FGF4 for cardiovascular disease, FGF2 for mood disorders, FGF7 for wound healing, FGF19 and FGF21 for diabetes, and FGF20 for Parkinson's disease. FGF5 inhibitors may help hair growth.",
+   "kw": [
+    "FGF18",
+    "recombinant FGF"
+   ],
+   "info": "FGF18-/- mice show delayed osteogenic differentiation, delayed closure of calvarial sutures and long-bone ossification, defective joints, and enlarged growth plate zones. Recombinant FGF18 stimulates porcine and human articular chondrocytes.",
+   "concl": ""
+  },
+  {
+   "type": "qa",
+   "section": "Concluding remarks and future directions",
+   "q": "What challenges and future directions do the authors highlight?",
+   "a": "Most FGF-based therapies target age-related disorders (osteoarthritis, diabetes, cardiovascular disease, Parkinson's). A major challenge is preventing and treating FGF-related disorders present at birth. A new direction is the role of FGFs in stem cell self-renewal and in preventing stem cell senescence.",
+   "kw": [
+    "stem cells",
+    "in utero therapy"
+   ],
+   "info": "Possible future therapies include recombinant proteins, small molecules and gene therapy.",
+   "concl": "FGF-FGFR signaling is an important therapeutic target, but congenital FGF disorders remain largely untreatable."
+  },
+  {
+   "type": "note",
+   "section": "The FGF signaling system - positive regulation",
+   "text": "How is specificity achieved? The paper says each pathway 'likely' controls specific behaviours, but how one receptor family produces proliferation, survival or migration in different contexts is not explained."
+  },
+  {
+   "type": "note",
+   "section": "FGF signaling in cranial suture development",
+   "text": "The FGF2 gradient at the suture (low level keeps cells proliferating, high level drives differentiation) and the FGFR1 versus FGFR2/3 roles could be compared with what is known about FGF signaling in fish skull and fin development (zebrafish, cavefish craniofacial changes)."
+  },
+  {
+   "type": "note",
+   "section": "Nonsyndromic craniosynostosis",
+   "text": "Most craniosynostosis cases are sporadic and nonsyndromic, but their genetics is poorly understood. Could noncoding or regulatory variants near FGFR genes play a role? The review does not address this."
+  }
+ ]
+}
