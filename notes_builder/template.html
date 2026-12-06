@@ -163,6 +163,15 @@ mark{background:color-mix(in srgb,var(--focus) 22%,transparent);color:inherit;bo
 
 /* search results */
 .rgroup{margin-bottom:26px}
+.aulist{display:flex;flex-direction:column;gap:6px;margin:0 0 30px}
+.auhit{display:grid;grid-template-columns:auto 1fr;column-gap:10px;align-items:baseline;text-align:left;background:none;border:1px solid var(--rule);border-radius:8px;padding:8px 12px;color:inherit;font:inherit;cursor:pointer}
+.auhit:hover{border-color:var(--cd)}
+.auhit .dot{width:9px;height:9px;border-radius:50%;align-self:center}
+.auhit .t{grid-column:2;color:var(--muted);font-size:.88rem}
+.auhit .who{grid-column:2;font-size:.82rem;color:var(--muted)}
+.auhit mark{background:var(--cl);color:inherit;border-radius:3px;padding:0 2px}
+.paperauthors{margin:34px 0 0;padding-top:14px;border-top:1px solid var(--rule)}
+.paperauthors p{color:var(--muted);font-size:.92rem;line-height:1.6;max-width:80ch;margin:4px 0 0}
 .rgroup h3{display:flex;align-items:center;gap:8px;font-size:.95rem;margin:0 0 4px}
 .rgroup h3 button{background:none;border:0;padding:0;font-weight:600;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--rule)}
 
@@ -217,7 +226,7 @@ mark{background:color-mix(in srgb,var(--focus) 22%,transparent);color:inherit;bo
 <div class="shell">
   <aside id="side">
     <div class="brand"><h1 id="home" tabindex="0" role="link">__PAGE_LABEL__</h1><small id="tot"></small></div>
-    <label class="search"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search all notes" aria-label="Search all notes"></label>
+    <label class="search"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search notes and authors" aria-label="Search notes and authors"></label>
     <div class="tools">
       <label class="sortl">Sort <select id="sort"><option value="default">Default</option><option value="author-az">Author A→Z</option><option value="author-za">Author Z→A</option><option value="year-new">Year, newest first</option><option value="year-old">Year, oldest first</option></select></label>
       <details class="tagf" id="tagf"><summary>Tags<span id="tagsum"></span></summary>
@@ -483,7 +492,7 @@ function renderPaper(p){
       <button class="btn" id="toggleAll">Show all answers</button>
       <span class="prog">${kn} of ${p.qas.length} known</span></div>` : ""}
     ${secs.length > 2 ? `<nav class="secnav" aria-label="Sections">${secs.map((s,i) => `<button data-s="${i}">${esc(s)}</button>`).join("")}</nav>` : ""}
-    <div id="items">${body}</div>${commentHTML(p)}`;
+    <div id="items">${body}</div>${commentHTML(p)}${(p.authors||[]).length ? `<section class="paperauthors"><h3 class="sec">Authors</h3><p>${esc(p.authors.join(", "))}</p></section>` : ""}`;
   bindQA(main);
   bindComments(p);
   main.querySelectorAll("[data-s]").forEach(b => b.onclick = () => document.getElementById("s-"+b.dataset.s).scrollIntoView({behavior:"smooth"}));
@@ -551,8 +560,12 @@ function doSearch(){
   const res = visible().map(p => [p, p.qas.filter(it =>
     [it.q, it.a, it.info, it.concl, ...it.kw].join(" ").toLowerCase().includes(ql))]).filter(r => r[1].length);
   const n = res.reduce((a,r) => a + r[1].length, 0);
+  const ah = visible().map(p => [p, (p.authors||[]).filter(a => a.toLowerCase().includes(ql))]).filter(r => r[1].length);
+  const hl = a => { const i = a.toLowerCase().indexOf(ql); return esc(a.slice(0,i)) + "<mark>" + esc(a.slice(i, i+ql.length)) + "</mark>" + esc(a.slice(i+ql.length)); };
+  const aLead = ah.length ? `${ah.length} paper${ah.length>1?"s":""} by a matching author. ` : "";
   main.innerHTML = `<div class="home"><h2>“${esc(query)}”</h2>
-    <p class="lead">${n ? `${n} matching question${n>1?"s":""} in ${res.length} paper${res.length>1?"s":""}.` : "Nothing matches. Try a shorter word or a tool name, such as BUSCO or QTL."}</p>
+    <p class="lead">${aLead}${n ? `${n} matching question${n>1?"s":""} in ${res.length} paper${res.length>1?"s":""}.` : ah.length ? "No matching questions." : "Nothing matches. Try a shorter word, a tool name such as BUSCO or QTL, or an author's surname."}</p>
+    ${ah.length ? `<div class="aulist">${ah.map(([p, as]) => `<button class="auhit" style="${catVars(p.category)}" data-p="${p.slug}"><span class="dot" style="background:var(--cd)"></span><span><b>${esc(p.id.replace("_"," "))}</b></span><span class="t">${esc(p.title)}</span><span class="who">${as.map(hl).join(", ")}</span></button>`).join("")}</div>` : ""}
     ${res.map(([p, its]) => `<div class="rgroup" style="${catVars(p.category)}"><h3><span class="dot" style="background:var(--cd)"></span><button data-p="${p.slug}">${esc(p.id.replace("_"," "))}</button></h3>
       ${its.map(it => qaHTML(p, it, true)).join("")}</div>`).join("")}</div>`;
   bindQA(main);

@@ -7,7 +7,13 @@
   "link": "https://doi.org/10.1038/s41467-026-77758-9",
   "provided_link": "https://www.nature.com/articles/s41467-026-77758-9",
   "preprint_doi": null,
-  "batch": "2026-11-17_damir"
+  "batch": "2026-11-17_damir",
+  "authors": [
+   "Sergio G-M Alcantara",
+   "Simon Bourdareau",
+   "Melanie Weilert",
+   "Julia Zeitlinger"
+  ]
  },
  "amexicanus/Ricemeyer_2026_bioRxiv_cavefish_brain_cell_atlas": {
   "title": "Cave adaptation drives coordinated transcriptional remodeling across diverse cell types in the brain of a teleost fish",
@@ -17,7 +23,18 @@
   "link": "https://doi.org/10.64898/2026.06.19.733352",
   "provided_link": "https://www.biorxiv.org/content/10.64898/2026.06.19.733352v1.full",
   "preprint_doi": null,
-  "batch": "2026-11-17_damir"
+  "batch": "2026-11-17_damir",
+  "authors": [
+   "Edward Stallknecht Ricemeyer",
+   "Kathryn Gallman",
+   "Maggs X",
+   "Yulia Nussbaum",
+   "Rachel A Carroll",
+   "Robert Peuss",
+   "Nicolas Rohner",
+   "Alex C Keene",
+   "Wesley C Warren"
+  ]
  },
  "regulatiory_genomics/He_2026_bioRxiv_human_transcription_initiation_sequence_map": {
   "title": "A comprehensive map of the sequence basis of transcription initiation in humans",
@@ -27,7 +44,12 @@
   "link": "https://doi.org/10.64898/2026.10.29.762743",
   "provided_link": "https://www.biorxiv.org/content/10.64898/2026.10.29.762743v1.abstract",
   "preprint_doi": null,
-  "batch": "2026-11-17_damir"
+  "batch": "2026-11-17_damir",
+  "authors": [
+   "Adam Y. He",
+   "Claire Tian",
+   "Anshul Kundaje"
+  ]
  },
  "general/Sudasinghe_2026_MolBiolEvol_Cypriniformes_phylogenomics": {
   "title": "Phylogenomics of Cypriniformes, the most diverse order of freshwater fishes: consensus, challenges, and limitations",
@@ -37,7 +59,24 @@
   "link": "https://doi.org/10.1093/molbev/msag261",
   "provided_link": "https://academic.oup.com/mbe/article/43/11/msag261/9001931",
   "preprint_doi": null,
-  "batch": "2026-11-17_damir"
+  "batch": "2026-11-17_damir",
+  "authors": [
+   "Hiranya Sudasinghe",
+   "Ralf Britz",
+   "Michael Matschiner",
+   "Kevin W Conway",
+   "Heok Hui Tan",
+   "Maurice Kottelat",
+   "Rajeev Raghavan",
+   "Neelesh Dahanukar",
+   "Vasudevan Komalavally Anoop",
+   "Jörg Bohlen",
+   "Kerstin Howe",
+   "Richard Durbin",
+   "Walter Salzburger",
+   "Catherine L Peichel",
+   "Lukas Rüber"
+  ]
  },
  "regulatiory_genomics/Naughton_2026_bioRxiv_CpG_islands_DNA_supercoiling": {
   "title": "CpG islands are topological sinks for transcription-induced DNA supercoiling",
@@ -47,7 +86,21 @@
   "link": "https://doi.org/10.64898/2026.08.24.746546",
   "provided_link": "https://www.biorxiv.org/content/10.64898/2026.08.24.746546v1.full",
   "preprint_doi": null,
-  "batch": "2026-11-17_damir"
+  "batch": "2026-11-17_damir",
+  "authors": [
+   "Catherine Naughton",
+   "Andrea Bonato",
+   "Michael Chiang",
+   "Samuel Corless",
+   "Jon Stocks",
+   "Ewan Forsyth",
+   "Graeme R Grimes",
+   "David Halliday",
+   "Alessandro Bentivoglio",
+   "Chris A Brackley",
+   "Davide Marenduzzo",
+   "Nick Gilbert"
+  ]
  },
  "general/Romeijn_2026_ConnectSci_LncRNA-BERT": {
   "provided_link": "https://www.biorxiv.org/content/10.1101/2025.01.09.632168v1.full",
@@ -58,7 +111,13 @@
   "shared_by": "Damir",
   "shared_year": "2026",
   "link": "https://doi.org/10.1080/09540091.2026.2624131",
-  "pdf_from": "Google Drive (2026-11-17_damir_manual)"
+  "pdf_from": "Google Drive (2026-11-17_damir_manual)",
+  "authors": [
+   "Luuk Romeijn",
+   "Davy Cats",
+   "Katherine Wolstencroft",
+   "Hailiang Mei"
+  ]
  },
  "regulatiory_genomics/Jolma_2026_Nature_human_TF_DNA_binding_codebook": {
   "title": "An expanded codebook of human transcription factor DNA-binding specificity",
@@ -68,7 +127,63 @@
   "link": "https://doi.org/10.1038/s41586-026-10798-9",
   "provided_link": "https://www.nature.com/articles/s41586-026-10798-9",
   "preprint_doi": null,
-  "batch": "2026-11-17_damir"
+  "batch": "2026-11-17_damir",
+  "authors": [
+   "Arttu Jolma",
+   "Kaitlin U. Laverty",
+   "Ali Fathi",
+   "Ally W. H. Yang",
+   "Isaac Yellan",
+   "Ilya E. Vorontsov",
+   "Antoni J. Gralak",
+   "Judith F. Kribelbauer-Swietek",
+   "Sachi Inukai",
+   "Rozita Razavi",
+   "Mihai Albu",
+   "Alexander Brechalov",
+   "Zain M. Patel",
+   "Vladimir Nozdrin",
+   "Georgy Meshcheryakov",
+   "Andrey Buyan",
+   "Ivan Kozin",
+   "Sergey Abramov",
+   "Alexandr Boytsov",
+   "Fedor A. Kolpakov",
+   "Vsevolod J. Makeev",
+   "Marjan Barazandeh",
+   "Zhenfeng Deng",
+   "Chun Hu",
+   "Samuel A. Lambert",
+   "Sara E. Pour",
+   "Mikhail Salnikov",
+   "Hong Zheng",
+   "Giovanna Ambrosini",
+   "Judith F. Kribelbauer-Swietek",
+   "Marie-Luise Plescher",
+   "Semyon Kolmykov",
+   "Ivan Yevshin",
+   "Nikita Gryzunov",
+   "Mikhail Nikonov",
+   "Arsenii Zinkevich",
+   "Katerina Faltejskova",
+   "Pavel Kravchenko",
+   "Vasilii Kamenets",
+   "Dmitry Penzar",
+   "Anton Vlasov",
+   "Aldo Hernandez-Corchado",
+   "Hamed S. Najafabadi",
+   "Xiaoting Chen",
+   "Quaid Morris",
+   "Matthew T. Weirauch",
+   "Oriol Fornes",
+   "Vsevolod J. Makeev",
+   "Jan Grau",
+   "Ivo Grosse",
+   "Philipp Bucher",
+   "Bart Deplancke",
+   "Ivan V. Kulakovskiy",
+   "Timothy R. Hughes"
+  ]
  },
  "regulatiory_genomics/Nagai_2026_NatGenet_AI_in_regulatory_genomics": {
   "provided_link": "https://www.nature.com/articles/s41588-026-02670-3",
@@ -79,7 +194,13 @@
   "shared_by": "Damir",
   "shared_year": "2026",
   "link": "https://doi.org/10.1038/s41588-026-02670-3",
-  "pdf_from": "Google Drive (2026-11-17_damir_manual)"
+  "pdf_from": "Google Drive (2026-11-17_damir_manual)",
+  "authors": [
+   "Masayuki Nagai",
+   "Alan E. Murphy",
+   "Kaeli Rizzo",
+   "Peter K. Koo"
+  ]
  },
  "regulatiory_genomics/Sheth_2026_NatGenet_enhancer_gene_maps_single_cell": {
   "title": "Mapping enhancer–gene regulatory interactions from single-cell data",
@@ -89,7 +210,32 @@
   "link": "https://doi.org/10.1038/s41588-026-02695-8",
   "provided_link": "https://www.nature.com/articles/s41588-026-02695-8",
   "preprint_doi": null,
-  "batch": "2026-11-17_damir"
+  "batch": "2026-11-17_damir",
+  "authors": [
+   "Maya U. Sheth",
+   "Wei-Lin Qiu",
+   "X. Rosa Ma",
+   "Andreas R. Gschwind",
+   "Evelyn Jagoda",
+   "Anthony S. Tan",
+   "James Galante",
+   "Judhajeet Ray",
+   "Dulguun Amgalan",
+   "Hjörleifur Einarsson",
+   "Bram L. Gorissen",
+   "Danilo Dubocanin",
+   "Christopher S. McGinnis",
+   "Jacob Huang",
+   "Glen Munson",
+   "Kayla Brand",
+   "Ansuman T. Satpathy",
+   "Thouis R. Jones",
+   "Lars M. Steinmetz",
+   "Anshul Kundaje",
+   "Berk Ustun",
+   "Jesse M. Engreitz",
+   "Robin Andersson"
+  ]
  },
  "regulatiory_genomics/Yun_2026_Zenodo_ENCODE_GRAMMAR": {
   "provided_link": "https://x.com/i/status/2084836326000746855",
@@ -100,7 +246,13 @@
   "shared_by": "Damir",
   "shared_year": "2026",
   "link": "https://doi.org/10.5281/zenodo.21795359",
-  "pdf_from": "Google Drive (2026-11-17_damir_manual)"
+  "pdf_from": "Google Drive (2026-11-17_damir_manual)",
+  "authors": [
+   "Chang M. Yun",
+   "Vivekanandan Ramalingam",
+   "Vivian Hecht",
+   "Anshul Kundaje"
+  ]
  },
  "regulatiory_genomics/McGee_2026_bioRxiv_locus_scale_MPRA": {
   "title": "Locus-Scale Massively Parallel Reporter Assays",
@@ -110,7 +262,16 @@
   "link": "https://doi.org/10.64898/2026.07.24.740649",
   "provided_link": "https://www.biorxiv.org/content/10.64898/2026.07.24.740649v2",
   "preprint_doi": null,
-  "batch": "2026-11-17_damir"
+  "batch": "2026-11-17_damir",
+  "authors": [
+   "Abby V McGee",
+   "Carina G Biar",
+   "Beth K Martin",
+   "Tony Li",
+   "Jean-Benoît Lalanne",
+   "Haedong Kim",
+   "Jay Shendure"
+  ]
  },
  "regulatiory_genomics/Gschwind_2026_Nature_enhancer_gene_encyclopedia": {
   "title": "An encyclopedia of human enhancer–gene regulatory interactions",
@@ -120,7 +281,55 @@
   "link": "https://doi.org/10.1038/s41586-026-10781-4",
   "provided_link": "https://www.nature.com/articles/s41586-026-10781-4",
   "preprint_doi": null,
-  "batch": "2026-11-17_damir"
+  "batch": "2026-11-17_damir",
+  "authors": [
+   "Andreas R. Gschwind",
+   "Kristy S. Mualim",
+   "Alireza Karbalayghareh",
+   "Maya U. Sheth",
+   "Kushal K. Dey",
+   "Evelyn Jagoda",
+   "Ramil N. Nurtdinov",
+   "Wang Xi",
+   "Anthony S. Tan",
+   "James Galante",
+   "Hank Jones",
+   "X. Rosa Ma",
+   "David Yao",
+   "Dulguun Amgalan",
+   "Judhajeet Ray",
+   "Chad J. Munger",
+   "Joseph Nasser",
+   "Žiga Avsec",
+   "Benjamin T. James",
+   "Muhammad S. Shamim",
+   "Neva C. Durand",
+   "Suhas S. P. Rao",
+   "Ragini Mahajan",
+   "Benjamin R. Doughty",
+   "Kalina Andreeva",
+   "Jacob C. Ulirsch",
+   "Kaili Fan",
+   "Elizabeth M. Perez",
+   "Tri C. Nguyen",
+   "David R. Kelley",
+   "Hilary K. Finucane",
+   "Jill E. Moore",
+   "Zhiping Weng",
+   "Manolis Kellis",
+   "Michael C. Bassik",
+   "Berk Ustun",
+   "Alkes L. Price",
+   "Michael A. Beer",
+   "Roderic Guigó",
+   "John A. Stamatoyannopoulos",
+   "Erez Lieberman Aiden",
+   "William J. Greenleaf",
+   "Christina S. Leslie",
+   "Lars M. Steinmetz",
+   "Anshul Kundaje",
+   "Jesse M. Engreitz"
+  ]
  },
  "regulatiory_genomics/Monti_2026_NAR_G4_map_Trypanosoma_chromatin": {
   "title": "Genome-wide mapping of DNA G-quadruplexes in Trypanosoma brucei chromatin reveals enrichment in coding regions and transcription start sites",
@@ -133,6 +342,17 @@
   "batch": "2026-11-17_damir",
   "tags": [
    "Shared by Katarina K"
+  ],
+  "authors": [
+   "Ludovica Monti",
+   "Genta Firth",
+   "Joana R Correia Faria",
+   "John M Kelly",
+   "Gem Flint",
+   "Silvia Galli",
+   "Thomas E Maher",
+   "Htay Mon Aye",
+   "Marco Di Antonio"
   ]
  },
  "regulatiory_genomics/Novakovsky_2022_NatRevGenet_explainable_AI_genomics": {
@@ -144,7 +364,14 @@
   "shared_by": "Damir",
   "shared_year": "2026",
   "link": "https://doi.org/10.1038/s41576-022-00532-2",
-  "pdf_from": "Google Drive (2026-11-17_damir_manual)"
+  "pdf_from": "Google Drive (2026-11-17_damir_manual)",
+  "authors": [
+   "Gherman Novakovsky",
+   "Nick Dexter",
+   "Maxwell W. Libbrecht",
+   "Wyeth W. Wasserman",
+   "Sara Mostafavi"
+  ]
  },
  "regulatiory_genomics/Novakovsky_2023_GenomeBiol_ExplaiNN": {
   "title": "ExplaiNN: interpretable and transparent neural networks for genomics",
@@ -154,7 +381,14 @@
   "link": "https://doi.org/10.1186/s13059-023-02985-y",
   "provided_link": "https://link.springer.com/article/10.1186/s13059-023-02985-y",
   "preprint_doi": null,
-  "batch": "2026-11-17_damir"
+  "batch": "2026-11-17_damir",
+  "authors": [
+   "Gherman Novakovsky",
+   "Oriol Fornes",
+   "Manu Saraswat",
+   "Sara Mostafavi",
+   "Wyeth W. Wasserman"
+  ]
  },
  "regulatiory_genomics/Einarsson_2026_bioRxiv_CREs_from_transcription_initiation": {
   "title": "Mapping active cis-regulatory elements from transcription initiation events",
@@ -164,7 +398,30 @@
   "link": "https://doi.org/10.64898/2026.05.11.724207",
   "provided_link": "https://www.biorxiv.org/content/10.64898/2026.05.11.724207v1",
   "preprint_doi": null,
-  "batch": "2026-11-17_damir"
+  "batch": "2026-11-17_damir",
+  "authors": [
+   "Hjörleifur Einarsson",
+   "Natsuda Navamajiti",
+   "Christian Skov Vaagensø",
+   "Stefano Pellegrini",
+   "Lykke Jirström",
+   "Nicolas Alcaraz",
+   "Malte Thodberg",
+   "Daniel A. Solvie",
+   "Wei-Lin Qiu",
+   "Maya U. Sheth",
+   "Marta Greedy Escudero",
+   "Bram L. Gorissen",
+   "Marco Salvatore",
+   "Takeya Kasukawa",
+   "Hazuki Takahashi",
+   "Piero Carninci",
+   "Bradley E. Bernstein",
+   "Albin Sandelin",
+   "Jesse M. Engreitz",
+   "Robert Krautz",
+   "Robin Andersson"
+  ]
  },
  "drerio/CampoBes_2026_bioRxiv_ZGA_timing_DNA_cytoplasm_ratio": {
   "title": "Zygotic genome activation is timed by the egg DNA-to-cytoplasm ratio across animals",
@@ -174,7 +431,52 @@
   "link": "https://doi.org/10.64898/2026.04.16.718233",
   "provided_link": "https://www.biorxiv.org/content/10.64898/2026.04.16.718233v1",
   "preprint_doi": null,
-  "batch": "2026-11-17_damir"
+  "batch": "2026-11-17_damir",
+  "authors": [
+   "Israel Campo-Bes",
+   "Federica Mantica",
+   "Jon Permanyer",
+   "Cristina Rodriguez-Marin",
+   "Kero Guynes",
+   "Tot Senar-Serra",
+   "Gonzalo Quiroga-Artigas",
+   "Yan Liang",
+   "Allan M. Carrillo-Baltodano",
+   "Josefa Cruz",
+   "Rossella Annunziata",
+   "Sandra Chevalier",
+   "Marta Iglesias",
+   "Fumiaki Sugahara",
+   "Yi-Jyun Luo",
+   "Anna Schoenauer",
+   "Jorge Corbacho",
+   "Periklis Paganos",
+   "Filomena Caccavale",
+   "Rosa Maria Sepe",
+   "Luis P. Iniguez",
+   "Mette Handberg-Thorsager",
+   "Christina Zakas",
+   "Ralf J. Sommer",
+   "Maria Ina Arnone",
+   "Alistair P. McGregor",
+   "Juan R. Martinez-Morales",
+   "Noriyuki Satoh",
+   "Hector Escriva",
+   "Stephanie Bertrand",
+   "Arnau Sebe-Pedros",
+   "Enrico D'Aniello",
+   "Juan Pascual-Anaya",
+   "Evelyn Houliston",
+   "Xavier Franch-Marro",
+   "David Martin",
+   "Ildiko M.L. Somorjai",
+   "Isabel Almudi",
+   "Jose M. Martin-Duran",
+   "Yi-Hsien Su",
+   "Alejandro Burga",
+   "Salvatore D'Aniello",
+   "Manuel Irimia"
+  ]
  },
  "regulatiory_genomics/Liu_2026_Nature_human_development_multiome_regulatory_syntax": {
   "title": "Multiomics and deep learning dissect regulatory syntax in human development",
@@ -184,7 +486,30 @@
   "link": "https://doi.org/10.1038/s41586-026-10326-9",
   "provided_link": "https://doi.org/10.1038/s41586-026-10326-9",
   "preprint_doi": null,
-  "batch": "2026-11-17_damir"
+  "batch": "2026-11-17_damir",
+  "authors": [
+   "Betty B. Liu",
+   "Selin Jessa",
+   "Samuel H. Kim",
+   "Yan Ting Ng",
+   "Soon Il Higashino",
+   "Georgi K. Marinov",
+   "Derek C. Chen",
+   "Benjamin E. Parks",
+   "Li Li",
+   "Tri C. Nguyen",
+   "Austin T. Wang",
+   "Sean K. Wang",
+   "Meng How Tan",
+   "Serena Y. Tan",
+   "Michael Kosicki",
+   "Len A. Pennacchio",
+   "Eyal Ben-David",
+   "Anca M. Pasca",
+   "Anshul Kundaje",
+   "Kyle K. H. Farh",
+   "William J. Greenleaf"
+  ]
  },
  "drerio/Li_2026_CBPC_TBBPA_carp_hepatic_lipids": {
   "title": "Transcriptomic profiling reveals tetrabromobisphenol A-induced dysregulation of hepatic lipid homeostasis in common carp (Cyprinus carpio)",
@@ -196,7 +521,14 @@
   "preprint_doi": null,
   "batch": "2026-11-17_damir",
   "source_note": "Not the full paper: no access to the full text, so these notes are based only on the publicly available abstract and metadata (PubMed). Details from the main text and figures are missing.",
-  "pdf_from": "no PDF (abstract source, 16_make_abstract_source.py)"
+  "pdf_from": "no PDF (abstract source, 16_make_abstract_source.py)",
+  "authors": [
+   "Yimin Li",
+   "Chunnuan Zhang",
+   "Zihao Meng",
+   "Mengkang You",
+   "Huajuan Shi"
+  ]
  },
  "general/Zhang_2026_NatMethods_ANNEVO_gene_annotation": {
   "provided_link": "https://www.nature.com/articles/s41592-026-03036-7",
@@ -207,7 +539,22 @@
   "shared_by": "Damir",
   "shared_year": "2026",
   "link": "https://doi.org/10.1038/s41592-026-03036-7",
-  "pdf_from": "Google Drive (2026-11-17_damir_manual)"
+  "pdf_from": "Google Drive (2026-11-17_damir_manual)",
+  "authors": [
+   "Pengyu Zhang",
+   "Tun Xu",
+   "Songbo Wang",
+   "Xiaofei Yang",
+   "Peisen Sun",
+   "Peng Jia",
+   "Jiadong Lin",
+   "Bo Wang",
+   "Yizhe Zhang",
+   "Deyu Meng",
+   "Stephen J. Bush",
+   "Zemin Ning",
+   "Kai Ye"
+  ]
  },
  "general/Dhandapany_2014_NatGenet_RAF1_dilated_cardiomyopathy": {
   "provided_link": "https://www.nature.com/articles/ng.2963",
@@ -218,7 +565,38 @@
   "shared_by": "Damir",
   "shared_year": "2026",
   "link": "https://doi.org/10.1038/ng.2963",
-  "pdf_from": "Google Drive (2026-11-17_damir_manual)"
+  "pdf_from": "Google Drive (2026-11-17_damir_manual)",
+  "authors": [
+   "Perundurai S Dhandapany",
+   "Md Abdur Razzaque",
+   "Uthiralingam Muthusami",
+   "Sreejith Kunnoth",
+   "Jonathan J Edwards",
+   "Sonia Mulero-Navarro",
+   "Ilan Riess",
+   "Sherly Pardo",
+   "Jipo Sheng",
+   "Deepa Selvi Rani",
+   "Bindu Rani",
+   "Periyasamy Govindaraj",
+   "Elisabetta Flex",
+   "Tomohiro Yokota",
+   "Michiko Furutani",
+   "Tsutomu Nishizawa",
+   "Toshio Nakanishi",
+   "Jeffrey Robbins",
+   "Giuseppe Limongelli",
+   "Roger J Hajjar",
+   "Djamel Lebeche",
+   "Ajay Bahl",
+   "Madhu Khullar",
+   "Andiappan Rathinavel",
+   "Kirsten C Sadler",
+   "Marco Tartaglia",
+   "Rumiko Matsuoka",
+   "Kumarasamy Thangaraj",
+   "Bruce D Gelb"
+  ]
  },
  "regulatiory_genomics/Oguchi_2024_Science_transcribed_enhancers_T_cells": {
   "provided_link": "https://www.science.org/doi/10.1126/science.add8394",
@@ -229,7 +607,65 @@
   "shared_by": "Damir",
   "shared_year": "2026",
   "link": "https://doi.org/10.1126/science.add8394",
-  "pdf_from": "Google Drive (2026-11-17_damir_manual)"
+  "pdf_from": "Google Drive (2026-11-17_damir_manual)",
+  "authors": [
+   "Akiko Oguchi",
+   "Akari Suzuki",
+   "Shuichiro Komatsu",
+   "Hiroyuki Yoshitomi",
+   "Shruti Bhagat",
+   "Raku Son",
+   "Raoul Jean Pierre Bonnal",
+   "Shohei Kojima",
+   "Masaru Koido",
+   "Kazuhiro Takeuchi",
+   "Keiko Myouzen",
+   "Gyo Inoue",
+   "Tomoya Hirai",
+   "Hiromi Sano",
+   "Yujiro Takegami",
+   "Ai Kanemaru",
+   "Itaru Yamaguchi",
+   "Yuki Ishikawa",
+   "Nao Tanaka",
+   "Shigeki Hirabayashi",
+   "Riyo Konishi",
+   "Sho Sekito",
+   "Takahiro Inoue",
+   "Juha Kere",
+   "Shunichi Takeda",
+   "Akifumi Takaori-Kondo",
+   "Itaru Endo",
+   "Shinpei Kawaoka",
+   "Hideya Kawaji",
+   "Kazuyoshi Ishigaki",
+   "Hideki Ueno",
+   "Yoshihide Hayashizaki",
+   "Massimiliano Pagani",
+   "Piero Carninci",
+   "Motoko Yanagita",
+   "Nicholas Parrish",
+   "Chikashi Terao",
+   "Kazuhiko Yamamoto",
+   "Yasuhiro Murakawa",
+   "Matteo Guerrini",
+   "Hiroaki Hatano",
+   "Kazuyoshi Ishigaki",
+   "Yuki Ishikawa",
+   "Shuichiro Komatsu",
+   "Michihiro Kono",
+   "Yasuhiro Murakawa",
+   "Masahiro Nakano",
+   "Akiko Oguchi",
+   "Raku Son",
+   "Akari Suzuki",
+   "Kazuhiro Takeuchi",
+   "Nao Tanaka",
+   "Chikashi Terao",
+   "Kohei Tomizuka",
+   "Kazuhiko Yamamoto",
+   "Soichiro Yoshino"
+  ]
  },
  "general/Zhao_2026_NatMethods_DECODE_omics_deconvolution": {
   "title": "DECODE: deep learning-based common deconvolution framework for various omics data",
@@ -239,7 +675,20 @@
   "link": "https://doi.org/10.1038/s41592-026-03007-y",
   "provided_link": "https://www.nature.com/articles/s41592-026-03007-y",
   "preprint_doi": null,
-  "batch": "2026-11-17_damir"
+  "batch": "2026-11-17_damir",
+  "authors": [
+   "Tianyi Zhao",
+   "Renjie Liu",
+   "Yuzhi Sun",
+   "Bingtian Wang",
+   "Liyuan Zhang",
+   "Qiuhao Chen",
+   "Ruibang Luo",
+   "Zhiyuan Yuan",
+   "Guohua Wang",
+   "Liang Cheng",
+   "Yadong Wang"
+  ]
  },
  "drerio/Riddle_2021_DevBiol_fish_nutrition_embryo_development": {
   "provided_link": "https://www.sciencedirect.com/science/article/pii/S0012160621000749",
@@ -250,7 +699,11 @@
   "shared_by": "Damir",
   "shared_year": "2026",
   "link": "https://doi.org/10.1016/j.ydbio.2021.03.012",
-  "pdf_from": "Google Drive (2026-11-17_damir_manual)"
+  "pdf_from": "Google Drive (2026-11-17_damir_manual)",
+  "authors": [
+   "Misty R. Riddle",
+   "Chi-Kuo Hu"
+  ]
  },
  "drerio/Fukushima_2025_NatCommun_histone_marks_ZGA_teleost": {
   "title": "Coordinated action of multiple active histone modifications shapes the zygotic genome activation in teleost embryos",
@@ -260,7 +713,11 @@
   "link": "https://doi.org/10.1038/s41467-025-60246-x",
   "provided_link": "https://www.nature.com/articles/s41467-025-60246-x",
   "preprint_doi": null,
-  "batch": "2026-11-17_damir"
+  "batch": "2026-11-17_damir",
+  "authors": [
+   "Hiroto S. Fukushima",
+   "Hiroyuki Takeda"
+  ]
  },
  "general/Liu_2025_NatCommun_amniote_chromosome_evolution": {
   "title": "Evolution of chromosomes and nuclear architectures of amniotes",
@@ -270,7 +727,11 @@
   "link": "https://doi.org/10.1038/s41467-025-67427-8",
   "provided_link": "https://www.nature.com/articles/s41467-025-67427-8",
   "preprint_doi": null,
-  "batch": "2026-11-17_damir"
+  "batch": "2026-11-17_damir",
+  "authors": [
+   "Jing Liu",
+   "Qi Zhou"
+  ]
  },
  "general/Schoenle_2025_TrendsGenet_protist_genomics": {
   "provided_link": "https://www.cell.com/trends/genetics/fulltext/S0168-9525(25)00111-8",
@@ -281,7 +742,31 @@
   "shared_by": "Damir",
   "shared_year": "2026",
   "link": "https://doi.org/10.1016/j.tig.2025.05.004",
-  "pdf_from": "Google Drive (2026-11-17_damir_manual)"
+  "pdf_from": "Google Drive (2026-11-17_damir_manual)",
+  "authors": [
+   "Alexandra Schoenle",
+   "Ore Francis",
+   "John M. Archibald",
+   "Fabien Burki",
+   "Jan de Vries",
+   "Kenneth Dumack",
+   "Laura Eme",
+   "Isabelle Florent",
+   "Elisabeth Hehenberger",
+   "Tarja T. Hoffmeyer",
+   "Iker Irisarri",
+   "Enrique Lara",
+   "Michelle M. Leger",
+   "Julius Lukeš",
+   "Ramon Massana",
+   "Varsha Mathur",
+   "Frank Nitsche",
+   "Jürgen F.H. Strassert",
+   "Alexandra Z. Worden",
+   "Vyacheslav Yurchenko",
+   "Javier del Campo",
+   "Ann-Marie Waldvogel"
+  ]
  },
  "drerio/Xu_2025_TrendsGenet_epigenetics_ZGA_to_lineage": {
   "title": "Epigenetic regulation in early embryo development: from zygotic genome activation to the first lineage specification",
@@ -293,7 +778,14 @@
   "preprint_doi": null,
   "batch": "2026-11-17_damir",
   "source_note": "Not the full paper: no access to the full text, so these notes are based only on the publicly available abstract and metadata (PubMed). Details from the main text and figures are missing.",
-  "pdf_from": "no PDF (abstract source, 16_make_abstract_source.py)"
+  "pdf_from": "no PDF (abstract source, 16_make_abstract_source.py)",
+  "authors": [
+   "Ruimin Xu",
+   "Yanhe Li",
+   "You Wu",
+   "Xiaoyu Liu",
+   "Shaorong Gao"
+  ]
  },
  "general/Cisneros_2026_NatRevGenet_gene_duplication": {
   "provided_link": "https://www.nature.com/articles/s41576-026-00935-5",
@@ -304,7 +796,15 @@
   "shared_by": "Damir",
   "shared_year": "2026",
   "link": "https://doi.org/10.1038/s41576-026-00935-5",
-  "pdf_from": "Google Drive (2026-11-17_damir_manual)"
+  "pdf_from": "Google Drive (2026-11-17_damir_manual)",
+  "authors": [
+   "Angel F. Cisneros",
+   "Soham Dibyachintan",
+   "Frédéric Bédard",
+   "Simon Aubé",
+   "Pascale Lemieux",
+   "Christian R. Landry"
+  ]
  },
  "regulatiory_genomics/Jaganathan_2025_Science_promoter_mutations_deep_learning": {
   "title": "Predicting expression-altering promoter mutations with deep learning",
@@ -316,7 +816,45 @@
   "preprint_doi": null,
   "batch": "2026-11-17_damir",
   "source_note": "Not the full paper: no access to the full text, so these notes are based only on the publicly available abstract and metadata (PubMed). Details from the main text and figures are missing.",
-  "pdf_from": "no PDF (abstract source, 16_make_abstract_source.py)"
+  "pdf_from": "no PDF (abstract source, 16_make_abstract_source.py)",
+  "authors": [
+   "Kishore Jaganathan",
+   "Nicole Ersaro",
+   "Gherman Novakovsky",
+   "Yuchuan Wang",
+   "Terena James",
+   "Jeremy Schwartzentruber",
+   "Petko Fiziev",
+   "Irfahan Kassam",
+   "Fan Cao",
+   "Johann Hawe",
+   "Henry Cavanagh",
+   "Ashley Lim",
+   "Grace Png",
+   "Jeremy McRae",
+   "Abhimanyu Banerjee",
+   "Arvind Kumar",
+   "Jacob Ulirsch",
+   "Yan Zhang",
+   "Francois Aguet",
+   "Pierrick Wainschtein",
+   "Laksshman Sundaram",
+   "Adriana Salcedo",
+   "Sofia Kyriazopoulou Panagiotopoulou",
+   "Delasa Aghamirzaie",
+   "Evin Padhi",
+   "Ziming Weng",
+   "Shan Dong",
+   "Damian Smedley",
+   "Mark Caulfield",
+   "Anne O’Donnell-Luria",
+   "Heidi L. Rehm",
+   "Stephan J. Sanders",
+   "Anshul Kundaje",
+   "Stephen B. Montgomery",
+   "Mark T. Ross",
+   "Kyle Kai-How Farh"
+  ]
  },
  "regulatiory_genomics/Hou_2025_NAR_ChickenGTEx_portal": {
   "title": "The ChickenGTEx portal: a pan-tissue catalogue of regulatory variants shaping transcriptomic and phenotypic diversity",
@@ -326,7 +864,29 @@
   "link": "https://doi.org/10.1093/nar/gkaf731",
   "provided_link": "https://academic.oup.com/nar/article/54/D1/D982/8237891",
   "preprint_doi": null,
-  "batch": "2026-11-17_damir"
+  "batch": "2026-11-17_damir",
+  "authors": [
+   "Yali Hou",
+   "Dong Zou",
+   "Qin Chu",
+   "Bujie Zhan",
+   "Ruizhen Wang",
+   "Dailu Guan",
+   "Wannian Wang",
+   "Xiao Feng",
+   "Xin Li",
+   "Xiaoning Zhu",
+   "Zhonghao Bai",
+   "Yahui Gao",
+   "Hongwei Yin",
+   "Tianyi Xu",
+   "Zhixiang Yuan",
+   "Xiaoxiang Hu",
+   "Ning Yang",
+   "Huaijun Zhou",
+   "Lingzhao Fang",
+   "Zhang Zhang"
+  ]
  },
  "general/AlfonsoGonzalez_2025_NatRevMCB_RNA_processing_sequencing": {
   "provided_link": "https://www.nature.com/articles/s41580-025-00895-4",
@@ -337,7 +897,11 @@
   "shared_by": "Damir",
   "shared_year": "2026",
   "link": "https://doi.org/10.1038/s41580-025-00895-4",
-  "pdf_from": "Google Drive (2026-11-17_damir_manual)"
+  "pdf_from": "Google Drive (2026-11-17_damir_manual)",
+  "authors": [
+   "Carlos Alfonso-Gonzalez",
+   "Valérie Hilgers"
+  ]
  },
  "regulatiory_genomics/Patel_2024_NeurIPS_DART-Eval": {
   "title": "DART-Eval: A Comprehensive DNA Language Model Evaluation Benchmark on Regulatory DNA",
@@ -348,7 +912,15 @@
   "provided_link": "https://arxiv.org/abs/2412.05430",
   "preprint_doi": "10.48550/arXiv.2412.05430",
   "batch": "2026-11-17_damir",
-  "link_override": "https://papers.nips.cc/paper_files/paper/2024/hash/71998bfc3217ffe1cca1ee084dfadadd-Abstract-Datasets_and_Benchmarks_Track.html"
+  "link_override": "https://papers.nips.cc/paper_files/paper/2024/hash/71998bfc3217ffe1cca1ee084dfadadd-Abstract-Datasets_and_Benchmarks_Track.html",
+  "authors": [
+   "Aman Patel",
+   "Arpita Singhal",
+   "Austin Wang",
+   "Anusri Pampari",
+   "Maya Kasowski",
+   "Anshul Kundaje"
+  ]
  },
  "regulatiory_genomics/Patel_2026_bioRxiv_ARSENAL": {
   "title": "ARSENAL: Learning Transferable Regulatory DNA Representations with Targeted Short-Context Language Models",
@@ -358,7 +930,11 @@
   "link": "https://doi.org/10.64898/2026.02.05.703637",
   "provided_link": "https://www.biorxiv.org/content/10.64898/2026.02.05.703637v2.full",
   "preprint_doi": null,
-  "batch": "2026-11-17_damir"
+  "batch": "2026-11-17_damir",
+  "authors": [
+   "Aman Patel",
+   "Anshul Kundaje"
+  ]
  },
  "regulatiory_genomics/DeWinter_2025_NatRevBioeng_enhancer_modelling_design": {
   "provided_link": "https://www.nature.com/articles/s44222-025-00280-y",
@@ -369,7 +945,12 @@
   "shared_by": "Damir",
   "shared_year": "2026",
   "link": "https://doi.org/10.1038/s44222-025-00280-y",
-  "pdf_from": "Google Drive (2026-11-17_damir_manual)"
+  "pdf_from": "Google Drive (2026-11-17_damir_manual)",
+  "authors": [
+   "Seppe De Winter",
+   "Vasileios Konstantakos",
+   "Stein Aerts"
+  ]
  },
  "drerio/Neaverson_2025_CellsDev_gastrula_organiser": {
   "provided_link": "https://www.sciencedirect.com/science/article/pii/S266729012500049X",
@@ -380,7 +961,11 @@
   "shared_by": "Damir",
   "shared_year": "2026",
   "link": "https://doi.org/10.1016/j.cdev.2025.204042",
-  "pdf_from": "Google Drive (2026-11-17_damir_manual)"
+  "pdf_from": "Google Drive (2026-11-17_damir_manual)",
+  "authors": [
+   "Alexandra Neaverson",
+   "Benjamin Steventon"
+  ]
  },
  "regulatiory_genomics/Mann_2025_NatCommun_paused_PolII_ERalpha": {
   "title": "Paused RNA polymerase primes promoters via RNA-mediated stabilisation of transcription factor ERα",
@@ -390,7 +975,15 @@
   "link": "https://doi.org/10.1038/s41467-025-64569-7",
   "provided_link": "https://www.nature.com/articles/s41467-025-64569-7",
   "preprint_doi": null,
-  "batch": "2026-11-17_damir"
+  "batch": "2026-11-17_damir",
+  "authors": [
+   "Rajat Mann",
+   "Deepanshu Soota",
+   "Ayan Das",
+   "Nitesh Kumar Podh",
+   "Gunjan Mehta",
+   "Dimple Notani"
+  ]
  },
  "regulatiory_genomics/Consens_2026_bioRxiv_evolutionary_rate_genome_LM": {
   "title": "Predicting evolutionary rate as a pretraining task improves genome language model representations",
@@ -400,7 +993,17 @@
   "link": "https://doi.org/10.64898/2026.02.02.703275",
   "provided_link": "https://www.biorxiv.org/content/10.64898/2026.02.02.703275v1",
   "preprint_doi": null,
-  "batch": "2026-11-17_damir"
+  "batch": "2026-11-17_damir",
+  "authors": [
+   "Micaela Elisa Consens",
+   "Kevin K. Yang",
+   "Jimmy Hall",
+   "Ashley Mae Conard",
+   "Bo Wang",
+   "Lorin Crawford",
+   "Alan Moses",
+   "Alex X. Lu"
+  ]
  },
  "regulatiory_genomics/BerrocalRubio_2026_bioRxiv_alternative_promoters_myeloid": {
   "title": "Alternative promoters used during myeloid differentiation and upon activation change the gene products available for innate immune programs.",
@@ -410,7 +1013,26 @@
   "link": "https://doi.org/10.64898/2026.02.01.703142",
   "provided_link": "https://www.biorxiv.org/content/10.64898/2026.02.01.703142v2.abstract",
   "preprint_doi": null,
-  "batch": "2026-11-17_damir"
+  "batch": "2026-11-17_damir",
+  "authors": [
+   "Miguel Angel Berrocal-Rubio",
+   "Josie Gleeson",
+   "Masaki Kato",
+   "Diane Delobel",
+   "Hitesh Kore",
+   "Anthony G. Beckhouse",
+   "Dipti Vijayan",
+   "Kelly Hitchens",
+   "Takeya Kasukawa",
+   "Chi Wai Yip",
+   "Chen Zhan",
+   "Michael B Clark",
+   "Benjamin L. Parker",
+   "Hazuki Takahashi",
+   "Piero Carninci",
+   "Suzanne K Butcher",
+   "Christine A Wells"
+  ]
  },
  "regulatiory_genomics/Demircioglu_2019_Cell_pancancer_alternative_promoters": {
   "title": "A Pan-cancer Transcriptome Analysis Reveals Pervasive Regulation through Alternative Promoters",
@@ -424,7 +1046,23 @@
   "link": "https://doi.org/10.1016/j.cell.2019.08.018",
   "provided_link": "Google Drive folder (shared)",
   "preprint_doi": null,
-  "batch": "2026-11-17_damir_basics"
+  "batch": "2026-11-17_damir_basics",
+  "authors": [
+   "Deniz Demircioğlu",
+   "Engin Cukuroglu",
+   "Martin Kindermans",
+   "Tannistha Nandi",
+   "Claudia Calabrese",
+   "Nuno A. Fonseca",
+   "André Kahles",
+   "Kjong-Van Lehmann",
+   "Oliver Stegle",
+   "Alvis Brazma",
+   "Angela N. Brooks",
+   "Gunnar Rätsch",
+   "Patrick Tan",
+   "Jonathan Göke"
+  ]
  },
  "regulatiory_genomics/Haberle_2016_SeminCellDevBiol_promoter_architectures": {
   "title": "Promoter architectures and developmental gene regulation",
@@ -438,7 +1076,11 @@
   "link": "https://doi.org/10.1016/j.semcdb.2016.01.014",
   "provided_link": "Google Drive folder (shared)",
   "preprint_doi": null,
-  "batch": "2026-11-17_damir_basics"
+  "batch": "2026-11-17_damir_basics",
+  "authors": [
+   "Vanja Haberle",
+   "Boris Lenhard"
+  ]
  },
  "regulatiory_genomics/Haberle_2014_Nature_two_transcription_initiation_codes": {
   "title": "Two independent transcription initiation codes overlap on vertebrate core promoters",
@@ -452,7 +1094,26 @@
   "link": "https://doi.org/10.1038/nature12974",
   "provided_link": "Google Drive folder (shared)",
   "preprint_doi": null,
-  "batch": "2026-11-17_damir_basics"
+  "batch": "2026-11-17_damir_basics",
+  "authors": [
+   "Vanja Haberle",
+   "Nan Li",
+   "Yavor Hadzhiev",
+   "Charles Plessy",
+   "Christopher Previti",
+   "Chirag Nepal",
+   "Jochen Gehrig",
+   "Xianjun Dong",
+   "Altuna Akalin",
+   "Ana Maria Suzuki",
+   "Wilfred F. J. van IJcken",
+   "Olivier Armant",
+   "Marco Ferg",
+   "Uwe Strähle",
+   "Piero Carninci",
+   "Ferenc Müller",
+   "Boris Lenhard"
+  ]
  },
  "regulatiory_genomics/Lenhard_2012_NatRevGenet_metazoan_promoters": {
   "title": "Metazoan promoters: emerging characteristics and insights into transcriptional regulation",
@@ -466,7 +1127,12 @@
   "link": "https://doi.org/10.1038/nrg3163",
   "provided_link": "Google Drive folder (shared)",
   "preprint_doi": null,
-  "batch": "2026-11-17_damir_basics"
+  "batch": "2026-11-17_damir_basics",
+  "authors": [
+   "Boris Lenhard",
+   "Albin Sandelin",
+   "Piero Carninci"
+  ]
  },
  "regulatiory_genomics/Nepal_2023_NatCommun_alternative_promoters_CpG_depleted": {
   "title": "Alternative promoters in CpG depleted regions are prevalently associated with epigenetic misregulation of liver cancer transcriptomes",
@@ -480,7 +1146,11 @@
   "link": "https://doi.org/10.1038/s41467-023-38272-4",
   "provided_link": "Google Drive folder (shared)",
   "preprint_doi": null,
-  "batch": "2026-11-17_damir_basics"
+  "batch": "2026-11-17_damir_basics",
+  "authors": [
+   "Chirag Nepal",
+   "Jesper B. Andersen"
+  ]
  },
  "regulatiory_genomics/Nepal_2020_NatCommun_dual_initiation_promoters": {
   "title": "Dual-initiation promoters with intertwined canonical and TCT/TOP transcription start sites diversify transcript processing",
@@ -494,7 +1164,21 @@
   "link": "https://doi.org/10.1038/s41467-019-13687-0",
   "provided_link": "Google Drive folder (shared)",
   "preprint_doi": null,
-  "batch": "2026-11-17_damir_basics"
+  "batch": "2026-11-17_damir_basics",
+  "authors": [
+   "Chirag Nepal",
+   "Yavor Hadzhiev",
+   "Piotr Balwierz",
+   "Estefanía Tarifeño-Saldivia",
+   "Ryan Cardenas",
+   "Joseph W. Wragg",
+   "Ana-Maria Suzuki",
+   "Piero Carninci",
+   "Bernard Peers",
+   "Boris Lenhard",
+   "Jesper B. Andersen",
+   "Ferenc Müller"
+  ]
  },
  "regulatiory_genomics/Kadonaga_2011_WIREsDevBiol_core_promoter_perspectives": {
   "title": "Perspectives on the RNA polymerase II core promoter",
@@ -508,7 +1192,10 @@
   "link": "https://doi.org/10.1002/wdev.21",
   "provided_link": "Google Drive folder (shared)",
   "preprint_doi": null,
-  "batch": "2026-11-17_damir_basics"
+  "batch": "2026-11-17_damir_basics",
+  "authors": [
+   "James T. Kadonaga"
+  ]
  },
  "regulatiory_genomics/Wragg_2020_NAR_core_promoter_tissue_differentiation": {
   "title": "Embryonic tissue differentiation is characterized by transitions in cell cycle dynamic-associated core promoter regulation",
@@ -522,7 +1209,15 @@
   "link": "https://doi.org/10.1093/nar/gkaa563",
   "provided_link": "Google Drive folder (shared)",
   "preprint_doi": null,
-  "batch": "2026-11-17_damir_basics"
+  "batch": "2026-11-17_damir_basics",
+  "authors": [
+   "Joseph W Wragg",
+   "Leonie Roos",
+   "Dunja Vucenovic",
+   "Nevena Cvetesic",
+   "Boris Lenhard",
+   "Ferenc Müller"
+  ]
  },
  "amexicanus/Richards_2026_bioRxiv_QTL_repeatability_cave_traits": {
   "title": "Cave evolution on repeat: reuse of the same genomic regions across lineages of Astyanax mexicanus",
@@ -534,7 +1229,22 @@
   "preprint_doi": "10.64898/2026.01.31.703033",
   "batch": "2026-11-17_damir",
   "source_note": "Notes are from the bioRxiv preprint (version 1, Feb 2026), not from the peer-reviewed Genetics version (no access). The title and some results may differ in the journal version.",
-  "pdf_from": "bioRxiv v1 (papers/_superseded_preprints, moved back 2026-11-17)"
+  "pdf_from": "bioRxiv v1 (papers/_superseded_preprints, moved back 2026-11-17)",
+  "authors": [
+   "Emilie J Richards",
+   "Rachel L Moran",
+   "Jonathan Wiese",
+   "Morgan O’Gorman",
+   "Pierce Hutton",
+   "Aakriti Rastogi",
+   "Owen W North",
+   "Aubrey E Manning",
+   "Emma Y Roback",
+   "Johanna E Kowalko",
+   "Nicolas Rohner",
+   "Alex C Keene",
+   "Suzanne E McGaugh"
+  ]
  },
  "amexicanus/Gross_2013_Heredity_albinism_cavefish_populations": {
   "provided_link": "Google Drive folder (shared)",
@@ -545,7 +1255,11 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1038/hdy.2013.26",
-  "pdf_from": "Google Drive (2026-11-17_tetra)"
+  "pdf_from": "Google Drive (2026-11-17_tetra)",
+  "authors": [
+   "J B Gross",
+   "H Wilkens"
+  ]
  },
  "amexicanus/Krishnan_2022_NatGenet_cis_regulatory_metabolic_adaptation": {
   "provided_link": "Google Drive folder (shared)",
@@ -556,7 +1270,20 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1038/s41588-022-01049-4",
-  "pdf_from": "Google Drive (2026-11-17_tetra)"
+  "pdf_from": "Google Drive (2026-11-17_tetra)",
+  "authors": [
+   "Jaya Krishnan",
+   "Chris W. Seidel",
+   "Ning Zhang",
+   "Narendra Pratap Singh",
+   "Jake VanCampen",
+   "Robert Peuß",
+   "Shaolei Xiong",
+   "Alexander Kenzior",
+   "Hua Li",
+   "Joan W. Conaway",
+   "Nicolas Rohner"
+  ]
  },
  "amexicanus/Lal_2025_GBE_conserved_noncoding_element_loss": {
   "provided_link": "Google Drive folder (shared)",
@@ -567,7 +1294,12 @@
   "shared_by": "Damir",
   "shared_year": "2026",
   "link": "https://doi.org/10.1093/gbe/evaf211",
-  "pdf_from": "Google Drive (2026-11-17_tetra)"
+  "pdf_from": "Google Drive (2026-11-17_tetra)",
+  "authors": [
+   "Mohan Lal",
+   "Jui Bhattacharya",
+   "Kuljeet Singh Sandhu"
+  ]
  },
  "amexicanus/Roback_2026_GenomeRes_pangenome_deletions_cave_traits": {
   "provided_link": "Google Drive folder (shared)",
@@ -578,7 +1310,19 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1101/gr.281719.125",
-  "pdf_from": "Google Drive (2026-11-17_tetra)"
+  "pdf_from": "Google Drive (2026-11-17_tetra)",
+  "authors": [
+   "Emma Y. Roback",
+   "Maggs X",
+   "Edward S. Ricemeyer",
+   "Adam Warlen",
+   "Rachel A. Carroll",
+   "Christine G. Elsik",
+   "Alex C. Keene",
+   "Nicolas Rohner",
+   "Suzanne E. McGaugh",
+   "Wesley C. Warren"
+  ]
  },
  "amexicanus/Gore_2018_NatEcolEvol_epigenetic_eye_degeneration": {
   "provided_link": "Google Drive folder (shared)",
@@ -589,7 +1333,18 @@
   "shared_by": "Damir",
   "shared_year": "2026",
   "link": "https://doi.org/10.1038/s41559-018-0569-4",
-  "pdf_from": "Google Drive (2026-11-17_tetra)"
+  "pdf_from": "Google Drive (2026-11-17_tetra)",
+  "authors": [
+   "Aniket V. Gore",
+   "Kelly A. Tomins",
+   "James Iben",
+   "Li Ma",
+   "Daniel Castranova",
+   "Andrew E. Davis",
+   "Amy Parkhurst",
+   "William R. Jeffery",
+   "Brant M. Weinstein"
+  ]
  },
  "amexicanus/daSilva_2023_SciRep_eye_lncRNAs": {
   "provided_link": "Google Drive folder (shared)",
@@ -600,7 +1355,15 @@
   "shared_by": "Damir",
   "shared_year": "2026",
   "link": "https://doi.org/10.1038/s41598-023-34198-5",
-  "pdf_from": "Google Drive (2026-11-17_tetra)"
+  "pdf_from": "Google Drive (2026-11-17_tetra)",
+  "authors": [
+   "Iuri Batista da Silva",
+   "David Aciole Barbosa",
+   "Karine Frehner Kavalco",
+   "Luiz R. Nunes",
+   "Rubens Pasa",
+   "Fabiano B. Menegidio"
+  ]
  },
  "amexicanus/McGaugh_2014_NatCommun_cavefish_genome": {
   "provided_link": "Google Drive folder (shared)",
@@ -611,7 +1374,30 @@
   "shared_by": "Damir",
   "shared_year": "2026",
   "link": "https://doi.org/10.1038/ncomms6307",
-  "pdf_from": "Google Drive (2026-11-17_tetra)"
+  "pdf_from": "Google Drive (2026-11-17_tetra)",
+  "authors": [
+   "Suzanne E. McGaugh",
+   "Joshua B. Gross",
+   "Bronwen Aken",
+   "Maryline Blin",
+   "Richard Borowsky",
+   "Domitille Chalopin",
+   "Hélène Hinaux",
+   "William R. Jeffery",
+   "Alex Keene",
+   "Li Ma",
+   "Patrick Minx",
+   "Daniel Murphy",
+   "Kelly E. O’Quin",
+   "Sylvie Rétaux",
+   "Nicolas Rohner",
+   "Steve M. J. Searle",
+   "Bethany A. Stahl",
+   "Cliff Tabin",
+   "Jean-Nicolas Volff",
+   "Masato Yoshizawa",
+   "Wesley C. Warren"
+  ]
  },
  "amexicanus/Warren_2021_NatCommun_surface_fish_genome": {
   "provided_link": "Google Drive folder (shared)",
@@ -622,7 +1408,37 @@
   "shared_by": "Damir",
   "shared_year": "2026",
   "link": "https://doi.org/10.1038/s41467-021-21733-z",
-  "pdf_from": "Google Drive (2026-11-17_tetra)"
+  "pdf_from": "Google Drive (2026-11-17_tetra)",
+  "authors": [
+   "Wesley C. Warren",
+   "Tyler E. Boggs",
+   "Richard Borowsky",
+   "Brian M. Carlson",
+   "Estephany Ferrufino",
+   "Joshua B. Gross",
+   "LaDeana Hillier",
+   "Zhilian Hu",
+   "Alex C. Keene",
+   "Alexander Kenzior",
+   "Johanna E. Kowalko",
+   "Chad Tomlinson",
+   "Milinn Kremitzki",
+   "Madeleine E. Lemieux",
+   "Tina Graves-Lindsay",
+   "Suzanne E. McGaugh",
+   "Jeffrey T. Miller",
+   "Mathilda T. M. Mommersteeg",
+   "Rachel L. Moran",
+   "Robert Peuß",
+   "Edward S. Rice",
+   "Misty R. Riddle",
+   "Itzel Sifuentes-Romero",
+   "Bethany A. Stanhope",
+   "Clifford J. Tabin",
+   "Sunishka Thakur",
+   "Yoshiyuki Yamamoto",
+   "Nicolas Rohner"
+  ]
  },
  "regulatiory_genomics/Baudement_2026_NatEcolEvol_salmonid_WGD_regulatory_evolution": {
   "title": "Developmental contexts of gene-regulatory evolution following whole genome duplication in salmonids",
@@ -635,6 +1451,39 @@
   "batch": "2026-11-17_baranasic",
   "tags": [
    "Damir's paper"
+  ],
+  "authors": [
+   "Marie-Odile Baudement",
+   "Diego Perojil Morata",
+   "Gareth B. Gillard",
+   "Pooran S. Dewari",
+   "Manu Kumar Gundappa",
+   "Tomasz Podgorniak",
+   "Lars Grønvold",
+   "Damir Baranasic",
+   "Audrey Laurent",
+   "François Giudicelli",
+   "Bojan Zunar",
+   "Erika Carrera-García",
+   "Aline Perquis",
+   "Aurélien Brionne",
+   "Tan Thi Nguyen",
+   "Rose Ruiz Daniels",
+   "Gabriela A. Merino",
+   "David Thybert",
+   "Garth R. Ilsley",
+   "Alexandra Louis",
+   "Torgeir R. Hvidsten",
+   "Camille Berthelot",
+   "Peter W. Harrison",
+   "Hugues Roest Crollius",
+   "Yann Guiguen",
+   "Boris Lenhard",
+   "Simen R. Sandve",
+   "Julien Bobe",
+   "Matthew P. Kent",
+   "Sigbjørn Lien",
+   "Daniel J. Macqueen"
   ]
  },
  "regulatiory_genomics/JimenezGonzalez_2026_bioRxiv_carp_subgenome_noncoding_elements": {
@@ -648,6 +1497,20 @@
   "batch": "2026-11-17_baranasic",
   "tags": [
    "Damir's paper"
+  ],
+  "authors": [
+   "Ada Jimenez-Gonzalez",
+   "Alba Madrero Pardo",
+   "Yavor Hadzhiev",
+   "Annemiek Blasweiler",
+   "Bojan Zunar",
+   "Zsolt Csenki-Bakos",
+   "Tamás Müller",
+   "Hendrik-Jan Megens",
+   "Geert Frits Wiegertjes",
+   "Boris Lenhard",
+   "Damir Baranasic",
+   "Ferenc Müller"
   ]
  },
  "regulatiory_genomics/Xu_2026_NatEcolEvol_gene_body_methylation_cnidarian": {
@@ -661,6 +1524,16 @@
   "batch": "2026-11-17_baranasic",
   "tags": [
    "Damir's paper"
+  ],
+  "authors": [
+   "Lan Xu",
+   "Richard Heery",
+   "Damir Baranasic",
+   "Bojan Žunar",
+   "Alvaro Segura Campaña",
+   "Vladimir Ovchinnikov",
+   "Boris Lenhard",
+   "Alex de Mendoza"
   ]
  },
  "general/Clark_2026_F1000Res_ELIXIR_domestic_animals": {
@@ -674,6 +1547,39 @@
   "batch": "2026-11-17_baranasic",
   "tags": [
    "Damir's paper"
+  ],
+  "authors": [
+   "Emily L Clark",
+   "Andreia Amaral",
+   "Damir Baranasic",
+   "Endre Barta",
+   "Geena Cartick",
+   "Physilia Chua",
+   "Jose Espinosa-Carrasco",
+   "Lingzhao Fang",
+   "Daniel Fischer",
+   "Sarah O Fischer",
+   "Sylvain Foissac",
+   "Gareth Gillard",
+   "Elisabetta Giuffra",
+   "Tina Hartwig",
+   "Katharina F Heil",
+   "Christiaan Henkel",
+   "Haja N. Kadarmideen",
+   "Tomas Klingström",
+   "David E MacHugh",
+   "Brenda M Murdoch",
+   "Cedric Notredame",
+   "John O-Grady",
+   "Joseph Robertson",
+   "Patrick Ruch",
+   "Alexey Sokolov",
+   "Ilma Tapio",
+   "Michèle Tixier-Boichard",
+   "Robert M Waterhouse",
+   "Klaus Wimmers",
+   "Ole Madsen",
+   "Catherine Larzul"
   ]
  },
  "regulatiory_genomics/OvekBaydar_2025_NAR_JASPAR_2026": {
@@ -687,6 +1593,42 @@
   "batch": "2026-11-17_baranasic",
   "tags": [
    "Damir's paper"
+  ],
+  "authors": [
+   "Damla Ovek Baydar",
+   "Ieva Rauluseviciute",
+   "Dina R Aronsen",
+   "Romain Blanc-Mathieu",
+   "Ine Bonthuis",
+   "Herman de Beukelaer",
+   "Katalin Ferenc",
+   "Alice Jegou",
+   "Vipin Kumar",
+   "Roza Berhanu Lemma",
+   "Jérémy Lucas",
+   "Mathis Pochon",
+   "Chang M Yun",
+   "Vivekanandan Ramalingam",
+   "Salil Sanjay Deshpande",
+   "Aman Patel",
+   "Georgi K Marinov",
+   "Austin T Wang",
+   "Alejandro Aguirre",
+   "Jaime A Castro-Mondragon",
+   "Damir Baranasic",
+   "Jeanne Chèneby",
+   "Sveinung Gundersen",
+   "Morten Johansen",
+   "Aziz Khan",
+   "Marieke L Kuijjer",
+   "Eivind Hovig",
+   "Boris Lenhard",
+   "Albin Sandelin",
+   "Klaas Vandepoele",
+   "Wyeth W Wasserman",
+   "François Parcy",
+   "Anshul Kundaje",
+   "Anthony Mathelier"
   ]
  },
  "regulatiory_genomics/Naseer_2025_GenomeRes_salmon_antiviral_regulatory_landscape": {
@@ -701,7 +1643,17 @@
   "tags": [
    "Damir's paper"
   ],
-  "pdf_from": "Google Drive (2026-11-17_baranasic_manual)"
+  "pdf_from": "Google Drive (2026-11-17_baranasic_manual)",
+  "authors": [
+   "Shahmir Naseer",
+   "Thomas Clark",
+   "Bertrand Collet",
+   "Pooran Dewari",
+   "Damir Baranašić",
+   "Daniel J. Macqueen",
+   "Pierre Boudinot",
+   "Samuel A.M. Martin"
+  ]
  },
  "general/Miranda_2025_Nature_adipose_niche_obesity": {
   "title": "Selective remodelling of the adipose niche in obesity and weight loss",
@@ -714,6 +1666,46 @@
   "batch": "2026-11-17_baranasic",
   "tags": [
    "Damir's paper"
+  ],
+  "authors": [
+   "Antonio M. A. Miranda",
+   "Liam McAllan",
+   "Guianfranco Mazzei",
+   "Ivan Andrew",
+   "Iona Davies",
+   "Meryem Ertugrul",
+   "Julia Kenkre",
+   "Hiromi Kudo",
+   "Joana Carrelha",
+   "Bhavik Patel",
+   "Sophie Newton",
+   "Weihua Zhang",
+   "Alice Pollard",
+   "Amy Cross",
+   "Oliver McCallion",
+   "Mikyung Jang",
+   "Ka Lok Choi",
+   "Scarlett Brown",
+   "Yasmin Rasool",
+   "Marco Adamo",
+   "Mohamed Elkalaawy",
+   "Andrew Jenkinson",
+   "Borzoueh Mohammadi",
+   "Majid Hashemi",
+   "Robert Goldin",
+   "Laurence Game",
+   "Joanna Hester",
+   "Fadi Issa",
+   "Dylan G. Ryan",
+   "Patricia Ortega",
+   "Ahmed R. Ahmed",
+   "Rachel L. Batterham",
+   "John C. Chambers",
+   "Jaspal S. Kooner",
+   "Damir Baranasic",
+   "Michela Noseda",
+   "Tricia Tan",
+   "William R. Scott"
   ]
  },
  "regulatiory_genomics/Amblard_2025_DevCell_Cdx2_enhancer_attenuator": {
@@ -730,6 +1722,15 @@
   "source_note": "Notes from the full text in PubMed Central (text version; figures not included), not the journal PDF.",
   "tags": [
    "Damir's paper"
+  ],
+  "authors": [
+   "Irène Amblard",
+   "Damir Baranasic",
+   "Sheila Q. Xie",
+   "Benjamin Moyon",
+   "Michelle Percharde",
+   "Boris Lenhard",
+   "Vicki Metzis"
   ]
  },
  "regulatiory_genomics/Phan_2025_NatGenet_conserved_regulatory_elements_diverged_sequence": {
@@ -744,7 +1745,22 @@
   "tags": [
    "Damir's paper"
   ],
-  "prompt_extra": "Cover the Methods in at most 4 short summary items (what was done and with which tools); skip low-level procedural and model-training details. Put the detail into Results instead."
+  "prompt_extra": "Cover the Methods in at most 4 short summary items (what was done and with which tools); skip low-level procedural and model-training details. Put the detail into Results instead.",
+  "authors": [
+   "Mai H. Q. Phan",
+   "Tobias Zehnder",
+   "Fiona Puntieri",
+   "Andreas Magg",
+   "Blanka Majchrzycka",
+   "Milan Antonović",
+   "Hannah Wieler",
+   "Bai-Wei Lo",
+   "Damir Baranasic",
+   "Boris Lenhard",
+   "Ferenc Müller",
+   "Martin Vingron",
+   "Daniel M. Ibrahim"
+  ]
  },
  "regulatiory_genomics/Rauluseviciute_2023_NAR_JASPAR_2024": {
   "title": "JASPAR 2024: 20th anniversary of the open-access database of transcription factor binding profiles",
@@ -757,6 +1773,28 @@
   "batch": "2026-11-17_baranasic",
   "tags": [
    "Damir's paper"
+  ],
+  "authors": [
+   "Ieva Rauluseviciute",
+   "Rafael Riudavets-Puig",
+   "Romain Blanc-Mathieu",
+   "Jaime A Castro-Mondragon",
+   "Katalin Ferenc",
+   "Vipin Kumar",
+   "Roza Berhanu Lemma",
+   "Jérémy Lucas",
+   "Jeanne Chèneby",
+   "Damir Baranasic",
+   "Aziz Khan",
+   "Oriol Fornes",
+   "Sveinung Gundersen",
+   "Morten Johansen",
+   "Eivind Hovig",
+   "Boris Lenhard",
+   "Albin Sandelin",
+   "Wyeth W Wasserman",
+   "François Parcy",
+   "Anthony Mathelier"
   ]
  },
  "drerio/JimenezGonzalez_2023_DMM_zebrafish_regulatory_genomic_resources": {
@@ -770,6 +1808,11 @@
   "batch": "2026-11-17_baranasic",
   "tags": [
    "Damir's paper"
+  ],
+  "authors": [
+   "Ada Jimenez Gonzalez",
+   "Damir Baranasic",
+   "Ferenc Müller"
   ]
  },
  "general/McAllan_2023_NatCommun_adipocyte_DNA_methylation_obesity": {
@@ -783,6 +1826,41 @@
   "batch": "2026-11-17_baranasic",
   "tags": [
    "Damir's paper"
+  ],
+  "authors": [
+   "Liam McAllan",
+   "Damir Baranasic",
+   "Sergio Villicaña",
+   "Scarlett Brown",
+   "Weihua Zhang",
+   "Benjamin Lehne",
+   "Marco Adamo",
+   "Andrew Jenkinson",
+   "Mohamed Elkalaawy",
+   "Borzoueh Mohammadi",
+   "Majid Hashemi",
+   "Nadia Fernandes",
+   "Nathalie Lambie",
+   "Richard Williams",
+   "Colette Christiansen",
+   "Youwen Yang",
+   "Liudmila Zudina",
+   "Vasiliki Lagou",
+   "Sili Tan",
+   "Juan Castillo-Fernandez",
+   "James W. D. King",
+   "Richie Soong",
+   "Paul Elliott",
+   "James Scott",
+   "Inga Prokopenko",
+   "Inês Cebola",
+   "Marie Loh",
+   "Boris Lenhard",
+   "Rachel L. Batterham",
+   "Jordana T. Bell",
+   "John C. Chambers",
+   "Jaspal S. Kooner",
+   "William R. Scott"
   ]
  },
  "drerio/Baranasic_2022_NatGenet_zebrafish_CRE_multiomic_atlas": {
@@ -796,6 +1874,63 @@
   "batch": "2026-11-17_baranasic",
   "tags": [
    "Damir's paper"
+  ],
+  "authors": [
+   "Damir Baranasic",
+   "Matthias Hörtenhuber",
+   "Piotr J. Balwierz",
+   "Tobias Zehnder",
+   "Abdul Kadir Mukarram",
+   "Chirag Nepal",
+   "Csilla Várnai",
+   "Yavor Hadzhiev",
+   "Ada Jimenez-Gonzalez",
+   "Nan Li",
+   "Joseph Wragg",
+   "Fabio M. D’Orazio",
+   "Dorde Relic",
+   "Mikhail Pachkov",
+   "Noelia Díaz",
+   "Benjamín Hernández-Rodríguez",
+   "Zelin Chen",
+   "Marcus Stoiber",
+   "Michaël Dong",
+   "Irene Stevens",
+   "Samuel E. Ross",
+   "Anne Eagle",
+   "Ryan Martin",
+   "Oluwapelumi Obasaju",
+   "Sepand Rastegar",
+   "Alison C. McGarvey",
+   "Wolfgang Kopp",
+   "Emily Chambers",
+   "Dennis Wang",
+   "Hyejeong R. Kim",
+   "Rafael D. Acemel",
+   "Silvia Naranjo",
+   "Maciej Łapiński",
+   "Vanessa Chong",
+   "Sinnakaruppan Mathavan",
+   "Bernard Peers",
+   "Tatjana Sauka-Spengler",
+   "Martin Vingron",
+   "Piero Carninci",
+   "Uwe Ohler",
+   "Scott Allen Lacadie",
+   "Shawn M. Burgess",
+   "Cecilia Winata",
+   "Freek van Eeden",
+   "Juan M. Vaquerizas",
+   "José Luis Gómez-Skarmeta",
+   "Daria Onichtchouk",
+   "Ben James Brown",
+   "Ozren Bogdanovic",
+   "Erik van Nimwegen",
+   "Monte Westerfield",
+   "Fiona C. Wardle",
+   "Carsten O. Daub",
+   "Boris Lenhard",
+   "Ferenc Müller"
   ]
  },
  "general/Slemc_2022_MicrobiolSpectr_Streptomyces_rimosus_genome": {
@@ -809,6 +1944,30 @@
   "batch": "2026-11-17_baranasic",
   "tags": [
    "Damir's paper"
+  ],
+  "authors": [
+   "Lucija Slemc",
+   "Jernej Jakše",
+   "Alessandro Filisetti",
+   "Damir Baranasic",
+   "Antonio Rodríguez-García",
+   "Francesco Del Carratore",
+   "Stefano Maria Marino",
+   "Jurica Zucko",
+   "Antonio Starcevic",
+   "Martin Šala",
+   "Mercedes Pérez-Bonilla",
+   "Marina Sánchez-Hidalgo",
+   "Ignacio González",
+   "Fernando Reyes",
+   "Olga Genilloud",
+   "Vicki Springthorpe",
+   "Dušan Goranovič",
+   "Gregor Kosec",
+   "Gavin H. Thomas",
+   "Davide De Lucrezia",
+   "Hrvoje Petković",
+   "Miha Tome"
   ]
  },
  "regulatiory_genomics/CastroMondragon_2021_NAR_JASPAR_2022": {
@@ -822,6 +1981,31 @@
   "batch": "2026-11-17_baranasic",
   "tags": [
    "Damir's paper"
+  ],
+  "authors": [
+   "Jaime A Castro-Mondragon",
+   "Rafael Riudavets-Puig",
+   "Ieva Rauluseviciute",
+   "Roza Berhanu Lemma",
+   "Laura Turchi",
+   "Romain Blanc-Mathieu",
+   "Jeremy Lucas",
+   "Paul Boddie",
+   "Aziz Khan",
+   "Nicolás Manosalva Pérez",
+   "Oriol Fornes",
+   "Tiffany Y Leung",
+   "Alejandro Aguirre",
+   "Fayrouz Hammal",
+   "Daniel Schmelter",
+   "Damir Baranasic",
+   "Benoit Ballester",
+   "Albin Sandelin",
+   "Boris Lenhard",
+   "Klaas Vandepoele",
+   "Wyeth W Wasserman",
+   "François Parcy",
+   "Anthony Mathelier"
   ]
  },
  "regulatiory_genomics/Fornes_2020_NAR_JASPAR_2020": {
@@ -835,6 +2019,27 @@
   "batch": "2026-11-17_baranasic",
   "tags": [
    "Damir's paper"
+  ],
+  "authors": [
+   "Oriol Fornes",
+   "Jaime A Castro-Mondragon",
+   "Aziz Khan",
+   "Robin van der Lee",
+   "Xi Zhang",
+   "Phillip A Richmond",
+   "Bhavi P Modi",
+   "Solenne Correard",
+   "Marius Gheorghe",
+   "Damir Baranašić",
+   "Walter Santana-Garcia",
+   "Ge Tan",
+   "Jeanne Chèneby",
+   "Benoit Ballester",
+   "François Parcy",
+   "Albin Sandelin",
+   "Boris Lenhard",
+   "Wyeth W Wasserman",
+   "Anthony Mathelier"
   ]
  },
  "amexicanus/Wiese_2025_JHered_QTL_cavefish_genome_regions": {
@@ -848,6 +2053,12 @@
   "shared_year": "",
   "tags": [
    "External notes"
+  ],
+  "authors": [
+   "Jonathan Wiese",
+   "Emilie Richards",
+   "Johanna E Kowalko",
+   "Suzanne E McGaugh"
   ]
  },
  "signaling/Komiya_2008_Organogenesis_wnt_signal_transduction": {
@@ -861,6 +2072,10 @@
   "shared_year": "",
   "tags": [
    "External notes"
+  ],
+  "authors": [
+   "Yuko Komiya",
+   "Raymond Habas"
   ]
  },
  "signaling/ElKholtei_2025_AnnuRevCellDevBiol_nodal_signaling_TGFb": {
@@ -874,6 +2089,11 @@
   "shared_year": "",
   "tags": [
    "External notes"
+  ],
+  "authors": [
+   "Jakob El Kholtei",
+   "Mireia Codina-Tobias",
+   "Alexander F. Schier"
   ]
  },
  "regulatiory_genomics/Mouren_2026_NatCommun_exonic_enhancers": {
@@ -884,7 +2104,16 @@
   "link": "https://doi.org/10.1038/s41467-026-71220-6",
   "provided_link": "https://doi.org/10.1038/s41467-026-71220-6",
   "preprint_doi": null,
-  "batch": "2026-11-20_damir2025"
+  "batch": "2026-11-20_damir2025",
+  "authors": [
+   "Jean-Christophe Mouren",
+   "Magali Torres",
+   "Antoinette van Ouwerkerk",
+   "Iris Manosalva",
+   "Frederic Gallardo",
+   "Salvatore Spicuglia",
+   "Benoit Ballester"
+  ]
  },
  "regulatiory_genomics/Bhardwaj_2026_eLife_single_cell_chromatin_expression": {
   "title": "Single-cell co-mapping reveals relationship between chromatin state and gene expression in early zebrafish development",
@@ -894,7 +2123,14 @@
   "link": "https://doi.org/10.7554/elife.110400",
   "provided_link": "https://doi.org/10.7554/elife.110400",
   "preprint_doi": null,
-  "batch": "2026-11-20_damir2025"
+  "batch": "2026-11-20_damir2025",
+  "authors": [
+   "Vivek Bhardwaj",
+   "Alberto Griffa",
+   "Helena Viñas Gaza",
+   "Peter Zeller",
+   "Alexander van Oudenaarden"
+  ]
  },
  "regulatiory_genomics/Andersson_2014_Nature_FANTOM5_enhancer_atlas": {
   "provided_link": "Google Drive folder (shared)",
@@ -906,7 +2142,59 @@
   "shared_year": "2025",
   "link": "https://doi.org/10.1038/nature12787",
   "pdf_from": "Google Drive (2026-11-20_damir2025_local)",
-  "prompt_extra": "Cover the Methods in at most 4 short summary items (what was done and with which tools); skip low-level procedural and model-training details. Put the detail into Results instead. Keep the whole set to about 40 items."
+  "prompt_extra": "Cover the Methods in at most 4 short summary items (what was done and with which tools); skip low-level procedural and model-training details. Put the detail into Results instead. Keep the whole set to about 40 items.",
+  "authors": [
+   "Robin Andersson",
+   "Claudia Gebhard",
+   "Irene Miguel-Escalada",
+   "Ilka Hoof",
+   "Jette Bornholdt",
+   "Mette Boyd",
+   "Yun Chen",
+   "Xiaobei Zhao",
+   "Christian Schmidl",
+   "Takahiro Suzuki",
+   "Evgenia Ntini",
+   "Erik Arner",
+   "Eivind Valen",
+   "Kang Li",
+   "Lucia Schwarzfischer",
+   "Dagmar Glatz",
+   "Johanna Raithel",
+   "Berit Lilje",
+   "Nicolas Rapin",
+   "Frederik Otzen Bagger",
+   "Mette Jørgensen",
+   "Peter Refsing Andersen",
+   "Nicolas Bertin",
+   "Owen Rackham",
+   "A. Maxwell Burroughs",
+   "J. Kenneth Baillie",
+   "Yuri Ishizu",
+   "Yuri Shimizu",
+   "Erina Furuhata",
+   "Shiori Maeda",
+   "Yutaka Negishi",
+   "Christopher J. Mungall",
+   "Terrence F. Meehan",
+   "Timo Lassmann",
+   "Masayoshi Itoh",
+   "Hideya Kawaji",
+   "Naoto Kondo",
+   "Jun Kawai",
+   "Andreas Lennartsson",
+   "Carsten O. Daub",
+   "Peter Heutink",
+   "David A. Hume",
+   "Torben Heick Jensen",
+   "Harukazu Suzuki",
+   "Yoshihide Hayashizaki",
+   "Ferenc Müller",
+   "Alistair R. R. Forrest",
+   "Piero Carninci",
+   "Michael Rehli",
+   "Albin Sandelin"
+  ]
  },
  "regulatiory_genomics/Agarwal_2025_Nature_MPRA_regulatory_elements": {
   "provided_link": "Google Drive folder (shared)",
@@ -917,7 +2205,26 @@
   "shared_by": "Damir",
   "shared_year": "2025",
   "link": "https://doi.org/10.1038/s41586-024-08430-9",
-  "pdf_from": "Google Drive (2026-11-20_damir2025_local)"
+  "pdf_from": "Google Drive (2026-11-20_damir2025_local)",
+  "authors": [
+   "Vikram Agarwal",
+   "Fumitaka Inoue",
+   "Max Schubach",
+   "Dmitry Penzar",
+   "Beth K. Martin",
+   "Pyaree Mohan Dash",
+   "Pia Keukeleire",
+   "Zicong Zhang",
+   "Ajuni Sohota",
+   "Jingjing Zhao",
+   "Ilias Georgakopoulos-Soares",
+   "William S. Noble",
+   "Galip Gürkan Yardımcı",
+   "Ivan V. Kulakovskiy",
+   "Martin Kircher",
+   "Jay Shendure",
+   "Nadav Ahituv"
+  ]
  },
  "regulatiory_genomics/Andrews_2023_Science_mammalian_CRE_TFBS_evolution": {
   "provided_link": "Google Drive folder (shared)",
@@ -928,7 +2235,121 @@
   "shared_by": "Damir",
   "shared_year": "2025",
   "link": "https://doi.org/10.1126/science.abn7930",
-  "pdf_from": "Google Drive (2026-11-20_damir2025_local)"
+  "pdf_from": "Google Drive (2026-11-20_damir2025_local)",
+  "authors": [
+   "Gregory Andrews",
+   "Kaili Fan",
+   "Henry E. Pratt",
+   "Nishigandha Phalke",
+   "Elinor K. Karlsson",
+   "Kerstin Lindblad-Toh",
+   "Steven Gazal",
+   "Jill E. Moore",
+   "Zhiping Weng",
+   "Gregory Andrews",
+   "Joel C. Armstrong",
+   "Matteo Bianchi",
+   "Bruce W. Birren",
+   "Kevin R. Bredemeyer",
+   "Ana M. Breit",
+   "Matthew J. Christmas",
+   "Hiram Clawson",
+   "Joana Damas",
+   "Federica Di Palma",
+   "Mark Diekhans",
+   "Michael X. Dong",
+   "Eduardo Eizirik",
+   "Kaili Fan",
+   "Cornelia Fanter",
+   "Nicole M. Foley",
+   "Karin Forsberg-Nilsson",
+   "Carlos J. Garcia",
+   "John Gatesy",
+   "Steven Gazal",
+   "Diane P. Genereux",
+   "Linda Goodman",
+   "Jenna Grimshaw",
+   "Michaela K. Halsey",
+   "Andrew J. Harris",
+   "Glenn Hickey",
+   "Michael Hiller",
+   "Allyson G. Hindle",
+   "Robert M. Hubley",
+   "Graham M. Hughes",
+   "Jeremy Johnson",
+   "David Juan",
+   "Irene M. Kaplow",
+   "Elinor K. Karlsson",
+   "Kathleen C. Keough",
+   "Bogdan Kirilenko",
+   "Klaus-Peter Koepfli",
+   "Jennifer M. Korstian",
+   "Amanda Kowalczyk",
+   "Sergey V. Kozyrev",
+   "Alyssa J. Lawler",
+   "Colleen Lawless",
+   "Thomas Lehmann",
+   "Danielle L. Levesque",
+   "Harris A. Lewin",
+   "Xue Li",
+   "Abigail Lind",
+   "Kerstin Lindblad-Toh",
+   "Ava Mackay-Smith",
+   "Voichita D. Marinescu",
+   "Tomas Marques-Bonet",
+   "Victor C. Mason",
+   "Jennifer R. S. Meadows",
+   "Wynn K. Meyer",
+   "Jill E. Moore",
+   "Lucas R. Moreira",
+   "Diana D. Moreno-Santillan",
+   "Kathleen M. Morrill",
+   "Gerard Muntané",
+   "William J. Murphy",
+   "Arcadi Navarro",
+   "Martin Nweeia",
+   "Sylvia Ortmann",
+   "Austin Osmanski",
+   "Benedict Paten",
+   "Nicole S. Paulat",
+   "Andreas R. Pfenning",
+   "BaDoi N. Phan",
+   "Katherine S. Pollard",
+   "Henry E. Pratt",
+   "David A. Ray",
+   "Steven K. Reilly",
+   "Jeb R. Rosen",
+   "Irina Ruf",
+   "Louise Ryan",
+   "Oliver A. Ryder",
+   "Pardis C. Sabeti",
+   "Daniel E. Schäffer",
+   "Aitor Serres",
+   "Beth Shapiro",
+   "Arian F. A. Smit",
+   "Mark Springer",
+   "Chaitanya Srinivasan",
+   "Cynthia Steiner",
+   "Jessica M. Storer",
+   "Kevin A. M. Sullivan",
+   "Patrick F. Sullivan",
+   "Elisabeth Sundström",
+   "Megan A. Supple",
+   "Ross Swofford",
+   "Joy-El Talbot",
+   "Emma Teeling",
+   "Jason Turner-Maier",
+   "Alejandro Valenzuela",
+   "Franziska Wagner",
+   "Ola Wallerman",
+   "Chao Wang",
+   "Juehan Wang",
+   "Zhiping Weng",
+   "Aryn P. Wilder",
+   "Morgan E. Wirthlin",
+   "James R. Xue",
+   "Xiaomeng Zhang"
+  ]
  },
  "regulatiory_genomics/Consens_2025_NatMachIntell_transformers_genome_LMs": {
   "provided_link": "Google Drive folder (shared)",
@@ -939,7 +2360,18 @@
   "shared_by": "Damir",
   "shared_year": "2025",
   "link": "https://doi.org/10.1038/s42256-025-01007-9",
-  "pdf_from": "Google Drive (2026-11-20_damir2025_local)"
+  "pdf_from": "Google Drive (2026-11-20_damir2025_local)",
+  "authors": [
+   "Micaela E. Consens",
+   "Cameron Dufault",
+   "Michael Wainberg",
+   "Duncan Forster",
+   "Mehran Karimzadeh",
+   "Hani Goodarzi",
+   "Fabian J. Theis",
+   "Alan Moses",
+   "Bo Wang"
+  ]
  },
  "regulatiory_genomics/Dahale_2022_LSA_CAGE_alternative_promoters_rat": {
   "provided_link": "Google Drive folder (shared)",
@@ -950,7 +2382,16 @@
   "shared_by": "Damir",
   "shared_year": "2025",
   "link": "https://doi.org/10.26508/lsa.202101234",
-  "pdf_from": "Google Drive (2026-11-20_damir2025_local)"
+  "pdf_from": "Google Drive (2026-11-20_damir2025_local)",
+  "authors": [
+   "Sonal Dahale",
+   "Jorge Ruiz-Orera",
+   "Jan Silhavy",
+   "Norbert Hübner",
+   "Sebastiaan van Heesch",
+   "Michal Pravenec",
+   "Santosh S Atanur"
+  ]
  },
  "regulatiory_genomics/Fu_2025_Nature_transcription_foundation_model": {
   "provided_link": "Google Drive folder (shared)",
@@ -961,7 +2402,26 @@
   "shared_by": "Damir",
   "shared_year": "2025",
   "link": "https://doi.org/10.1038/s41586-024-08391-z",
-  "pdf_from": "Google Drive (2026-11-20_damir2025_local)"
+  "pdf_from": "Google Drive (2026-11-20_damir2025_local)",
+  "authors": [
+   "Xi Fu",
+   "Shentong Mo",
+   "Alejandro Buendia",
+   "Anouchka P. Laurent",
+   "Anqi Shao",
+   "Maria del Mar Alvarez-Torres",
+   "Tianji Yu",
+   "Jimin Tan",
+   "Jiayu Su",
+   "Romella Sagatelian",
+   "Adolfo A. Ferrando",
+   "Alberto Ciccia",
+   "Yanyan Lan",
+   "David M. Owens",
+   "Teresa Palomero",
+   "Eric P. Xing",
+   "Raul Rabadan"
+  ]
  },
  "regulatiory_genomics/AlfonsoGonzalez_2024_TrendsCellBiol_alternative_TSS_RNA_processing": {
   "provided_link": "Google Drive folder (shared)",
@@ -972,7 +2432,11 @@
   "shared_by": "Damir",
   "shared_year": "2025",
   "link": "https://doi.org/10.1016/j.tcb.2024.02.010",
-  "pdf_from": "Google Drive (2026-11-20_damir2025_local)"
+  "pdf_from": "Google Drive (2026-11-20_damir2025_local)",
+  "authors": [
+   "Carlos Alfonso-Gonzalez",
+   "Valérie Hilgers"
+  ]
  },
  "regulatiory_genomics/Khetan_2025_Nature_TF_occupancy_binding_sites": {
   "provided_link": "Google Drive folder (shared)",
@@ -983,7 +2447,12 @@
   "shared_by": "Damir",
   "shared_year": "2025",
   "link": "https://doi.org/10.1038/s41586-025-09472-3",
-  "pdf_from": "Google Drive (2026-11-20_damir2025_local)"
+  "pdf_from": "Google Drive (2026-11-20_damir2025_local)",
+  "authors": [
+   "Shubham Khetan",
+   "Brent S. Carroll",
+   "Martha L. Bulyk"
+  ]
  },
  "regulatiory_genomics/Marletaz_2018_Nature_amphioxus_vertebrate_gene_regulation": {
   "provided_link": "Google Drive folder (shared)",
@@ -994,7 +2463,70 @@
   "shared_by": "Damir",
   "shared_year": "2025",
   "link": "https://doi.org/10.1038/s41586-018-0734-6",
-  "pdf_from": "Google Drive (2026-11-20_damir2025_local)"
+  "pdf_from": "Google Drive (2026-11-20_damir2025_local)",
+  "authors": [
+   "Ferdinand Marlétaz",
+   "Panos N. Firbas",
+   "Ignacio Maeso",
+   "Juan J. Tena",
+   "Ozren Bogdanovic",
+   "Malcolm Perry",
+   "Christopher D. R. Wyatt",
+   "Elisa de la Calle-Mustienes",
+   "Stephanie Bertrand",
+   "Demian Burguera",
+   "Rafael D. Acemel",
+   "Simon J. van Heeringen",
+   "Silvia Naranjo",
+   "Carlos Herrera-Ubeda",
+   "Ksenia Skvortsova",
+   "Sandra Jimenez-Gancedo",
+   "Daniel Aldea",
+   "Yamile Marquez",
+   "Lorena Buono",
+   "Iryna Kozmikova",
+   "Jon Permanyer",
+   "Alexandra Louis",
+   "Beatriz Albuixech-Crespo",
+   "Yann Le Petillon",
+   "Anthony Leon",
+   "Lucie Subirana",
+   "Piotr J. Balwierz",
+   "Paul Edward Duckett",
+   "Ensieh Farahani",
+   "Jean-Marc Aury",
+   "Sophie Mangenot",
+   "Patrick Wincker",
+   "Ricard Albalat",
+   "Èlia Benito-Gutiérrez",
+   "Cristian Cañestro",
+   "Filipe Castro",
+   "Salvatore D’Aniello",
+   "David E. K. Ferrier",
+   "Shengfeng Huang",
+   "Vincent Laudet",
+   "Gabriel A. B. Marais",
+   "Pierre Pontarotti",
+   "Michael Schubert",
+   "Hervé Seitz",
+   "Ildiko Somorjai",
+   "Tokiharu Takahashi",
+   "Olivier Mirabeau",
+   "Anlong Xu",
+   "Jr-Kai Yu",
+   "Piero Carninci",
+   "Juan Ramon Martinez-Morales",
+   "Hugues Roest Crollius",
+   "Zbynek Kozmik",
+   "Matthew T. Weirauch",
+   "Jordi Garcia-Fernàndez",
+   "Ryan Lister",
+   "Boris Lenhard",
+   "Peter W. H. Holland",
+   "Hector Escriva",
+   "Jose Luis Gómez-Skarmeta",
+   "Manuel Irimia"
+  ]
  },
  "regulatiory_genomics/Nepal_2013_GenomeRes_transcription_initiation_embryogenesis": {
   "provided_link": "Google Drive folder (shared)",
@@ -1005,7 +2537,32 @@
   "shared_by": "Damir",
   "shared_year": "2025",
   "link": "https://doi.org/10.1101/gr.153692.112",
-  "pdf_from": "Google Drive (2026-11-20_damir2025_local)"
+  "pdf_from": "Google Drive (2026-11-20_damir2025_local)",
+  "authors": [
+   "Chirag Nepal",
+   "Yavor Hadzhiev",
+   "Christopher Previti",
+   "Vanja Haberle",
+   "Nan Li",
+   "Hazuki Takahashi",
+   "Ana Maria M. Suzuki",
+   "Ying Sheng",
+   "Rehab F. Abdelhamid",
+   "Santosh Anand",
+   "Jochen Gehrig",
+   "Altuna Akalin",
+   "Christel E.M. Kockx",
+   "Antoine A.J. van der Sloot",
+   "Wilfred F.J. van IJcken",
+   "Olivier Armant",
+   "Sepand Rastegar",
+   "Craig Watson",
+   "Uwe Strähle",
+   "Elia Stupka",
+   "Piero Carninci",
+   "Boris Lenhard",
+   "Ferenc Müller"
+  ]
  },
  "regulatiory_genomics/Nguyen_2024_Science_Evo_genome_sequence_model": {
   "provided_link": "Google Drive folder (shared)",
@@ -1016,7 +2573,29 @@
   "shared_by": "Damir",
   "shared_year": "2025",
   "link": "https://doi.org/10.1126/science.ado9336",
-  "pdf_from": "Google Drive (2026-11-20_damir2025_local)"
+  "pdf_from": "Google Drive (2026-11-20_damir2025_local)",
+  "authors": [
+   "Eric Nguyen",
+   "Michael Poli",
+   "Matthew G. Durrant",
+   "Brian Kang",
+   "Dhruva Katrekar",
+   "David B. Li",
+   "Liam J. Bartie",
+   "Armin W. Thomas",
+   "Samuel H. King",
+   "Garyk Brixi",
+   "Jeremy Sullivan",
+   "Madelena Y. Ng",
+   "Ashley Lewis",
+   "Aaron Lou",
+   "Stefano Ermon",
+   "Stephen A. Baccus",
+   "Tina Hernandez-Boussard",
+   "Christopher Ré",
+   "Patrick D. Hsu",
+   "Brian L. Hie"
+  ]
  },
  "regulatiory_genomics/Oomen_2025_Cell_transcription_initiation_atlas": {
   "provided_link": "Google Drive folder (shared)",
@@ -1027,7 +2606,24 @@
   "shared_by": "Damir",
   "shared_year": "2025",
   "link": "https://doi.org/10.1016/j.cell.2024.12.013",
-  "pdf_from": "Google Drive (2026-11-20_damir2025_local)"
+  "pdf_from": "Google Drive (2026-11-20_damir2025_local)",
+  "authors": [
+   "Marlies E. Oomen",
+   "Diego Rodriguez-Terrones",
+   "Mayuko Kurome",
+   "Valeri Zakhartchenko",
+   "Lorenza Mottes",
+   "Kilian Simmet",
+   "Camille Noll",
+   "Tsunetoshi Nakatani",
+   "Carlos Michel Mourra-Diaz",
+   "Irene Aksoy",
+   "Pierre Savatier",
+   "Jonathan Göke",
+   "Eckhard Wolf",
+   "Henrik Kaessmann",
+   "Maria-Elena Torres-Padilla"
+  ]
  },
  "regulatiory_genomics/Theodoris_2024_Science_learning_language_of_DNA": {
   "provided_link": "Google Drive folder (shared)",
@@ -1039,7 +2635,10 @@
   "shared_year": "2025",
   "link": "https://doi.org/10.1126/science.adt3007",
   "pdf_from": "Google Drive (2026-11-20_damir2025_local)",
-  "prompt_extra": "This is a 2-page Science Perspective (commentary on the Evo genome language model, Nguyen et al. 2024), not a research article: organise the notes by its main arguments, no Methods/Results sections. Page 1 also contains the end of an unrelated Perspective on mechanical qubits; ignore that text completely."
+  "prompt_extra": "This is a 2-page Science Perspective (commentary on the Evo genome language model, Nguyen et al. 2024), not a research article: organise the notes by its main arguments, no Methods/Results sections. Page 1 also contains the end of an unrelated Perspective on mechanical qubits; ignore that text completely.",
+  "authors": [
+   "Christina V. Theodoris"
+  ]
  },
  "regulatiory_genomics/Weber_2022_Oncogene_5UTR_isoform_switches": {
   "provided_link": "Google Drive folder (shared)",
@@ -1050,7 +2649,22 @@
   "shared_by": "Damir",
   "shared_year": "2025",
   "link": "https://doi.org/10.1038/s41388-022-02578-2",
-  "pdf_from": "Google Drive (2026-11-20_damir2025_local)"
+  "pdf_from": "Google Drive (2026-11-20_damir2025_local)",
+  "authors": [
+   "Ramona Weber",
+   "Umesh Ghoshdastider",
+   "Daniel Spies",
+   "Clara Duré",
+   "Fabiola Valdivia-Francia",
+   "Merima Forny",
+   "Mark Ormiston",
+   "Peter F. Renz",
+   "David Taborsky",
+   "Merve Yigit",
+   "Martino Bernasconi",
+   "Homare Yamahachi",
+   "Ataman Sendoel"
+  ]
  },
  "regulatiory_genomics/Xue_2025_SciData_alternative_promoter_database": {
   "provided_link": "Google Drive folder (shared)",
@@ -1061,7 +2675,18 @@
   "shared_by": "Damir",
   "shared_year": "2025",
   "link": "https://doi.org/10.1038/s41597-025-04548-1",
-  "pdf_from": "Google Drive (2026-11-20_damir2025_local)"
+  "pdf_from": "Google Drive (2026-11-20_damir2025_local)",
+  "authors": [
+   "Feiyang Xue",
+   "Yuqin Yan",
+   "Weiwei Jin",
+   "Haotian Zhu",
+   "Yanbo Yang",
+   "Zhanhui Yu",
+   "Xuewen Xu",
+   "Jing Gong",
+   "Xiaohui Niu"
+  ]
  },
  "regulatiory_genomics/Fradkin_2024_bioRxiv_Orthrus_RNA_foundation_model": {
   "provided_link": "Google Drive folder (shared)",
@@ -1073,7 +2698,17 @@
   "shared_year": "2025",
   "link": "https://doi.org/10.1038/s41592-026-03064-3",
   "pdf_from": "Google Drive (2026-11-20_damir2025_local)",
-  "source_note": "Notes are from the bioRxiv preprint, not from the peer-reviewed version (Nature Methods 2026; no access). Details may differ in the journal version."
+  "source_note": "Notes are from the bioRxiv preprint, not from the peer-reviewed version (Nature Methods 2026; no access). Details may differ in the journal version.",
+  "authors": [
+   "Philip Fradkin",
+   "Ruian “Ian” Shi",
+   "Taykhoom Dalal",
+   "Keren Isaev",
+   "Brendan J. Frey",
+   "Leo J. Lee",
+   "Quaid Morris",
+   "Bo Wang"
+  ]
  },
  "regulatiory_genomics/Grushina_2024_bioRxiv_alternative_TSS_promoter_shift": {
   "provided_link": "Google Drive folder (shared)",
@@ -1085,7 +2720,17 @@
   "shared_year": "2025",
   "link": "https://doi.org/10.1142/s0219720025500040",
   "pdf_from": "Google Drive (2026-11-20_damir2025_local)",
-  "source_note": "Notes are from the bioRxiv preprint, not from the peer-reviewed version (J Bioinform Comput Biol 2025; no access). Details may differ in the journal version."
+  "source_note": "Notes are from the bioRxiv preprint, not from the peer-reviewed version (J Bioinform Comput Biol 2025; no access). Details may differ in the journal version.",
+  "authors": [
+   "Valentina A. Grushina",
+   "Ivan S. Yevshin",
+   "Oleg A. Gusev",
+   "Fedor A. Kolpakov",
+   "Olga I. Stanishevskaya",
+   "Elena S. Fedorova",
+   "Natalia A. Zinovieva",
+   "Sergey S. Pintus"
+  ]
  },
  "drerio/Sun_2024_NatCellBiol_zebrafish_chromatin_accessibility_atlas": {
   "provided_link": "Google Drive folder (shared)",
@@ -1096,7 +2741,15 @@
   "shared_by": "Damir",
   "shared_year": "2025",
   "link": "https://doi.org/10.1038/s41556-024-01449-0",
-  "pdf_from": "Google Drive (2026-11-20_damir2025_local)"
+  "pdf_from": "Google Drive (2026-11-20_damir2025_local)",
+  "authors": [
+   "Keyong Sun",
+   "Xin Liu",
+   "Runda Xu",
+   "Chang Liu",
+   "Anming Meng",
+   "Xun Lan"
+  ]
  },
  "drerio/Yang_2020_Nature_zebrafish_CRE_3D_genome_map": {
   "provided_link": "Google Drive folder (shared)",
@@ -1107,7 +2760,35 @@
   "shared_by": "Damir",
   "shared_year": "2025",
   "link": "https://doi.org/10.1038/s41586-020-2962-9",
-  "pdf_from": "Google Drive (2026-11-20_damir2025_local)"
+  "pdf_from": "Google Drive (2026-11-20_damir2025_local)",
+  "authors": [
+   "Hongbo Yang",
+   "Yu Luan",
+   "Tingting Liu",
+   "Hyung Joo Lee",
+   "Li Fang",
+   "Yanli Wang",
+   "Xiaotao Wang",
+   "Bo Zhang",
+   "Qiushi Jin",
+   "Khai Chung Ang",
+   "Xiaoyun Xing",
+   "Juan Wang",
+   "Jie Xu",
+   "Fan Song",
+   "Iyyanki Sriranga",
+   "Chachrit Khunsriraksakul",
+   "Tarik Salameh",
+   "Daofeng Li",
+   "Mayank N. K. Choudhary",
+   "Jacek Topczewski",
+   "Kai Wang",
+   "Glenn S. Gerhard",
+   "Ross C. Hardison",
+   "Ting Wang",
+   "Keith C. Cheng",
+   "Feng Yue"
+  ]
  },
  "drerio/Capek_2023_NatMethods_EmbryoNet_deep_learning_phenotypes": {
   "provided_link": "Google Drive folder (shared)",
@@ -1118,7 +2799,21 @@
   "shared_by": "Damir",
   "shared_year": "2025",
   "link": "https://doi.org/10.1038/s41592-023-01873-4",
-  "pdf_from": "Google Drive (2026-11-20_damir2025_local)"
+  "pdf_from": "Google Drive (2026-11-20_damir2025_local)",
+  "authors": [
+   "Daniel Čapek",
+   "Matvey Safroshkin",
+   "Hernán Morales-Navarrete",
+   "Nikan Toulany",
+   "Grigory Arutyunov",
+   "Anica Kurzbach",
+   "Johanna Bihler",
+   "Julia Hagauer",
+   "Sebastian Kick",
+   "Felicity Jones",
+   "Ben Jordan",
+   "Patrick Müller"
+  ]
  },
  "regulatiory_genomics/Avsec_2026_Nature_AlphaGenome_variant_effect_prediction": {
   "title": "Advancing regulatory variant effect prediction with AlphaGenome",
@@ -1132,6 +2827,35 @@
   "tags": [
    "External notes",
    "Journal Club"
+  ],
+  "authors": [
+   "Žiga Avsec",
+   "Natasha Latysheva",
+   "Jun Cheng",
+   "Guido Novati",
+   "Kyle R. Taylor",
+   "Tom Ward",
+   "Clare Bycroft",
+   "Lauren Nicolaisen",
+   "Eirini Arvaniti",
+   "Joshua Pan",
+   "Raina Thomas",
+   "Vincent Dutordoir",
+   "Matteo Perino",
+   "Soham De",
+   "Alexander Karollus",
+   "Adam Gayoso",
+   "Toby Sargeant",
+   "Anne Mottram",
+   "Lai Hong Wong",
+   "Pavol Drotár",
+   "Adam Kosiorek",
+   "Andrew Senior",
+   "Richard Tanburn",
+   "Taylor Applebaum",
+   "Souradeep Basu",
+   "Demis Hassabis",
+   "Pushmeet Kohli"
   ]
  },
  "regulatiory_genomics/Gayoso_2026_bioRxiv_AlphaGenome2_cell_states": {
@@ -1145,6 +2869,32 @@
   "shared_year": "",
   "tags": [
    "External notes"
+  ],
+  "authors": [
+   "Adam Gayoso",
+   "Anne Mottram",
+   "Alexander Karollus",
+   "Guido Novati",
+   "Pavol Drotár",
+   "John Reid",
+   "Laetitia Meng-Papaxanthos",
+   "Adam Kosiorek",
+   "Eirini Arvaniti",
+   "Vincent Dutordoir",
+   "Soham De",
+   "Tom Ward",
+   "Lai Hong Wong",
+   "Matteo Perino",
+   "Kyle Taylor",
+   "Jun Cheng",
+   "Natasha Latysheva",
+   "Joshua Pan",
+   "Dhavanthi Hariharan",
+   "Clare Bycroft",
+   "Lauren Nicolaisen",
+   "Demis Hassabis",
+   "Pushmeet Kohli",
+   "Žiga Avsec"
   ]
  },
  "regulatiory_genomics/An_2019_GenomeBiol_OnTAD_hierarchical_TADs": {
@@ -1156,7 +2906,17 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1186/s13059-019-1893-y",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Lin An",
+   "Tao Yang",
+   "Jiahao Yang",
+   "Johannes Nuebler",
+   "Guanjue Xiang",
+   "Ross C. Hardison",
+   "Qunhua Li",
+   "Yu Zhang"
+  ]
  },
  "regulatiory_genomics/Avsec_2021_NatMethods_Enformer": {
   "provided_link": "Google Drive folder (shared)",
@@ -1167,7 +2927,19 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1038/s41592-021-01252-x",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Žiga Avsec",
+   "Vikram Agarwal",
+   "Daniel Visentin",
+   "Joseph R. Ledsam",
+   "Agnieszka Grabska-Barwinska",
+   "Kyle R. Taylor",
+   "Yannis Assael",
+   "John Jumper",
+   "Pushmeet Kohli",
+   "David R. Kelley"
+  ]
  },
  "regulatiory_genomics/Carninci_2006_NatGenet_mammalian_promoter_architecture": {
   "provided_link": "Google Drive folder (shared)",
@@ -1178,7 +2950,50 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1038/ng1789",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Piero Carninci",
+   "Albin Sandelin",
+   "Boris Lenhard",
+   "Shintaro Katayama",
+   "Kazuro Shimokawa",
+   "Jasmina Ponjavic",
+   "Colin A M Semple",
+   "Martin S Taylor",
+   "Pär G Engström",
+   "Martin C Frith",
+   "Alistair R R Forrest",
+   "Wynand B Alkema",
+   "Sin Lam Tan",
+   "Charles Plessy",
+   "Rimantas Kodzius",
+   "Timothy Ravasi",
+   "Takeya Kasukawa",
+   "Shiro Fukuda",
+   "Mutsumi Kanamori-Katayama",
+   "Yayoi Kitazume",
+   "Hideya Kawaji",
+   "Chikatoshi Kai",
+   "Mari Nakamura",
+   "Hideaki Konno",
+   "Kenji Nakano",
+   "Salim Mottagui-Tabar",
+   "Peter Arner",
+   "Alessandra Chesi",
+   "Stefano Gustincich",
+   "Francesca Persichetti",
+   "Harukazu Suzuki",
+   "Sean M Grimmond",
+   "Christine A Wells",
+   "Valerio Orlando",
+   "Claes Wahlestedt",
+   "Edison T Liu",
+   "Matthias Harbers",
+   "Jun Kawai",
+   "Vladimir B Bajic",
+   "David A Hume",
+   "Yoshihide Hayashizaki"
+  ]
  },
  "regulatiory_genomics/Chen_2024_BriefBioinform_TAD_boundary_stratification": {
   "provided_link": "Google Drive folder (shared)",
@@ -1189,7 +3004,23 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1093/bib/bbae306",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Bijia Chen",
+   "Chao Ren",
+   "Zhangyi Ouyang",
+   "Jingxuan Xu",
+   "Kang Xu",
+   "Yaru Li",
+   "Hejiang Guo",
+   "Xuemei Bai",
+   "Mengge Tian",
+   "Xiang Xu",
+   "Yuyang Wang",
+   "Hao Li",
+   "Xiaochen Bo",
+   "Hebing Chen"
+  ]
  },
  "regulatiory_genomics/Cochran_2024_bioRxiv_transcription_initiation_syntax_deep_learning": {
   "provided_link": "Google Drive folder (shared)",
@@ -1200,7 +3031,18 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1101/2024.05.28.596138",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Kelly Cochran",
+   "Melody Yin",
+   "Anika Mantripragada",
+   "Jacob Schreiber",
+   "Georgi K Marinov",
+   "Sagar R Shah",
+   "Haiyuan Yu",
+   "John T Lis",
+   "Anshul Kundaje"
+  ]
  },
  "regulatiory_genomics/Cvetesic_2018_GenomeRes_SLIC-CAGE": {
   "provided_link": "Google Drive folder (shared)",
@@ -1211,7 +3053,16 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1101/gr.235937.118",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Nevena Cvetesic",
+   "Harry G. Leitch",
+   "Malgorzata Borkowska",
+   "Ferenc Müller",
+   "Piero Carninci",
+   "Petra Hajkova",
+   "Boris Lenhard"
+  ]
  },
  "regulatiory_genomics/Dekker_2024_Cell_chromosome_folding_problem": {
   "provided_link": "Google Drive folder (shared)",
@@ -1222,7 +3073,11 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1016/j.cell.2024.10.026",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Job Dekker",
+   "Leonid A. Mirny"
+  ]
  },
  "regulatiory_genomics/Fulco_2019_NatGenet_activity-by-contact_model": {
   "provided_link": "Google Drive folder (shared)",
@@ -1233,7 +3088,28 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1038/s41588-019-0538-0",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Charles P. Fulco",
+   "Joseph Nasser",
+   "Thouis R. Jones",
+   "Glen Munson",
+   "Drew T. Bergman",
+   "Vidya Subramanian",
+   "Sharon R. Grossman",
+   "Rockwell Anyoha",
+   "Benjamin R. Doughty",
+   "Tejal A. Patwardhan",
+   "Tung H. Nguyen",
+   "Michael Kane",
+   "Elizabeth M. Perez",
+   "Neva C. Durand",
+   "Caleb A. Lareau",
+   "Elena K. Stamenova",
+   "Erez Lieberman Aiden",
+   "Eric S. Lander",
+   "Jesse M. Engreitz"
+  ]
  },
  "regulatiory_genomics/Haberle_2015_NAR_CAGEr": {
   "provided_link": "Google Drive folder (shared)",
@@ -1247,6 +3123,13 @@
   "pdf_from": "Google Drive (2026-12-04_drive)",
   "tags": [
    "Basics"
+  ],
+  "authors": [
+   "Vanja Haberle",
+   "Alistair R.R. Forrest",
+   "Yoshihide Hayashizaki",
+   "Piero Carninci",
+   "Boris Lenhard"
   ]
  },
  "regulatiory_genomics/Harbers_2005_NatMethods_tag-based_transcriptome_approaches": {
@@ -1258,7 +3141,11 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1038/nmeth768",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Matthias Harbers",
+   "Piero Carninci"
+  ]
  },
  "regulatiory_genomics/Harmston_2017_NatCommun_ancient_TADs_conserved_noncoding": {
   "provided_link": "Google Drive folder (shared)",
@@ -1269,7 +3156,15 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1038/s41467-017-00524-5",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Nathan Harmston",
+   "Elizabeth Ing-Simmons",
+   "Ge Tan",
+   "Malcolm Perry",
+   "Matthias Merkenschlager",
+   "Boris Lenhard"
+  ]
  },
  "regulatiory_genomics/Kawaji_2014_GenomeRes_CAGE_vs_RNA-seq": {
   "provided_link": "Google Drive folder (shared)",
@@ -1280,7 +3175,26 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1101/gr.156232.113",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Hideya Kawaji",
+   "Marina Lizio",
+   "Masayoshi Itoh",
+   "Mutsumi Kanamori-Katayama",
+   "Ai Kaiho",
+   "Hiromi Nishiyori-Sueki",
+   "Jay W. Shin",
+   "Miki Kojima-Ishiyama",
+   "Mitsuoki Kawano",
+   "Mitsuyoshi Murata",
+   "Noriko Ninomiya-Fukuda",
+   "Sachi Ishikawa-Kato",
+   "Sayaka Nagao-Sato",
+   "Shohei Noma",
+   "Yoshihide Hayashizaki",
+   "Alistair R.R. Forrest",
+   "Piero Carninci"
+  ]
  },
  "regulatiory_genomics/Lajoie_2015_Methods_HiC_analysis_guide": {
   "provided_link": "Google Drive folder (shared)",
@@ -1291,7 +3205,12 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1016/j.ymeth.2014.10.031",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Bryan R. Lajoie",
+   "Job Dekker",
+   "Noam Kaplan"
+  ]
  },
  "regulatiory_genomics/Mandic_2026_bioRxiv_long-range_regulation_noncoding_variants": {
   "provided_link": "Google Drive folder (shared)",
@@ -1302,7 +3221,14 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.64898/2026.06.15.731051",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Katarina Mandić",
+   "Dalibor Hršak",
+   "Filip Uljanić",
+   "Boris Lenhard",
+   "Anja Barešić"
+  ]
  },
  "regulatiory_genomics/Moribe_2026_bioRxiv_CpG_islands_TSS_selection": {
   "provided_link": "Google Drive folder (shared)",
@@ -1313,7 +3239,17 @@
   "shared_by": "Damir",
   "shared_year": "2026",
   "link": "https://doi.org/10.64898/2026.05.04.722487",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Fumiya Moribe",
+   "Murat Iskar",
+   "Sevi Durdu",
+   "Christiane Wirbelauer",
+   "Leslie Hoerner",
+   "Sébastien A. Smallwood",
+   "Lukas Burger",
+   "Dirk Schübeler"
+  ]
  },
  "regulatiory_genomics/Nguyen_2023_NeurIPS_HyenaDNA": {
   "provided_link": "Google Drive folder (shared)",
@@ -1324,7 +3260,22 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.52202/075280-1872",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Eric Nguyen",
+   "Michael Poli",
+   "Marjan Faizi",
+   "Armin Thomas",
+   "Michael Wornow",
+   "Callum Birch-Sykes",
+   "Stefano Massaroli",
+   "Aman Patel",
+   "Clayton Rabideau",
+   "Yoshua Bengio",
+   "Stefano Ermon",
+   "Christopher Ré",
+   "Stephen Baccus"
+  ]
  },
  "regulatiory_genomics/Novakovsky_2023_NatRevGenet_explainable_AI_genetics": {
   "provided_link": "Google Drive folder (shared)",
@@ -1335,7 +3286,14 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1038/s41576-022-00532-2",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Gherman Novakovsky",
+   "Nick Dexter",
+   "Maxwell W. Libbrecht",
+   "Wyeth W. Wasserman",
+   "Sara Mostafavi"
+  ]
  },
  "regulatiory_genomics/Parry_2010_GenesDev_TCT_motif": {
   "provided_link": "Google Drive folder (shared)",
@@ -1346,7 +3304,17 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1101/gad.1951110",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Trevor J. Parry",
+   "Joshua W.M. Theisen",
+   "Jer-Yuan Hsu",
+   "Yuan-Liang Wang",
+   "David L. Corcoran",
+   "Moriah Eustice",
+   "Uwe Ohler",
+   "James T. Kadonaga"
+  ]
  },
  "regulatiory_genomics/Peleke_2024_NatCommun_plant_cis-regulatory_code_deep_learning": {
   "provided_link": "Google Drive folder (shared)",
@@ -1357,7 +3325,14 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1038/s41467-024-47744-0",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Fritz Forbang Peleke",
+   "Simon Maria Zumkeller",
+   "Mehmet Gültas",
+   "Armin Schmitt",
+   "Jędrzej Szymański"
+  ]
  },
  "regulatiory_genomics/Shiraki_2003_PNAS_CAGE": {
   "provided_link": "Google Drive folder (shared)",
@@ -1368,7 +3343,26 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1073/pnas.2136655100",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Toshiyuki Shiraki",
+   "Shinji Kondo",
+   "Shintaro Katayama",
+   "Kazunori Waki",
+   "Takeya Kasukawa",
+   "Hideya Kawaji",
+   "Rimantas Kodzius",
+   "Akira Watahiki",
+   "Mari Nakamura",
+   "Takahiro Arakawa",
+   "Shiro Fukuda",
+   "Daisuke Sasaki",
+   "Anna Podhajska",
+   "Matthias Harbers",
+   "Jun Kawai",
+   "Piero Carninci",
+   "Yoshihide Hayashizaki"
+  ]
  },
  "regulatiory_genomics/Zhu_2024_NatCommun_rice_regulome": {
   "provided_link": "Google Drive folder (shared)",
@@ -1379,7 +3373,22 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1038/s41467-024-50787-y",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Tao Zhu",
+   "Chunjiao Xia",
+   "Ranran Yu",
+   "Xinkai Zhou",
+   "Xingbing Xu",
+   "Lin Wang",
+   "Zhanxiang Zong",
+   "Junjiao Yang",
+   "Yinmeng Liu",
+   "Luchang Ming",
+   "Yuxin You",
+   "Dijun Chen",
+   "Weibo Xie"
+  ]
  },
  "general/MeglajBakrac_2026_npjParkinsons_peripheral_immune_single-cell": {
   "provided_link": "Google Drive folder (shared)",
@@ -1390,7 +3399,16 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1038/s41531-026-01283-1",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Sarah Meglaj Bakrač",
+   "Katarina Mandić",
+   "Lidija Cvetko Krajinović",
+   "Željka Mačak Šafranko",
+   "Fran Borovečki",
+   "Anja Barešić",
+   "Antonela Blažeković"
+  ]
  },
  "general/Conesa_2006_Bioinformatics_maSigPro": {
   "provided_link": "Google Drive folder (shared)",
@@ -1401,7 +3419,13 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1093/bioinformatics/btl056",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Ana Conesa",
+   "María José Nueda",
+   "Alberto Ferrer",
+   "Manuel Talón"
+  ]
  },
  "general/Nueda_2014_Bioinformatics_Next_maSigPro": {
   "provided_link": "Google Drive folder (shared)",
@@ -1412,7 +3436,12 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1093/bioinformatics/btu333",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "María José Nueda",
+   "Sonia Tarazona",
+   "Ana Conesa"
+  ]
  },
  "general/Gu_2022_Bioinformatics_rGREAT": {
   "provided_link": "Google Drive folder (shared)",
@@ -1423,7 +3452,11 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1093/bioinformatics/btac745",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Zuguang Gu",
+   "Daniel Hübschmann"
+  ]
  },
  "general/Subramanian_2005_PNAS_GSEA": {
   "provided_link": "Google Drive folder (shared)",
@@ -1434,7 +3467,20 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1073/pnas.0506580102",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Aravind Subramanian",
+   "Pablo Tamayo",
+   "Vamsi K. Mootha",
+   "Sayan Mukherjee",
+   "Benjamin L. Ebert",
+   "Michael A. Gillette",
+   "Amanda Paulovich",
+   "Scott L. Pomeroy",
+   "Todd R. Golub",
+   "Eric S. Lander",
+   "Jill P. Mesirov"
+  ]
  },
  "general/Wu_2021_Innovation_clusterProfiler4": {
   "provided_link": "Google Drive folder (shared)",
@@ -1445,7 +3491,23 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1016/j.xinn.2021.100141",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Tianzhi Wu",
+   "Erqiang Hu",
+   "Shuangbin Xu",
+   "Meijun Chen",
+   "Pingfan Guo",
+   "Zehan Dai",
+   "Tingze Feng",
+   "Lang Zhou",
+   "Wenli Tang",
+   "Li Zhan",
+   "Xiaocong Fu",
+   "Shanshan Liu",
+   "Xiaochen Bo",
+   "Guangchuang Yu"
+  ]
  },
  "general/Xu_2024_NatProtoc_clusterProfiler_multiomics": {
   "provided_link": "Google Drive folder (shared)",
@@ -1456,7 +3518,23 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1038/s41596-024-01020-z",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Shuangbin Xu",
+   "Erqiang Hu",
+   "Yantong Cai",
+   "Zijing Xie",
+   "Xiao Luo",
+   "Li Zhan",
+   "Wenli Tang",
+   "Qianwen Wang",
+   "Bingdong Liu",
+   "Rui Wang",
+   "Wenqin Xie",
+   "Tianzhi Wu",
+   "Liwei Xie",
+   "Guangchuang Yu"
+  ]
  },
  "general/Wang_2025_NatMethods_GeneAgent": {
   "provided_link": "Google Drive folder (shared)",
@@ -1467,7 +3545,19 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1038/s41592-025-02748-6",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Zhizheng Wang",
+   "Qiao Jin",
+   "Chih-Hsuan Wei",
+   "Shubo Tian",
+   "Po-Ting Lai",
+   "Qingqing Zhu",
+   "Chi-Ping Day",
+   "Christina Ross",
+   "Robert Leaman",
+   "Zhiyong Lu"
+  ]
  },
  "general/Zargari_2023_CellRepMethods_DeepSea_cell_segmentation": {
   "provided_link": "Google Drive folder (shared)",
@@ -1478,7 +3568,22 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1016/j.crmeth.2023.100500",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Abolfazl Zargari",
+   "Gerrald A. Lodewijk",
+   "Najmeh Mashhadi",
+   "Nathan Cook",
+   "Celine W. Neudorf",
+   "Kimiasadat Araghbidikashani",
+   "Robert Hays",
+   "Sayaka Kozuki",
+   "Stefany Rubio",
+   "Eva Hrabeta-Robinson",
+   "Angela Brooks",
+   "Lindsay Hinck",
+   "S. Ali Shariati"
+  ]
  },
  "general/Suryanarayanan_2026_AdvSci_multi-view_biomedical_foundation_models": {
   "provided_link": "Google Drive folder (shared)",
@@ -1492,6 +3597,26 @@
   "pdf_from": "Google Drive (2026-12-04_drive)",
   "tags": [
    "Journal Club"
+  ],
+  "authors": [
+   "Parthasarathy Suryanarayanan",
+   "Yunguang Qiu",
+   "Shreyans Sethi",
+   "Diwakar Mahajan",
+   "Hongyang Li",
+   "Yuxin Yang",
+   "Elif Eyigoz",
+   "Aldo Guzmán‐Sáenz",
+   "Daniel E. Platt",
+   "Timothy H. Rumbell",
+   "Kenney Ng",
+   "Sanjoy Dey",
+   "Myson Burch",
+   "Bum Chul Kwon",
+   "Pablo Meyer",
+   "Feixiong Cheng",
+   "Jianying Hu",
+   "Joseph A. Morrone"
   ]
  },
  "general/Huang_2022_CellDeathDiscov_snoRNAs": {
@@ -1503,7 +3628,14 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1038/s41420-022-01056-8",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Zheng-hao Huang",
+   "Yu-ping Du",
+   "Jing-tao Wen",
+   "Bing-feng Lu",
+   "Yang Zhao"
+  ]
  },
  "general/Han_2025_bioRxiv_IsoformSwitchAnalyzeR_v2": {
   "provided_link": "Google Drive folder (shared)",
@@ -1514,7 +3646,14 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.64898/2025.12.08.693027",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Chunxu Han",
+   "Jeroen Gilis",
+   "Elena Iriondo Delgado",
+   "Lieven Clement",
+   "Kristoffer Vitting-Seerup"
+  ]
  },
  "general/Young_2020_PeerJ_RNA_FISH_guide": {
   "provided_link": "Google Drive folder (shared)",
@@ -1525,7 +3664,12 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.7717/peerj.8806",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Alexander P. Young",
+   "Daniel J. Jackson",
+   "Russell C. Wyeth"
+  ]
  },
  "general/Schartl_2024_Nature_lungfish_genomes": {
   "provided_link": "Google Drive folder (shared)",
@@ -1536,7 +3680,35 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1038/s41586-024-07830-1",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Manfred Schartl",
+   "Joost M. Woltering",
+   "Iker Irisarri",
+   "Kang Du",
+   "Susanne Kneitz",
+   "Martin Pippel",
+   "Thomas Brown",
+   "Paolo Franchini",
+   "Jing Li",
+   "Ming Li",
+   "Mateus Adolfi",
+   "Sylke Winkler",
+   "Josane de Freitas Sousa",
+   "Zhuoxin Chen",
+   "Sandra Jacinto",
+   "Evgeny Z. Kvon",
+   "Luis Rogério Correa de Oliveira",
+   "Erika Monteiro",
+   "Danielson Baia Amaral",
+   "Thorsten Burmester",
+   "Domitille Chalopin",
+   "Alexander Suh",
+   "Eugene Myers",
+   "Oleg Simakov",
+   "Igor Schneider",
+   "Axel Meyer"
+  ]
  },
  "drerio/Bauer_2021_IJMS_zebrafish_toxicity_testing": {
   "provided_link": "Google Drive folder (shared)",
@@ -1547,7 +3719,12 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.3390/ijms222413417",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Benedikt Bauer",
+   "Angela Mally",
+   "Daniel Liedtke"
+  ]
  },
  "drerio/Hamm_2024_Toxics_SEAZIT_interlaboratory_study": {
   "provided_link": "Google Drive folder (shared)",
@@ -1558,7 +3735,26 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.3390/toxics12010093",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Jon T. Hamm",
+   "Jui-Hua Hsieh",
+   "Georgia K. Roberts",
+   "Bradley Collins",
+   "Jenni Gorospe",
+   "Barney Sparrow",
+   "Nigel J. Walker",
+   "Lisa Truong",
+   "Robyn L. Tanguay",
+   "Sylvia Dyballa",
+   "Rafael Miñana",
+   "Valentina Schiavone",
+   "Javier Terriente",
+   "Andrea Weiner",
+   "Arantza Muriana",
+   "Celia Quevedo",
+   "Kristen R. Ryan"
+  ]
  },
  "drerio/Nawaji_2024_CurrResToxicol_zebrafish_toxicokinetics": {
   "provided_link": "Google Drive folder (shared)",
@@ -1569,7 +3765,13 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1016/j.crtox.2024.100187",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Tasuku Nawaji",
+   "Naohiro Mizoguchi",
+   "Ryuta Adachi",
+   "Hiroki Teraoka"
+  ]
  },
  "drerio/Pandelides_2023_EnvironToxicolChem_PFOS_chronic_zebrafish": {
   "provided_link": "Google Drive folder (shared)",
@@ -1580,7 +3782,12 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1002/etc.5768",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Zacharias Pandelides",
+   "Jennifer Arblaster",
+   "Jason Conder"
+  ]
  },
  "amexicanus/Warren_2024_G3_chromosome-scale_assemblies": {
   "provided_link": "Google Drive folder (shared)",
@@ -1591,7 +3798,20 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1093/g3journal/jkae103",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Wesley C Warren",
+   "Edward S Rice",
+   "Maggs X",
+   "Emma Roback",
+   "Alex Keene",
+   "Fergal Martin",
+   "Denye Ogeh",
+   "Leanne Haggerty",
+   "Rachel A Carroll",
+   "Suzanne McGaugh",
+   "Nicolas Rohner"
+  ]
  },
  "signaling/Teven_2014_GenesDis_FGF_signaling": {
   "provided_link": "Google Drive folder (shared)",
@@ -1602,7 +3822,13 @@
   "shared_by": "",
   "shared_year": "",
   "link": "https://doi.org/10.1016/j.gendis.2014.09.005",
-  "pdf_from": "Google Drive (2026-12-04_drive)"
+  "pdf_from": "Google Drive (2026-12-04_drive)",
+  "authors": [
+   "Chad M. Teven",
+   "Evan M. Farina",
+   "Jane Rivas",
+   "Russell R. Reid"
+  ]
  },
  "general/Cimmino_2020_IJMS_BPA_mechanisms_human_disease": {
   "provided_link": "Google Drive folder (shared)",
@@ -1616,6 +3842,15 @@
   "pdf_from": "Google Drive (2026-12-04_industrial)",
   "tags": [
    "Regulation of metabolism of industrial microorganisms"
+  ],
+  "authors": [
+   "Ilaria Cimmino",
+   "Francesca Fiory",
+   "Giuseppe Perruolo",
+   "Claudia Miele",
+   "Francesco Beguinot",
+   "Pietro Formisano",
+   "Francesco Oriente"
   ]
  },
  "general/Bao_2020_JAMANetwOpen_BPA_exposure_mortality": {
@@ -1630,6 +3865,14 @@
   "pdf_from": "Google Drive (2026-12-04_industrial)",
   "tags": [
    "Regulation of metabolism of industrial microorganisms"
+  ],
+  "authors": [
+   "Wei Bao",
+   "Buyun Liu",
+   "Shuang Rong",
+   "Susie Y. Dai",
+   "Leonardo Trasande",
+   "Hans-Joachim Lehmler"
   ]
  },
  "general/MolinaLopez_2023_Animals_BPA_One_Health": {
@@ -1644,6 +3887,14 @@
   "pdf_from": "Google Drive (2026-12-04_industrial)",
   "tags": [
    "Regulation of metabolism of industrial microorganisms"
+  ],
+  "authors": [
+   "Ana M. Molina-López",
+   "Francisca Bujalance-Reyes",
+   "Nahúm Ayala-Soldado",
+   "Rafael Mora-Medina",
+   "Antonio Lora-Benítez",
+   "Rosario Moyano-Salvago"
   ]
  },
  "general/Nachman_2014_CurrEnvironHealthRep_early_life_BPA_metabolism": {
@@ -1658,6 +3909,12 @@
   "pdf_from": "Google Drive (2026-12-04_industrial)",
   "tags": [
    "Regulation of metabolism of industrial microorganisms"
+  ],
+  "authors": [
+   "Rebecca M. Nachman",
+   "Jennifer C. Hartle",
+   "Peter S. J. Lees",
+   "John D. Groopman"
   ]
  },
  "general/vomSaal_2020_Endocrinology_BPA_health_effects": {
@@ -1672,6 +3929,10 @@
   "pdf_from": "Google Drive (2026-12-04_industrial)",
   "tags": [
    "Regulation of metabolism of industrial microorganisms"
+  ],
+  "authors": [
+   "Frederick S vom Saal",
+   "Laura N Vandenberg"
   ]
  },
  "general/Cammalleri_2021_IndoorAir_formaldehyde_occupational_exposure": {
@@ -1686,6 +3947,17 @@
   "pdf_from": "Google Drive (2026-12-04_industrial)",
   "tags": [
    "Regulation of metabolism of industrial microorganisms"
+  ],
+  "authors": [
+   "Vittoria Cammalleri",
+   "Roberta Noemi Pocino",
+   "Daniela Marotta",
+   "Carmela Protano",
+   "Federica Sinibaldi",
+   "Stefano Simonazzi",
+   "Marta Petyx",
+   "Sergio Iavicoli",
+   "Matteo Vitali"
   ]
  },
  "general/Chen_2017_EHP_formaldehyde_chromatin_assembly_cell_transformation": {
@@ -1700,6 +3972,17 @@
   "pdf_from": "Google Drive (2026-12-04_industrial)",
   "tags": [
    "Regulation of metabolism of industrial microorganisms"
+  ],
+  "authors": [
+   "Danqi Chen",
+   "Lei Fang",
+   "Shenglin Mei",
+   "Hongjie Li",
+   "Xia Xu",
+   "Thomas L. Des Marais",
+   "Kun Lu",
+   "X. Shirley Liu",
+   "Chunyuan Jin"
   ]
  },
  "general/Fan_2025_IJOMEH_low-dose_formaldehyde_health_effects": {
@@ -1714,6 +3997,12 @@
   "pdf_from": "Google Drive (2026-12-04_industrial)",
   "tags": [
    "Regulation of metabolism of industrial microorganisms"
+  ],
+  "authors": [
+   "Hao-Yi Fan",
+   "Jhe-Ping Lin",
+   "Ting-An Yang",
+   "Yu-Chung Tsao"
   ]
  },
  "general/Fischer_1905_JExpMed_toxic_effects_formaldehyde_formalin": {
@@ -1730,7 +4019,10 @@
    "Regulation of metabolism of industrial microorganisms",
    "Scan"
   ],
-  "prompt_extra": "This is a 1905 article available only as a scanned print with OCR text (expect small OCR errors, e.g. CH~O = CH2O); organise sections by the article's own numbered parts. Write study notes about what was studied and found: the tissue and histological findings per organ, the mechanisms proposed and the conclusions. Mention exposure levels and lethal doses only in one short summary item in general terms; do not list per-animal doses, exposure procedures or step-by-step experimental protocols."
+  "prompt_extra": "This is a 1905 article available only as a scanned print with OCR text (expect small OCR errors, e.g. CH~O = CH2O); organise sections by the article's own numbered parts. Write study notes about what was studied and found: the tissue and histological findings per organ, the mechanisms proposed and the conclusions. Mention exposure levels and lethal doses only in one short summary item in general terms; do not list per-animal doses, exposure procedures or step-by-step experimental protocols.",
+  "authors": [
+   "Martin H. Fischer"
+  ]
  },
  "general/Protano_2021_Cancers_formaldehyde_occupational_carcinogenicity": {
   "provided_link": "Google Drive folder (shared)",
@@ -1744,6 +4036,18 @@
   "pdf_from": "Google Drive (2026-12-04_industrial)",
   "tags": [
    "Regulation of metabolism of industrial microorganisms"
+  ],
+  "authors": [
+   "Carmela Protano",
+   "Giuseppe Buomprisco",
+   "Vittoria Cammalleri",
+   "Roberta Noemi Pocino",
+   "Daniela Marotta",
+   "Stefano Simonazzi",
+   "Francesca Cardoni",
+   "Marta Petyx",
+   "Sergio Iavicoli",
+   "Matteo Vitali"
   ]
  },
  "general/Swenberg_2013_ToxicolPathol_formaldehyde_carcinogenicity": {
@@ -1758,6 +4062,14 @@
   "pdf_from": "Google Drive (2026-12-04_industrial)",
   "tags": [
    "Regulation of metabolism of industrial microorganisms"
+  ],
+  "authors": [
+   "James A. Swenberg",
+   "Benjamin C. Moeller",
+   "Kun Lu",
+   "Julia E. Rager",
+   "Rebecca C. Fry",
+   "Thomas B. Starr"
   ]
  },
  "general/Zhang_2021_JCellMolMed_formaldehyde_cardiovascular_disease": {
@@ -1772,6 +4084,17 @@
   "pdf_from": "Google Drive (2026-12-04_industrial)",
   "tags": [
    "Regulation of metabolism of industrial microorganisms"
+  ],
+  "authors": [
+   "Ying Zhang",
+   "Yanyan Yang",
+   "Xiangqin He",
+   "Panyu Yang",
+   "Tingyu Zong",
+   "Pin Sun",
+   "Rui‐cong Sun",
+   "Tao Yu",
+   "Zhirong Jiang"
   ]
  },
  "general/Denby_2016_SciRep_formaldehyde-sensing_transcriptional_regulator": {
@@ -1786,6 +4109,19 @@
   "pdf_from": "Google Drive (2026-12-04_industrial)",
   "tags": [
    "Regulation of metabolism of industrial microorganisms"
+  ],
+  "authors": [
+   "Katie J. Denby",
+   "Jeffrey Iwig",
+   "Claudine Bisson",
+   "Jodie Westwood",
+   "Matthew D. Rolfe",
+   "Svetlana E. Sedelnikova",
+   "Khadine Higgins",
+   "Michael J. Maroney",
+   "Patrick J. Baker",
+   "Peter T. Chivers",
+   "Jeffrey Green"
   ]
  },
  "general/Hopkinson_2018_Biochemistry_intracellular_formaldehyde_functions": {
@@ -1800,6 +4136,10 @@
   "pdf_from": "Google Drive (2026-12-04_industrial)",
   "tags": [
    "Regulation of metabolism of industrial microorganisms"
+  ],
+  "authors": [
+   "Richard J. Hopkinson",
+   "Christopher J. Schofield"
   ]
  },
  "general/Li_2018_NatRevMCB_metabolic_enzymes_chromatin_gene_expression": {
@@ -1814,6 +4154,13 @@
   "pdf_from": "Google Drive (2026-12-04_industrial)",
   "tags": [
    "Regulation of metabolism of industrial microorganisms"
+  ],
+  "authors": [
+   "Xinjian Li",
+   "Gabor Egervari",
+   "Yugang Wang",
+   "Shelley L. Berger",
+   "Zhimin Lu"
   ]
  },
  "regulatiory_genomics/Cramer_2019_Nature_organization_regulation_gene_transcription": {
@@ -1828,6 +4175,9 @@
   "pdf_from": "Google Drive (2026-12-04_industrial)",
   "tags": [
    "Regulation of metabolism of industrial microorganisms"
+  ],
+  "authors": [
+   "Patrick Cramer"
   ]
  },
  "regulatiory_genomics/Alberts_2022_MBoC7_ch7_control_of_gene_expression": {
@@ -1843,6 +4193,17 @@
   "tags": [
    "Regulation of metabolism of industrial microorganisms"
   ],
-  "prompt_extra": "This is a 78-page textbook chapter, not a research article: organise the notes by the chapter's own sections, focus on core concepts, keep it to about 60 items, no Methods section."
+  "prompt_extra": "This is a 78-page textbook chapter, not a research article: organise the notes by the chapter's own sections, focus on core concepts, keep it to about 60 items, no Methods section.",
+  "authors": [
+   "Bruce Alberts",
+   "Rebecca Heald",
+   "Alexander Johnson",
+   "David Morgan",
+   "Martin Raff",
+   "Keith Roberts",
+   "Peter Walter",
+   "John Wilson",
+   "Tim Hunt"
+  ]
  }
 }

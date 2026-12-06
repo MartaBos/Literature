@@ -29,14 +29,16 @@ Each page groups its papers into coloured **subcategories** (topic chips). A pap
 
 Page controls:
 
-- **Search**, **topic chips**, **Study** (flashcards; keys 1 / 2 / space), "known" progress.
+- **Search** in questions, answers, keywords and conclusions, and in **author names**: papers with a
+  matching author are listed first (matched part highlighted), then the matching questions.
+- **Topic chips**, **Study** (flashcards; keys 1 / 2 / space), "known" progress.
 - **Sort**: default order, author A→Z / Z→A, year newest / oldest first.
 - **Tags ▾**: tick tags (and "Shared by <name>"); mode **Only** (papers with any ticked tag) or
   **Except** (all papers without them). Combines with the topic chips.
 - **★** in the lists for papers with a tag listed in `config.json` → `"star_tags"`
   (`["Basics", "Damir's paper"]`); a catalog entry can force it with `"star": true` / `false`.
 - **Theme** (light / dark) and **Font** (Literata / Verdana).
-- **My comments** box at the end of each paper (see below).
+- **My comments** box at the end of each paper (see below), followed by the paper's **authors**.
 
 Sort, tag filter, font, theme and "known" progress are remembered in the browser (localStorage).
 "Important" papers are listed first.
@@ -51,7 +53,10 @@ Sort, tag filter, font, theme and "known" progress are remembered in the browser
    commands, edit files or go online) with `prompt.md`, and saves the checked reply as
    `notes/<folder>/<pdf name>.json` (section / question / answer / keywords / additional information /
    main conclusion). The cost per paper is in the log.
-2. **`02_build_html.py`**: rebuilds every page from `template.html` plus the notes, the catalog and
+2. **`19_fetch_authors.py`**: adds the author list (`"authors"` in `notes/catalog.json`) for papers
+   that have none: from the DOI's metadata (Crossref / DataCite via doi.org), otherwise from the
+   `citation_author` tags of the paper's link. Lists already in the catalog are never changed.
+3. **`02_build_html.py`**: rebuilds every page from `template.html` plus the notes, the catalog and
    the comments.
 
 Failed papers get a log in `notes/_failed/` and are tried again the next week. If the Claude plan's
@@ -74,6 +79,7 @@ All commands from `~/literature/notes_builder`.
 | Add / rename subcategories | `config.json` → `folders.<folder>.subcategories` (name → colour: mex blue, emb orange, gen green, dam pink, oth purple, ali yellow), then `02_build_html.py`. |
 | Tags, stars, shared by | `notes/catalog.json`: `"tags"`, `"star"`, `"shared_by"`, `"shared_year"`; stars by tag: `config.json` → `"star_tags"`. |
 | Extra instruction for one paper | `"prompt_extra"` in its catalog entry (appended to the prompt; e.g. to keep Methods short when a run is cut off by a false-positive safety stop). |
+| Authors | Added automatically by `19_fetch_authors.py` (weekly, or by hand, then `02_build_html.py`). Papers it cannot find (no DOI, no link) are printed; set `"authors": ["Given Family", ...]` in the catalog by hand. `--refresh` looks them up again. |
 | Mark incomplete sources | `"source_note"` in its catalog entry (shown with ⚠ under the title). |
 | New folder | Create it under `papers/` (it gets its own page); add a label and subcategories in `config.json` → `folders`. Folders starting with `_` are ignored. |
 | Choose the model | `config.json` → `"claude_model"`; `null` = Claude Code default. |
@@ -237,7 +243,7 @@ attempt saved as `logs/task_<task>_attempt.patch`. Started from a one-time cron 
 | `template.html` | page template (generated; do not edit by hand) |
 | `01_generate_notes.py` | papers without notes → `notes/<folder>/*.json` |
 | `02_build_html.py` | notes + catalog + comments → `papers/<folder>/paper_notes_<folder>.html` |
-| `run_weekly.sh` | weekly cron entry point (lock, log, 01 + 02) |
+| `run_weekly.sh` | weekly cron entry point (lock, log, 01 + 19 + 02) |
 | `10_resolve_links.py` | links → DOIs, metadata, published versions of preprints |
 | `11_download_papers.py` | download PDFs to their folders, write catalog entries |
 | `12_check_published_versions.py` | second search for journal versions (PubMed, OpenAlex) |
@@ -247,6 +253,7 @@ attempt saved as `logs/task_<task>_attempt.patch`. Started from a one-time cron 
 | `16_make_abstract_source.py` | abstract-only source for papers without full-text access |
 | `17_import_notes.py` | import a paper with prepared notes (JSON + PDF) |
 | `18_import_own_notes.py` | import your own notes from Excel or JSON, PDF optional, and rebuild |
+| `19_fetch_authors.py` | author lists for catalog entries (DOI metadata or page tags) |
 | `serve_notes.py`, `start_notes_server.sh` | local server for the pages and "My comments" |
 | `check_pages.sh` | page check (script syntax + paper counts) |
 | `run_task_once.sh`, `tasks/` | one-time code tasks |

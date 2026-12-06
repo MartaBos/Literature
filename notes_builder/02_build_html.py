@@ -50,7 +50,8 @@ def extras(folder, stem):
                "tags": c.get("tags") or [],
                "star": c["star"] if isinstance(c.get("star"), bool)
                        else any(x in STAR_TAGS for x in c.get("tags") or []),
-               "source_note": c.get("source_note", "")}
+               "source_note": c.get("source_note", ""),
+               "authors": c.get("authors") or []}
 
 
 def build(folder):

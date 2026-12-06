@@ -273,6 +273,35 @@ sortSel.onchange = () => { sortBy = sortSel.value; store.set(SKEY, sortBy); refr
      '    ${list.length ? "" : `<p class="empty">No papers match the chosen topics and tags.</p>`}\n'
      '    ${groups.map(c => `<div class="grp"'),
     ("renderCats(); route();", "renderCats(); renderTags(); route();"),
+    # authors: listed at the end of each paper page, and searchable from the search bar
+    ('placeholder="Search all notes" aria-label="Search all notes"',
+     'placeholder="Search notes and authors" aria-label="Search notes and authors"'),
+    ('.rgroup{margin-bottom:26px}',
+     '.rgroup{margin-bottom:26px}\n'
+     '.aulist{display:flex;flex-direction:column;gap:6px;margin:0 0 30px}\n'
+     '.auhit{display:grid;grid-template-columns:auto 1fr;column-gap:10px;align-items:baseline;text-align:left;background:none;border:1px solid var(--rule);border-radius:8px;padding:8px 12px;color:inherit;font:inherit;cursor:pointer}\n'
+     '.auhit:hover{border-color:var(--cd)}\n'
+     '.auhit .dot{width:9px;height:9px;border-radius:50%;align-self:center}\n'
+     '.auhit .t{grid-column:2;color:var(--muted);font-size:.88rem}\n'
+     '.auhit .who{grid-column:2;font-size:.82rem;color:var(--muted)}\n'
+     '.auhit mark{background:var(--cl);color:inherit;border-radius:3px;padding:0 2px}\n'
+     '.paperauthors{margin:34px 0 0;padding-top:14px;border-top:1px solid var(--rule)}\n'
+     '.paperauthors p{color:var(--muted);font-size:.92rem;line-height:1.6;max-width:80ch;margin:4px 0 0}'),
+    (r'''  const n = res.reduce((a,r) => a + r[1].length, 0);
+  main.innerHTML = `<div class="home"><h2>“${esc(query)}”</h2>
+    <p class="lead">${n ? `${n} matching question${n>1?"s":""} in ${res.length} paper${res.length>1?"s":""}.` : "Nothing matches. Try a shorter word or a tool name, such as BUSCO or QTL."}</p>
+''',
+     r'''  const n = res.reduce((a,r) => a + r[1].length, 0);
+  const ah = visible().map(p => [p, (p.authors||[]).filter(a => a.toLowerCase().includes(ql))]).filter(r => r[1].length);
+  const hl = a => { const i = a.toLowerCase().indexOf(ql); return esc(a.slice(0,i)) + "<mark>" + esc(a.slice(i, i+ql.length)) + "</mark>" + esc(a.slice(i+ql.length)); };
+  const aLead = ah.length ? `${ah.length} paper${ah.length>1?"s":""} by a matching author. ` : "";
+  main.innerHTML = `<div class="home"><h2>“${esc(query)}”</h2>
+    <p class="lead">${aLead}${n ? `${n} matching question${n>1?"s":""} in ${res.length} paper${res.length>1?"s":""}.` : ah.length ? "No matching questions." : "Nothing matches. Try a shorter word, a tool name such as BUSCO or QTL, or an author's surname."}</p>
+    ${ah.length ? `<div class="aulist">${ah.map(([p, as]) => `<button class="auhit" style="${catVars(p.category)}" data-p="${p.slug}"><span class="dot" style="background:var(--cd)"></span><span><b>${esc(p.id.replace("_"," "))}</b></span><span class="t">${esc(p.title)}</span><span class="who">${as.map(hl).join(", ")}</span></button>`).join("")}</div>` : ""}
+'''),
+    ('<div id="items">${body}</div>${commentHTML(p)}`;',
+     '<div id="items">${body}</div>${commentHTML(p)}'
+     '${(p.authors||[]).length ? `<section class="paperauthors"><h3 class="sec">Authors</h3><p>${esc(p.authors.join(", "))}</p></section>` : ""}`;'),
 ]
 for old, new in REPL:
     n = html.count(old)
